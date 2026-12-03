@@ -8,136 +8,130 @@
 
 ---
 
-Andrés Cano durmió tres horas la noche antes de su primera carrera de WorldTour, y las tres las pasó soñando, sin que se lo pidiera nadie, con el mismo tramo del gimnasio de San José de la Montaña donde había aprendido a leer un plan de entrenamiento: la pared del fondo, la que Restrepo había ido llenando de a poco con fotos de los muchachos que se iban del programa, casi todas de podios juveniles departamentales, y una sola foto de un profesional de verdad, la que Restrepo señalaba siempre cuando algún niño nuevo llegaba con más miedo que ganas.
+Andrés Cano durmió tres horas la noche antes de su primera carrera, y en las tres soñó con la misma pared.
 
-Esa foto ahora dormía, dos habitaciones más allá, en el mismo hotel.
+Era la del fondo del gimnasio de San José de la Montaña, la que Restrepo había ido llenando con los años: fotos de muchachos del programa en podios departamentales, con medallas de cinta tricolor y caras de no saber qué hacer con las manos, y en el centro, más grande que las otras, una sola foto de un profesional de verdad. Restrepo la señalaba cada vez que llegaba un pelado nuevo con más miedo que ganas. No decía nada. Solo la señalaba.
 
-Cano se levantó a las cinco y media, mucho antes de lo que el plan de Rusconi le exigía, y bajó al comedor vacío del hotel a escribirle un mensaje de voz a su madre, porque llamarla en ese horario hubiera significado despertarla, y despertarla un día así le parecía una falta de respeto a lo que estaba a punto de pasar.
+El de la foto dormía esa noche dos habitaciones más allá, en el mismo pasillo del hotel.
 
-*Cano: Mamá, hoy corro mi primera carrera de verdad. La misma que corre él. No sé si me va a alcanzar el cuerpo para seguirle el ritmo al pelotón entero, pero le prometo que no me van a ver bajar la cabeza. Le mando un beso a la abuela, y dígale a Restrepo que la foto de la pared ya no está tan lejos.*
+Cano se levantó a las cinco y media, mucho antes de lo que pedía el plan de Rusconi, y bajó al comedor vacío. Las mesas tenían los manteles puestos y las sillas encima, patas arriba. Le grabó a su mamá un mensaje de voz en susurros, porque llamarla a esa hora era despertarla, y despertarla un día así le parecía una falta de respeto.
 
----
+*Mamá, hoy corro la primera de verdad. La misma que corre él. No sé si me va a alcanzar, pero no me van a ver agachar la cabeza. Un beso a la abuela. Y dígale a Restrepo que la foto de la pared ya no está tan lejos.*
 
-Buitrago lo encontró todavía en el comedor, con el teléfono guardado y el desayuno sin tocar, y se sentó enfrente sin preguntar si podía.
-
-— Primera carrera de verdad da miedo a cualquiera —dijo Buitrago, sirviéndose café—. A mí también me dio, hace unos años, aunque ya no me acuerde bien de qué tenía tanto miedo específicamente.
-
-— ¿Y cómo se le pasa? —preguntó Cano.
-
-— No se pasa antes de la salida —dijo Buitrago—. Se pasa a los primeros veinte kilómetros, cuando el cuerpo entiende que está haciendo lo mismo que hizo mil veces en entrenamiento, solo que ahora hay doscientos corredores más alrededor. El miedo es de la cabeza. Las piernas ya saben lo que tienen que hacer.
-
-— Usted es de Bogotá, ¿no? —preguntó Cano, buscando algo conocido en medio de tanta cara nueva.
-
-— De Bogotá, sí. Pero corrí en Antioquia de junior, un par de veces —dijo Buitrago—. Conozco el Alto de Minas. No de memoria como vos, seguro, pero lo conozco. Cuando el cuerpo empiece a doler hoy, pensá en esa subida. Funciona más de lo que la gente cree.
+Lo borró. Lo volvió a grabar sin la última frase. Lo mandó.
 
 ---
 
-La salida, en Benahavís, lo tomó por sorpresa por algo que ningún entrenamiento de Girona le había preparado: el olor. Doscientos corredores, el aceite de las cadenas recién engrasadas, el perfume genérico de los protectores solares mezclándose con el café de los termos de los directores deportivos, y debajo de todo eso, algo que Cano no supo nombrar hasta que llevaba ya diez kilómetros de carrera: el olor específico de estar exactamente donde había soñado estar, sin que el sueño se hubiera vuelto, todavía, una cosa real del todo.
+Buitrago lo encontró media hora después con el desayuno intacto y se sentó enfrente con una taza de café.
 
-Rodó los primeros kilómetros pegado a Arroyave, que le había dicho la noche anterior, sin que se lo pidiera, "quedate cerca mío las primeras dos horas, después ya vas a saber solo dónde pararte", y Cano hizo exactamente eso, contando las wheels del pelotón como quien cuenta ovejas, memorizando quién iba adelante, quién se dejaba caer, quién gastaba energía en discusiones que no le correspondían.
+— Al principio da miedo —dijo—. A mí me dio. Ya ni me acuerdo de qué, exactamente.
 
-En un momento, a mitad de la primera etapa, un gregario de otro equipo, un belga con más de una década de profesional, le cerró el paso sin necesidad real, solo para medir al recién llegado, y Cano sintió el impulso viejo de disculparse, el mismo reflejo que llevaba usando toda la vida frente a cualquier figura de autoridad.
+— ¿Y cuándo se le pasa?
+
+— Antes de la salida, nunca. A los veinte kilómetros. Cuando el cuerpo se da cuenta de que está haciendo lo mismo de siempre, solo que con ciento cuarenta tipos alrededor. —Sopló el café—. El miedo es de la cabeza. Las piernas ya saben.
+
+— ¿Usted es de Bogotá?
+
+— De Bogotá. —Buitrago lo miró con media sonrisa—. Y no me trate de usted, que me hace sentir viejo. Cuando empiece a doler hoy, piense en la subida de su casa. Funciona más de lo que la gente cree.
+
+---
+
+Lo que lo tomó por sorpresa en la salida de Benahavís no fue el ruido ni la gente. Fue el olor. Aceite de cadena recién puesto, protector solar barato, el café de los termos de los directores, goma caliente, y por debajo de todo una cosa que no supo nombrar hasta el kilómetro diez, y que era simplemente el olor de estar donde había soñado estar.
+
+Arroyave le había dicho la noche anterior, sin que nadie se lo pidiera: *Quedate cerca mío las dos primeras horas. Después ya vas a saber solo dónde pararte.* Cano hizo exactamente eso. Contaba ruedas como quien cuenta ovejas. Memorizaba quién iba adelante, quién se dejaba caer, quién gastaba energía discutiendo con el de al lado por un palmo de asfalto que no le correspondía.
+
+A mitad de etapa, un gregario belga con más de diez años de carrera le cerró el paso sin necesidad, solo para ver qué hacía el nuevo. Cano sintió subirle por la garganta el reflejo de siempre, el de pedir perdón a cualquiera que pareciera tener más derecho que él a estar en un sitio.
 
 No lo hizo.
 
-Cerró el hueco por el otro lado, sin decir nada, y el belga, sorprendido, lo dejó pasar sin insistir.
+Pasó por el otro lado sin decir nada, y el belga, sorprendido, lo dejó ir.
 
-*Nadie te va a preguntar de dónde salís*, había dicho Ferretti en la reunión de enero. *Te lo vas a tener que ganar en la carretera, cada día, hasta que dejen de preguntarlo.*
+En el último repecho antes de Pizarra, el pelotón se estiró como un elástico y Cano conoció por primera vez lo que Rusconi llamaba, en el laboratorio de Girona, la zona roja de verdad. No era el dolor ordenado del rodillo, el que tiene un número en una pantalla y un final previsto. Era otro, que llegaba sin avisar y no negociaba. Se agarró a la rueda de Christen y dejó de pensar en todo lo demás. Cuando el grupo se rehízo arriba, seguía ahí, respirando como si hubiera corrido una carrera entera en ochocientos metros.
 
-Cuando el pelotón se estiró en el último repecho antes de Pizarra, Cano sintió por primera vez en el día lo que Rusconi llamaba, en las sesiones de laboratorio de Girona, "la zona roja real" — no el dolor controlado del rodillo, sino el otro, el que llega sin avisar y no negocia. Aguantó agarrado a la rueda de Christen, sin pensar en nada más que en no soltarse, y cuando el grupo se rehízo después del repecho, todavía estaba ahí, adentro, respirando como si hubiera terminado una carrera entera en esos últimos ochocientos metros.
-
-— Sobreviviste el primer filtro real —le dijo Soler, por el pinganillo, con la voz tranquila de quien ya vio ese momento cien veces en otros corredores jóvenes—. Eso no sale en ninguna estadística, pero es lo que separa a los que se quedan de los que no.
+— Pasaste el primer filtro —le dijo Soler por el pinganillo—. No sale en ninguna estadística. Pero es lo que separa a los que se quedan.
 
 ---
 
-El repecho final de Otura, el segundo día, lo puso, por primera vez en su carrera profesional, en la misma hoja de resultados que Santiago Reyes, aunque fuera con cuarenta segundos de diferencia y en un puesto que ningún periodista iba a mencionar nunca. Cano cruzó la meta con el grupo perseguidor, decimoctavo, un resultado invisible para cualquiera que no fuera él mismo, y sin embargo pasó el resto del día repitiéndose el número en la cabeza como quien repite una oración.
+En Otura, el segundo día, su nombre apareció por primera vez en la misma hoja de resultados que el de Santiago Reyes. Decimoctavo, a cuarenta segundos. Ningún periodista lo iba a mencionar nunca, y él se pasó el resto de la tarde repitiéndose el número como quien repite una oración.
 
-Esa noche, en el comedor del hotel, se sentó solo con el plato de pasta, exactamente como lo había encontrado Santi meses atrás en Girona, y esta vez fue Santi el que se sentó enfrente sin pedir permiso, dándole vuelta a la misma escena.
+Esa noche cenó solo en el comedor del hotel, con el plato de pasta, igual que aquella noche de enero en Girona. Y esta vez fue Santi quien se sentó enfrente sin pedir permiso, como si estuviera devolviendo una visita.
 
-— Decimoctavo —dijo Santi, a modo de saludo—. En tu primer ataque de verdad en WorldTour.
+— Decimoctavo.
 
-— Cuarenta segundos detrás de vos —dijo Cano—. Que sé que no significa nada, comparado con lo que hiciste hoy.
+— A cuarenta segundos de vos. Que ya sé que no es nada, comparado con lo de hoy.
 
-— Significa exactamente lo contrario de nada —dijo Santi—. Significa que en tu primer día de verdad, contra el pelotón entero, no fuiste el último. Ni el segundo peor. Decimoctavo, entre doscientos.
+— Es lo contrario de nada. —Santi le robó un trozo de pan—. En tu primer día de verdad contra el pelotón no fuiste el último. Ni el penúltimo.
 
-— Igual me falta muchísimo —dijo Cano.
+— Me falta muchísimo.
 
-— A todos nos falta muchísimo, siempre —dijo Santi—. Yo llevo ocho años en esto y todavía me falta. La diferencia entre vos y yo no es cuánto falta. Es cuánto tiempo llevamos caminando.
+— A todos nos falta muchísimo. Yo llevo ocho años y todavía me falta. La diferencia entre vos y yo no es cuánto falta. Es cuánto llevamos caminando.
 
-Cano se quedó mirando el plato un momento, buscando cómo decir lo que llevaba toda la semana queriendo decir sin encontrar el momento correcto.
+Cano dio vueltas a la pasta con el tenedor sin comérsela.
 
-— ¿Puedo contarte algo raro? —dijo, finalmente.
+— ¿Le puedo contar algo raro?
 
-— Contá.
+— Contá. Y no me digás usted.
 
-— Anoche soñé con la pared del gimnasio de San José —dijo Cano—. La que tiene tu foto. Restrepo siempre la señalaba cuando algún pelado nuevo llegaba asustado. Y hoy, en el repecho final, en un momento, mientras bajaba la cabeza para ganar los últimos metros contra el viento, pensé: "esta es la foto que algún día va a estar en esa pared, si hago esto bien." No sé si eso es ambición sana o si es una cosa rara para pensar en medio de un ataque.
+— Anoche soñé con la pared del gimnasio. La de su foto. —Se corrigió—. La de tu foto. Y hoy, en el repecho, cuando agaché la cabeza contra el viento en los últimos metros, pensé: *esta es la foto que algún día va a estar ahí, si hago esto bien*. —Levantó la vista—. No sé si eso es ambición o es una bobada para pensar en medio de un esfuerzo.
 
-Santi no se rió, ni le restó peso al comentario con una broma fácil, que era lo que Cano medio esperaba.
+Santi no se rió. Cano casi lo había esperado, una broma, algo para quitarle peso. No llegó.
 
-— Es lo más sano que vas a pensar en toda tu carrera —dijo—. Yo pensaba en el Alto de Minas, en mi abuelo, en mi papá con el cuaderno, cada vez que dolía de verdad. No hay nada raro en necesitar un lugar al que volver con la cabeza, cuando el cuerpo ya no da más.
-
----
-
-Las etapas tercera y cuarta pasaron para Cano en el mismo estado de alerta permanente, aprendiendo a leer el pelotón desde adentro de una forma que ningún video de análisis táctico en Girona le había podido enseñar del todo: dónde pararse en un cambio de viento, cuándo un ataque era real y cuándo era solo un corredor buscando visibilidad para su patrocinador, en qué momento exacto del día el pelotón entero bajaba la guardia sin que nadie lo anunciara.
-
-En la tercera etapa, cuando el francés joven atacó camino a Lopera y Buitrago salió a cerrarle el paso, Cano fue uno de los dos gregarios que se turnaron detrás para reorganizar el pelotón, un trabajo invisible que Ferretti mencionó esa noche en la reunión técnica sin que Cano esperara ser nombrado.
-
-— El trabajo de Cano en el kilómetro final de hoy fue el trabajo de alguien con cinco años de carrera, no con cinco semanas —dijo Ferretti, delante de todo el equipo—. Que quede anotado.
-
-Cano no supo qué hacer con la mirada durante los diez segundos que siguieron a esa frase, y terminó mirando el plato, con las orejas otra vez coloradas, mientras Ganna, sentado enfrente, le guiñaba un ojo sin decir nada.
-
-Esa noche, ya en su cuarto, Cano abrió una libreta que había traído de Antioquia sin decírselo a nadie del equipo — un cuaderno pequeño, de tapa azul, comprado en una papelería de Yarumal la semana antes de viajar, con la idea vaga de que algún día le podía servir para algo, aunque no supiera bien para qué. Esa noche entendió para qué. Escribió la fecha, el resultado del día, y una frase que Ferretti había dicho delante de todo el equipo, palabra por palabra, para no olvidarla nunca.
-
-*20 de febrero de 2026. "El trabajo de Cano fue el trabajo de alguien con cinco años de carrera, no con cinco semanas." Lo dijo Ferretti. Lo escucharon Ganna, Kuss, Santi, todos. Guardar esto para los días en que el miedo vuelva, porque va a volver.*
-
-Cerró la libreta y pensó, antes de dormirse, en el cuaderno de tapas gastadas que Hernando llevaba llenando desde que Santi tenía memoria — Santi se lo había mencionado una vez, de pasada, en Girona, sin darle mayor importancia. Cano no lo sabía todavía, pero acababa de empezar el suyo propio.
+— Yo pensaba en mi papá con el cuaderno —dijo Santi—. Cada vez que dolía de verdad. Todo el mundo necesita un sitio al que volver con la cabeza cuando el cuerpo ya no da más.
 
 ---
 
-La cuarta etapa, de Montoro a Pozoblanco, ondulada de principio a fin, le dio a Cano su primer sprint reducido de WorldTour visto desde adentro del pelotón, un caos de los cuarenta corredores que llegaban juntos peleando por metros de asfalto a setenta kilómetros por hora que le pareció, después, más aterrador que cualquier puerto de montaña que hubiera subido en su vida. Sobrevivió sin caerse, terminando lejos del resultado pero entero, y esa noche durmió, por primera vez desde que había llegado a España, sin soñar con la pared del gimnasio.
+En el final hacia Lopera, cuando el francés atacó y Buitrago salió a cerrarlo, Cano fue uno de los dos que se turnaron detrás para reorganizar al grupo. Fue un trabajo que no se ve en televisión. Esa noche, en la reunión, Ferretti lo nombró delante de todos.
+
+— El último kilómetro de Cano hoy fue el de alguien con cinco años de carrera, no con seis semanas. Que quede anotado.
+
+Cano no supo dónde poner los ojos y terminó mirando el plato, con las orejas otra vez encendidas. Ganna, sentado enfrente, le guiñó un ojo sin decir nada.
+
+En la habitación sacó una libreta que había traído de Antioquia sin contárselo a nadie: pequeña, de tapa azul, comprada en una papelería de Yarumal la semana antes de viajar, sin saber para qué. Esa noche lo supo. Escribió la fecha y debajo copió la frase de Ferretti, palabra por palabra.
+
+*20 de febrero de 2026. "El trabajo de alguien con cinco años de carrera, no con seis semanas." Lo oyeron todos. Guardar esto para cuando vuelva el miedo, que va a volver.*
+
+Antes de dormirse se acordó de algo que Santi le había mencionado de pasada en Girona: el cuaderno de tapas gastadas de su papá, lleno desde que Santi tenía memoria. Cano no lo pensó así esa noche, pero acababa de empezar el suyo.
+
+En Pozoblanco vio desde dentro su primer sprint reducido: cuarenta tipos peleando por un metro de asfalto a setenta por hora, codos, gritos en seis idiomas, el ruido de los radios rozándose. Le pareció más aterrador que cualquier puerto que hubiera subido en su vida. Terminó lejos, pero entero, y vio desde atrás, entre cascos, cómo Christen levantaba las manos a la cabeza en la línea. Esa noche durmió sin soñar con la pared.
 
 ---
 
-En San José de la Montaña, esa misma noche, Restrepo cerró el gimnasio más tarde de lo habitual, después de haber pasado la última hora mostrándoles a los niños del programa, en el teléfono de un padre que tenía datos suficientes, la clasificación completa de la Vuelta a Andalucía, buscando entre doscientos nombres el único que le importaba encontrar.
+En San José de la Montaña, Restrepo cerró el gimnasio más tarde que nunca. Había pasado la última hora con los niños del programa amontonados alrededor del teléfono de un papá que tenía datos, buscando entre ciento cuarenta nombres el único que le importaba.
 
-— Ahí —dijo, finalmente, señalando la pantalla—. Veintitrés. Andrés Cano, veintitrés de doscientos, en su primera carrera del año más grande que existe en este deporte.
+— Ahí. —Puso el dedo en la pantalla—. Veintitrés. Andrés Cano.
 
-Uno de los niños, de unos once años, que llevaba semanas preguntando cuándo le iba a tocar a él, hizo la pregunta que Restrepo llevaba años esperando que alguien hiciera con esa cara específica de estar hablando en serio.
+Un niño de unos once años, que llevaba semanas preguntando cuándo le tocaba a él, se quedó mirando el número.
 
-— ¿Y yo puedo llegar hasta ahí? —preguntó el niño.
+— ¿Y yo puedo llegar hasta ahí?
 
-Restrepo se agachó a su altura, con la misma paciencia que había usado con Santi años atrás, y con la que después usaría con Cano, y con la que sabía que iba a seguir usando mientras el gimnasio siguiera abierto.
+Restrepo se agachó para quedar a su altura. Lo había hecho con Santi hacía muchos años. Lo había hecho con Cano. Pensaba seguir haciéndolo mientras el gimnasio tuviera luz.
 
-— Andrés estaba parado exactamente donde estás vos ahora, hace seis años —dijo Restrepo—. La pista tiene el nombre del papá de Santi. La pared tiene la foto de Santi. Y en unos años, si seguís viniendo todos los días como venís, alguien va a tener que hacerle lugar a tu foto también.
+— Andrés estaba parado donde estás tú, hace seis años. —Señaló la pista con la barbilla—. Esa pista tiene el nombre del papá de Santi. Esa pared tiene la foto de Santi. Si sigues viniendo todos los días, alguien va a tener que hacerle sitio a la tuya.
 
-El niño no dijo nada, pero se quedó mirando la pared el resto de la tarde, mientras afuera empezaba a caer la llovizna fina de febrero que en San José de la Montaña nunca avisaba antes de llegar.
-
----
-
-La carrera terminó el veintidós de febrero con Santi liderando la general completa y Cano en el puesto veintitrés, invisible para cualquier resumen de prensa, real para las únicas tres personas que necesitaban saberlo: él mismo, el hombre que Restrepo llevaba años señalando en la pared, y ahora también Restrepo mismo, a miles de kilómetros, mostrándoselo a la siguiente generación antes de que Cano hubiera terminado siquiera de bajarse de la bicicleta.
-
-En el aeropuerto de Málaga, antes de embarcar de vuelta a Girona, Cano volvió a escribirle a su madre, esta vez sin necesitar que fuera un mensaje de voz a las cinco y media de la mañana.
-
-*Cano: Terminé veintitrés de doscientos. No sale en ningún lado, pero yo sé lo que significa. Restrepo tenía razón en todo lo que decía en ese gimnasio. Todo.*
-
-*Mamá: Tu abuela lloró cuando le leí esto. Yo también, un poco. Volvé pronto, aunque sea a contarnos, que la casa te extraña.*
-
-*Cano: Vuelvo en diciembre, con suerte con algo más grande que contarles.*
-
-Guardó el teléfono, se sentó junto a la ventanilla, y por primera vez desde que había llegado a Europa, cuatro meses atrás, sintió que el asiento le quedaba exactamente del tamaño correcto.
-
-Santi, dos filas más adelante, lo vio pasar por el pasillo antes del despegue y le hizo un gesto para que se sentara junto a él, corriendo a Mariana un asiento hacia la ventanilla sin pedirle permiso, algo que ella aceptó con una sonrisa que Cano no llegó a ver.
-
-— ¿Ya le contaste a tu mamá el número? —preguntó Santi.
-
-— Veintitrés —dijo Cano—. Se lo escribí hace un rato.
-
-— Yo, en mi primera carrera de verdad en Europa, terminé cuarenta y uno —dijo Santi—. En un críterium juvenil en Bélgica, con la mitad del pelotón que tenía acá hoy. Nadie se acuerda de ese cuarenta y uno. Nadie se va a acordar de tu veintitrés tampoco, dentro de unos años. Pero vos sí te vas a acordar. Y eso, al final, es lo único que importa.
-
-Cano no dijo nada, mirando por la ventanilla mientras el avión empezaba a moverse hacia la pista, con la libreta azul todavía en el bolsillo del pantalón, la primera página ya escrita, todas las que faltaban todavía en blanco.
-
-Mariana, desde el asiento de la ventanilla que le había cedido a Cano sin que se lo pidieran, sacó la cámara una última vez antes de que la tripulación pidiera apagar los dispositivos, y les tomó una foto a los dos sin que ninguno lo notara: Santi hablándole a Cano con las manos, explicando algo sobre el viento cruzado de la primera etapa, y Cano escuchando con la misma atención exacta con que Santi, ocho años atrás, debía haber escuchado a Clarke en un autobús parecido a ese, en otro país, en otra vida que de alguna forma seguía siendo la misma.
-
-No la publicó. Algunas fotos, había aprendido con los años, no eran para publicarse. Eran solo para guardar.
+El niño no dijo nada. Se quedó mirando la pared el resto de la tarde, mientras afuera empezaba la llovizna fina que en San José nunca avisa antes de llegar.
 
 ---
+
+La carrera terminó el 22 con Santi líder de la general y Cano en el puesto veintitrés, invisible para cualquier resumen de prensa.
+
+En la sala de embarque de Málaga le escribió a su mamá. Esta vez no tuvo que susurrar.
+
+*Terminé veintitrés. No sale en ningún lado, pero yo sé lo que es. Restrepo tenía razón en todo lo que decía en ese gimnasio. En todo.*
+
+*Tu abuela lloró cuando se lo leí. Yo también, un poquito. Volvé pronto, mijo, aunque sea a contar.*
+
+*En diciembre. Con algo más grande, ojalá.*
+
+En el avión le tocó la ventanilla, en la fila de detrás de Santi y Mariana. Antes del despegue, Santi se giró entre los dos asientos.
+
+— ¿Ya le dijiste a tu mamá?
+
+— Veintitrés.
+
+— Yo, en mi primera carrera en Europa, quedé cuarenta y uno. Un critérium juvenil en Bélgica, con la mitad de pelotón que hoy. —Se encogió de hombros—. Nadie se acuerda de ese cuarenta y uno. Nadie se va a acordar de tu veintitrés. Pero vos sí.
+
+Cano asintió. Tenía la libreta azul en el bolsillo del pantalón, con una página escrita y todas las demás en blanco.
+
+Mariana sacó la cámara por el hueco entre los asientos y les hizo una foto sin que lo notaran: Santi girado hacia atrás, explicándole algo con las manos sobre el viento cruzado de la primera etapa, y Cano escuchando con la boca un poco abierta, como debía de haber escuchado Santi a Clarke, ocho años antes, en un autobús parecido, en otro país.
+
+No la publicó.

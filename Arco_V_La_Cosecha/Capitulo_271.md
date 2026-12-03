@@ -8,132 +8,110 @@
 
 ---
 
-— Un día tranquilo, para variar —le dijo Arroyave a Cano, en el bus, después de la tercera etapa—. Aprovechá para descansar la cabeza. Mañana no vas a tener tiempo de pensar en nada más que en pedalear.
+La noche de la caída de Basauri nadie durmió bien en el hotel. Cano oyó a Arroyave dar vueltas en la cama de al lado hasta las tres, y a las tres y media lo oyó levantarse, abrir la ventana y quedarse ahí, mirando el aparcamiento, sin encender la luz.
 
-Santi aprovechó esa misma tranquilidad para algo que llevaba días postergando: una llamada larga con Duarte sobre los compromisos comerciales que se acumulaban para después de la Itzulia, ahora que los resultados de la primavera habían disparado el interés de patrocinadores que un año atrás ni siquiera devolvían las llamadas.
+Por la mañana, en el desayuno, Arroyave le pasó la mermelada sin que se la pidiera.
 
-— Tengo tres marcas nuevas pidiendo reunión, y dos que ya estaban pero quieren renegociar al alza —le dijo Duarte, por videollamada, desde su oficina en Bogotá—. No te voy a mentir: después de Como, y ahora con esto, el teléfono no para.
+— Hoy pensá solo en pedalear —le dijo—. Si pensás en otra cosa, en lo de ayer, se te mete en las piernas.
 
-— No quiero que nada de eso me distraiga antes de julio —dijo Santi—. Agendá lo que sea urgente para agosto. Lo demás, para después del Tour, gane o pierda.
+Ferretti proyectó el perfil de la cuarta etapa: un circuito con salida y meta en Galdakao, ciento sesenta y siete kilómetros de repechos cortos, cada uno con su nombre en euskera escrito en la pantalla con letras que nadie de la mesa sabía pronunciar.
 
-— Ya sé cómo pensás vos con esto —dijo Duarte—. Por eso te llamo a vos y no directamente a Ferretti. Solo quería que supieras el tamaño de lo que se está moviendo, para que no te agarre de sorpresa cuando volvamos a hablar en serio.
-
-— Guardalo todo en una carpeta y mostrámelo en agosto —dijo Santi—. Ahora mismo, lo único que quiero pensar es en la carretera de mañana.
-
-Duarte se rió del otro lado de la pantalla, con la satisfacción tranquila de quien lleva años trabajando con la misma persona y ya no necesita explicaciones largas para entender cómo funciona.
-
-— Eso es exactamente lo que quería escuchar —dijo—. Descansá. Mañana, por lo que me contó Ferretti, va a ser un día largo.
-
-Cano no entendió del todo la advertencia de Arroyave hasta la mañana siguiente, cuando Ferretti proyectó en la pantalla del hotel el perfil de la cuarta etapa: ciento sesenta y siete kilómetros en un circuito con salida y meta en Galdakao, con los repechos cortos repartidos por todo el recorrido que le daban a esa región su carácter particular, cada uno con nombre propio y una pendiente que no perdonaba a nadie que llegara sin la preparación específica.
-
-— La etapa de hoy no la va a decidir nadie con un ataque solitario —dijo Ferretti—. La va a decidir el equipo que mejor administre el desgaste acumulado de un circuito repetido. Cano, Christen: ustedes dos al frente en las primeras dos vueltas. Buitrago y Tiberi se reservan para la última, que es donde de verdad se rompe la carrera.
-
-El plan funcionó exactamente como estaba diseñado: Cano y Christen gastaron sus últimas fuerzas en las primeras vueltas, entregando el pelotón controlado a Buitrago y Tiberi para la última, donde un corredor español local, empujado por el público de casa, intentó romper la carrera con un ataque a cinco kilómetros de la meta.
-
-Esta vez, sin embargo, no fue Santi quien respondió primero.
-
-— Yo lo tengo —dijo Buitrago por radio, sorprendiendo a Ferretti, que había planeado dejar esa respuesta para Santi—. Dejame intentarlo. Si no puedo, ahí está Santiago.
-
-Buitrago cerró el hueco solo, sin ayuda, con una autoridad que le recordó a Ferretti, esa misma noche, por qué lo habían fichado en primer lugar.
-
-— Ese muchacho tiene Vuelta en las piernas, no solo trabajo de gregario —le dijo Ferretti a Rusconi, revisando los datos—. Hoy nos lo demostró sin que nadie se lo pidiera.
-
-Santi, que había ahorrado energía completa gracias al trabajo de Buitrago, llegó al grupo de cabeza sin haber gastado un solo vatio de más, y terminó la etapa en el pelotón principal, con la general intacta y una sensación, que compartió esa noche con Mariana por videollamada, de estar rodeado de un equipo que ya no necesitaba que él resolviera todo personalmente.
-
-— Hoy no ataqué ni una sola vez —le dijo a Mariana—. Y fue, de alguna manera extraña, una de las etapas más satisfactorias del año. Ver a Buitrago hacer ese trabajo, sin que se lo pidiera nadie, me hizo entender algo que Kuss me dijo en enero: que había firmado para hacer ese trabajo para alguien que él hubiera elegido ver ganar. Hoy vi a todo el equipo eligiendo eso, cada uno a su manera.
-
-En el bus, esa misma noche, Buitrago recibió una llamada que no esperaba: su hermano menor, todavía en Bogotá, había visto la etapa completa por streaming y quería contarle, con la voz acelerada de quien lleva horas esperando el momento de hacer esa llamada, cómo se había vivido el ataque desde el otro lado del Atlántico.
-
-— Todo el barrio estaba pendiente —le dijo el hermano—. Salió en la televisión nacional, hermano. "Buitrago cierra el ataque decisivo de la Itzulia." Así lo dijeron.
-
-— No fue nada del otro mundo —dijo Buitrago, con la modestia de siempre—. Hice mi trabajo, nada más.
-
-— Para vos es "nada más" —dijo el hermano—. Para nosotros acá es todo. Mi hijo te vio en la tele y desde entonces no para de pedir una bicicleta.
-
-Buitrago se quedó un momento en silencio, sintiendo el peso específico de esa frase de una forma que ningún resultado deportivo, por sí solo, le había hecho sentir antes.
-
-— Decile que se la voy a mandar yo mismo, cuando vuelva en agosto —dijo, finalmente—. Y decile también que el trabajo de hoy, el que salió en la tele, es el mismo trabajo que hace cualquier gregario todos los días, sin que nadie lo note. Que aprenda a valorar eso también, no solo las victorias.
+— Aquí no gana el que ataca solo —dijo—. Gana el equipo que mejor reparte el cansancio. Cano, Christen: delante las dos primeras vueltas. Buitrago y Tiberi, guardados para la última. Ahí se rompe todo.
 
 ---
 
-La quinta etapa, la reina de la carrera, ciento setenta y seis kilómetros en un circuito con salida y meta en Eibar, subía en su tramo final el histórico puerto de Arrate, con la niebla característica de la primavera vasca cubriendo la parte alta del puerto desde temprano, tal como Santi la recordaba de otras ediciones.
+Se rompió donde Ferretti había dicho. Cano y Christen gastaron lo que tenían en las primeras vueltas, sobre un asfalto que olía a eucalipto mojado, y entregaron el grupo ordenado a Buitrago y Tiberi para la última. A cinco kilómetros de meta, un corredor vasco empujado por su gente, con la ikurriña colgando de todos los balcones del pueblo, atacó en el repecho más duro del circuito.
 
-— Cuatro kilómetros y medio al nueve por ciento, con niebla desde los ochocientos metros —le dijo Rusconi la noche anterior, mostrándole el perfil—. Es el mismo puerto donde peleaste con Roglič hace años. Esta vez la pelea es distinta, pero el puerto es el mismo.
+Santi se preparó para salir. No hizo falta.
 
-— El puerto no cambia —dijo Santi—. Los que lo suben, sí.
+— Lo tengo yo —dijo Buitrago por la radio—. Déjenme probar. Si no llego, ahí está Santi.
 
-La carrera llegó al pie de Arrate con un grupo reducido de doce corredores, después de que las vueltas anteriores del circuito hubieran ido descartando, una por una, a los que no tenían la forma real para pelear la general. Seixas, todavía en el grupo, intentó su ataque característico a tres kilómetros de la cima — el mismo patrón de Cuevas de Mendukilo, seco, sin previo aviso, la explosividad que lo había hecho famoso en toda Europa esa primavera.
+Ferretti se quedó callado un segundo en el coche. Después dijo que sí.
 
-Esta vez, Santi no dejó que la diferencia creciera ni un metro.
+Buitrago cerró el hueco solo, con la cabeza baja y los codos abiertos, en un esfuerzo que se le vio en la cara durante doscientos metros, y Santi llegó a meta dentro del grupo sin haber gastado un vatio de más. Esa noche, Ferretti le habló a Rusconi en voz baja, en el pasillo, pero no tanto como para que Buitrago no lo oyera desde la puerta de su habitación.
 
-Respondió en el mismo segundo del ataque, pegado a la rueda de Seixas como si los dos estuvieran atados por un cable invisible, y la multitud vasca, apostada en las rampas más empinadas del puerto a pesar de la niebla, empezó a gritar los dos nombres al mismo tiempo, sin saber todavía a cuál de los dos alentar con más fuerza.
+— Este muchacho tiene Vuelta en las piernas. No solo trabajo.
 
-A dos kilómetros de la cima, con la niebla cerrándose todavía más, Seixas intentó una segunda ráfaga — el mismo patrón de dos ataques, la misma estrategia de desgastar antes de rematar. Santi, esta vez, no esperó como había esperado en Cuevas de Mendukilo. Respondió de inmediato, sin dejar el más mínimo hueco, y en ese instante, sin previo aviso, contraatacó él mismo.
+En el bus, Buitrago recibió una llamada de su hermano desde Bogotá. Hablaba tan rápido que Buitrago tuvo que alejarse el teléfono de la oreja.
 
-El cambio de ritmo fue tan brutal que Seixas, todavía recuperándose del esfuerzo de su propio segundo ataque, no pudo siquiera intentar seguirlo.
+— Salió en el noticiero, hermano. "Buitrago cierra el ataque decisivo." Así, con su nombre. El niño lo vio y no para de pedir una bicicleta.
 
-Santi subió los últimos dos kilómetros de Arrate completamente solo, envuelto en la niebla que la transmisión de televisión apenas lograba atravesar, con la multitud apareciendo y desapareciendo a los costados de la carretera como fantasmas gritando en euskera y en español, y coronó la cima con una ventaja que, cuando se confirmó en la pantalla al pie de la bajada final, dejó a todo el equipo en silencio por un momento antes de estallar en la radio.
+Buitrago miró por la ventanilla del bus, donde empezaba a llover.
 
-— Veintidós segundos —dijo Rusconi, con la voz quebrada—. Veintidós segundos sobre el segundo grupo, en cuatro kilómetros y medio de puerto. Eso no lo hace nadie en esta carrera desde hace años.
+— Dígale que se la llevo yo en diciembre. —Hizo una pausa—. Y dígale que lo de hoy lo hace cualquier gregario todos los días sin que nadie lo vea. Que eso también cuenta.
 
-La bajada hacia Eibar, técnica y mojada por la niebla convertida en llovizna, la hizo Santi con el mismo cuidado calculado que llevaba entrenando desde octubre, sin arriesgar nada innecesario, y cruzó la línea con la ventaja intacta — el margen individual más grande de toda la temporada hasta ese momento, superando incluso los treinta y un segundos de la crono de Tirreno.
-
----
-
-*Cabina de Eurosport, llegada a Eibar.*
-
-*— Veintidós segundos en la cima de Arrate, y todavía mantiene diecinueve al cruzar la meta. Esto no es una diferencia de forma física solamente. Esto es una diferencia de nivel.*
-
-*— Y hay que decirlo con toda claridad: dejó atrás a Paul Seixas, el corredor más en forma de toda Europa en este momento, después de que Seixas lo intentara dos veces, con todo lo que tenía. No hay ningún "pero" posible en esta victoria.*
-
-*— Faltan tres meses para el Tour de Francia. Si esto es lo que estamos viendo en abril, no quiero ni imaginar lo que puede pasar en julio.*
+Santi, dos asientos más adelante, no se dio la vuelta. Pero se quedó con la frase.
 
 ---
 
-La sexta y última etapa, ciento treinta y cinco kilómetros entre Goizper-Antzuola y Bergara, sin ninguna consecuencia real para la general, se corrió a un ritmo casi ceremonial, con el pelotón entero entendiendo que la carrera ya estaba decidida y que discutir cualquier segundo adicional era, en ese punto, un gesto vacío.
+La etapa reina terminaba en Eibar después de subir Arrate. Rusconi le enseñó el perfil la víspera en la habitación, con la tablet sobre las rodillas.
 
-Seixas, en la línea de salida esa última mañana, buscó a Santi antes de que empezara la etapa, con una expresión distinta a la de los días anteriores — menos desafío, más algo que Santi tardó un momento en identificar como respeto genuino, sin resentimiento debajo.
+— Cuatro kilómetros y medio al nueve. Niebla desde los ochocientos metros, como siempre. —Rusconi levantó la vista—. Es el mismo puerto donde peleaste con Roglič hace años.
 
-— Perdí por veintidós segundos en un puerto que subí como si fuera mi última carrera —dijo Seixas—. No sé si debería sentirme mal por eso o si debería sentirme orgulloso de haber estado tan cerca.
+— El puerto es el mismo. Los que lo suben no.
 
-— Las dos cosas, probablemente —dijo Santi—. Yo sentí exactamente eso muchas veces, a tu edad. La diferencia es que vos ya estás peleando así a los diecinueve. A mí me tomó unos años más llegar a ese nivel de pelea.
+Al pie de Arrate quedaban doce. La niebla empezaba en las primeras curvas, baja, húmeda, con olor a helecho y a humo de chimenea de los caseríos. A tres kilómetros de la cima, Seixas atacó como en Mendukilo, seco, sin aviso.
 
-— ¿Algún consejo, entonces? —preguntó Seixas, con una honestidad que sorprendió a Santi, viniendo de alguien que la prensa entera describía como un fenómeno sin dudas propias.
+Esta vez Santi no le dio ni un metro.
 
-Santi lo pensó un momento, buscando algo que valiera la pena decir, no una frase hecha para las cámaras.
+Fue a su rueda en el mismo segundo, tan pegado que podía leer la marca de la cubierta trasera del francés. En las rampas, la gente aparecía y desaparecía en la niebla, gritando en euskera y en castellano, gritando los dos nombres, sin saber todavía a cuál empujar.
 
-— Guardá esta semana —dijo, finalmente—. No la sensación de haber perdido. La sensación de haber atacado dos veces contra alguien más fuerte, sin miedo a que te ganara. Esa sensación, si la sabés guardar bien, vale más que cualquier victoria que puedas tener este año.
+A dos kilómetros, Seixas volvió a intentarlo. El mismo patrón: dos ataques, desgastar y rematar. Santi lo siguió otra vez, sin hueco, y en el instante en que el francés se sentó para recuperar, en ese medio segundo en que el cuerpo afloja, Santi atacó él.
 
-Seixas asintió, sin decir nada más, y los dos se separaron hacia sus respectivos equipos, cada uno con una versión distinta de la misma semana guardada en la cabeza — Santi con el margen más grande de su temporada de regreso, Seixas con la primera derrota que de verdad le había dolido, la que todavía no sabía, esa mañana, cuánto iba a cambiarlo.
+Seixas ni lo intentó.
+
+Los últimos dos kilómetros los subió solo dentro de la niebla. No veía más allá de veinte metros: la moto de la televisión era una luz roja borrosa delante de él, y a los lados la gente surgía de la nada y volvía a desaparecer, como si estuviera subiendo dentro de una nube habitada. Oía su respiración, las cadenas de la moto, alguien que golpeaba una cacerola con una cuchara. Arriba, Rusconi le cantó la diferencia.
+
+— Veintidós.
+
+Bajó hacia Eibar con la niebla convertida en llovizna, frenando antes de cada curva, sin arriesgar nada. Cruzó la meta con diecinueve segundos. Los otros tres se los había dejado en la bajada, a propósito, y no le dolió.
+
+---
+
+El último día, de Antzuola a Bergara, fue un trámite. En la salida, Seixas lo buscó entre los autobuses. Tenía otra cara. No era la del desafío de los primeros días.
+
+— Diecinueve segundos —dijo—. Subí ese puerto como si fuera mi última carrera. No sé si tengo que estar triste o contento.
+
+— Las dos cosas.
+
+— ¿Me das un consejo?
+
+Santi lo miró. Era más alto que él, más ancho de hombros, y tenía diecinueve años. Pensó en todo lo que él no sabía a esa edad y en todo lo que el francés ya sabía.
+
+— No guardes la sensación de haber perdido —dijo—. Guarda la de haber atacado dos veces contra alguien más fuerte sin tener miedo de que te ganara. Esa es la buena.
+
+Seixas asintió y se fue hacia su autobús. Santi lo vio alejarse y pensó que a lo mejor acababa de decirle a su futuro verdugo cómo hacerlo.
+
+Ganó la general con treinta y cinco segundos sobre el francés.
 
 ---
 
-Esa noche, en el vuelo de vuelta a Girona, Ferretti repasó con Rusconi los números completos de la semana, comparándolos con la progresión que llevaban anotando desde febrero.
+En el vuelo de vuelta a Girona, Ferretti y Rusconi repasaron los números en la tablet, sentados en la fila de detrás de Santi. Hablaban bajo, pero el avión era pequeño.
 
-— Catorce segundos en Andalucía. Un minuto cuarenta y ocho en Tirreno. Veintidós segundos de ventaja en un puerto, contra el corredor más en forma de Europa, en Itzulia —dijo Rusconi, repasando la lista en la tablet—. La curva sigue subiendo, carrera tras carrera, exactamente como proyectamos en enero. Si esto se mantiene, no quiero ni pensar en el número que vamos a ver en junio.
+— Andalucía. Tirreno. Itzulia. —Rusconi deslizaba el dedo por la pantalla—. Todo sube. Si esto se mantiene, no quiero ni pensar lo que vamos a ver en junio.
 
-— No lo pienses todavía —dijo Ferretti—. Disfrutá esto primero. Hace catorce meses estábamos en un hospital de Tarbes sin saber si esto iba a volver a pasar alguna vez.
+— No lo pienses todavía. Hace casi dos años estábamos en un pasillo del hospital de Tarbes sin saber si esto iba a volver a pasar.
 
-Rusconi se quedó un momento en silencio, mirando por la ventanilla del avión las luces de Bilbao alejándose abajo.
+Rusconi tardó en contestar.
 
-— Lo pienso todos los días, en realidad —dijo, finalmente—. Cada número que anoto en esta tablet lo anoto sabiendo lo que costó llegar hasta acá. Por eso no lo tomo nunca como algo garantizado, aunque la progresión diga otra cosa.
+— Lo pienso todos los días. Cada número que anoto, lo anoto sabiendo lo que costó. Por eso no me fío de ninguno.
 
-Santi, dos filas más adelante, con Mariana dormida sobre su hombro, escuchó fragmentos de esa conversación sin poder evitarlo, y se quedó pensando, mientras Girona se acercaba al otro lado de las nubes, en la misma idea que Rusconi acababa de nombrar: que cada segundo de ventaja que sumaba esa primavera no era solo un número más en una curva de progresión. Era la prueba, renovada carrera tras carrera, de que el cuerpo que casi se queda para siempre en una curva del Tourmalet había decidido, contra todo pronóstico, seguir adelante.
+Santi tenía a Mariana dormida sobre el hombro, con la cámara todavía colgada del cuello por costumbre. Miró por la ventanilla las luces de Bilbao haciéndose pequeñas, y luego nada, solo la oscuridad y el ala parpadeando en rojo. En octubre, cada vuelo de vuelta cargaba una pregunta: si el cuerpo iba a aguantar la semana siguiente. Este solo cargaba cansancio. El cansancio de competir, que no se parece al de esperar resultados médicos.
 
-Miró a Mariana, dormida contra su hombro con la cámara todavía colgada del cuello por costumbre, y pensó en lo distinto que era este vuelo de vuelta comparado con los de octubre — entonces cada trayecto de avión cargaba la pregunta muda de si el cuerpo iba a aguantar la semana siguiente; ahora, simplemente, cargaba cansancio, el tipo de cansancio bueno que se gana compitiendo, no el que se sufre esperando resultados médicos.
+Aterrizaron en Girona después de medianoche. La pista estaba mojada y las luces del aeropuerto se reflejaban dobles en el asfalto. Mariana se despertó con el golpe de las ruedas y lo miró sin saber dónde estaba.
 
-Cerró los ojos, sin dormirse del todo, repasando una vez más la imagen de Arrate desapareciendo entre la niebla detrás suyo, veintidós segundos de ventaja que ya empezaban a sentirse, en su cabeza, menos como un número aislado y más como el primer ladrillo real de algo que todavía no tenía forma completa, pero que ya no parecía, ni por un segundo, imposible de construir.
+— ¿Ya?
 
-El avión aterrizó en Girona poco después de medianoche, con la pista mojada por una lluvia reciente y las luces del aeropuerto reflejándose en el asfalto como pequeñas estrellas dobles. Mariana se despertó recién en el momento del aterrizaje, desorientada por un segundo, y al ver a Santi mirándola sonrió, todavía medio dormida.
+— Ya. Once días para la Flèche.
 
-— ¿Ya llegamos? —preguntó.
+— ¿Y después?
 
-— Ya llegamos —dijo Santi—. Faltan tres semanas para la Flèche. Después, Francia.
+— Después, Francia.
 
-— Francia todavía suena lejos —dijo Mariana, estirándose en el asiento.
+Mariana bostezó.
 
-— Suena lejos porque todavía lo es —dijo Santi—. Pero cada semana que pasa así, suena un poco menos lejos.
+— Francia todavía suena lejos.
 
-Bajaron del avión juntos, de la mano, con el resto del equipo desperdigándose hacia sus propios autos en el estacionamiento del aeropuerto, cada uno con la misma sensación de cansancio satisfecho, la clase de cansancio que solo produce una semana bien ganada, tres nombres nuevos guardados en la memoria colectiva del pelotón — Bilbao, Cuevas de Mendukilo, Arrate — y tres semanas exactas por delante hasta la Flèche.
+— Cada semana suena un poco menos.
 
----
+Bajaron juntos por la escalerilla, con la llovizna en la cara, y el resto del equipo se fue repartiendo por el aparcamiento hacia los coches, arrastrando maletas, con ese cansancio bueno que solo deja una semana ganada.

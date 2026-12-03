@@ -8,156 +8,134 @@
 
 ---
 
-Ferretti había subrayado la Itzulia en el calendario con un color distinto al de las otras carreras de primavera, y esa mañana, en la reunión previa a la salida en Bilbao, explicó por qué sin que nadie se lo preguntara.
+En la sala del hotel de Bilbao, Ferretti pasó las fotos de Paul Seixas una por una en la pantalla. El Algarve. La Faun-Ardèche. El segundo puesto detrás de Pogačar en la Strade, con barro hasta las cejas. En todas tenía el mismo gesto, los brazos abiertos en cruz, la boca abierta, una alegría sin cálculo.
 
-— Todo el mundo del ciclismo ya decidió, antes de que se corra un solo kilómetro, que esta carrera es de Paul Seixas —dijo Ferretti, mostrando en la pantalla los resultados de la primavera del francés: la Volta ao Algarve, la Faun-Ardèche, el segundo puesto detrás de Pogačar en la Strade—. Diecinueve años, seis victorias profesionales ya en el bolsillo, y todos los pronósticos de las casas de apuestas lo tienen como favorito absoluto acá, en su terreno adoptivo, con el equipo entero armado alrededor de él. Si le ganamos esta carrera, no le ganamos una carrera cualquiera. Le ganamos la certeza que trae puesta.
+— Diecinueve años. Seis victorias. Todas las casas de apuestas lo tienen de favorito aquí. —Ferretti apagó la pantalla—. Si le ganamos esta carrera, no le ganamos una carrera. Le quitamos la certeza que trae puesta.
 
-Santi escuchó el resumen sin decir nada, mirando las fotos de la temporada de Seixas pasar una por una en la pantalla, cada una con el mismo gesto de los brazos abiertos que él mismo había usado tantas veces a esa edad.
+Cano, desde la otra punta de la mesa, preguntó lo que nadie más se habría atrevido a preguntar.
 
-— ¿Y vos qué edad tenías cuando empezaste a ganar así? —le preguntó Cano, desde el otro extremo de la mesa, con la curiosidad directa que todavía no había aprendido a filtrar del todo.
+— ¿Y vos a qué edad empezaste a ganar así?
 
-— Diecinueve, como él —dijo Santi—. La diferencia es que a mí nadie me tenía como favorito de nada. Corría escondido, casi. Él corre con el mundo entero mirándolo. No sé todavía cuál de las dos formas es más difícil de sostener.
-
-— No vine a quitarle nada que no le vaya a servir después —dijo, finalmente—. Vine a enseñarle que perder también enseña. Yo aprendí eso antes de los veinte. A él le toca ahora.
+— A los diecinueve. —Santi miraba todavía la pantalla apagada—. Pero a mí nadie me tenía de favorito de nada. Corría escondido. Él corre con todo el mundo mirándolo. No sé cuál de las dos cosas es más difícil.
 
 ---
 
-La primera etapa fue, contra toda costumbre de la carrera, una crono individual: trece kilómetros y ochocientos metros con salida y meta en el propio Bilbao, un recorrido corto pero técnico, con dos curvas cerradas junto a la ría que Rusconi había estudiado en video durante toda la semana anterior.
+La carrera abría con una crono de doce kilómetros por Bilbao: la ría, dos curvas cerradas junto al agua, el Guggenheim brillando como una lata arrugada al fondo. Rusconi la había estudiado toda la semana en vídeo.
 
-— No es una crono para ganar tiempo grande —le dijo Rusconi la noche anterior—. Es una crono para no perder ninguno. Seixas la ganó el año pasado en otra carrera con una salida perfecta. Si hoy salís vos con esa misma limpieza, no hay ninguna razón para que no sea tuya.
+— Catorce minutos, más o menos. Justo antes del umbral. —Lo dijo sin mirar a Santi, mientras revisaba la presión de las ruedas con Koen—. No es una crono para ganar tiempo. Es para no perderlo.
 
-Santi salió con el dorsal uno y atacó las dos curvas de la ría con una precisión que sorprendió incluso a Koen, que había ajustado la posición de la bicicleta esa misma mañana pensando exactamente en ese tramo técnico. Cruzó la meta con el mejor tiempo del día, seis segundos por delante de Seixas — la primera vez en toda la primavera que el francés perdía una crono corta ante alguien que no fuera Pogačar.
+Koen había subido el sillín medio milímetro esa mañana pensando en las curvas de la ría. Santi las tomó a ras del bordillo, sin tocar el freno en la primera y tocándolo apenas en la segunda, con el olor a agua estancada y a gasoil de las barcazas metiéndosele en la nariz. La espalda no dijo nada. Cruzó con el mejor tiempo. Seis segundos por delante de Seixas.
 
-— Seis segundos no es la paliza que esperabas dar —le dijo Ferretti, esa noche, revisando los números.
+— Seis no es una paliza —dijo Ferretti esa noche.
 
-— Seis segundos en trece kilómetros de curvas cerradas, contra el corredor con mejor arranque de Europa —dijo Rusconi—. Yo la llamaría, sin ninguna duda, una paliza.
-
----
-
-La segunda etapa, ciento sesenta y cuatro kilómetros entre Pamplona-Iruña y Cuevas de Mendukilo, con un final en alto donde el pelotón entero sabía que Seixas iba a intentar algo, fue donde el francés mostró por primera vez, en persona, delante de Santi, por qué la prensa llevaba meses llamándolo el próximo gran nombre del ciclismo mundial.
-
-Atacó a cuatro kilómetros de meta, en un tramo del doce por ciento, con una explosividad que sorprendió incluso a Rusconi, que llevaba semanas estudiando sus datos de potencia sin haber visto todavía, en vivo, lo que esos números representaban en la carretera.
-
-— Diecinueve años y ataca como si tuviera diez más de experiencia —dijo Rusconi por radio, observando la telemetría—. No lo dejes ir más de quince segundos. Después de eso, empieza a costar demasiado cerrar.
-
-Santi respondió al ataque sin necesitar la instrucción, ya en pie sobre los pedales, cerrando el hueco metro a metro mientras el resto del grupo se deshacía detrás — Buitrago, que había llegado hasta ahí trabajando, no pudo seguir el ritmo; Tiberi tampoco. Solo quedaron los dos, Santi y Seixas, subiendo juntos los últimos tres kilómetros hacia Cuevas de Mendukilo con una intensidad que la transmisión de Eurosport captó en un plano cerrado que se repitió esa noche en cada resumen deportivo de Europa.
-
-A ochocientos metros, Seixas volvió a atacar, una segunda ráfaga con la que claramente buscaba romper algo que el primer ataque no había logrado romper. Santi, esta vez, no respondió de inmediato — dejó que la diferencia creciera diez metros, quince, esperando algo que solo él y Rusconi entendían del todo, y cuando Seixas, a cuatrocientos metros de meta, empezó a mostrar los primeros signos de haber gastado demasiado en el segundo ataque, Santi encontró un ritmo nuevo, algo que parecía imposible después de haber cerrado ya un hueco de quince segundos, y cerró la diferencia entera en los últimos trescientos metros, pasando a Seixas a cincuenta metros de la línea.
-
-Cruzó la meta con dos segundos de ventaja — el margen más ajustado de toda la temporada hasta ese momento, y sin embargo, en el contexto de lo que acababa de pasar, la victoria más contundente de todas: había dejado que el chico diera todo lo que tenía, dos veces, y aun así lo había alcanzado.
-
-Seixas, en la línea de meta, se quedó un momento con las manos en el manillar, respirando con dificultad, mirando hacia adelante sin decir nada, antes de acercarse a Santi con la mano tendida.
-
-— No sabía que alguien podía responder dos veces así —dijo Seixas, todavía sin aire del todo.
-
-— Vos me hiciste sufrir las dos veces —dijo Santi—. No te confundas con el resultado. Esto estuvo más cerca de lo que el marcador dice.
-
-— El marcador dice dos segundos —dijo Seixas—. A mí me parecieron dos minutos, del lado que estaba.
-
-Santi sonrió, algo genuino, sin la condescendencia que hubiera sido fácil mostrar frente a un rival diecinueve años más joven.
-
-— Guardate esta sensación —le dijo—. La de estar tan cerca y no alcanzar. A mí me tocó sentirla muchas veces antes de aprender a convertirla en otra cosa. Vos vas a aprender más rápido que yo, seguramente. Tenés mejor crono que la que yo tenía a tu edad.
-
-Seixas no contestó enseguida, procesando la frase con una expresión que Santi reconoció, porque era exactamente la misma que él mismo había puesto, años atrás, la primera vez que un corredor mayor le había dicho algo parecido en una línea de meta.
+— Seis en curvas, contra el mejor arranque de Europa, sí lo es —dijo Rusconi—. Y en catorce minutos. A ver qué pasa cuando sean treinta.
 
 ---
 
-*Cabina de Eurosport, llegada a Cuevas de Mendukilo.*
+La segunda etapa terminaba en las cuevas de Mendukilo, en lo alto de una carretera estrecha entre hayedos todavía pelados por el invierno, con el asfalto húmedo de una llovizna que había parado una hora antes. Seixas atacó a cuatro kilómetros de meta, en un tramo del doce por ciento, y Santi vio por primera vez en persona lo que Rusconi llevaba semanas viendo en gráficos. El chico no se levantaba del sillín: saltaba. La bicicleta parecía no pesar nada debajo de él.
 
-*— ¡Segundo ataque de Seixas, y otra vez responde Reyes! ¡No lo puedo creer, después de haber cerrado ya quince segundos, todavía tiene esto en las piernas!*
+— No lo dejes ir más de quince segundos —dijo Rusconi—. Después cuesta demasiado.
 
-*— Estamos viendo algo histórico. Un chico de diecinueve años dando todo lo que tiene, dos veces, contra un hombre que hace dieciocho meses no sabía si iba a volver a competir. Y el hombre que volvió está ganando el duelo.*
+Santi ya estaba de pie. Detrás se deshacía el grupo: Buitrago, que había llegado hasta ahí tirando, se quedó; Tiberi también. Los últimos tres kilómetros los subieron solos, el francés y él, tan cerca que Santi oía cómo respiraba: rápido, por la boca, con un pequeño quejido al final de cada espiración que seguramente ni él sabía que hacía.
 
-*— ¡Y CRUZA REYES! ¡Por dos segundos! Dos segundos que van a significar mucho más de lo que el reloj puede medir.*
+A ochocientos metros, Seixas volvió a atacar.
 
-*— Esto, sin ninguna exageración, es el resumen perfecto de por qué este deporte todavía nos sorprende, después de tantos años cubriéndolo.*
+Esta vez Santi no lo siguió. Dejó que el hueco se abriera. Diez metros. Quince. Durante un segundo, mirando la espalda blanca y azul que se alejaba, pensó que se le iba de verdad. Y en ese segundo, en vez del miedo, sintió otra cosa, algo que no sentía desde antes del Tourmalet: que si se le iba, no pasaba nada. Que el mundo seguía.
 
----
+A cuatrocientos metros, Seixas empezó a pagar el segundo ataque. Se le notó primero en los hombros, que empezaron a moverse, y después en la cabeza, que se inclinó hacia un lado. Santi encontró un ritmo que no sabía que tenía guardado y cerró el hueco entero en trescientos metros. Lo pasó a cincuenta de la línea.
 
-Esa noche, en la habitación del hotel, Santi le contó a Hernando el duelo completo, con un detalle que no había compartido con nadie más del equipo.
+Dos segundos.
 
-— En el segundo ataque, cuando lo dejé ir diez metros, quince, no fue cálculo puro —admitió Santi—. Por un segundo pensé que no iba a poder cerrarlo. Que se me iba a escapar de verdad. Y en ese segundo, en lugar de asustarme, sentí algo que no sentía hacía mucho: la certeza de que, aunque se me escapara, iba a estar bien igual. Que no se me acababa el mundo en ese instante.
+Seixas se quedó en la meta con las manos sobre el manillar, mirando al frente, respirando con la boca abierta. Después se acercó con la mano tendida.
 
-— Eso es lo que cambió de verdad este año, más que cualquier número de Rusconi —dijo Hernando—. No es que ya no tengas miedo. Es que el miedo dejó de ser el que decide.
+— No sabía que alguien podía contestar dos veces así.
 
-Santi se quedó pensando esa frase un momento largo, mirando el techo del hotel, con la imagen de Seixas cruzando la línea dos segundos detrás todavía fresca en la cabeza, y con la certeza, esta vez sí completa, de que la carrera todavía tenía cuatro días más por delante.
+— Me hiciste sufrir las dos.
 
-— ¿Hablaste con Carmen hoy? —preguntó Santi, antes de colgar, cambiando de tema con la naturalidad de quien lleva toda la vida intercalando lo grande con lo cotidiano en la misma conversación.
+— El marcador dice dos segundos. —Seixas se quitó las gafas y se las volvió a poner—. A mí me parecieron dos minutos.
 
-— Está en la cocina, prepara algo para mañana —dijo Hernando—. Te manda decir que vio la etapa completa, que se tapó los ojos en el segundo ataque de Seixas y que solo los volvió a abrir cuando escuchó gritar al comentarista.
+Santi pensó en decirle algo, algún consejo de veterano, algo sobre perder y aprender. Le pareció ridículo. Tenía veintiséis años, no sesenta.
 
-— Decile que la próxima vez no se los tape —dijo Santi, riendo—. Que confíe. Este año le está costando más a ella que a mí, creo.
+— Tienes mejor crono que yo a tu edad —le dijo en cambio—. Mucho mejor.
 
-— Le está costando distinto —corrigió Hernando—. A vos te cuesta en las piernas. A ella le cuesta en el pecho, viéndote desde la casa, sin poder hacer nada más que confiar. No son iguales esos dos tipos de cansancio, aunque los dos sean reales.
-
----
-
-La tercera etapa, ciento cincuenta y dos kilómetros en un circuito con salida y meta en Basauri, transcurrió como una jornada de transición sin ninguna intención táctica real — hasta que, a ciento cincuenta metros de meta, con el grupo reducido lanzado a más de sesenta kilómetros por hora en el último paso por el circuito urbano, el desastre llegó sin ningún aviso.
-
-Un velocista danés de un equipo continental, cerrado por dos corredores que se disputaban la misma rueda, tocó ruedas con el hombre que tenía delante y cayó de costado, deslizándose por el asfalto con una fuerza que arrastró a otros cuatro corredores en una fracción de segundo — bicicletas volando, cuerpos girando sobre el pavimento, el sonido metálico y seco de metal contra metal que en cualquier pelotón profesional se reconoce antes de verlo, solo por el silencio repentino que genera en las radios de los equipos.
-
-Santi, que rodaba veinte puestos atrás, sintió el grupo entero frenar de golpe delante suyo, una ola de luces de freno traseras encendiéndose casi al mismo tiempo, y tuvo el reflejo — entrenado durante meses en Girona, sin que nadie supiera exactamente para qué, salvo Rusconi, que lo había diseñado a propósito después de octubre — de mirar el asfalto un segundo antes de mirar a los corredores que caían, calculando la línea de escape antes de que el cuerpo terminara de procesar el peligro.
-
-Se abrió hacia la derecha, rozando el borde de la carretera, y pasó junto al amontonamiento sin tocar una sola bicicleta caída, con el corazón latiendo a un ritmo que no tenía nada que ver con el esfuerzo físico de la etapa.
-
-Mariana, que seguía la etapa desde el coche de prensa acreditado dos vehículos detrás del pelotón, vio la caída completa a través del parabrisas antes de que la transmisión oficial la mostrara siquiera, y tuvo el mismo instante de pánico frío que había aprendido a reconocer, sin poder evitarlo del todo, cada vez que una caída ocurría cerca de donde estaba Santi. Levantó la cámara por reflejo, disparó tres veces sin pensar, y solo después, revisando la pantalla mientras el coche esquivaba el amontonamiento, confirmó lo que ya sospechaba: Santi no estaba entre los cuerpos en el asfalto.
-
-— Está bien, está bien —se repitió en voz baja, más para sí misma que para el conductor, que ya aceleraba para no perder la carrera.
-
-En la radio del equipo, la voz de Ferretti seguía sonando tensa, todavía sin la confirmación completa que necesitaba.
-
-— Decime que estás bien, Santiago. Decímelo con la boca, no solo con la bicicleta.
-
-— Estoy bien, Maurizio —dijo Santi, todavía con la respiración entrecortada, más por el susto que por el esfuerzo—. Pasé al lado. No sé cómo, pero pasé al lado.
-
-— No fue suerte —dijo Rusconi, interviniendo desde el otro coche—. Fue el reflejo que entrenamos. Quedate tranquilo con eso. La suerte no se entrena. Esto sí.
-
-— Seguí, seguí —dijo Ferretti, con la voz todavía quebrada de alivio—. No pares a mirar. El motociclista médico ya está ahí, no hay nada que puedas hacer vos desde la bicicleta.
-
-Detrás, en el amontonamiento, el danés se quedó tendido en el asfalto más tiempo del que cualquiera hubiera querido ver, con la ambulancia llegando dos minutos después entre el silencio del público apostado en la meta, que había pasado del grito eufórico de la llegada al silencio absoluto de quien presencia algo que no debería haber pasado.
-
-La etapa la ganó, finalmente, David Arroyave, que había esquivado la caída por el mismo lado que Santi, un poco más adelante en el grupo, y que cruzó la línea casi sin darse cuenta, todavía procesando el susto, con el resto de los favoritos demasiado ocupados reorganizándose como para pensar en disputarle el sprint a nadie.
-
-— Ni siquiera tuve ganas de festejar —dijo Arroyave, esa noche, todavía con la adrenalina del susto en el cuerpo—. Todo pasó tan rápido que ni entendí que había ganado hasta que a los diez minutos alguien me lo confirmó por radio.
-— Cruzar la línea vos, hoy, ya de por sí es un motivo para festejar, aunque sea así —dijo Santi, abrazándolo en el bus—. Hoy nadie se merecía festejar nada muy grande, con lo que pasó al lado tuyo. Pero igual, felicitaciones, hermano. Ganaste una etapa de WorldTour más difícil de leer que cualquier ataque en solitario.
-
-
-Arroyave asintió, todavía sacudido, sin poder borrar del todo la imagen de la caída de su cabeza.
-
-Esa noche, en la reunión técnica, Ferretti pidió un minuto de silencio antes de empezar, algo que nunca había hecho en años de carreras.
-
-— El danés va a estar bien —dijo, finalmente—. Clavícula rota, nada más grave. Pero quiero que todos entiendan algo, sin excepción: ese tipo de caída no discrimina entre el que va primero y el que va vigésimo. Santiago pasó a veinte centímetros de estar en esa ambulancia en lugar de acá, contándolo. La suerte no es una estrategia. Pero el reflejo de mirar la carretera antes que a la gente sí lo es. Practicalo. Todos.
-
-Santi, esa noche, buscó a Mariana antes de dormir, con una voz que ella reconoció de inmediato como distinta a la de cualquier otra conversación de la temporada.
-
-— Vi las fotos que sacaste —dijo Santi—. Se te nota el susto en el pulso. Están movidas.
-
-— No me importa que estén movidas —dijo Mariana—. Las saqué sin pensar. Vi el amontonamiento por el parabrisas antes de que lo mostraran en la transmisión, y lo único que pensé fue en encontrarte a vos entre los cuerpos. Cuando te vi salir del otro lado casi me pongo a llorar en el asiento del coche.
-
-— Estoy bien —dijo Santi—. Pero por primera vez desde octubre sentí, otra vez, esa sensación exacta de la curva del Tourmalet. Un segundo, nada más. Después se fue.
-
-Mariana no dijo nada durante un momento, dejando que el silencio hiciera lo que las palabras no siempre podían.
-
-— ¿Querés que hablemos de eso ahora, o preferís dormir primero? —preguntó, finalmente.
-
-— Prefiero dormir primero —dijo Santi—. Pero gracias por preguntar en ese orden. El año pasado me hubieras preguntado al revés, y yo hubiera tenido que fingir que estaba listo para hablar cuando no lo estaba.
-
-— Aprendí —dijo Mariana—. De vos, en realidad. Dormí bien. Mañana hablamos, si hace falta.
+Seixas lo miró como si no supiera si eso era un consuelo o una advertencia.
 
 ---
 
-En el comedor del hotel, mientras el equipo cenaba, Ganna encontró a Cano todavía procesando lo que acababa de presenciar desde la rueda de Arroyave, en el grupo perseguidor, sin haber podido ver de cerca la caída ni el duelo del día anterior en Cuevas de Mendukilo.
+Esa noche llamó a Hernando. En Laureles eran las tres de la tarde y se oía la radio de la cocina.
 
-— ¿Viste algo, desde donde estabas? —preguntó Ganna.
+— En el segundo ataque, cuando lo dejé ir, no fue cálculo —le contó—. Pensé que no lo cerraba. Y no me asusté. Pensé: si se va, se va.
 
-— Vi la espalda de todo el mundo, nada más —admitió Cano—. Para cuando yo llegué al lugar de la caída, ya estaba todo resuelto. Lo del duelo con Seixas ayer lo vi por la pantalla del hotel, como cualquier hincha en su casa.
+Hernando se quedó callado un rato.
 
-— Bienvenido al club —dijo Ganna, riendo—. Yo llevo ocho temporadas en este deporte y la mayoría de las mejores batallas las vi por televisión también, aunque estuviera corriendo a cien metros de distancia. Así es este oficio. El que está adelante ve la carrera entera. El resto de nosotros vemos fragmentos, y armamos la historia completa después, con los demás.
+— No es que ya no tengas miedo —dijo al final—. Es que el miedo ya no es el que maneja.
 
-Kuss, sentado frente a los dos, agregó algo que llevaba un rato masticando en silencio.
+— ¿Y mi mamá?
 
-— Lo que sí vi, desde mi posición ayer, fue algo que la cámara no agarra bien —dijo Kuss—. Vi la cara de Seixas, un segundo antes del ataque final de Santi. No era miedo. Era respeto. El tipo de respeto que solo se le tiene a alguien que ya demostró, más de una vez, que puede hacer algo que vos todavía no podés hacer. Ese muchacho va a ser un problema serio para todo el mundo dentro de dos, tres años. Ayer aprendió lo que se siente perder contra alguien mejor. Eso, créanme, forma más que cualquier victoria fácil.
-
-Cano escuchó la observación en silencio, pensando, sin decirlo en voz alta, en su propia libreta azul, guardada en el bolsillo del pantalón, y en la posibilidad, todavía lejana pero ya no imposible del todo, de que algún día alguien dijera algo parecido sobre él.
+— Se tapó los ojos en el segundo ataque. Los abrió cuando el narrador gritó. —Hernando bajó la voz—. A ti te cuesta en las piernas, mijo. A ella le cuesta en el pecho, desde aquí, sin poder hacer nada. No es el mismo cansancio.
 
 ---
+
+La tercera etapa daba vueltas a un circuito en Basauri. Fue una jornada sin intención, ciento cincuenta kilómetros de rodar entre polígonos industriales y lomas verdes, hasta que, en el último paso por meta, a ciento cincuenta metros de la línea, con el grupo lanzado a más de sesenta por hora, un velocista danés tocó la rueda del de delante.
+
+Santi iba veinte puestos atrás. No vio la caída. Vio las espaldas frenando de golpe, todas a la vez, como una ola, y oyó el ruido antes que nada: ese chasquido de metal y carbono contra el asfalto que en el pelotón se reconoce sin necesidad de verlo. Y entonces hizo lo que Rusconi le había hecho repetir doscientas veces en Girona, en un aparcamiento vacío, con conos de plástico, desde octubre: miró el suelo antes que a la gente. Buscó la línea libre. La encontró por la derecha, pegada al bordillo, y pasó junto al amontonamiento a veinte centímetros de una rueda que todavía giraba en el aire.
+
+Mariana estaba en la meta, en la valla, a ciento cincuenta metros del sitio. Lo vio todo de frente: las bicicletas volando, los cuerpos girando, el silencio que bajó sobre la gente como un telón. Levantó la cámara sin pensarlo y disparó tres veces. Después bajó la cámara y buscó un maillot entre los que estaban en el suelo. No estaba. Lo vio salir por la derecha, entero, frenando.
+
+— Está bien —dijo en voz alta, a nadie—. Está bien.
+
+En la radio, Ferretti tenía la voz rota.
+
+— Dímelo con la boca, Santiago. No me basta con verte en la pantalla.
+
+— Estoy bien. Pasé por el lado.
+
+— No fue suerte —dijo Rusconi—. Fue el aparcamiento. La suerte no se entrena. Esto sí.
+
+El danés se quedó en el suelo mucho más tiempo del que nadie quería ver. La ambulancia tardó dos minutos en llegar, y durante esos dos minutos la gente de la meta, que un momento antes gritaba, se quedó callada.
+
+Ganó Arroyave. Había esquivado la caída por el mismo lado que Santi, unos metros más adelante, y cruzó la línea sin enterarse de que era el primero. Se lo dijeron por radio diez minutos después, sentado en el bordillo, con las manos todavía temblando. En el bus, Santi lo abrazó sin decir nada durante un rato largo.
+
+— Ni ganas de celebrar —dijo Arroyave.
+
+— Ya sé. Pero ganaste, hermano. No te lo quita nadie.
+
+---
+
+En la reunión de la noche, Ferretti empezó por el danés.
+
+— Clavícula. Nada más grave. Va a estar bien. —Se quitó las gafas y se frotó los ojos—. Pero quiero que lo entiendan todos: una caída así no distingue entre el primero y el vigésimo. Santiago pasó a veinte centímetros de estar en esa ambulancia. Lo de mirar el asfalto antes que a la gente, quiero que lo practiquen. Todos.
+
+En la cena, Ganna encontró a Cano con la mirada perdida en el vaso de agua.
+
+— ¿Viste algo, desde donde ibas?
+
+— Espaldas. Cuando llegué, ya estaba todo. Y lo de ayer con Seixas lo vi en la tele del hotel, como cualquier hincha.
+
+— Bienvenido. —Ganna se sirvió pasta—. Las mejores batallas de mi vida las vi por televisión, aunque estuviera a cien metros. El que va delante ve la carrera. Los demás vemos trozos y la armamos después.
+
+Kuss, enfrente, dejó el tenedor.
+
+— Yo ayer vi la cara de Seixas un segundo antes de que Santi lo pasara. —Habló despacio, como siempre—. No era miedo. Era otra cosa. Ese chico va a ser un problema para todos en dos años.
+
+Cano no dijo nada. Tenía la libreta azul en el bolsillo y la tocó por encima de la tela, sin sacarla.
+
+En la habitación, Santi y Mariana miraron juntos las tres fotos de la caída en la pantalla de la cámara. Estaban movidas.
+
+— Se te nota el susto en el pulso.
+
+— No me importa que estén movidas. —Mariana apagó la cámara—. Te estaba buscando entre los que estaban en el suelo.
+
+Santi se quedó mirando la pantalla negra.
+
+— Por un segundo volví a sentir la curva del Tourmalet. Un segundo. Después se fue.
+
+Mariana no le preguntó nada. Esperó.
+
+— ¿Quieres hablar de eso ahora o prefieres dormir?
+
+— Dormir.
+
+— Entonces dormimos. —Le quitó la cámara de las manos—. Mañana, si hace falta, hablamos.
+
+Santi la miró. Un año antes ella le habría preguntado al revés, y él habría tenido que fingir que estaba listo para hablar cuando no lo estaba. No le dijo nada de eso. Apagó la luz.

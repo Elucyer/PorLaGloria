@@ -8,134 +8,156 @@
 
 ---
 
-La presentación oficial del equipo se hizo el segundo martes de enero, en un hangar del aeropuerto de Girona-Costa Brava reconvertido para la ocasión, con veintiocho corredores alineados en un escenario que el propio Ferretti había insistido en construir con la escala exacta de lo que quería anunciar: no una foto de equipo más, sino la certificación pública de que el proyecto había cambiado de tamaño.
+El hangar del aeropuerto de Girona-Costa Brava olía a queroseno y a pintura fresca. Ferretti lo había alquilado para la presentación porque quería un techo alto, y lo había conseguido: las luces colgaban a doce metros, el aire de enero se colaba por las juntas de las puertas correderas y los veintiocho corredores, alineados sobre el escenario con los maillots nuevos, se frotaban las manos a escondidas entre foto y foto.
 
-Santi entró al hangar por la puerta lateral, con Mariana un paso atrás, y se detuvo un segundo al ver la fila completa bajo las luces.
+Santi entró por la puerta lateral con Mariana un paso detrás y se detuvo al ver la fila completa.
 
-— Contalos —le dijo Ferretti, apareciendo a su lado con la sonrisa de quien lleva meses guardándose algo—. Veintiocho. El año pasado, en la misma foto, éramos veintitrés.
+— Cuéntalos —le dijo Ferretti, que había aparecido a su lado sin hacer ruido—. Veintiocho. El año pasado, en esta misma foto, éramos veintitrés.
 
-— Ya los conté en los pasillos, viniendo para acá —dijo Santi—. Pero verlos alineados así es distinto.
+— Ya los conté en el pasillo.
 
-David Arroyave, dos años ya dentro del equipo pero todavía sin acostumbrarse del todo a las luces grandes, le hizo un gesto con la cabeza desde su lugar en la fila, el mismo gesto seco que se hacían desde los tiempos de las categorías juveniles en Antioquia, cuando todavía eran rivales y no compañeros.
+— No es lo mismo contarlos en el pasillo.
 
-— Che nos duplicó el idioma en la sala de masajes —le dijo Arroyave a Santi esa misma tarde, entre risas—. Italiano, inglés, francés, y ahora encima esloveno de Christen. Vos y yo somos los únicos que seguimos hablando español ahí adentro sin que nadie más entienda.
+No lo era. En el pasillo eran gente con mochilas y cafés de máquina. Bajo las luces eran un equipo, y Santi sintió algo parecido al vértigo, que no tenía nada que ver con la altura del techo.
 
-— Menos mal que sos vos el que quedó de este lado —dijo Santi—. Me acuerdo de cuando te ganaba por cuatro segundos en el Porvenir y jurabas que algún día me la ibas a cobrar.
+Arroyave le hizo un gesto con la barbilla desde su sitio en la fila, el mismo gesto seco que se hacían desde las categorías juveniles en Antioquia, cuando todavía eran rivales y se miraban así en la línea de salida, sin sonreír. Más tarde, en el pasillo de los vestuarios, se le acercó con el maillot todavía puesto y la etiqueta colgándole del cuello.
 
-— Todavía la tengo pendiente —dijo Arroyave, sonriendo—. Pero ahora prefiero cobrártela ayudándote a ganar el Tour. Es una revancha más larga, pero más rica.
+— En la sala de masajes ya no se entiende nada —dijo—. Italiano, inglés, francés, y ahora el alemán de Christen, que habla como si estuviera regañando a alguien. Somos los únicos dos que seguimos hablando en cristiano.
 
-Filippo Ganna, con el uno noventa y cuatro de altura obligándolo a inclinar la cabeza para el ángulo de las cámaras, saludó desde el otro extremo del escenario con la mano abierta, ese gesto italiano de "acá estoy, qué vamos a hacerle". Sepp Kuss, dos puestos más allá, hizo lo contrario: un movimiento mínimo de cabeza, casi tímido, la costumbre de años de ser el segundo nombre en los comunicados de prensa de otro equipo. Marc Soler, todavía con el logo de UAE fantasma en la memoria muscular de ocho temporadas, se rió solo cuando un fotógrafo le pidió que mirara "hacia donde miraba antes" y él señaló, en broma, hacia el propio escenario.
+— Menos mal que quedaste de este lado.
 
-— El modelo Ganna —dijo Rusconi, en voz baja, solo para Santi, mientras los fotógrafos disparaban la primera ronda—. Durante años usé esa frase para explicarte lo que te faltaba contra el reloj. Nunca pensé que un día lo iba a tener sentado en la mesa de desayuno del equipo.
+— Cuatro segundos, Reyes. —Arroyave le arrancó la etiqueta del cuello a Santi de un tirón—. Todavía me acuerdo de tu cara en el podio del Porvenir.
 
-— ¿Y ahora qué frase usás? —preguntó Santi.
+— Yo también me acuerdo de la mía.
 
-— Ninguna todavía —dijo Rusconi—. Estoy esperando a ver qué hace.
+— Bueno. Ahora quiero ver la otra. La de cuando se gana por poquito.
 
----
+Al otro extremo del escenario, Filippo Ganna tenía que agachar la cabeza para entrar en el encuadre de los fotógrafos. Saludaba con la mano abierta, un gesto ancho, de alguien acostumbrado a que lo vieran desde lejos. Sepp Kuss, dos puestos más allá, hacía lo contrario: un movimiento mínimo de cabeza, casi de disculpa, el gesto de diez años siendo el segundo nombre en los comunicados de otros equipos. Marc Soler se rió solo cuando un fotógrafo le pidió que mirara hacia donde miraba antes, y señaló el escenario.
 
-La rueda de prensa posterior duró cuarenta minutos, con el jefe de prensa del equipo manejando el ritmo de las preguntas como quien lleva meses ensayando ese momento específico. La palabra que más se repitió, contada después por Julián en el podcast de esa semana, fue "superequipo" — dieciséis veces, según su propio conteo, hecho por aburrimiento durante la transmisión.
+Rusconi se puso al lado de Santi con las manos en los bolsillos del abrigo.
 
-— ¿Este fichaje de Ganna, de Kuss y de Soler significa que el objetivo declarado es exclusivamente el Tour? —preguntó un periodista de L'Équipe.
+— El modelo Ganna —dijo en voz baja, mirando al italiano—. Durante años usé esa frase para explicarte lo que te faltaba contra el reloj. Y ahora lo tengo en la mesa del desayuno.
 
-— Significa que vamos a competir por todo lo que salga al calendario, con la profundidad de plantilla para hacerlo en serio —dijo Ferretti—. Pero sí. Si me preguntan cuál es la fecha subrayada en rojo en esta sala, todos ya la conocen.
+— ¿Y ahora qué frase usás?
 
-— ¿Y usted, Santiago? —insistió el mismo periodista—. ¿Se siente capaz de pelearle el Tour a Pogačar, catorce meses después de una fractura vertebral y con el pogacar mas fuerte que ha existido hasta ahora?
-
-Santi dejó pasar un segundo antes de contestar, el mismo segundo que llevaba usando desde niño para elegir entre la respuesta fácil y la verdadera.
-
-— No sé si soy capaz. Pero de algo estoy seguro: vamos a ir a muerte, y ya veremos hasta dónde podemos llegar —dijo—. Eso lo voy a saber en julio, igual que ustedes. Lo único que les puedo asegurar hoy es que este equipo no se armó para que yo terminara segundo con dignidad. Se armó para pelear.
-
-La frase, cortada y repetida esa noche en cada resumen deportivo de Europa, se convirtió en el titular del día antes de que Santi hubiera terminado de bajar del escenario.
+— Ninguna. Estoy esperando a ver qué hace.
 
 ---
 
-Andrés Cano llevaba dos días completos en Girona cuando se hizo la presentación, y todavía no había cruzado una palabra con Santi más allá de un saludo de manos en el pasillo de la sede, apurado, con Cano cargando una maleta que todavía no había terminado de desempacar.
+La rueda de prensa duró cuarenta minutos. Julián la siguió por la transmisión desde Bogotá y contó, por aburrimiento, cuántas veces se decía la palabra *superequipo*. Le dieron dieciséis.
 
-Lo encontró esa misma noche, después de la rueda de prensa, sentado solo en la cafetería del hotel del equipo, con un plato de pasta a medio comer y el teléfono apoyado contra el salero, viendo un video que Santi reconoció de inmediato sin necesitar verlo de cerca: el Ghisallo del Lombardia 2021, la subida en solitario, dieciocho años de Cano viéndola por primera vez cuando tenía trece.
+Un periodista de *L'Équipe* esperó su turno con el micrófono en la mano y la pregunta escrita en una libreta.
 
-— La debés tener memorizada —dijo Santi, sentándose enfrente sin pedir permiso.
+— Santiago, ¿se siente capaz de pelearle el Tour a Pogačar, año y medio después de una fractura vertebral, y contra el Pogačar más fuerte que ha existido?
 
-Cano se puso de pie tan rápido que casi tira la silla.
+Santi dejó pasar un segundo. Lo hacía desde niño, ese segundo, para elegir entre la respuesta fácil y la otra.
 
-— Perdón —dijo—. No, o sea, sí, la tengo memorizada, pero no —se sentó otra vez, más despacio, sin saber dónde poner las manos—. No sabía que ibas a... perdón. Buenas noches.
+— No sé si soy capaz. Lo voy a saber en julio, igual que ustedes. —Miró hacia la fila de compañeros sentados a su derecha—. Lo que sí sé es que este equipo no se armó para que yo terminara segundo con dignidad.
 
-— Sentate —dijo Santi—. Y dejá de pedir perdón por existir en la misma mesa que yo. Vas a pasar el año entero acá adentro. Se vuelve agotador, para los dos.
-
-— Es que todavía no lo puedo creer del todo —admitió Cano, con la sinceridad directa que Santi ya había visto en los mejores corredores jóvenes que conocía, la que no alcanza a fabricar filtro social todavía—. Hace dos años estaba en un gimnasio de San José de la Montaña viendo tus carreras en una pantalla prestada. Ahora tengo el casco en el cuarto de arriba con mi nombre cosido adentro.
-
-— ¿San José? —repitió Santi, algo en la voz cambiando—. ¿El programa de la Fundación?
-
-— Desde los quince —dijo Cano—. Restrepo fue el que insistió en que mandara los datos del entrenamiento a un equipo europeo, cuando ya nadie en Yarumal sabía qué más enseñarme. Vos ni sabías que yo existía hasta que el equipo anunció el fichaje, imagino.
-
-Santi se quedó un momento sin decir nada, pensando en Restrepo mandando planillas de potencia por correo electrónico durante meses sin decírselo a nadie, en la pista que ahora llevaba el nombre de su padre, en un pelado de Yarumal aprendiendo a pedalear en la misma montaña donde él había aprendido.
-
-— No sabía tu nombre —dijo, finalmente—. Pero sabía que existías. Todos los años, alguien de ese gimnasio iba a llegar hasta acá. Solo no sabía que iba a ser tan rápido.
+Esa noche la frase abrió los resúmenes deportivos de media Europa. Ferretti la leyó en el teléfono, en el coche, y no dijo nada. Solo apagó la pantalla y miró por la ventanilla.
 
 ---
 
-Ganna y Kuss llegaron a la mesa quince minutos después, con las bandejas de la cena y una conversación en inglés a medio camino entre el italiano y el español que llevaban semanas construyendo desde que se conocieron en la pretemporada.
+Andrés Cano llevaba dos días en Girona y todavía no había cruzado con Santi más que un apretón de manos apurado en el pasillo de la sede, él con una maleta a medio deshacer y la cara de quien no sabe si debe hablar o apartarse.
 
-— Cano nos contaba de la Fundación —dijo Santi, cuando se sentaron.
+Santi lo encontró esa noche en la cafetería del hotel del equipo, solo, con un plato de pasta frío y el teléfono apoyado contra el salero. En la pantalla, pequeño y pixelado, un corredor subía en solitario el Ghisallo bajo la lluvia de octubre. Santi no necesitó acercarse para reconocerlo. Era él, en el Lombardía de 2021.
 
-— El chico es bueno —dijo Kuss, sirviéndose agua—. Lo vi subir el jueves, en la sesión de umbral. No hay nervios en las piernas, aunque los tenga en la cara.
+— Esa te la debés saber de memoria.
 
-Cano se puso rojo hasta las orejas, y Ganna, que llevaba ya un mes entero descubriendo que su nueva forma de divertirse en el equipo era hacer bromas a costa del más joven de la mesa, no dejó pasar la oportunidad.
+Cano se levantó tan rápido que la silla se fue hacia atrás y golpeó la pared.
 
-— *Rossore da corridore* —dijo Ganna, señalando la cara de Cano—. El rubor del corredor. Todos lo tuvimos. A mí me duró hasta el segundo Giro.
+— Perdón. No, o sea, sí, me la sé, pero... —Se sentó otra vez, despacio, y no supo qué hacer con las manos—. Buenas noches.
 
-— A vos te sigue durando —dijo Kuss, sin levantar la vista del plato, y la mesa entera se rió, incluido Ganna, que aceptó el golpe con las manos abiertas.
+— Sentate. —Santi se sentó enfrente—. Y dejá de pedir perdón, que vas a estar todo el año acá adentro y se vuelve cansón para los dos.
 
-— ¿Cómo es esto, para ustedes? —preguntó Santi, mirando a los dos—. Dejar equipos donde eran, en distintas formas, los mejores en lo suyo, para venir acá a trabajar para otro.
+Cano miró la pantalla, donde el Santi de 2021 seguía subiendo sin sonido.
 
-Ganna lo pensó un momento, con la seriedad que aparecía debajo del humor cuando la pregunta valía la pena.
+— La vi por primera vez a los quince, en el gimnasio de San José de la Montaña. En una pantalla que nos prestaba el señor de la ferretería. —Tragó saliva—. Ahora tengo un casco arriba con mi nombre cosido por dentro.
 
-— En Ineos yo era el especialista —dijo—. La crono, el llano, el récord de la hora. Acá también soy eso. La diferencia es que acá, si funciona, no gano yo una etapa. Ganamos todos un Tour. Nunca tuve esa opción antes. A los veintinueve años, es la primera vez que me la ofrecen.
+Algo cambió en la cara de Santi.
 
-— Yo firmé por lo mismo, con otras palabras —dijo Kuss—. Diez años siendo el mejor gregario del mundo para otro. No me arrepiento de ningún día de esos diez años. Pero cuando Ferretti me llamó, la pregunta que me hice no fue si quería ganar más. Fue si quería, antes de que se me acaben las piernas, hacer ese trabajo para alguien que yo hubiera elegido ver ganar aunque no trabajara para él.
+— ¿El gimnasio de la Fundación?
 
-La mesa se quedó en silencio un momento, el tipo de silencio que en un vestuario de ciclismo vale más que cualquier discurso.
+— Desde los quince. Yo soy de Yarumal, pero subía los fines de semana. Restrepo fue el que mandó mis datos a Europa cuando ya nadie en el pueblo sabía qué más enseñarme. —Cano se encogió de hombros—. Usted ni sabía que yo existía, me imagino.
 
-— Eso es lo más lindo que me dijeron en meses —dijo Santi, finalmente—. Y viniendo de vos, que hablás lo mínimo indispensable, lo voy a guardar.
+Santi pensó en Restrepo mandando planillas de potencia por correo durante meses sin decírselo a nadie. En la pista cubierta que desde octubre llevaba el nombre de su papá. En un pelado de Yarumal subiendo las mismas lomas por donde él había aprendido a sufrir, con la neblina pegada a la cara.
 
-— No te acostumbrés —dijo Kuss, ya volviendo al plato—. Fue el vino.
+— No sabía tu nombre —dijo—. Y no me digás usted.
+
+Cano se rió por primera vez.
+
+Ganna y Kuss llegaron un cuarto de hora después con las bandejas de la cena, hablando en ese idioma que habían inventado en la pretemporada, inglés con verbos italianos y alguna palabra en español.
+
+— Este muchacho viene de la Fundación —dijo Santi.
+
+— Lo vi el jueves en la sesión de umbral —dijo Kuss, sirviéndose agua—. Las piernas no tienen nervios. La cara, sí.
+
+Cano se puso rojo hasta las orejas. Ganna, que llevaba un mes descubriendo que el mejor entretenimiento del equipo era el más joven de la mesa, lo señaló con el tenedor.
+
+— *Rossore da corridore*. El rubor del corredor. Todos lo tuvimos. A mí me duró hasta mi segundo Giro.
+
+— A ti te sigue durando —dijo Kuss sin levantar la vista del plato, y la mesa entera se rió, Ganna también, con las manos abiertas.
+
+Santi esperó a que se calmaran.
+
+— ¿Cómo es esto para ustedes? Venir de equipos donde eran los mejores en lo suyo, para trabajar para otro.
+
+Ganna dejó el tenedor.
+
+— En Ineos yo era el especialista. La crono, el llano, el récord de la hora. Aquí también soy eso. La diferencia es que aquí, si funciona, no gano yo una etapa. Ganamos todos un Tour. —Se encogió de hombros—. Tengo veintinueve años y es la primera vez que alguien me ofrece eso.
+
+Kuss tardó en contestar. Cortó la carne en trozos pequeños, ordenados, todos del mismo tamaño.
+
+— Diez años fui gregario de otros. No me arrepiento de ninguno. Pero cuando Ferretti llamó, no me pregunté si quería ganar más. Me pregunté si quería hacer ese trabajo, antes de que se me acaben las piernas, para alguien que yo elegiría ver ganar aunque no trabajara para él.
+
+Nadie dijo nada. Cano miraba el plato como si fuera a desaparecer.
+
+— Eso es lo más bonito que me han dicho en meses —dijo Santi.
+
+— No te acostumbres. —Kuss volvió a la carne—. Fue el vino.
+
+---
+
+El jueves, Rusconi reunió a todo el mundo en la sala grande de la sede: veintiocho corredores, médicos, fisios, mecánicos, gente que Santi todavía no sabía cómo se llamaba. En la pantalla había un calendario de seis meses, y en el extremo derecho, en rojo, una sola fecha: 4 de julio.
+
+— Todo se lee desde aquí —dijo Rusconi, y tocó la fecha con el puntero—. Hacia atrás. Cada carrera de estos seis meses existe en función de esta. No hay carreras de relleno. Ni siquiera las pequeñas.
+
+— ¿Y Andalucía? —preguntó Tiberi desde el fondo.
+
+— Andalucía es donde vamos a ver, con números de competición, cuánto queda del corredor que volvió en Como. —Rusconi no miró a Santi. No hacía falta—. Es el primer examen.
+
+Buitrago, sentado junto a Cano, levantó la mano.
+
+— ¿Y los que no vamos al Tour? ¿Dónde entramos nosotros en esa lectura hacia atrás?
+
+— Ustedes corren el resto del calendario con la misma exigencia —dijo Ferretti, desde un lado de la pantalla—. Antonio, el Giro. Marc y Jan, las clásicas, con libertad. Y tú, Buitrago, eres el líder en la Vuelta, en agosto. Esto no es un equipo de un objetivo y veintisiete acompañantes.
+
+Cano levantó la mano a medias, como si no estuviera seguro de tener derecho a levantarla entera.
+
+— ¿Y yo qué hago este año? —Hizo una pausa—. Aparte de tener miedo.
+
+La sala se rió. Hasta Rusconi sonrió, y Rusconi no sonreía en las reuniones técnicas.
+
+— Tú corres lo que yo decida —dijo Ferretti—. Aprendes de los que tienes sentados al lado. Y en octubre, si todo va bien, vas a entender una cosa que a mí me costó años: que ese miedo es el mismo que tenía Santiago en 2018, en una sala como esta, en Bélgica. Se va. No del todo. Pero se va lo suficiente.
+
+Santi recordaba aquella sala. Las sillas de plástico naranja, el radiador que hacía ruido, la lluvia contra la ventana, y él sin entender la mitad de lo que se decía en flamenco. Buscó a Cano con la mirada. Cano lo estaba mirando a él.
 
 ---
 
-Rusconi organizó la reunión técnica completa para el jueves siguiente, con los veintiocho corredores y el cuerpo médico entero en la sala grande de la sede, proyectando en la pantalla el calendario del año construido hacia atrás desde una sola fecha, como llevaba semanas repitiendo.
+Esa noche, en el apartamento, Mariana revisaba en el portátil las fotos del día para la revista que le había vuelto a encargar un reportaje, esta vez sobre "el año del regreso". Santi le contó lo de Cano desde el sofá, con las piernas sobre la mesa baja, todavía cargadas de la sesión de la tarde.
 
-— Todo se lee desde julio —dijo Rusconi, señalando el cuatro de julio marcado en rojo—. Cada carrera de estos seis meses tiene una función específica dentro de ese objetivo. No hay carreras de relleno este año. Ni siquiera las pequeñas.
+— Preguntó qué tenía que hacer este año, aparte de tener miedo. Y la sala se rió con él. No de él.
 
-— ¿Y la Vuelta a Andalucía en febrero, entonces? —preguntó Tiberi, desde el fondo de la sala.
+Mariana giró la pantalla. Había una foto de Cano en la fila del hangar, el único de los veintiocho que no miraba a la cámara. Miraba hacia la izquierda, hacia donde estaba Santi.
 
-— La Vuelta a Andalucía es donde vamos a ver, con números reales por primera vez desde octubre, cuánto quedó del corredor que volvió en Como —dijo Rusconi, mirando a Santi—. No es de relleno. Es el primer examen del año.
+— ¿Y tú? —preguntó—. ¿Cómo estás con todo esto?
 
-Buitrago, sentado junto a Cano, levantó la mano con la costumbre colombiana de pedir la palabra incluso en una sala donde nadie la estaba pidiendo formalmente.
+Santi lo pensó.
 
-— ¿Y nosotros, los que no vamos al Tour? —preguntó—. ¿Dónde entramos en esa lectura hacia atrás desde julio?
+— El año pasado por estas fechas la pregunta era si iba a volver a correr. Este año es si voy a ganar el Tour. —Se frotó la rodilla—. Es una pregunta enorme. Pero es otra pregunta.
 
-— Ustedes corren el resto del calendario con la misma exigencia, no con menos —dijo Ferretti, tomando la palabra—. Antonio va por el Giro. Marc y Jan corren las clásicas del norte con libertad total. Y vos, Santiago Buitrago, vas a ser el líder del equipo en la Vuelta a España, en agosto, apenas termine el Tour. Este no es un equipo de un solo objetivo con veintisiete acompañantes. Es un equipo con un objetivo mayor, y varios objetivos reales alrededor.
+Mariana cerró el portátil y se sentó a su lado.
 
-Cano, escuchando todo eso desde su silla, hizo una pregunta que solo un neoprofesional de veinte años podía hacer sin filtro, en la sala llena.
+— Julio va a ser el mes más largo de mi vida —dijo.
 
-— ¿Y yo qué hago este año? —preguntó—. Además de tener miedo.
-
-La sala entera se rió, y hasta Rusconi sonrió, algo que no le pasaba seguido en una reunión técnica.
-
-— Vos corrés lo que Ferretti decida, aprendés todo lo que puedas de los que están sentados a tu lado, y en octubre, si todo va bien, vas a entender algo que a mí me tomó años entender —dijo Ferretti—. Que el miedo con el que llegaste hoy es exactamente el mismo miedo que tenía Santiago en 2018, sentado en una sala parecida en Bélgica. Se va. No del todo, pero se va lo suficiente.
-
----
-
-Esa noche, de vuelta en el apartamento, Santi le contó a Mariana la reunión completa mientras ella revisaba las fotos del día para el reportaje que la revista española le había vuelto a encargar, ahora sobre "el año del regreso completo".
-
-— Cano preguntó qué tenía que hacer este año, además de tener miedo —dijo Santi, riendo todavía—. Y la sala entera se rió con él, no de él. Eso me gustó.
-
-— Se nota que le cayó bien a todo el mundo, en dos días —dijo Mariana—. ¿Vos cómo estás, con todo esto? Un equipo del doble de tamaño, más presión, más gente mirando cada entrenamiento.
-
-Santi lo pensó un momento, sentado en el sofá con las piernas todavía cansadas de la sesión de la tarde.
-
-— Aliviado, en realidad —dijo—. El año pasado por estas fechas, la pregunta era si iba a volver a competir alguna vez. Este año la pregunta es si voy a ganar el Tour. Es una pregunta enorme, pero es una pregunta distinta. Prefiero esta.
-
-— Yo también la prefiero —dijo Mariana, apoyando la cabeza en su hombro—. Aunque signifique que julio va a ser el mes más largo de mi vida.
-
----
+Santi no le contestó. Afuera, en la calle, alguien arrastraba una maleta sobre el empedrado, despacio, como si no tuviera prisa por llegar a ninguna parte.
