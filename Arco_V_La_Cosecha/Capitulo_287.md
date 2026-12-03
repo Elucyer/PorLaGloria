@@ -4,266 +4,218 @@
 
 ---
 
-*Pau-Gavarnie-Gèdre, Francia. 9 de julio de dos mil veintiséis. Etapa 6, 186,2 km, montaña — Col du Tourmalet (19 km al 7,4%) y final en alto en Gavarnie-Gèdre.*
+*Pau-Gavarnie-Gèdre, Francia. 9 de julio de dos mil veintiséis. Etapa 6: Pau-Gavarnie-Gèdre, 186,2 km. Col d'Aspin, Col du Tourmalet (19 km al 7,4 %), bajada a Luz-Saint-Sauveur y final en alto en Gavarnie.*
 
 ---
 
-Con Santi de amarillo desde Foix —Pogačar segundo a cuatro segundos, Vingegaard tercero a veintiocho, Remco cuarto a treinta y uno—, la sexta etapa del Tour de Francia 2026 subía, por primera vez desde el 20 de julio de 2024, el Col du Tourmalet en carrera.
+Durante casi un minuto nadie dijo nada. Rusconi había puesto el perfil en la pantalla y se había apartado, y los ocho lo miraban: el Aspin pequeño a la izquierda, el Tourmalet enorme en el centro, como un diente, y después una línea que bajaba a pico hasta un punto que decía *Luz-St-Sauveur* y volvía a subir, más suave, hasta la meta.
 
-La reunión matutina, en el hotel de Pau, empezó en silencio. Rusconi proyectó el perfil completo, con el Tourmalet marcado en rojo a mitad de etapa y el final en alto de Gavarnie-Gèdre cerrando los últimos kilómetros, pero durante casi un minuto entero nadie dijo nada, con los ocho corredores de la escuadra mirando la pantalla sin necesitar que nadie explicara por qué ese perfil, esa mañana, pesaba distinto a cualquier otro.
+Ferretti fue el que habló.
 
-— Sé que todos están pensando en lo mismo que yo —dijo Ferretti, finalmente, rompiendo el silencio—. Así que vamos a hablarlo una sola vez, en voz alta, y después seguimos con el plan como con cualquier otra etapa.
+— Todos estamos pensando lo mismo. Lo vamos a decir una vez, en voz alta. Después, es una etapa más.
 
-Santi, con las manos entrelazadas sobre la mesa, asintió sin apartar la vista de la pantalla.
+Santi tenía las manos juntas sobre la mesa.
 
-— Catorce meses procesando esto en terapia, en simulador, en cada entrenamiento de bajada desde octubre —dijo—. Hoy toca hacerlo en carrera, con el pelotón entero alrededor. No hay forma de simular eso del todo. Pero estoy listo. O lo más listo que se puede estar.
+— Es la misma carretera —dijo.
 
-Rusconi, con la voz firme pero sin ninguna dureza innecesaria, repasó los datos técnicos del recorrido con el mismo profesionalismo de cualquier otro día.
+— Es la misma carretera. —Rusconi no lo suavizó—. La misma bajada. La misma curva. No te voy a decir otra cosa porque no es verdad.
 
-— La subida es la de siempre, diecinueve kilómetros al siete coma cuatro por ciento —dijo—. La bajada de hoy no es la misma que la de 2024. Esta vez el recorrido baja hacia Gavarnie-Gèdre, no hacia Luz-Saint-Sauveur. Es otra carretera, otras curvas. Pero vamos a repasar igual el protocolo completo: freno progresivo, trazada interior en curvas cerradas, y sobre todo, comunicación constante conmigo por radio. Si hay una gota de lluvia, si el asfalto cambia de textura, si sentís cualquier cosa rara en el agarre, lo decís en el acto. No hay ningún orgullo que valga un segundo de silencio ahí.
+Nadie se movió.
 
-— Entendido —dijo Santi.
+— Protocolo. —Rusconi se acercó a la pantalla—. Frenada progresiva antes de cada curva, no dentro. Trazada limpia, decidida, nada de líneas a medias. Y radio. Cada curva me dices algo. Lo que sea. "Bien." "Agarre." Si notas el asfalto distinto, si hay una gota, si algo en la rueda no te gusta, lo dices en el momento. Ningún orgullo vale un segundo de silencio ahí.
 
-Ferretti, antes de cerrar la reunión, miró a Arroyave, que llevaba toda la mañana más callado de lo habitual.
+— Entendido.
 
-— David —dijo Ferretti—. ¿Cómo estás vos con esto?
+Ferretti miró al fondo de la mesa. Arroyave llevaba toda la mañana sin hablar, moviendo una cucharilla dentro de un café que no se había tomado.
 
-Arroyave, que había sido el primer hombre del pelotón en llegar junto a Santi en el terraplén de 2024, tardó un momento en responder.
+— David.
 
-— Bien —dijo, finalmente—. Nervioso, para qué mentir. Pero esta vez lo voy a ver desde la bicicleta, no corriendo cuesta abajo por un barranco. Ya con eso me alcanza para estar tranquilo.
+Arroyave levantó la cabeza. Hacía dos años había sido el primero en llegar al terraplén. Había tirado la bicicleta en la cuneta y había bajado corriendo con las calas resbalando sobre las piedras, gritando un nombre.
 
-Santi le puso una mano en el hombro, sin decir nada, en un gesto que no necesitaba palabras entre los dos.
+— Estoy bien. —Dejó la cucharilla—. Nervioso, para qué le voy a mentir. Pero esta vez lo voy a ver desde la bicicleta. No desde un barranco.
 
----
-
-Mariana, Hernando y Carmen habían viajado a Francia una vez más para esta etapa específica, con Koen coordinando el acceso a un punto de la subida del Tourmalet distinto al de dos años atrás, a petición explícita de Hernando.
-
-— Esta vez quiero verlo pasar más arriba, cerca de la cima —le había dicho Hernando a Koen, semanas antes, cuando se coordinó el itinerario—. No en el mismo punto exacto de la última vez. No por superstición. Simplemente prefiero que sea distinto.
-
-Koen, sin necesitar más explicación, había organizado el acceso a un tramo a dos kilómetros de la cima, del lado opuesto de donde la familia había estado en 2024.
-
-— Está todo listo —confirmó Koen, la noche anterior—. Van a poder verlo pasar, y después bajar rápido en coche hasta un punto de la carretera de Gavarnie-Gèdre para verlo llegar también a la meta.
-
-Carmen, esa mañana, se había despertado antes que nadie en el hotel, incapaz de dormir más allá de las cinco.
-
-— Igual que hace dos años —le confesó a Hernando, mientras desayunaban en un silencio compartido—. Los mismos nervios, exactos.
-
-— No exactos —dijo Hernando, tomándole la mano—. Hace dos años no sabíamos lo que podía pasar. Hoy sí lo sabemos, y aun así decidimos venir. Eso es distinto. Eso es más valiente, en realidad.
+Santi le puso la mano en el hombro al pasar. No dijeron nada más.
 
 ---
 
-La etapa arrancó de Pau bajo un cielo despejado, sin ningún indicio de la lluvia que dos años atrás había convertido una curva cualquiera en el momento que había definido, sin que nadie lo planeara, el resto de la temporada 2024 de Santi.
+Carmen se despertó a las cinco en un hotel de Bagnères-de-Bigorre y no pudo volver a dormirse. A las siete ya estaban en la carretera, Hernando conduciendo un coche alquilado, con la acreditación de la Fundación colgando del retrovisor. A las nueve, la gendarmería cerró el paso, y subieron andando los últimos tres kilómetros con una nevera portátil y dos sillas plegables.
 
-*— Día especial, el de hoy, más allá de cualquier lectura puramente deportiva —dijo el comentarista de RTVE, con la voz más grave de lo habitual, mientras el pelotón avanzaba por las primeras carreteras planas hacia los Pirineos—. El Tourmalet vuelve al recorrido del Tour por primera vez desde el accidente de Reyes, hace dos años. Toda Europa va a tener los ojos puestos en esa bajada.*
+Hernando había pedido un sitio distinto. A dos kilómetros de la cima, por la cara de Sainte-Marie-de-Campan, del otro lado de la montaña de donde habían estado en 2024. No había querido explicar por qué y nadie le había preguntado.
 
-*— Y hay que decirlo con cuidado, porque esto ya no es solo una etapa de montaña. Es, para este corredor en particular, un cierre de un círculo que empezó de la peor manera posible.*
+Arriba hacía frío aunque fuera julio. Las nubes pasaban por debajo de ellos, enganchándose en las laderas, y cuando se abrían se veía el valle entero, verde, con pueblos como piedras pequeñas tiradas en el fondo. Había gente acampada desde la noche anterior: holandeses con barbacoas, vascos con ikurriñas, una familia de Bogotá con un niño que llevaba un maillot amarillo que le llegaba a las rodillas. Cuando supieron quién era Hernando, le pidieron una foto. Hernando se la hizo, incómodo, con el cartel en la mano.
 
-La fuga del día, formada por cinco corredores, incluidos dos especialistas de montaña con opciones reales de disputar el ascenso al Tourmalet en soledad, salió a los quince kilómetros con una ventaja que el pelotón dejó crecer sin ninguna urgencia, consciente de que la verdadera carrera empezaba muchos kilómetros más adelante.
+El cartel era nuevo. Carmen lo había pintado en Laureles con la misma tela del de 2024 y otra frase. Hernando había insistido en que fuera otra frase. Decía: *VAMOS, MIJO.* Nada más.
 
----
+— Igual que hace dos años —dijo Carmen, sentada en la silla, con las manos metidas bajo los muslos para calentarlas—. Los mismos nervios.
 
-El Col d'Aspin, primer puerto de la jornada, transcurrió sin sobresaltos, con Buitrago y Kuss turnándose en el control del ritmo del pelotón de favoritos, mientras la fuga ampliaba su ventaja hasta los cinco minutos en la parte más alta del primer puerto.
-
-En el coche del equipo, Rusconi mantenía la radio abierta con una frecuencia mayor a la habitual, sin ninguna instrucción táctica real todavía, solo la necesidad silenciosa de mantener contacto constante con Santi en las horas previas al Tourmalet.
-
-— Todo bien por ahí —confirmó Santi, en una de esas comunicaciones sin contenido táctico específico—. Piernas bien. Cabeza, tranquila por ahora.
-
-— Eso es lo único que necesito escuchar —dijo Rusconi.
+— No iguales. —Hernando le cogió una mano y se la sacó de debajo de la pierna—. Hace dos años no sabíamos lo que podía pasar. Ahora sí. Y vinimos igual.
 
 ---
 
-El pie del Tourmalet, por la cara de Sainte-Marie-de-Campan, la misma por la que había subido dos años atrás, llegó con el pelotón de favoritos todavía compacto, doce corredores incluyendo a Santi, Pogačar, Vingegaard, Remco, del Toro, Carapaz y Seixas, todos conscientes de que los próximos diecinueve kilómetros iban a decir mucho más que cualquier número de la clasificación general.
+El Aspin lo subieron en grupo, con Buitrago y Kuss alternándose delante del amarillo, mientras la fuga de cinco se iba a cinco minutos. Desde la bicicleta, Santi veía las vacas pastando en los prados de arriba con el cencerro sonando como si no pasara nada, y los coches de los aficionados aparcados en la cuneta con las puertas abiertas y la radio puesta.
 
-*Cabina de RTVE, pie del Tourmalet.*
+— Todo bien —dijo, sin que nadie le preguntara.
 
-*— Y empieza la subida. Diecinueve kilómetros al siete coma cuatro por ciento, la misma cara del puerto que hace dos años. El público, hay que decirlo, está desbordado en este primer tramo. Nunca vi tanta gente para un puerto que ni siquiera es el final de etapa.*
+— Eso es lo único que necesito oír —dijo Rusconi.
 
-Buitrago tiró del pelotón durante los primeros ocho kilómetros, marcando un ritmo alto que fue reduciendo progresivamente el grupo de favoritos, hasta que Kuss tomó el relevo en el tramo intermedio, sosteniendo la misma intensidad hasta que sus propias piernas empezaron a mostrar signos de fatiga.
+Al pie del Tourmalet, en Sainte-Marie-de-Campan, la carretera se estrechaba entre casas de pizarra y empezaba a subir con una pendiente que no se veía y se notaba. La gente estaba pegada al asfalto desde el primer metro. No había un hueco en las cunetas. Santi había subido ese puerto seis veces en carrera y nunca había visto tanta gente en los primeros kilómetros de un puerto que ni siquiera era el final.
 
-A dos kilómetros de la cima, exactamente donde Hernando y Carmen esperaban con el mismo cartel elaborado de siempre —esta vez con un diseño distinto, que Hernando había insistido en cambiar respecto al de 2024, aunque nadie en la familia terminara de entender del todo la razón exacta de ese cambio—, el grupo de favoritos, ya reducido a apenas nueve corredores, pasó en un bloque compacto, con Santi buscando, por un instante, la mirada de su familia entre la multitud.
+Buitrago tiró ocho kilómetros. Kuss, los siguientes seis. El grupo de favoritos se fue deshaciendo por detrás, uno a uno, sin ataques, solo por el ritmo. Cuando Kuss se apartó con la cara blanca, quedaban siete: Santi, Pogačar, Vingegaard, Remco, del Toro, Carapaz, Seixas.
 
-— ¡Ahí está! ¡Ahí va! —gritó Carmen, agitando los brazos con la misma intensidad de dos años atrás, aunque esta vez sin el temblor específico del miedo que no sabe todavía lo que se aproxima.
+A dos kilómetros de la cima, entre la multitud, Santi vio el cartel. Fue medio segundo. La tela blanca, las letras rojas, una mujer pequeña agitando los dos brazos, un hombre con gorra que no se movía.
 
-Santi los vio, apenas un segundo, lo suficiente para sentir el impulso familiar de sonreír en medio del esfuerzo, antes de volver a concentrarse por completo en la rueda de Buitrago.
+*VAMOS, MIJO.*
 
----
-
-La cima del Tourmalet, con el monumento del ciclista de piedra que marcaba la altura máxima del puerto, llegó con el grupo de favoritos reducido a siete corredores: Santi, Pogačar, Vingegaard, Remco, del Toro, Carapaz y Seixas, todos juntos, sin que ninguno hubiera logrado una diferencia real en la subida.
-
-*— Y llegan juntos a la cima, los siete. Y ahora empieza el momento que toda Europa estaba esperando con el corazón en la mano: la bajada.*
-
-*— Hay que recordar, para quien recién se suma a la transmisión, que el recorrido de hoy baja hacia Gavarnie-Gèdre, no hacia Luz-Saint-Sauveur como en 2024. Es una carretera distinta, aunque comparte el mismo origen exacto.*
-
-Pogačar, en la cima misma, sin esperar ni un segundo, lanzó el ataque que Ferretti había anticipado en la reunión matutina, atacando a cuarenta y tres kilómetros de meta, en el mismo punto exacto donde, según los análisis de Rusconi, solía buscar la primera ventaja real de cualquier etapa de montaña.
-
-— ¡Ataca Pogačar, en la misma cima! —confirmó Rusconi por radio, con la voz tensa—. Santi, andá con él. Ahora.
+Sintió que algo se le subía por la garganta y lo tragó.
 
 ---
 
-Santi no dudó. Salió de la rueda del grupo con la misma explosividad que había mostrado en Les Angles y en Foix, cerrando el hueco antes de que Pogačar pudiera abrir una ventaja real, colocándose junto a él en el inicio mismo de la bajada, con el resto del grupo —Vingegaard, Remco, del Toro, Carapaz y Seixas— quedando varios metros atrás, incapaces de responder con la misma inmediatez.
+La cima del Tourmalet estaba llena hasta donde alcanzaba la vista. El Géant, la estatua de metal del ciclista que asciende retorcido sobre su bicicleta, brillaba al sol con las banderas de media Europa enganchadas en los brazos. El aire olía a crema solar, a cerveza derramada, a gasoil de las motos.
 
-Los dos entraron juntos en la primera curva cerrada de la bajada, con Pogačar tomando la trazada exterior y Santi, sin dudar, buscando un ángulo limpio por el interior — no el ángulo intermedio, indeciso, que dos años atrás le había costado el agarre de la rueda trasera, sino una línea clara, decidida, exactamente como Rusconi le había enseñado a trazar cada curva desde octubre de 2025 en las carreteras de Girona.
+Pogačar atacó en la cima misma.
 
-— Curva uno, superada —dijo Santi por radio, casi sin pensarlo, una costumbre que Rusconi le había pedido explícitamente que mantuviera durante todo el descenso—. Bien. Agarre normal.
+— ¡Ataca! —dijo Rusconi—. Santi, con él.
 
-— Copiado —dijo Rusconi, con un alivio que no logró esconder del todo en la voz—. Curva dos en trescientos metros, cerrada hacia la derecha esta vez.
+Santi fue. No lo pensó. Las piernas salieron solas, como en Les Angles, como en Foix, y cuando la carretera pasó la cumbre y se dio la vuelta hacia abajo, estaba en la rueda del esloveno, con el viento de la bajada entrándole por el cuello del maillot, frío, de golpe.
 
-El asfalto, seco por completo bajo un sol de julio que no dejaba ninguna duda, no tenía nada que ver con la llovizna casi imperceptible de 2024. Aun así, Santi sintió, en el instante exacto en que entraba en la segunda curva, una descarga de adrenalina que reconoció de inmediato — no miedo paralizante, sino la alerta específica de un cuerpo que recordaba, en algún lugar debajo de la voluntad consciente, exactamente lo que podía salir mal.
+Y entonces estaba bajando el Tourmalet.
 
-Tomó la curva con precisión, sin perder ni un centímetro de trazada, con Pogačar a su rueda, ambos ganando velocidad en la recta corta que seguía.
+— Curva uno —dijo Rusconi—. Izquierda. Abierta.
 
-*— ¡Y baja perfecto! ¡Reyes traza cada curva con una limpieza que no vimos en él en toda la temporada, ni siquiera en las etapas anteriores!*
+Frenó antes. Soltó el freno. Entró. La rueda trasera mordió el asfalto seco y la bicicleta se inclinó y volvió a enderezarse como si nada.
 
-*— Es imposible no pensar en lo que representa este momento. Catorce meses de trabajo específico, invisible para las cámaras, resumidos en estos pocos kilómetros de bajada.*
+— Bien —dijo Santi—. Agarre.
 
----
+— Copiado. Curva dos a trescientos. Derecha, cerrada.
 
-En la cima, unos segundos más atrás, el grupo perseguidor —Vingegaard, Remco, del Toro, Carapaz y Seixas— inició su propio descenso con menos convicción, conscientes de que la diferencia con los dos líderes ya empezaba a crecer de manera preocupante.
+Pogačar bajaba delante, por fuera, con esa forma suya de tumbar la bicicleta hasta que el pedal parecía rozar el suelo. Santi no lo siguió por fuera. Buscó su línea, la que había trazado mil veces en Girona en una carretera que no era esta: el punto de frenada, el vértice interior, la salida abierta. Una línea decidida, sin dudas. No la línea de 2024, la de en medio, la de no saber si abrir o cerrar.
 
-— No se puede perseguir esto a lo loco —le dijo el director deportivo de Vingegaard por radio, con la memoria fresca de lo que una bajada mal calculada podía costar—. Bajen con cabeza. Recuperamos en el llano, si hace falta.
+— Bien.
 
-Seixas, bajando con la prudencia de un corredor de diecinueve años consciente de sus propios límites en terreno técnico, se mantuvo pegado a la rueda de del Toro durante todo el descenso, sin arriesgar nada.
+— Copiado.
 
-— Estos dos están locos hoy —le dijo Seixas a del Toro, por el intercomunicador del equipo, en un tono que mezclaba admiración y algo parecido al miedo ajeno—. Bajan como si no hubiera pasado nada acá hace dos años.
+Por la cuneta pasaban los prados, las vacas, los coches aparcados, la gente que gritaba y que él ya no oía. Oía el viento en el casco, el zumbido de las ruedas, la voz de Rusconi metida en la oreja como una mano en el hombro.
 
-— O bajan exactamente porque saben lo que pasó —respondió del Toro—. A veces la única forma de superar algo es hacerlo de nuevo, mejor.
+— Curva siete. Izquierda. Después, recta hasta Barèges.
 
----
+— Bien.
 
-El tramo de asfalto irregular, a cuatro kilómetros de la cima —el mismo punto, según la memoria de Rusconi, donde en 2024 el reconocimiento previo había marcado una superficie deficiente—, llegó con Santi y Pogačar todavía codo con codo, ambos reduciendo ligeramente la velocidad por precaución mutua, sin que ninguno de los dos necesitara decírselo al otro.
+En Barèges, las casas pasaron a los lados como paredes de un pasillo, y después la carretera volvió a abrirse y empezó a bajar más fuerte, hacia el fondo del valle. Santi sabía lo que venía. No lo había visto en dos años y lo sabía de memoria, cada metro, como se sabe el camino a casa a oscuras.
 
-— Zona irregular ahora, los próximos doscientos metros —avisó Rusconi por radio, con la tensión de quien sabe exactamente qué representa ese tramo específico—. Sin apuro. No hay nada que perder acortando esto por precaución.
+— Tramo rugoso en cuatrocientos —dijo Rusconi, y la voz le cambió un poco, se le estrechó—. Después, la curva.
 
-Santi sintió, al cruzar ese tramo exacto, una claridad extraña que no esperaba: no fue el pánico que había temido en las noches previas, ni tampoco una indiferencia forzada. Fue, simplemente, la constatación física de que el cuerpo, entrenado durante catorce meses para exactamente ese momento, sabía qué hacer, curva tras curva, sin necesitar que la mente resolviera nada más que confiar.
+Santi no dijo nada.
 
-*— Y pasan la zona irregular sin ningún problema. Rusconi, el preparador físico de Reyes, lleva meses hablando de este tramo específico en cada entrevista previa al Tour. Y ahí está la respuesta, en tiempo real.*
+El asfalto cambió bajo las ruedas. Más áspero, más gris, remendado con parches negros que hacían vibrar el manillar. Doscientos metros. Pogačar, delante, frenó un poco. Santi también.
 
-*— Se nota el trabajo. Se nota, sobre todo, la decisión de no evitar este momento, de enfrentarlo de frente en vez de rodearlo.*
+Y ahí estaba.
 
----
+Una curva a la derecha. Nada más. Una curva entre cientos. Con una valla de madera nueva, más clara que el resto, y detrás de la valla, la caída hacia el río, con árboles que dos años antes no estaban y ahora sí, pequeños, plantados en fila. En el poste de la valla había algo atado. Flores, quizá. Una cinta. No lo vio bien.
 
-Los últimos kilómetros de la bajada, ya con el terreno abriéndose hacia el valle y las curvas perdiendo la cerrazón técnica de la parte alta, vieron a Santi y Pogačar aumentar la velocidad de manera constante, ampliando la ventaja sobre el grupo perseguidor hasta el minuto y medio, con la carretera hacia Gavarnie-Gèdre ya visible en la distancia.
+Frenó antes. Soltó. Entró.
 
-— Un minuto treinta sobre el grupo, y bajando —confirmó Rusconi, con la voz ahora más relajada, aunque todavía atenta—. Lo lograste, Santi. La parte más difícil ya pasó.
+El cuerpo lo hizo solo. Eso fue lo que pensó después, en el hotel, y no se lo supo explicar a nadie: que durante tres segundos no fue él quien bajó esa curva sino el cuerpo, ese cuerpo que había aprendido otra vez a andar, a subir escaleras, a sostenerse sobre una bicicleta en un rodillo durante diez minutos, a bajar curvas en un aparcamiento entre conos de plástico. El cuerpo se acordaba. La rueda trasera agarró. La bicicleta se tumbó y se levantó.
 
-Santi no respondió por radio, guardando toda la concentración para las últimas curvas del descenso, pero algo en la postura de sus hombros, visible incluso a través de las cámaras de televisión que lo seguían de cerca, sugería un alivio que ninguna palabra podía expresar mejor que el propio lenguaje del cuerpo sobre la bicicleta.
+Y ya estaba al otro lado.
 
----
+— Santi. —Rusconi tenía la voz rara—. Dime algo.
 
-El pie de la subida final hacia Gavarnie-Gèdre, con Santi y Pogačar todavía juntos y con casi un minuto y medio de ventaja sobre el resto de los favoritos, marcó el inicio de un ascenso corto pero exigente, donde ninguno de los dos había gastado energía de más gracias al trabajo compartido del descenso.
+Santi tardó. La carretera seguía bajando, recta ahora, con el río a la derecha brillando entre los árboles.
 
-*Cabina de RTVE, pie de Gavarnie-Gèdre.*
+— Bien —dijo—. Agarre.
 
-*— Y ahora, después de todo lo que acabamos de presenciar, todavía queda una subida final por decidir. Esto no terminó, ni de cerca.*
-
-*— Y hay que decir algo importante: bajaron juntos, sin que ninguno intentara sacar ventaja del otro en el descenso. Eso también dice algo sobre el respeto que se tienen, más allá de la rivalidad.*
-
-Pogačar, ya en el tramo final del ascenso, con las piernas todavía frescas gracias al descenso compartido, probó un ataque corto a dos kilómetros de meta, que Santi respondió sin ceder ni un centímetro, exactamente como lo había hecho en Les Angles tres días antes.
-
-Los últimos ochocientos metros los recorrieron codo con codo, sin que ninguno de los dos lograra una diferencia real, hasta que, a doscientos metros de meta, Pogačar lanzó el sprint definitivo con la misma explosividad que le había dado la victoria en la primera confrontación de montaña de la temporada.
-
-*— ¡Sprint de Pogačar!*
-
-*— ¡Y gana, por muy poco, por un neumático de diferencia! ¡Pogačar se lleva la etapa del Tourmalet, pero hay que decirlo con todas las letras: hoy no hubo un solo perdedor en esta bajada!*
-
-Cruzaron la línea con apenas una fracción de segundo de diferencia, Pogačar levantando los brazos con una victoria que sentía, esta vez, distinta a cualquier otra de su carrera, Santi cruzando justo detrás, sin ninguna frustración visible, con una expresión que mezclaba el cansancio del esfuerzo y algo mucho más profundo que ningún resultado de etapa podía alterar.
+Hubo un silencio en la radio. Después, la voz de Ferretti, no la de Rusconi, muy baja, en italiano, una palabra que Santi no entendió. Después nada.
 
 ---
 
-En la zona de meta, antes de cualquier declaración oficial, antes de cualquier cámara o micrófono, Santi se bajó de la bicicleta y caminó directamente hacia donde Arroyave, que había llegado varios minutos después con el resto del pelotón, todavía se estaba quitando el casco.
+En la cuneta, a dos kilómetros de la cima, Hernando y Carmen no veían nada. Una mujer francesa con un niño en brazos tenía un teléfono con la retransmisión y lo sostenía en alto para que la gente de alrededor pudiera mirar, y durante la bajada se fue formando a su alrededor un grupo de veinte personas, de cinco países, en silencio absoluto.
 
-Se abrazaron, sin que ninguno de los dos dijera nada durante varios segundos.
+Carmen no pudo mirar. Se dio la vuelta y se quedó mirando la montaña, con las manos apretadas contra la boca.
 
-— Esta vez lo vi desde la bicicleta —dijo Arroyave, finalmente, con la voz quebrada—. No corriendo cuesta abajo por un barranco, gritando tu nombre. Esta vez te vi bajar perfecto, curva tras curva.
+Hernando sí miró. En la pantalla pequeña, el maillot amarillo era un punto que se movía entre árboles. Vio el pueblo. Vio el tramo de asfalto remendado, aunque en la pantalla no se veía remendado. Vio la curva.
 
-— Gracias por estar ahí las dos veces —dijo Santi—. De maneras muy distintas, pero las dos veces.
+La francesa, sin saber quiénes eran, le puso a Carmen la mano libre en el hombro.
 
-Pogačar, viendo el abrazo desde unos metros de distancia, se acercó cuando ambos se separaron, con una sensibilidad poco habitual en él.
+— *Il est passé* —dijo—. *Il est passé, madame.*
 
-— Sé que ganar hoy no fue lo más importante para vos —le dijo a Santi—. Lo vi en cómo bajaste. No estabas pensando en la etapa. Estabas pensando en otra cosa.
-
-— Estaba pensando en terminar de bajar esa montaña de la forma correcta —admitió Santi—. La etapa, hoy, era secundaria. Y aun así peleaste por ella hasta el final, como si nada de esto te importara.
-
-— Me importa todo, siempre —dijo Pogačar, sonriendo—. Pero también entiendo cuándo algo pesa más que una victoria de etapa. Felicitaciones, de verdad. Lo que hiciste hoy en esa bajada vale más que cualquier maillot.
+Carmen no hablaba francés. Lo entendió igual.
 
 ---
 
-Hernando, Carmen y Mariana, que habían bajado en coche desde el punto de observación del Tourmalet hasta la meta de Gavarnie-Gèdre, llegaron a la zona de equipos minutos después, abriéndose paso entre la multitud con la ayuda de las acreditaciones que Koen les había conseguido.
+En Luz-Saint-Sauveur, Pogačar y Santi tenían un minuto y medio sobre los perseguidores. Rodaron juntos el fondo del valle, relevándose sin hablar, con el río al lado y los pueblos de pizarra pasando, hasta que la carretera empezó a subir otra vez, tendida, hacia el fondo del valle de Gavarnie, donde al final se veía el circo: una pared de roca inmensa, curva, con hilos de cascada colgando de arriba como cuerdas blancas.
 
-Carmen fue la primera en llegar hasta Santi, abrazándolo con una fuerza que contrastaba con su contextura menuda, llorando sin ningún intento de contenerse.
+Santi lo notó en el primer kilómetro de subida. No en las piernas. En otro sitio. Como si la bajada le hubiera sacado algo que no sabía que estaba gastando: una reserva escondida debajo de las piernas, la que se usa para no tener miedo.
 
-— Lo lograste —dijo Carmen, entre lágrimas—. Bajaste esa montaña otra vez, y esta vez llegaste completo hasta el final.
+A tres kilómetros de meta, Pogačar atacó.
 
-— Lo logré, mamá —dijo Santi, también con los ojos húmedos—. Con ustedes ahí arriba, otra vez, viéndome pasar.
+Santi se levantó para seguirlo. Lo cerró a medias. Diez metros. Se quedó en diez metros. Después en doce. Después en quince.
 
-Hernando esperó su turno, abrazando a su hijo con una intensidad que decía más que cualquier palabra que hubiera podido preparar de antemano.
+— Aguanta —dijo Rusconi—. Aguanta lo que puedas. No te vacíes.
 
-— Catorce meses pensando en este día —dijo Hernando, finalmente—. Y ahora que pasó, no sé ni qué decir, salvo que estoy orgulloso de una forma que no tengo palabras suficientes para explicar del todo.
+Santi miró la espalda del esloveno alejarse entre la gente y pensó en Mendukilo, en abril, en Seixas alejándose con la espalda blanca y azul. *Si se va, se va.* No era resignación. Era otra cosa. Era saber cuánto había costado ya ese día y que lo importante no estaba en esos quince metros.
 
-— No hace falta que digas nada más, papá —dijo Santi—. Ya lo dijiste todo, cada noche del año pasado, en cada llamada, en cada línea de ese cuaderno.
+Pogačar cruzó la meta con los brazos arriba. Once segundos después, Santi.
 
-Mariana, esperando su turno con una paciencia que ocultaba una emoción tan intensa como la de Carmen, finalmente abrazó a Santi, apoyando la cabeza en su hombro sudado sin que le importara en absoluto.
-
-— Te vi bajar por la cámara del coche, en la pantalla pequeña, mientras veníamos manejando —dijo Mariana—. Grité tanto que el conductor se asustó.
-
-— ¿Y qué gritabas? —preguntó Santi, sonriendo.
-
-— Nada que se pueda repetir en una rueda de prensa —dijo Mariana, riendo entre lágrimas—. Pero básicamente era orgullo, puro y sin filtro.
+Vingegaard y Remco llegaron a un minuto y cuarenta.
 
 ---
 
-*Cabina de RTVE, análisis post-etapa.*
+Arroyave llegó con el grupo grande nueve minutos después. Santi lo estaba esperando junto a las vallas, sentado en el suelo con la espalda contra una rueda del camión del equipo, con el maillot amarillo todavía puesto porque no se lo habían quitado y ya no le pertenecía.
 
-*— Lo que vimos hoy no fue solo una etapa de montaña más. Fue el cierre de un círculo que empezó de la peor manera posible, hace dos años, en esta misma montaña.*
+Arroyave tiró la bicicleta al suelo y se agachó. Se abrazaron sin decir nada. Arroyave olía a sudor y a crema solar y temblaba.
 
-*— Y hay que decirlo con toda la claridad posible: Reyes no ganó la etapa de hoy, y probablemente eso le va a importar mucho menos que cualquier otro segundo lugar de su carrera. Lo que ganó hoy no aparece en ninguna clasificación oficial.*
+— Esta vez lo vi desde la bicicleta —dijo, al fin, con la cara contra el hombro de Santi—. Esta vez no tuve que correr por el barranco.
 
----
+— Gracias por estar las dos veces.
 
-En la rueda de prensa oficial, con Pogačar todavía vestido con el maillot amarillo que había recuperado por la mínima diferencia del sprint, un periodista francés dirigió la primera pregunta directamente a Santi, con un respeto que se sentía distinto al de cualquier otra conferencia del Tour.
+Pogačar pasó por al lado camino del podio, con el amarillo ya puesto encima, recién sacado del plástico. Se detuvo. Miró a Santi en el suelo y a Arroyave agachado a su lado.
 
-— ¿Qué se siente volver a bajar esa montaña, después de todo lo que pasó?
+— Bajaste bien.
 
-Santi se tomó varios segundos antes de responder, buscando las palabras exactas para algo que todavía estaba procesando.
+— Tú también.
 
-— Se siente como haber cerrado algo que llevaba dos años abierto —dijo, finalmente—. No voy a decir que no sentí miedo. Lo sentí, en algunas curvas, un eco de lo que pasó la última vez. Pero esta vez el cuerpo respondió, y la cabeza confió en el cuerpo. Eso es todo lo que necesitaba de este día, mucho más que la etapa misma.
+— Yo no tenía nada que bajar. —Pogačar se rascó la nuca—. Once segundos. Mañana te los devuelvo, si quieres.
 
-— ¿Pensaste en algún momento en aminorar la velocidad, en no seguir a Pogačar? —preguntó otro periodista.
+— No quiero.
 
-— Lo pensé, un instante, en la primera curva —admitió Santi, con una honestidad que sorprendió a más de uno en la sala—. Pero después de esa primera curva, todo lo demás fue instinto entrenado, no miedo. Ahí entendí que estaba listo, de verdad, no solo en la teoría.
+— Ya. —Se rió—. Por eso te los digo.
 
-Pogačar, escuchando la respuesta, agregó algo antes de que el periodista pudiera hacer la siguiente pregunta.
-
-— Puedo confirmar algo, desde mi propia perspectiva, bajando a su lado —dijo Pogačar—. No vi a un corredor asustado hoy. Vi a alguien bajando con más precisión que la mayoría del pelotón en un día normal. Eso no se finge, ni con toda la preparación mental del mundo.
-
-Un periodista colombiano, hacia el final de la conferencia, hizo la última pregunta, con la voz visiblemente afectada por la emoción del momento.
-
-— ¿Qué le dirías al Santi que estuvo tirado en ese terraplén hace dos años, si pudieras hablarle hoy?
-
-Santi guardó silencio un momento largo, con los ojos húmedos que esta vez no intentó esconder frente a las cámaras.
-
-— Le diría que aguante un poco más —dijo, finalmente—. Que el dolor de ese momento no iba a ser el final de la historia, aunque en ese instante se sintiera exactamente así. Que iba a volver a esta montaña, algún día, y que esta vez la iba a bajar completo, con la gente que más quiere esperándolo abajo.
+Mariana estaba en la línea de meta con la cámara. Había hecho una sola foto: el momento en que él cruzó, con la cara levantada hacia el circo de roca, no hacia la pancarta. No la había mirado todavía. No quería mirarla.
 
 ---
 
-Esa noche, en el hotel de Gavarnie-Gèdre, con las piernas pesadas pero el corazón más liviano de lo que había estado en catorce meses, Santi se sentó en la cama junto a Mariana, revisando en silencio las fotos que ella había tomado desde el coche durante el descenso.
+Hernando y Carmen tardaron cuatro horas en bajar de la montaña. Cuando por fin llegaron a Gavarnie era de noche y el equipo ya estaba en el hotel. Santi bajó al aparcamiento en chanclas, con la sudadera del equipo y el pelo mojado de la ducha.
 
-— Mirá esta —dijo Mariana, mostrándole una imagen de la curva exacta donde había sentido, dos años atrás, la rueda trasera perder agarre—. La tomé sin pensarlo, por instinto. No sabía que era esa curva hasta que la vi bien, después.
+Carmen no dijo nada. Lo abrazó por la cintura, la cara a la altura de su pecho, y se quedó ahí.
 
-Santi observó la fotografía en silencio, reconociendo el lugar exacto sin que nadie necesitara confirmárselo.
+Hernando esperó. Cuando le tocó, abrazó a su hijo como se abraza a alguien que vuelve de un viaje largo, con las dos manos en la espalda, dando palmadas, sin soltar.
 
-— Se ve distinta, en foto —dijo, finalmente—. En mi cabeza siempre fue una curva enorme, amenazante. En la foto es solo una curva más, una entre cientos que voy a bajar en mi carrera.
+— No sé qué decirte —dijo, al fin—. Llevo dos años pensando en este día y ahora no sé qué decirte.
 
-— Eso también es una forma de haberla superado —dijo Mariana—. Que ya no ocupe más espacio del que ocupa en realidad.
+— No diga nada, pa.
 
-Santi dejó el teléfono a un costado, apagó la luz de la mesa de noche, y se quedó un momento en la oscuridad, escuchando la respiración tranquila de Mariana a su lado, antes de hablar una última vez esa noche.
+— Once segundos. —Hernando se separó y se quitó las gafas—. Ni me importan.
 
-— Gracias por estar en ese coche hoy —dijo—. Por vos, por mi papá, por mi mamá. Por todos los que estuvieron ahí las dos veces, de maneras tan distintas.
+— A mí tampoco.
 
-— Siempre vamos a estar ahí —dijo Mariana, ya casi dormida—. Las veces que hagan falta.
+— Mentiroso.
 
-Afuera, en algún hotel cercano de Gavarnie-Gèdre, Hernando abrió el cuaderno de tapas gastadas una última vez esa noche, y escribió, con la letra más firme que había usado en mucho tiempo:
-
-*9 de julio de 2026. Gavarnie-Gèdre. Bajamos el Tourmalet otra vez, dos años después, exactamente en el mismo punto donde todo se rompió. Esta vez llegó completo abajo. Segundo en la etapa, pero primero en algo que ningún resultado puede medir. Catorce meses de trabajo, resumidos en diecinueve kilómetros de subida y unos pocos más de bajada. Carmen lloró, yo también, aunque no lo diga tanto. Hoy ganamos, aunque el marcador diga otra cosa.*
+Santi se rió. Carmen todavía no lo había soltado.
 
 ---
+
+Esa noche, en la habitación, Mariana le enseñó la foto. Era la única que había hecho en la meta. Él, cruzando la línea, con los ojos levantados hacia la pared del circo, las cascadas colgando detrás, y una expresión que no era ni de cansancio ni de alivio ni de derrota.
+
+— ¿Qué es? —preguntó Santi.
+
+— No sé. —Mariana apagó la cámara—. Por eso la hice.
+
+En otra habitación del mismo hotel, al final del pasillo, Hernando abrió el cuaderno sobre la mesilla, con Carmen ya dormida, y escribió con la letra más firme que había usado en dos años.
+
+*9 de julio de 2026. Tourmalet. Bajó por la misma carretera. Pasó por la misma curva. Esta vez llegó abajo.*
+
+*Segundo en Gavarnie, a once segundos. Pogačar otra vez de amarillo.*
+
+Dejó el bolígrafo. Lo volvió a coger.
+
+*Una señora francesa le puso la mano en el hombro a Carmen y le dijo que había pasado. No le pregunté el nombre.*

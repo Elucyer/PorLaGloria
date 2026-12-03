@@ -4,196 +4,164 @@
 
 ---
 
-*Carcasona-Foix, Francia. 7 de julio de dos mil veintiséis. Etapa 4: Carcasona-Foix, 181,9 km, ondulada — final en alto corto, 2 km al 9%.*
+*Carcasona-Foix, Francia. 7 de julio de dos mil veintiséis. Etapa 4: Carcasona-Foix, 181,9 km. Final en alto corto: 2 km al 9 %.*
 
 ---
 
-Con Pogačar de amarillo desde el día anterior —Santi segundo a seis segundos, Vingegaard tercero a veintiocho, Remco cuarto a treinta y uno—, la cuarta etapa ofrecía la primera oportunidad de revancha inmediata, con un final en alto breve pero duro después de casi dos centenares de kilómetros de desgaste.
+Rusconi puso en la pantalla catorce perfiles pequeños, uno al lado del otro, como fotos de carnet. Catorce finales cortos en subida que Pogačar había ganado o peleado en los últimos cuatro años. En cada uno había un punto rojo.
 
-La reunión matutina del cuarto día empezó con un ambiente distinto al de la jornada anterior: sin la solemnidad pesada de la víspera de un examen, sino con la energía específica de un equipo que acababa de comprobar, en carne propia, que su líder podía pelear de igual a igual con el mejor corredor del mundo.
+— Mira dónde ataca. —Fue señalando con el bolígrafo—. Mil doscientos. Novecientos. Mil cien. Ochocientos. Mil. Nunca antes de mil trescientos. Casi nunca después de setecientos.
 
-— Ayer perdimos por seis segundos —dijo Rusconi, abriendo la reunión sin rodeos—. Hoy hay una oportunidad de recuperar algo de eso, si se juega bien. Final en alto corto, apenas dos kilómetros al nueve por ciento, después de ciento ochenta y dos kilómetros de recorrido ondulado. No es una montaña de verdad. Es más parecido a un golpe seco.
+Santi se inclinó hacia la pantalla.
 
-Ferretti, con el perfil de la etapa todavía proyectado en la pantalla, señaló el tramo final con el dedo.
+— ¿Y si hoy lo cambia?
 
-— Este tipo de final no lo gana el que tiene mejores piernas de montaña —dijo—. Lo gana el que sabe leer el momento exacto para atacar, sin dudar, sin pedir permiso. Ayer Pogačar demostró que sabe hacer eso mejor que nadie. Hoy es tu turno de demostrar que vos también.
+— Entonces lees tú. —Rusconi apagó la pantalla—. Para eso lo miramos cada mañana. Para que cuando el patrón se rompa, tú ya lo hayas pensado.
 
-Rusconi, complementando la lectura táctica, mostró en la pantalla una comparación de los últimos finales similares que Pogačar había disputado en su carrera, con el punto exacto de cada uno de sus ataques marcado en rojo.
+Ferretti estaba apoyado en la pared del fondo, con los brazos cruzados.
 
-— Mirá el patrón —dijo Rusconi—. Casi siempre ataca entre los mil doscientos y los ochocientos metros finales, nunca antes, casi nunca después. Si hoy vuelve a hacer lo mismo, ya sabemos, casi con precisión de segundos, dónde va a pasar.
+— Ayer te ganó un sprint después de atacar dos veces. Hoy son dos kilómetros. Eso no es una subida, es un puñetazo. —Se separó de la pared—. Lo gana el que decide primero.
 
-— ¿Y si esta vez rompe el patrón? —preguntó Santi.
+Arnheim, a su lado en la mesa, le habló bajo mientras los demás se levantaban.
 
-— Entonces vas a tener que confiar en tu propia lectura, no en la mía —dijo Rusconi—. Pero por algo repasamos esto cada mañana: para que, cuando el patrón se rompa, vos ya hayas pensado esa posibilidad de antemano.
+— ¿Ya sabes dónde?
 
-Santi, con el recuerdo todavía fresco de los seis segundos perdidos el día anterior, escuchó la descripción con una determinación que Arnheim notó de inmediato, sentado a su lado.
+— Sí.
 
-— ¿Tenés algo pensado ya? —le preguntó Arnheim.
+— ¿Dónde?
 
-— Dos kilómetros, no hace falta pensar mucho —dijo Santi—. Ataco cuando sienta el momento. Ustedes solo asegúrense de que llegue al pie de esa subida con piernas frescas. De ahí en adelante, es entre Pogačar y yo, otra vez.
-
-Rusconi, cerrando la reunión, agregó una nota final que resumía la filosofía de todo el equipo para la jornada.
-
-— Ayer aprendimos que el margen entre estos dos corredores se mide en centímetros y segundos —dijo—. Hoy, en vez de preguntarnos si Santi puede seguir a Pogačar, preguntémonos si Pogačar puede seguir a Santi. Es la misma pregunta, mirada desde el otro lado. Vamos a averiguarlo.
+— Antes que él.
 
 ---
 
-La etapa, con un recorrido ondulado que atravesaba pueblos medievales del sur de Francia bajo un sol de julio ya con toda su fuerza, tuvo un desarrollo tranquilo durante buena parte de la jornada, con una fuga de seis corredores que el pelotón dejó desarrollarse sin ninguna urgencia.
+Los castillos cátaros aparecían en lo alto de los cerros como dientes rotos, uno detrás de otro, durante toda la tarde. Hacía treinta y cuatro grados. El asfalto de las carreteras secundarias se ablandaba en las curvas y las ruedas dejaban un siseo pegajoso, y en cada pueblo había alguien con una manguera regando a los corredores desde la cuneta, y nadie se quejaba.
 
-*— Etapa engañosamente tranquila, la de hoy —dijo el comentarista de RTVE, con las cámaras mostrando los castillos cátaros que bordeaban el recorrido—. Pero todos sabemos que los últimos dos kilómetros van a ser una bomba de tiempo. Rampas del nueve por ciento después de ciento ochenta kilómetros en las piernas cambian por completo la lectura de cualquier ataque.*
+La fuga de seis llevaba un francés de Lavelanet que corría por las carreteras de su infancia, y en cada pueblo su nombre estaba pintado en el asfalto. Llegó a tener cuatro minutos. Arroyave y Tiberi la tuvieron atada toda la tarde, sin dejarla crecer, sin dejarla morir.
 
-Arroyave y Tiberi se turnaron en el control de la fuga durante la tarde, manteniendo la ventaja de los escapados dentro de un margen que Rusconi consideraba manejable, sin gastar más energía de la estrictamente necesaria.
+En un tramo llano, a cincuenta de meta, Ganna se dejó caer hasta la altura de Santi.
 
-En la fuga del día, un corredor francés de un equipo continental, corriendo delante de su público en su región natal, intentó durante buena parte de la tarde convencer a sus cuatro compañeros de escapada de administrar mejor el esfuerzo, consciente de que la victoria de etapa, si llegaba a producirse, iba a depender enteramente de la gestión inteligente de las fuerzas restantes.
+— Lo de hoy no es de montaña. Es de clásica. —Bebió de un bidón y se echó lo que sobraba en la nuca—. En las clásicas, el que ataca primero tiene medio trabajo hecho. Ventaja de cabeza, no de piernas.
 
-*— Momento emotivo para los aficionados locales, con uno de los suyos liderando la fuga por estas carreteras que conoce de memoria desde niño —dijo el comentarista de RTVE, mientras las cámaras mostraban al público apostado en cada pueblo que atravesaba el recorrido—. Pero la realidad es que, con el pelotón de favoritos controlando la diferencia con tanta precisión, la fuga tiene los minutos contados.*
+— Lo mismo pienso.
 
-Ganna, en uno de sus relevos en el pelotón principal durante la tarde, aprovechó un tramo llano para acercarse a Santi y comentarle algo que llevaba pensando desde la reunión matutina.
+— Ya lo sé. —Ganna tiró el bidón vacío a la cuneta, donde un niño lo recogió como si fuera oro—. Solo quería que lo oyeras de otro.
 
-— Si el final se decide en un ataque corto, como parece, capaz tiene sentido que sea vos el que decida el momento, no que esperes a Pogačar —le dijo Ganna, con la perspectiva de alguien acostumbrado a leer finales de carrera de un día—. En una subida tan corta, el que ataca primero tiene ventaja psicológica, más que física.
-
-— Es lo mismo que pienso yo —dijo Santi—. Gracias por confirmarlo desde afuera.
-
-— Tres minutos veinte a cuarenta kilómetros de meta —informó Rusconi por radio—. Vamos a empezar a cerrar en serio a partir de los treinta. No hace falta apurarse antes.
+A veinte de meta, UAE se puso delante con del Toro tirando. No era el mismo que había llevado el amarillo. Tiraba con la cara seria, sin mirar a nadie, como quien paga una deuda. A cinco del pie ya no quedaban sprinters.
 
 ---
 
-Los últimos veinte kilómetros, con el pelotón ya reagrupado casi en su totalidad y la fuga prácticamente neutralizada, vieron a los equipos de los favoritos organizar el control absoluto de la carrera, con UAE Team Emirates tirando desde el frente para proteger el maillot amarillo de Pogačar.
+La subida a Foix salía de la ciudad por una calle estrecha y empinada, con casas de piedra a los dos lados y la gente asomada a los balcones con banderas occitanas, amarillas y rojas. Después la carretera salía al campo y se retorcía entre muros bajos de piedra seca y robles achaparrados. Dos kilómetros. Desde abajo se veía el final: una curva a la derecha y una pancarta.
 
-Del Toro, cumpliendo el rol que le habían asignado desde Abu Dabi, marcó un ritmo alto en los últimos diez kilómetros llanos, desgastando a cualquier corredor que pudiera representar una amenaza en el sprint final antes de que la carretera empezara a subir.
+Buitrago tiró el primer kilómetro. Quedaban doce.
 
-— Está tirando fuerte, del Toro —observó Rusconi, viendo la formación de UAE desde el coche—. Va a llegar cansado al pie de la subida. Eso puede jugar a nuestro favor, si Pogačar necesita esperarlo un momento.
+Santi miró a Pogačar, tres puestos por delante. El esloveno iba sentado, cómodo, con las manos arriba en el manillar, mirando la carretera. Esperando su metro.
 
----
+A mil metros, Santi salió.
 
-El pie del ascenso final llegó con el pelotón reducido a apenas doce corredores, con Buitrago tomando el primer relevo de la subida para la escuadra de Santi, marcando un ritmo constante que fue desgranando, uno por uno, a los corredores sin verdaderas opciones en el sprint de montaña.
+No lo pensó. O lo había pensado tanto durante tanto tiempo que ya no necesitaba pensarlo. Salió por la izquierda, pegado al muro de piedra, de pie, con todo lo que tenía, y durante cinco segundos no oyó nada más que la sangre en los oídos.
 
-*Cabina de RTVE, pie de la subida final.*
+— ¡Ataca! —La voz de Rusconi le llegó rota por la radio—. ¡Ataca él primero!
 
-*— Dos kilómetros al nueve por ciento, y todo el pelotón de favoritos todavía junto. Esto se va a decidir en los últimos ochocientos metros, casi con seguridad.*
+Cuando miró por debajo del brazo, Pogačar estaba a diez metros, saliendo del grupo con Remco y Carapaz pegados. Venían. Pero venían tarde, y en una subida de dos kilómetros, tarde es todo.
 
-*— Y hay que estar atentos a algo: ayer fue Pogačar el que atacó primero, dos veces. Hoy, con el recuerdo de esos seis segundos perdidos, no me sorprendería que Reyes decida cambiar el guion.*
+Diez metros. Ocho. Doce otra vez. Santi no miró más. Miró la pancarta. La pendiente subía al once en la curva final y sintió las piernas llenarse de algo espeso, caliente, como si alguien le estuviera vertiendo plomo derretido por las rodillas. Contó pedaladas. Treinta. Cuarenta. La pancarta.
 
-A mil metros de meta, con la pendiente en su tramo más duro, Santi salió de la rueda de Pogačar sin ningún aviso previo, con una explosividad que tomó por sorpresa al esloveno, todavía posicionándose para su propio ataque planeado.
+Pasó la línea con los brazos arriba. No los levantó. Se le subieron solos.
 
-— ¡Ataca Santi! —gritó Rusconi por radio, con una emoción que no logró contener del todo—. ¡Primera vez en la temporada que ataca primero, no que responde!
-
-Pogačar reaccionó de inmediato, cerrando parte del hueco en los primeros doscientos metros, pero sin lograr recuperar del todo la ventaja inicial que Santi había construido con el elemento sorpresa a su favor.
-
-*— ¡Y esta vez es Reyes el que sorprende a todos! ¡Ataque explosivo, sin ningún aviso previo!*
-
-*— ¡Pogačar responde, pero no cierra el hueco por completo! ¡Esto es exactamente la revancha que muchos esperaban después de lo de ayer!*
+Detrás, Carapaz sacó el sprint de los perseguidores y le arrancó el segundo puesto a Remco por media rueda. Pogačar, cuarto, en el mismo tiempo. Tres segundos detrás de Santi.
 
 ---
 
-Los últimos ochocientos metros, con la pendiente todavía castigando a los dos corredores, vieron a Santi mantener una ventaja de apenas cinco metros sobre Pogačar, sin que ninguno de los dos lograra alterar la diferencia hasta la línea de meta.
+Hicieron la cuenta en la zona de meta, en voz alta, Rusconi y un periodista del *Gazzetta* que estaba a su lado, sin ponerse de acuerdo durante un minuto. Tres segundos en la línea. Diez de bonificación. Pogačar, cuarto, sin nada.
 
-Cruzó la línea con los brazos abiertos, la primera victoria de etapa de Tour desde 2023, con Pogačar entrando apenas un segundo detrás, todavía sorprendido por la iniciativa que Santi había tomado en un terreno donde tradicionalmente era el esloveno quien marcaba los tiempos.
+— Trece —dijo Rusconi—. Le saca trece. Estaba a nueve.
 
-Los tiempos oficiales, sumados a la bonificación de la victoria, devolvieron el maillot amarillo a Santi: cuatro segundos de ventaja sobre Pogačar, con Vingegaard todavía tercero, a una distancia que empezaba a crecer más de lo que su equipo hubiera querido admitir públicamente.
+— Amarillo por cuatro —dijo el italiano.
 
----
+Rusconi se quitó las gafas y se las volvió a poner.
 
-En la zona de meta, Pogačar buscó a Santi de inmediato, con la misma deportividad que había mostrado el día anterior, aunque esta vez con una expresión que mezclaba sorpresa genuina y el respeto de quien reconoce haber sido superado en su propio terreno táctico.
+Pogačar llegó caminando, con la bicicleta de la mano, y se plantó delante de Santi, que estaba sentado en una nevera portátil del equipo con una toalla en la cabeza.
 
-— No lo vi venir —admitió Pogačar, todavía recuperando el aliento—. Pensé que ibas a esperar mi ataque, como siempre. Cambiaste el guion.
+— No te vi.
 
-— Ayer aprendí algo mirándote atacar dos veces —dijo Santi—. Que esperar no siempre es la mejor táctica. A veces hay que ser el que decide cuándo empieza la pelea.
+— Ya.
 
-— Cuatro segundos —dijo Pogačar, revisando el número en su propio teléfono—. Estamos empatados en algo que ninguno de los dos esperaba a esta altura del Tour: en que el otro también puede sorprender.
+— Pensé que ibas a esperar. Como ayer. —Pogačar se rió, con la boca torcida—. Cambiaste el guion.
 
-Ganna, llegando unos minutos después con el resto del pelotón principal, se acercó a felicitar a Santi con un abrazo que casi lo levanta del suelo, todavía eufórico por la victoria.
+— Ayer me lo enseñaste tú. Dos veces.
 
-— ¡Te lo dije! —gritó Ganna, con una alegría que contrastaba con su habitual seriedad de especialista de crono—. Atacar primero, siempre atacar primero cuando el terreno lo permite. Vas aprendiendo rápido.
+— Y hoy no saqué ni un segundo de bonificación. Encerrado detrás de Carapaz como un idiota. —Le dio una palmada en el hombro—. Cuatro segundos. Dos días seguidos. Esto va a ser una locura.
 
-— Aprendí del mejor maestro posible ayer —dijo Santi, señalando con la cabeza hacia donde Pogačar todavía conversaba con un grupo de periodistas—. A veces la mejor lección la da el rival, sin querer.
+Ganna llegó con el grupo grande, minutos después, y lo levantó del suelo con un abrazo que le crujió en las costillas.
 
-Duarte, que había seguido la etapa desde la zona de patrocinadores junto a varios directivos de las marcas asociadas al equipo, se acercó a Santi con una sonrisa que no intentó disimular el entusiasmo puramente comercial del momento.
+— ¡Te lo dije!
 
-— Amarillo el cuarto día de Tour —le dijo a Ferretti, más que a Santi—. Las marcas van a estar felices. Esto es exactamente lo que necesitábamos después de un año sin resultados grandes.
+— Me dijiste lo que ya pensaba.
 
-Ferretti asintió sin mucho entusiasmo por el comentario, con la mirada puesta más en el desgaste físico de Santi que en las implicaciones comerciales del maillot.
+— ¡Por eso! —Ganna lo dejó en el suelo—. ¡Por eso te lo dije!
 
-— Disfrutalo un día, Duarte —dijo Ferretti—. Nosotros vamos a preocuparnos de que siga puesto la mayor cantidad de días posible.
-
-Vingegaard, ya cambiado y con una bolsa de hielo apoyada sobre la rodilla derecha, se acercó también a la zona mixta antes de subir a su bus, con una expresión más pensativa que la de los dos protagonistas del día.
-
-— Veintidós segundos hoy, seis ayer —le dijo a su propio director deportivo, en danés, sin saber que un periodista bilingüe cercano entendía cada palabra—. Esos dos están en otra categoría esta semana. Necesitamos que la crono de la tercera semana nos devuelva algo, porque en la montaña pura no les estoy siguiendo el ritmo.
-
-El director, con la misma calma metódica de siempre, le respondió sin perder la compostura frente a las cámaras cercanas.
-
-— Todavía quedan diecisiete etapas —dijo—. Mucho puede cambiar. Pero tenés razón en preocuparte. Esta noche revisamos los números con calma.
+Vingegaard había llegado con el segundo grupo, a diez segundos. Mientras le ponían hielo en la nuca, le dijo algo en danés a su director, sin bajar la voz, que un periodista de Copenhague anotó en su libreta y publicó esa noche: *Ayer veintidós, hoy diez. En las subidas no les estoy siguiendo. Necesito la crono.*
 
 ---
 
-*Cabina de RTVE, análisis post-etapa.*
+En la habitación del hotel, el maillot amarillo colgaba de una percha en la puerta del armario, recién sacado de la bolsa del podio, con las arrugas del doblez todavía marcadas. Mariana lo miraba desde la cama sin tocarlo.
 
-*— Cambio de guion total respecto a ayer. Si Les Angles fue el día de Pogačar imponiendo su ritmo habitual, hoy fue el día en que Reyes demostró que también puede sorprender, que no solo responde, que también propone.*
+— Es más amarillo de lo que parece en la tele.
 
-*— Y esto convierte al Tour en algo que no veíamos hace años: una pelea donde ninguno de los dos favoritos puede permitirse relajarse ni un solo kilómetro, porque el otro está esperando exactamente ese momento de relajación para atacar.*
+— Siempre me pasa lo mismo. —Santi estaba en el balcón, con los pies descalzos sobre las baldosas todavía calientes—. La primera noche no me lo creo.
 
----
+Abajo estaba Foix, un puñado de luces apretadas alrededor del castillo, que tenía tres torres iluminadas con focos naranjas, y detrás, la montaña negra y el principio de los Pirineos de verdad, los que venían.
 
-En la rueda de prensa oficial, con Santi ahora vestido de amarillo por primera vez en la temporada, un periodista belga hizo la pregunta que resumía el ambiente de sorpresa general.
+— ¿Cómo se siente?
 
-— Ayer perdiste por seis segundos atacando Pogačar dos veces. Hoy ganaste atacando vos primero. ¿Qué cambió, de un día para el otro?
+— Pesado. —Santi lo pensó—. Pero bien pesado. Algo que elegí cargar.
 
-— Nada cambió en las piernas —dijo Santi—. Cambió la lectura de la carrera. Ayer aprendí mirando cómo ataca Pogačar. Hoy apliqué esa lección, antes de que él pudiera aplicarla contra mí. Mañana, probablemente, él haga lo mismo con algo que aprendió hoy mirándome a mí. Así va a ser esto, creo, durante las próximas tres semanas: los dos aprendiendo del otro, en tiempo real, sin ningún margen de error.
+Mariana salió al balcón y se sentó en la otra silla.
 
-— ¿Y el maillot amarillo, tan pronto? —preguntó otro periodista—. ¿Cambia algo en tu planteamiento del resto del Tour?
+— Lo que más me gustó —dijo Santi— es que nadie me lo dijo. Ni Rusconi en la radio. Lo vi y salí. Hace dos años, con las mismas piernas, no sé si habría confiado en mí para hacer eso.
 
-— Cambia poco, en lo táctico —dijo Santi—. Sigue habiendo Pirineos por delante esta misma semana, una crono en la tercera semana que no me favorece del todo, y Alpes al final. El amarillo de hoy es un dato lindo para contar, no una garantía de nada. Lo voy a disfrutar esta noche, y mañana vuelvo a correr como si no lo tuviera puesto.
+— Eso también se entrena.
 
-Un periodista colombiano, de los pocos que habían viajado especialmente para cubrir este tramo del Tour, levantó la mano para la última pregunta de la sala.
+— ¿Tú crees?
 
-— En Colombia, ahora mismo, hay gente despierta a las tres de la mañana para ver esto. ¿Qué les decís?
-
-Santi se tomó un segundo antes de responder, con la misma emoción contenida que aparecía cada vez que alguien mencionaba a su país en una sala de prensa europea.
-
-— Les digo que se vuelvan a dormir tranquilos —dijo, con una sonrisa—. Que esto recién empieza, y que va a haber muchas más noches como esta en las próximas dos semanas y media. Que no se pierdan el sueño por una sola etapa. Guarden esa trasnochada para cuando de verdad importe.
+— Llevo todo el año viéndote entrenarlo.
 
 ---
 
-En Girona, Cano vio la etapa completa con la misma atención minuciosa del día anterior, esta vez con una sorpresa genuina reflejada en cada línea que escribió en la libreta azul durante el ataque final.
+En Laureles eran las once y cuarto de la mañana. Hernando no había escrito nada en el cuaderno todavía cuando sonó el teléfono. Era Restrepo, gritando.
 
-*Cano: ¡Atacaste vos primero! No lo esperaba, después de todo lo que hablamos ayer sobre seguir la rueda de Pogačar.*
+— ¡Amarillo, Hernando! ¡Amarillo!
 
-*Santi: A veces la mejor forma de seguir una rueda es no dejar que el otro decida cuándo empieza la carrera. Anotá esa también en la libreta.*
+— Lo estoy viendo.
 
-En su hotel, del Toro vio la repetición del ataque final varias veces, estudiando cada detalle del movimiento de Santi con la atención de quien busca aprender algo concreto, no solo entretenerse con el resultado.
+— ¡Lo pusimos en la pantalla del gimnasio! ¡Los pelados gritaron como si hubieran ganado ellos! —Detrás de Restrepo se oía un estruendo de niños—. La mitad no entiende eso de las bonificaciones. Pero entienden lo otro. Perfecto lo entienden.
 
-— Mil metros, ni uno más ni uno menos —le comentó a su director deportivo, señalando la pantalla—. Esperó hasta el punto exacto donde la pendiente pega más fuerte, cuando las piernas de todos ya están cargadas de dudas. No fue casualidad.
+Hernando tenía el cuaderno abierto en las rodillas y no podía escribir porque le temblaba la mano.
 
-— Nada de lo que hace ese muchacho es casualidad, últimamente —dijo el director—. Andá tomando nota, si algún día querés pelear vos también ese tipo de final.
+— Guardá eso, Restrepo. Lo de los pelados gritando. Eso es lo que sostiene todo.
 
-En Laureles, Hernando recibió la noticia del maillot amarillo con una llamada de Restrepo antes incluso de haber terminado de ver la etapa completa.
+Colgó. Carmen estaba de pie en la puerta de la cocina, con un trapo en el hombro, mirando la tele, donde repetían a Santi levantando los brazos.
 
-— ¡Amarillo, Hernando! ¡Tu hijo de amarillo en el Tour de Francia! —gritó Restrepo, con una emoción que se filtraba a través del teléfono.
+— ¿Y eso es mucho, cuatro segundos?
 
-— Lo estoy viendo, lo estoy viendo —dijo Hernando, con la voz quebrada por una emoción que no intentó disimular—. Cuatro días de carrera y ya está peleando el amarillo con el mejor del mundo. Si me hubieran dicho esto hace un año, no les hubiera creído.
+— No. —Hernando se secó los ojos con el pulgar—. Nada.
 
-Restrepo, todavía en la línea, agregó algo antes de despedirse.
-
-— En la Fundación lo pusimos en la pantalla grande del gimnasio nuevo —dijo—. Los chicos gritaron como si hubieran ganado ellos mismos. Algunos ni entienden bien las reglas de bonificación todavía, pero entienden perfecto lo que significa ver a alguien de acá arriba, peleando eso.
-
-— Eso vale más que cualquier segundo de ventaja en la general —dijo Hernando, con la voz todavía emocionada—. Guardá esa imagen, Restrepo. De esa se alimenta este proyecto, más que de cualquier otra cosa.
+Escribió en el cuaderno: *Etapa 4. Gana. Atacó él primero, a mil metros. Amarillo por 4".* Y debajo, más pequeño: *Ya no espera.*
 
 ---
 
-Esa noche, en el hotel de Foix, con el maillot amarillo colgado cuidadosamente en el armario de la habitación, Santi se sentó junto a Mariana en el balcón, mirando las luces de la pequeña ciudad pirenaica extenderse hacia la oscuridad de la montaña.
+En Girona, Cano tenía la libreta abierta sobre la mesa de la cocina de la residencia, con tres compañeros del equipo de desarrollo mirando por encima de su hombro.
 
-— Cuatro segundos —dijo Santi, repitiendo el número con una sonrisa que todavía no terminaba de asentarse del todo—. Ayer los perdí. Hoy los gané, y con intereses.
+*Cano: ¡Atacaste vos primero! Después de todo lo de ayer de seguir la rueda.*
 
-— ¿Se siente distinto, el amarillo? —preguntó Mariana.
+*Santi: A veces la mejor forma de seguir una rueda es no dejar que el otro elija cuándo empieza. Anotala.*
 
-— Se siente pesado, en un sentido bueno —dijo Santi, después de pensarlo—. Como una responsabilidad que elegí cargar, no una que me impusieron. Hace un año, cargar cualquier peso me hubiera asustado. Hoy, esto se siente como estar exactamente donde tengo que estar.
+Cano la anotó. Debajo escribió: *Foix. Mil metros. No esperó a nadie.* Lo subrayó dos veces y cerró la libreta.
 
-Mariana le tomó la mano, sin decir nada más, dejando que el silencio de la montaña hiciera el resto del trabajo, mientras a lo lejos, en algún hotel de la misma ciudad, Pogačar y su equipo ya empezaban a planear la respuesta para el día siguiente.
+En su hotel, al otro lado de la ciudad, del Toro vio el ataque siete veces seguidas en la tablet, pasándolo hacia atrás con el dedo, deteniéndose en el momento exacto en que Santi se levantaba del sillín.
 
-— ¿Sabés qué es lo que más me gustó de hoy? —dijo Santi, después de un rato en silencio—. Que fue mi decisión. Nadie me lo sugirió por radio en el último segundo. Lo vi, lo sentí, y lo hice. Hace un año, aunque hubiera tenido las piernas, no sé si hubiera tenido la cabeza para confiar tanto en mi propio instinto.
+— Mil metros —le dijo a Matteo, que estaba en la otra cama con los ojos cerrados—. Justo donde la pendiente pega. Justo cuando todos están pensando en otra cosa.
 
-— Esa confianza también se entrena, aunque no aparezca en ningún número de Rusconi —dijo Mariana—. Y se nota que la entrenaste tanto como las piernas, este año.
+— No es casualidad.
 
-Santi sonrió, mirando una última vez las luces de Foix antes de cerrar los ojos, con el maillot amarillo todavía colgado en el armario, esperando el segundo día consecutivo sobre sus hombros.
-
----
+— No. —Del Toro volvió a pasar el vídeo—. Nada de lo que hace es casualidad.

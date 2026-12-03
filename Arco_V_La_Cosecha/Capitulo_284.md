@@ -4,192 +4,148 @@
 
 ---
 
-*Granollers-Les Angles, España-Francia. 6 de julio de dos mil veintiséis. Etapa 3: Granollers-Les Angles, 195,9 km, montaña — final en alto de Les Angles, 10,4 km al 7,2%.*
+*Granollers-Les Angles, España-Francia. 6 de julio de dos mil veintiséis. Etapa 3: Granollers-Les Angles, 195,9 km. Final en alto: 10,4 km al 7,2 %.*
 
 ---
 
-Con Vingegaard todavía de amarillo tras dos días sin cambios de fondo —Pogačar segundo a cuatro segundos, Remco tercero a siete, Santi cuarto a nueve—, la tercera etapa cruzaba por primera vez la frontera hacia Francia y traía consigo el primer final en alto real de la carrera, el examen que toda Europa llevaba nueve meses esperando.
+Del Toro bajó a desayunar con el maillot amarillo doblado en la mano. No se lo había puesto. Lo dejó sobre la silla de al lado como quien deja una chaqueta prestada y se sirvió avena.
 
-La reunión matutina del tercer día tuvo una densidad distinta a la de las dos anteriores, con el comedor del hotel más silencioso de lo habitual y los ocho corredores de la escuadra prestando una atención que no habían necesitado ni en la crono ni en la etapa de transición.
+Desde la otra punta del comedor, Pogačar lo miró con una media sonrisa y no dijo nada. Los dos sabían lo que iba a pasar ese día. El equipo lo había decidido la noche anterior en una reunión corta: del Toro trabajaba hasta donde pudiera. El amarillo de un día no se defendía contra el líder de la casa.
 
-Rusconi proyectó el perfil completo: ciento noventa y cinco coma nueve kilómetros desde Granollers hasta Les Angles, cruzando la frontera hacia Francia por primera vez en el recorrido, con un final de diez coma cuatro kilómetros al siete coma dos por ciento de media que, según todos los análisis del invierno, iba a ofrecer la primera respuesta real de la temporada sobre el estado de forma comparado entre los favoritos.
+En el hotel del otro lado de la plaza, Ferretti hablaba de pie delante de la pantalla, con las manos en los bolsillos.
 
-— Nueve meses de especulación se terminan hoy, en los últimos diez kilómetros —dijo Rusconi, sin dramatismo, solo constatando un hecho—. Todo lo que hicimos desde enero — Andalucía, Tirreno, Itzulia, Flèche, Auvergne — fue construir hacia este momento exacto. Hoy sabemos si construimos bien.
+— Pogačar va a atacar. No es una posibilidad. Lleva toda su carrera atacando en el primer puerto serio de cada Tour para ver quién tiene qué. La pregunta no es si. Es dónde. Y qué haces tú.
 
-Ferretti, de pie junto a la pantalla, con las manos en los bolsillos y la mirada fija en Santi más que en el resto de la mesa, agregó lo que consideraba el dato más importante del día.
+— Lo sigo —dijo Santi—. Donde sea. Y si no puedo seguirlo entero, pierdo lo mínimo. Pero no me quedo mirando cómo se va.
 
-— Pogačar va a atacar —dijo, sin ninguna duda en la voz—. No es una posibilidad, es una certeza. Lleva toda su carrera atacando en el primer puerto serio de cada Tour que corre, para medir a los rivales antes de que el resto de la carrera se complique. La pregunta de hoy no es si va a atacar. Es cuándo, y qué vas a hacer vos cuando lo haga.
+Arnheim se levantó con la taza en la mano.
 
-Santi, escuchando el análisis con la concentración absoluta que reservaba para los días importantes, no necesitó pensar mucho la respuesta.
-
-— Lo voy a seguir —dijo, simplemente—. No me importa dónde ataque ni a cuántos kilómetros de meta. Lo sigo, y si no puedo seguirlo del todo, pierdo lo mínimo posible y recupero después. Pero hoy no me quedo mirando cómo se va.
-
-Arnheim, Arroyave y el resto de los gregarios escucharon la determinación en la voz de su líder con una mezcla de orgullo y responsabilidad añadida: sabían que su trabajo, en los kilómetros previos al ascenso final, iba a ser crucial para que Santi llegara al pie de Les Angles con la mayor cantidad de energía posible.
-
-— Nuestro trabajo termina donde empieza la subida de verdad —dijo Arnheim, resumiendo el plan para todo el equipo—. De ahí en adelante, esto es entre Santi y la montaña. Nosotros solo nos aseguramos de que llegue ahí en las mejores condiciones posibles.
+— Lo nuestro se acaba al pie. Que llegue entero. Lo demás es suyo.
 
 ---
 
-La salida de Granollers, temprano en la mañana, tuvo un ambiente distinto al de los dos días anteriores: menos fiesta, más concentración, con el pelotón entero consciente de que la etapa terminaba cruzando una frontera y subiendo una montaña que, sin ser un puerto histórico, iba a funcionar como el primer examen serio del Tour.
+Fueron casi doscientos kilómetros. Al salir de Granollers las carreteras eran de polígonos y rotondas, después de pueblos de piedra con persianas verdes, después de bosques de encinas, y a mitad de etapa empezó a subir, despacio, sin un puerto de verdad, solo una carretera que nunca bajaba del todo. Por la ventanilla del coche, Rusconi vio cómo cambiaban los árboles: las encinas se volvían robles, los robles pinos negros. En la frontera de Bourg-Madame había gendarmes con chaleco amarillo y una pancarta enorme que decía BIENVENUE AU TOUR en catalán.
 
-*— Etapa de transición larga, con casi doscientos kilómetros por delante antes de llegar al verdadero examen del día —dijo el comentarista de RTVE, desde la moto de televisión, mientras el pelotón avanzaba en formación relajada por las primeras carreteras catalanas—. Pero nadie se engaña: todo lo que pase en los primeros ciento ochenta kilómetros es solo el prólogo de lo que puede pasar en los últimos diez.*
+La fuga de cinco tuvo cinco minutos durante cien kilómetros. Después Visma y UAE empezaron a recogerla sin prisa. Kuss se puso delante del grupo a quince del pie y empezó a apretar, un ritmo que no se veía y que se notaba: detrás, uno a uno, los corredores que no iban a pelear nada se quedaban sin hacer ruido.
 
-La fuga del día, formada por cinco corredores sin ambición en la general, salió a los veinte kilómetros con el beneplácito táctico de los equipos grandes, que preferían dejarles la iniciativa a corredores sin peso real en la clasificación antes que gastar energía persiguiendo algo que, tarde o temprano, sus propios equipos iban a neutralizar en el ascenso final.
+— Así, Sepp. Así. Ni un vatio más.
 
-En el coche del equipo, Rusconi seguía la evolución de la ventaja de la fuga con la calculadora mental que llevaba meses perfeccionando, ajustando constantemente la proyección de cuándo sería el momento óptimo para empezar a reducir la diferencia.
+Buitrago tomó el relevo a cinco del pie. Kuss se apartó a la izquierda con la cara blanca y la boca abierta. Santi le tocó la espalda al pasar.
 
-— Cuatro minutos y medio a mitad de carrera —informó por radio—. Vamos a dejar que suba un poco más, hasta cinco, antes de empezar a organizarnos. No hace falta gastar pólvora antes de tiempo.
+— Gracias.
 
----
-
-Los últimos treinta kilómetros, con la carretera ya ganando altura de manera constante en la aproximación a los Pirineos, vieron a los equipos de los favoritos tomar el control absoluto del pelotón, reduciendo sistemáticamente la ventaja de la fuga con un ritmo alto pero controlado.
-
-Kuss, en su primer gran día de trabajo específico de montaña para la escuadra, tomó el relevo en los últimos quince kilómetros antes del pie del ascenso final, marcando un ritmo que fue desgranando, uno por uno, a los corredores del pelotón que no tenían ambiciones reales en la general.
-
-— Perfecto, Sepp, perfecto —dijo Rusconi, viendo cómo el grupo se reducía progresivamente detrás de la rueda del estadounidense—. Así exactamente. Ni un vatio de más.
-
-Buitrago tomó el relevo en los últimos cinco kilómetros antes del pie del puerto, con Kuss ya vaciado pero satisfecho, dejándose caer hacia atrás en el pelotón después de haber cumplido exactamente la función para la que lo habían fichado en enero.
-
-— Gracias, Sepp —dijo Santi, pasando junto a él en el momento del relevo—. Trabajo perfecto.
-
-Kuss, ya sin fuerzas para responder con palabras, levantó apenas la mano en un gesto de reconocimiento, dejando que el resto de la subida se decidiera entre los que todavía tenían piernas para pelearla.
+Kuss levantó dos dedos del manillar. No tenía aire para más.
 
 ---
 
-El pie de Les Angles llegó con el pelotón de favoritos reducido a apenas quince corredores, con la fuga del día ya prácticamente neutralizada, absorbida en los últimos kilómetros llanos antes del ascenso.
+Les Angles empezaba en una rotonda con una estatua de un oso. La carretera subía entre pinos hacia una estación de esquí cerrada en verano, con los remontes parados y las pistas verdes de hierba, y en las primeras rampas el aire ya olía a resina y a altura. Quedaban quince corredores.
 
-*Cabina de RTVE, pie del puerto.*
+Buitrago tiró tres kilómetros y se apartó. Del Toro, con el amarillo puesto, se puso delante de Pogačar y empezó a marcar. Era raro verlo: el líder de la carrera trabajando de gregario, con los números del dorsal moviéndose al ritmo de los hombros. La gente en las cunetas no sabía si aplaudirlo o gritarle.
 
-*— Y aquí empieza, por fin, el momento que llevamos nueve meses esperando: diez kilómetros al siete por ciento, con Reyes, Pogačar y Vingegaard todos en el grupo de cabeza, todos con equipo todavía intacto a su alrededor.*
+A cinco de meta, del Toro se apartó. No se fue a un lado como Kuss. Se quedó de golpe, como si alguien le hubiera desenchufado algo, y el grupo lo pasó por la izquierda y por la derecha. Santi lo vio por debajo del brazo. Tenía la boca abierta y miraba hacia arriba, al cielo, como buscando aire allá.
 
-*— La pregunta que se hace toda Europa esta mañana: ¿va a atacar Pogačar desde temprano, como hace siempre, o va a esperar a ver primero qué tienen los demás?*
+Quedaban ocho. Santi, Pogačar, Vingegaard, Remco, Carapaz, Seixas, Skjelmose, uno de Visma.
 
-Buitrago tiró del grupo durante los primeros tres kilómetros del ascenso, con un ritmo que mantuvo compacto al pelotón de favoritos, hasta que sus propias piernas empezaron a mostrar signos de fatiga y Rusconi le indicó, por radio, que ya podía ceder el relevo.
+A cuatro de meta empezaba el tramo del once por ciento, una recta entre pinos con la carretera de color más oscuro, recién asfaltada.
 
-— Bien hecho, Santiago —dijo Rusconi—. Ahora quedate cerca, por si hace falta algo más adelante.
+Pogačar atacó ahí.
 
-Con Buitrago fuera del ritmo de cabeza, el grupo de favoritos quedó reducido a apenas ocho corredores: Santi, Pogačar y Vingegaard, junto con Remco, del Toro, Carapaz, Seixas y Skjelmose, todos vigilándose mutuamente en la parte más empinada del ascenso, con las miradas cruzándose de reojo cada pocos segundos.
+Santi no pensó. Las piernas salieron antes que la cabeza, ese salto que se tiene o no se tiene, y en cincuenta metros estaba en su rueda. Después a su lado. Codo con codo. Oía la respiración del esloveno, rápida, por la boca, con un pequeño silbido al final.
 
----
+— Juntos —dijo Rusconi en la radio—. Están juntos. Vingegaard se queda. Remco se queda.
 
-El ataque de Pogačar llegó exactamente donde Ferretti lo había anticipado: a cuatro kilómetros de meta, en el tramo donde la pendiente subía hasta el once por ciento, con una explosión de potencia que en cualquier otra temporada hubiera abierto una brecha inmediata en el grupo de favoritos.
+No miró atrás. Miraba el asfalto oscuro y la rueda delantera de Pogačar, que a veces se adelantaba diez centímetros y a veces no.
 
-*— ¡Ataca Pogačar! Exactamente como se esperaba, en el tramo más duro del ascenso.*
+A dos de meta, Pogačar volvió a atacar. Más corto. Más seco. Santi se levantó del sillín y lo cerró en veinte metros, y en ese momento, por primera vez en el día, Pogačar giró la cabeza y lo miró. No dijo nada. Fue una mirada de un segundo, por debajo de las gafas, que Santi no supo leer y que después, en el hotel, no pudo dejar de pensar.
 
-*— Y aquí está la respuesta que toda Europa esperaba desde octubre: Reyes no se descuelga. Reyes sigue la rueda como si no hubiera pasado nueve meses sin correr contra él.*
+Los últimos dos kilómetros los subieron juntos, sin atacar, como dos hombres que han apostado todo a una mano y ya no les queda nada que poner en la mesa. Las dos curvas que había dicho Tiberi llegaron en el último kilómetro, cerradas, y era verdad: desde abajo parecían llanas. No lo eran.
 
-Santi respondió al ataque sin un instante de duda, saliendo de la rueda de Pogačar con la misma explosividad, cerrando el hueco en apenas cincuenta metros y colocándose junto a él, codo con codo, mientras el resto del grupo — Vingegaard incluido — empezaba a perder terreno de manera progresiva pero irreversible.
+A trescientos metros, a la salida de la segunda curva, Pogačar lanzó el sprint desde lejos.
 
-— Están juntos, están juntos —confirmó Rusconi por radio, con la voz cargada de una tensión que no intentó disimular—. Vingegaard se está descolgando. Remco también. Es Pogačar y Santi, solos, adelante de todos.
+Santi lo vio venir medio segundo tarde. Salió detrás. Ganó metros. Ganó más. No llegó.
 
-En el grupo perseguidor, a apenas quince metros pero ya sin posibilidad real de reconectar, Vingegaard intercambió una mirada breve con su propio director deportivo, que le confirmaba por radio lo que sus piernas ya le estaban diciendo: la diferencia, aunque pequeña todavía, ya no se iba a cerrar en los kilómetros que quedaban.
-
-— No fuerces más de lo que el cuerpo te permite hoy —le dijo su director, por radio—. Es el primer día de Pirineos. Quedan tres semanas enteras. No hay que regalar nada, pero tampoco hay que romperse por segundos que se pueden recuperar después.
+Media rueda.
 
 ---
 
-Pogačar, sintiendo que Santi no cedía ni un centímetro de rueda, probó un segundo ataque a dos kilómetros de meta, más corto y explosivo que el primero, buscando la reacción que en otras temporadas había bastado para abrir una diferencia decisiva.
+En la zona de meta, Santi se dejó caer sobre el manillar con la cabeza entre los brazos. Respiraba como si tuviera un puño en el pecho. Alguien le puso una chaqueta sobre los hombros. Cuando levantó la cabeza, Pogačar estaba delante de él, sin casco, apoyado en la bicicleta.
 
-Santi respondió de nuevo, sin perder la rueda en ningún momento, con una expresión de concentración total que las cámaras de televisión captaron desde la moto que los seguía a pocos metros de distancia.
+— Dos ataques. —Pogačar todavía jadeaba—. Y lo único que saco es un sprint.
 
-*— ¡Segundo ataque de Pogačar, y otra vez la misma respuesta! Esto ya no es un aviso, esto es una confirmación en tiempo real: Santiago Reyes volvió al nivel que todos sospechaban, pero que nadie había podido comprobar hasta hoy.*
+— Media rueda.
 
-*— Y hay que decirlo con todas las letras: llevamos años sin ver a Pogačar atacar dos veces en el mismo kilómetro sin conseguir ninguna diferencia real. Esto cambia por completo la conversación de las próximas tres semanas.*
+— Media rueda. —Pogačar se rió—. Esto va a ser largo.
 
-Los últimos dos kilómetros los recorrieron codo con codo, sin que ninguno de los dos volviera a atacar, midiéndose mutuamente con la clase de respeto silencioso que solo se construye entre corredores que han llegado al límite absoluto de sus posibilidades el mismo día, a la misma hora, en la misma montaña.
+Mismo tiempo. Diez segundos de bonificación para Pogačar, seis para Santi. El esloveno se ponía el amarillo con nueve segundos sobre él. Vingegaard llegó veintidós segundos después con Remco pegado a su rueda. Del Toro, a un minuto y diez, solo, con el maillot amarillo abierto hasta el ombligo.
 
----
+Vingegaard pasó junto a ellos camino de su bus y se paró un momento.
 
-La curva final, a trescientos metros de meta, con la carretera abriéndose hacia una recta corta pero suficiente para un sprint, fue donde Pogačar decidió jugar su última carta, lanzando el sprint desde más lejos de lo habitual, buscando sorprender a Santi antes de que pudiera organizar su propia respuesta.
+— Hoy no podía ir con vosotros. —Lo dijo sin drama, como quien da la hora—. Mañana veremos.
 
-*— ¡Sprint de Pogačar! ¡Lo lanza desde lejos!*
+Seixas estaba sentado en la acera con la espalda contra una valla. Del Toro llegó y se sentó a su lado sin hablar. Se quedaron así un rato, mirando a los dos que se daban la mano unos metros más allá.
 
-*— ¡Y Reyes responde, pero no llega a tiempo! ¡Pogačar gana el sprint, gana la etapa, y con ella, el maillot amarillo!*
+— Era otra carrera —dijo Seixas—. Una a la que todavía no nos han invitado.
 
-Cruzaron la línea con apenas medio segundo de diferencia, Pogačar levantando los brazos con la satisfacción específica de una victoria peleada hasta el último metro, Santi cruzando justo detrás, sin ninguna frustración visible en la cara, consciente de que la pelea del día se había resuelto por el margen más pequeño posible.
+— Algún día.
 
-Los tiempos oficiales, confirmados minutos después, mostraron a Pogačar y Santi con el mismo tiempo de carrera, con la diferencia decidida enteramente por la bonificación de segundos del sprint: seis segundos separaban ahora a Pogačar, nuevo líder de la general, de Santi, segundo. Vingegaard, que había llegado veintidós segundos más tarde junto al resto del grupo perseguidor, caía al tercer puesto de la clasificación general.
+— ¿Qué tienen ellos que no tenemos?
 
----
+Del Toro se quitó el maillot amarillo por encima de la cabeza y se quedó con la camiseta interior empapada. Dobló el amarillo con cuidado sobre las rodillas.
 
-En la zona de meta, todavía con la respiración entrecortada por el esfuerzo final, Pogačar buscó a Santi antes que a ningún periodista, con una sonrisa que mezclaba alivio genuino y respeto deportivo.
-
-— Dos ataques, y no conseguí nada más que seis segundos por un sprint —le dijo Pogačar, todavía jadeando—. Esto va a ser distinto a todo lo que corrí antes.
-
-— Seis segundos es seis segundos —dijo Santi, con una sonrisa que no ocultaba la decepción de haber perdido la etapa por tan poco—. Pero tenés razón. Esto recién empieza.
-
-Vingegaard, llegando unos metros más atrás con el resto del grupo perseguidor, se acercó a saludar a ambos antes de dirigirse hacia su propio bus, sin ningún rencor visible por la diferencia sufrida.
-
-— Ustedes dos se fueron a un nivel que hoy no pude seguir —admitió el danés, con la honestidad directa que lo caracterizaba—. Voy a necesitar revisar algunas cosas esta noche con mi equipo. Pero todavía queda mucho Tour.
-
-Seixas y del Toro, que habían llegado juntos unos segundos por detrás del grupo de Vingegaard, se acercaron también a la zona mixta, todavía procesando lo que acababan de presenciar desde primera fila.
-
-— Nunca vi algo así en persona —le dijo Seixas a del Toro, mientras ambos se apoyaban contra la valla, recuperando el aliento—. Dos ataques, y ninguno de los dos cedió ni un metro. Se sintió como estar mirando otra categoría de carrera, una en la que todavía no estamos invitados.
-
-— Algún día vamos a estar ahí arriba, peleando eso mismo —dijo del Toro, sin ninguna amargura en la voz, solo la certeza tranquila de quien todavía tiene tiempo por delante—. Hoy tocaba mirar y aprender.
-
-— Aprender qué, exactamente —preguntó Seixas.
-
-— Que no alcanza con tener piernas —dijo del Toro—. Hay que tener eso otro que tienen los dos, esa cosa que no se entrena con vatios ni con altimetría. Todavía no sé bien cómo se llama.
+— No sé cómo se llama —dijo—. Pero no se entrena con vatios.
 
 ---
 
-*Cabina de RTVE, análisis post-etapa.*
+En Girona, Cano lo había visto todo con la libreta abierta desde el kilómetro cero, como le había dicho Santi. Tenía tres páginas llenas de flechas y números y una frase subrayada dos veces: *el segundo ataque lo cerró de pie, no sentado.*
 
-*— Lo que vimos hoy no tiene comparación con nada de las últimas temporadas. Dos ataques de Pogačar, dos respuestas inmediatas de Reyes, decidido todo por una bonificación de sprint.*
+*Cano: Ahora entiendo lo que me dijiste. Mirándolo así se ve otra carrera.*
 
-*— Y hay que hablar también de Vingegaard, que hoy quedó, por primera vez en mucho tiempo, fuera de la pelea directa por la etapa. Veintidós segundos no es una diferencia enorme, pero en un Tour que promete ser tan ajustado, cada segundo perdido hoy puede pesar como una eternidad dentro de tres semanas.*
+*Santi: Guardá esas notas. Valen más que un mes de rodillo.*
 
-*— Y no nos olvidemos de Remco, que llegó junto a Vingegaard, ni una palabra sobre él en toda la etapa, otra vez relegado a comentario de cierre, cuando en cualquier otro año esta hubiera sido una actuación digna de más atención.*
+En Laureles eran las doce y media. Hernando llenó cuatro páginas del cuaderno. Escribía y tachaba y volvía a escribir, y cuando terminó le dolía la mano.
 
----
+— Perdió por media rueda —dijo.
 
-En la rueda de prensa oficial, con Pogačar ya vestido con el maillot amarillo por primera vez en la temporada, un periodista francés hizo la pregunta que resumía el sentimiento general de toda la sala.
+Carmen tenía la tele encendida sin volumen. Repetían el sprint a cámara lenta, una y otra vez.
 
-— ¿Es esta la etapa que confirma que el Tour se va a decidir entre ustedes dos?
+— ¿Y estás tranquilo?
 
-— Es demasiado pronto para decir eso —dijo Pogačar, con la cautela táctica que aplicaba incluso en sus mejores días—. Pero sí puedo decir que hoy sentí, por primera vez en mucho tiempo, que tenía delante a alguien capaz de responder cada cosa que yo intentara. Eso no me pasaba seguido.
+Hernando cerró el cuaderno y dejó la mano encima, plana.
 
-Santi, sentado junto a él, esperó su turno antes de responder.
-
-— Perdí la etapa por medio segundo de sprint —dijo—. Pero gané algo más importante hoy: la certeza de que puedo seguirle el ritmo a Pogačar en su mejor día, en su terreno favorito. Eso vale más que seis segundos de diferencia en la general, a esta altura del Tour.
-
-Un periodista español, aprovechando el cierre de la conferencia, dirigió la última pregunta hacia el estado anímico de Santi después de la derrota ajustada.
-
-— ¿Cómo se digiere perder por tan poco, después de nueve meses de expectativa?
-
-— Se digiere bien —dijo Santi, con una sonrisa tranquila—. Porque hoy no perdí contra un fantasma ni contra un rumor de columna de prensa. Perdí contra el mejor corredor del mundo, en su día, por el margen más pequeño posible. Si esto es lo peor que me puede pasar en las próximas tres semanas, firmo ahora mismo.
+— Hoy vi al que crié. No al del hospital. —Se quitó las gafas—. Con eso me alcanza por hoy.
 
 ---
 
-En Girona, Cano vio la subida completa con la libreta abierta desde el primer kilómetro, tal como Santi le había sugerido la noche anterior, tomando notas de cada ataque, de cada respuesta, de cada metro de diferencia ganado o perdido.
+Mariana le subió la cena a la habitación porque sabía que no iba a tener fuerzas para bajar. Pasta, pollo, una fruta que nadie sabía nombrar. Santi se sentó en la cama con cuidado, como un viejo.
 
-*Cano: Ahora entiendo lo que quisiste decir. Se ve completamente distinto cuando lo mirás así, anotando cada detalle. Los dos ataques de Pogačar, la respuesta inmediata las dos veces. Nunca vi algo así en vivo.*
+— Media rueda —dijo—. Nueve meses y se decide por media rueda.
 
-*Santi: Ahora empezás a entender de verdad lo que se necesita para estar ahí arriba. Guardá esas notas. Te van a servir más que cualquier entrenamiento de potencia.*
+— Es el primer día de montaña. De tres semanas.
 
-En Laureles, Hernando llenó varias páginas del cuaderno esa noche, tal como había anticipado la tarde anterior, describiendo cada ataque con el mismo detalle minucioso que aplicaba a cada momento decisivo de la carrera de su hijo.
+— Ya sé.
 
-— Perdió por seis segundos —le dijo a Carmen, cerrando finalmente el cuaderno pasada la medianoche—. Pero lo vi seguir cada ataque de Pogačar sin un solo instante de duda. Eso vale más que la etapa.
+— ¿Cómo te sentiste? —Mariana le pasó el agua—. En el momento del ataque.
 
-— ¿Estás tranquilo, entonces? —preguntó Carmen.
+Santi tardó. Bebió.
 
-— Más tranquilo de lo que estuve en meses —admitió Hernando—. Porque hoy vi al hijo que crié, no al que estuvo en el hospital. Eso ya es suficiente por una noche.
+— Que el cuerpo hacía lo que Rusconi dijo que iba a hacer. Todo el invierno. Todo lo de Tirreno, Itzulia, todo. Cuatro kilómetros y salió. —Dejó el vaso en la mesilla—. Eso me importa más que la etapa.
 
----
+— Entonces fue un buen día.
 
-Esa noche, en el hotel de Les Angles, con las piernas todavía pesadas del esfuerzo del día, Santi encontró a Mariana esperándolo con la cena ya servida en la habitación, sabiendo que él no tendría fuerzas para bajar al comedor común del equipo.
+— Fue el mejor que he tenido en dos años. Y perdí.
 
-— Seis segundos —dijo Santi, sentándose con cuidado, sintiendo cada músculo protestar el movimiento—. Nueve meses esperando esto, y se decide por seis segundos de bonificación en un sprint.
+Mariana se sentó a su lado.
 
-— Seis segundos, y todavía es el segundo día de montaña de tres semanas enteras —dijo Mariana, sirviéndole agua—. ¿Cómo te sentiste, en el momento del ataque?
+— En el segundo ataque, cuando lo cerraste, te giró la cabeza.
 
-Santi lo pensó un momento, buscando las palabras exactas para describir algo que todavía estaba procesando.
+— ¿Lo viste?
 
-— Sentí que el cuerpo respondía exactamente como Rusconi prometió que iba a responder —dijo, finalmente—. Nueve meses de trabajo, resumidos en cuatro kilómetros de subida. Y funcionó. Eso es lo que más me importa esta noche, más que el resultado.
+— Desde la meta, en la pantalla. —Mariana le cogió el tenedor de la mano porque se le estaba cayendo—. ¿Qué te dijo?
 
-— Entonces fue un buen día, aunque perdieras —dijo Mariana.
+— Nada.
 
-— Fue el mejor día que tuve en mucho tiempo, aunque perdí —confirmó Santi, con una sonrisa cansada—. Mañana hay otra etapa. Y esta vez, la ventaja de la bonificación va a ser mía, si se da la oportunidad.
+— ¿Y qué era?
 
----
+Santi miró la ventana. Fuera, los remontes de la estación seguían quietos contra el cielo, negros, con los asientos colgando vacíos.
+
+— No sé. —Se tumbó—. Creo que era la primera vez que no sabía qué iba a pasar.

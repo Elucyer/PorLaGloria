@@ -4,206 +4,134 @@
 
 ---
 
-*Lannemezan-Pau, Francia. 8 de julio de dos mil veintiséis. Etapa 5: Lannemezan-Pau, 158,3 km, llana.*
+*Lannemezan-Pau, Francia. 8 de julio de dos mil veintiséis. Etapa 5: Lannemezan-Pau, 158,3 km.*
 
 ---
 
-Con Pogačar todavía de amarillo —Santi segundo a seis segundos, Vingegaard tercero a veintiocho, Remco cuarto a treinta y uno—, la quinta etapa ofrecía el último respiro llano antes del bloque pirenaico completo: un recorrido corto y sin dificultades, pensado por la organización como transición hacia el día que toda la carrera llevaba esperando desde la presentación del recorrido en octubre.
+Se despertó con el maillot amarillo colgado delante de la cama, en la puerta del armario, donde lo había dejado Mariana. Durante un segundo, todavía medio dormido, no supo qué era esa mancha de color en la penumbra. Después lo supo, y se quedó mirándolo hasta que sonó el despertador.
 
-La reunión matutina, más breve que las anteriores, tuvo el tono relajado específico de un día sin ninguna exigencia táctica real para los favoritos de la general.
+En el desayuno, Rusconi le puso delante el teléfono con una gráfica.
 
-— Hoy no hay nada que defender ni nada que atacar —dijo Rusconi, casi como advertencia—. Eso no significa que se pueda bajar la guardia. Significa que el peligro de hoy no está en la montaña, está en la distracción.
+— Variabilidad cardíaca. Las dos últimas noches, más baja de lo normal.
 
-Soler, con la experiencia de tres Tours ya corridos, aprovechó el silencio posterior a la advertencia de Rusconi para compartir algo que consideraba relevante para los más jóvenes de la escuadra.
+— Dormí bien.
 
-— El día antes de una etapa grande siempre es raro —dijo Soler, dirigiéndose principalmente a Buitrago y Tiberi—. El cuerpo quiere descansar, pero la cabeza no para. Lo mejor que pueden hacer es tratar este día como cualquier otro, sin darle más peso simbólico del necesario. Guarden la intensidad para mañana.
+— Dormiste ligero. —Rusconi guardó el teléfono—. No te lo pregunto por cortesía. Esta noche cena con más magnesio. Y a la cama a las diez. Todos.
 
-— ¿Y a vos te sirvió, ese consejo, en tus primeros Tours? —preguntó Tiberi.
+Soler, que estaba untando mantequilla en una tostada con una paciencia de cirujano, levantó la vista hacia Tiberi y Buitrago.
 
-— Me llevó dos Tours enteros aprenderlo —admitió Soler, con una sonrisa—. Ojalá a ustedes les lleve menos tiempo que a mí.
+— El día antes de una etapa grande siempre es raro. El cuerpo quiere descansar y la cabeza no se calla. —Mordió la tostada—. Hagan como si hoy fuera un martes cualquiera.
 
-Ferretti, con el mapa del recorrido proyectado en la pantalla, señaló un tramo específico a mitad de etapa.
+— ¿A ti te funcionó?
 
-— Hay un cruce de viento a ochenta kilómetros de meta que en ediciones anteriores del Tour partió pelotones enteros —dijo—. No va a pasar nada grave si estamos atentos. Va a pasar algo grave si alguien se distrae pensando ya en el Tourmalet de mañana.
+— Tardé dos Tours en aprenderlo. —Soler se limpió la boca—. Ojalá a vosotros os cueste uno.
 
-Santi, escuchando la advertencia con la misma seriedad de siempre, asintió sin necesitar que se lo repitieran.
+Ferretti señaló en la pantalla un tramo a mitad de recorrido, una recta larga entre maizales.
 
-— Hoy protegemos el amarillo virtual y las piernas —dijo—. Mañana ya vamos a tener tiempo de sobra para pensar en el Tourmalet.
+— Aquí. En otros años, este cruce partió pelotones enteros. No va a pasar nada si estamos despiertos. Va a pasar algo si alguien va pensando en el Tourmalet de mañana.
 
-Rusconi, antes de cerrar la reunión, quiso aprovechar el momento de calma para revisar algo que llevaba días queriendo confirmar con Santi a solas, aunque terminó haciéndolo delante de todo el equipo, con la naturalidad de quien no le teme al tema.
-
-— ¿Cómo dormiste esta semana, en general? —preguntó Rusconi—. No te lo pregunto por cortesía. Los datos del reloj muestran variabilidad cardíaca un poco más baja de lo normal en las últimas dos noches.
-
-— Dormí bien, la verdad —dijo Santi—. Capaz un poco más liviano de lo habitual, pensando en mañana. Pero nada preocupante.
-
-— Anotado —dijo Rusconi, sin insistir más—. Esta noche, después de la etapa, probamos algo distinto para la cena, algo con más magnesio. Y a dormir temprano, sin excepciones, todo el equipo.
-
-Ferretti asintió, respaldando la instrucción sin necesidad de agregar nada más.
+Nadie dijo la palabra después de eso en toda la mañana.
 
 ---
 
-La salida de Lannemezan, con los Pirineos ya visibles en el horizonte como un recordatorio constante de lo que se aproximaba, tuvo un ritmo relativamente tranquilo durante la primera hora, con una fuga de tres corredores saliendo casi sin oposición del pelotón principal.
+Desde la salida de Lannemezan se veían los Pirineos enteros, de oeste a este, una pared azul con las cumbres todavía manchadas de nieve, y en la mitad, un poco a la derecha, más alto que los otros, un pico con forma de diente roto que todos los del pelotón sabían cuál era y nadie nombraba.
 
-*— Etapa de transición, la de hoy, aunque con una trampa en el kilómetro setenta que puede complicar a más de uno —dijo el comentarista de RTVE, con el pelotón extendido en una fila cómoda bajo el sol de julio—. El Tourmalet de mañana está en la cabeza de todos, favoritos y sprinters por igual.*
+En las cunetas había más colombianos que en ningún día anterior. Banderas pintadas a mano, una camiseta de Atlético Nacional atada a un palo de escoba, un cartel de cartón que decía SAN JOSÉ DE LA MONTAÑA ESTÁ AQUÍ con una flecha hacia abajo, hacia los pies de quien lo sostenía, un hombre de sombrero aguadeño que había viajado ocho mil kilómetros para ver pasar el pelotón tres segundos.
 
-El público a lo largo del recorrido, más numeroso de lo habitual para una etapa de transición sin final decisivo, sostenía carteles con el nombre de Santi en varios idiomas, algunos incluso con la bandera colombiana pintada a mano, mezclados entre las banderas francesas y españolas de siempre.
+A ochenta de meta, en la recta de los maizales, el viento entró de costado tal como Ferretti había dicho.
 
-*— Y hay que notar algo, en este tramo del recorrido: la cantidad de aficionados colombianos que hicieron el viaje hasta acá, solo para ver pasar el pelotón un segundo, en un día que ni siquiera promete espectáculo —comentó el segundo comentarista de RTVE—. Eso también dice algo sobre lo que representa este Tour, más allá de los números.*
+— ¡Posición! —gritó Rusconi—. ¡Luca, delante, ya!
 
-Ganna, con la responsabilidad específica de organizar el tren de sprint si la etapa terminaba en un final masivo, repasó con Rusconi por radio la logística de los últimos kilómetros.
+Arnheim ya lo tenía delante. Había visto doblarse los maíces medio kilómetro antes, todos hacia el mismo lado, como una ola verde. El pelotón se partió en dos durante seis kilómetros. Detrás quedaron cuarenta, entre ellos dos gregarios de Visma que esa noche tuvieron que explicar en su reunión qué miraban en ese momento.
 
-— Si llegamos todos juntos, no vamos a disputar el sprint —confirmó Rusconi—. No tiene sentido gastar a nadie en algo que no cambia la general, con el Tourmalet a menos de veinticuatro horas. Protejan a Santi hasta la zona segura y dejen correr el resto.
+— Todos los nuestros delante —dijo Rusconi—. Bien, Luca. Muy bien.
 
----
+Arnheim no contestó. No contestaba nunca.
 
-El cruce de viento anticipado por Ferretti llegó exactamente donde se esperaba, con una ráfaga lateral que partió al pelotón en dos grupos separados por apenas unos segundos, suficiente para generar varios minutos de tensión en todos los coches de equipo.
-
-— ¡Posición, posición! —gritó Rusconi por radio, con la urgencia específica de esos momentos—. Arnheim, llevalo adelante, ahora.
-
-Arnheim, anticipando el movimiento por la orientación de las banderas en los postes eléctricos del recorrido, ya había colocado a Santi en el grupo delantero antes de que el abanico terminara de formarse del todo, con Arroyave cerrando el hueco justo a tiempo.
-
-Pogačar y Vingegaard, con sus propios equipos igual de atentos, también quedaron en el grupo delantero, evitando cualquier sorpresa que pudiera alterar la clasificación general en un día donde nadie quería perder tiempo por una distracción evitable.
-
-— Todos adelante, todos a salvo —confirmó Rusconi, con alivio, unos minutos después—. Bien hecho, Luca.
-
-En el grupo trasero, varios corredores de menor relevancia en la general perdieron casi un minuto antes de que el pelotón volviera a unificarse en un tramo protegido por una hilera de árboles, entre ellos dos gregarios de equipos rivales que sus propios directores deportivos reprendieron esa misma noche por la falta de atención en un día que, en teoría, no debía tener sobresaltos.
-
-*— Y ahí queda claro, una vez más, que en este Tour no existen los días completamente tranquilos —dijo el comentarista de RTVE, mientras las cámaras mostraban al grupo trasero luchando por reconectar—. Ni siquiera en una etapa llana, con doscientos kilómetros de planicie, el pelotón puede permitirse un segundo de distracción total.*
+En los últimos veinte kilómetros, Ganna se puso delante del pelotón y tiró a sesenta por hora, no para disputar el sprint, sino para que nadie tuviera ganas de inventar nada. Ganó Kooij, en una recta de Pau con plátanos de sombra a los dos lados. Santi entró en el grupo, a la cola, sin disputar nada, con el amarillo intacto por cuatro segundos.
 
 ---
 
-Los últimos veinte kilómetros, con el pelotón reagrupado y la fuga ya neutralizada, vieron organizarse a los equipos especializados en sprint, con Ganna tirando desde el frente para mantener a Santi protegido de cualquier caída en los tramos finales sin necesidad de disputar la victoria de etapa.
+En la zona de meta, Arroyave lo esperó junto al bus, con una botella de recuperación en la mano.
 
-*Cabina de RTVE, últimos kilómetros.*
+— ¿Cómo vas de cabeza?
 
-*— Y aquí llega Ganna, marcando un ritmo altísimo en el frente del pelotón, no para pelear el sprint, sino simplemente para que nadie tenga la tentación de intentar nada raro antes de Pau.*
+Santi tardó en contestar. Bebió.
 
-*— Inteligencia pura. Cuando tenés al mejor rodador del mundo en tu equipo, lo usás también para esto: para que la carrera llegue aburrida a la línea de meta, que es exactamente lo que necesitás el día antes de una etapa como la de mañana.*
+— Nervioso. No he bajado esa carretera en carrera desde hace casi dos años. La entrené en el simulador. La entrené en Girona con curvas parecidas. Pero no es la misma.
 
-El sprint final, disputado entre los velocistas puros del pelotón sin ninguna participación de los favoritos de la general, lo ganó Olav Kooij con una potencia que confirmó, una vez más, por qué era considerado uno de los mejores rematadores del pelotón mundial.
+— El cuerpo se va a acordar. —Arroyave le quitó la botella vacía de la mano—. Te vimos entrenarlo todo el invierno.
 
-Santi, Pogačar y Vingegaard cruzaron la línea varios segundos después, en el mismo grupo, sin ningún cambio en la clasificación general, exactamente como lo habían planeado sus respectivos equipos desde la mañana.
+Buitrago llegó secándose la cara con una toalla.
 
-Kooij, en la rueda de prensa posterior a la etapa, celebró la victoria con la modestia habitual de un velocista que sabía perfectamente que su momento de protagonismo, en un Tour dominado por la pelea de los favoritos de la general, iba a ser breve.
+— Yo también estoy nervioso, y ni siquiera tengo que bajar esa curva. —Se sentó en el escalón del bus—. Anoche soñé con el Tourmalet. Y nunca lo he corrido.
 
-— Sé que mañana nadie va a hablar de esto —dijo Kooij, sonriendo—. Todo el mundo va a estar hablando del Tourmalet. Pero hoy, por un rato, esto también fue mío.
+— ¿Y qué pasaba?
 
-— ¿Sentís algo distinto, sabiendo lo que se viene mañana? —le preguntó un periodista.
+— No me acuerdo. Me desperté con el corazón como un tambor. Algo grave pasaría.
 
-— Sentí que había que aprovechar el día tranquilo mientras duraba —dijo Kooij—. Porque en este Tour, con estos rivales peleando como están peleando, los días tranquilos se están volviendo un lujo cada vez más raro.
-
-Un periodista neerlandés, compatriota de Kooij, aprovechó la conferencia para preguntarle su opinión sobre lo que se venía al día siguiente, ya que la mayoría de los presentes en la sala tenían la cabeza puesta más en el Tourmalet que en el sprint recién disputado.
-
-— ¿Cómo se ve todo esto desde la perspectiva de un velocista, la pelea entre Reyes y Pogačar? —preguntó el periodista.
-
-— Se ve como algo que no nos toca a nosotros, y eso está bien —dijo Kooij, riendo—. Nosotros peleamos nuestra propia carrera, ellos la suya. Pero sería mentira decir que no miro también, como cualquier aficionado, para ver qué pasa mañana en esa bajada.
+Santi se rió. Fue la primera vez en todo el día.
 
 ---
 
-En la zona de meta, con la etapa ya resuelta y todos los focos de atención empezando a girar hacia el día siguiente, Arroyave se acercó a Santi con una pregunta que llevaba horas pensando.
+En la reunión de la noche, Duarte abrió una carpeta.
 
-— ¿Cómo estás con la cabeza, de cara a mañana? —preguntó Arroyave.
+— Hay doce cadenas que piden cámara fija en el punto exacto de 2024. ¿Autorizamos alguna?
 
-Santi lo pensó un momento, con una honestidad que reservaba solo para conversaciones así, lejos de las cámaras y los micrófonos oficiales.
+Ferretti no lo pensó.
 
-— Nervioso, un poco —admitió—. No corrí ese descenso en catorce meses. Lo entrené en simulador, lo entrené en Girona con curvas parecidas, pero nunca en el Tourmalet real, con el pelotón entero alrededor.
+— Ninguna. Que filmen la carrera, la bajada entera si quieren. Un plano fijo esperando a ver qué pasa, no. Eso se lo debemos a él. No a la audiencia.
 
-— Vas a estar bien —dijo Arroyave, con una convicción genuina—. Te vimos entrenar todo el invierno para esto. El cuerpo se va a acordar de lo que hay que hacer, aunque la cabeza todavía dude un poco.
+Duarte lo apuntó sin discutir.
 
-— Eso espero —dijo Santi—. Porque mañana no hay margen para dudar en esa bajada.
-
-Buitrago, que había escuchado parte de la conversación mientras se acercaba, se sumó con un comentario que buscaba, más que nada, aligerar el peso del momento.
-
-— Yo también estoy nervioso, y ni siquiera soy yo el que tiene que bajar esa curva a ochenta por hora —dijo, con una sonrisa—. Anoche soñé con el Tourmalet, y eso que nunca lo corrí en mi vida.
-
-— ¿Y cómo era el sueño? —preguntó Arroyave.
-
-— No me acuerdo bien, la verdad —admitió Buitrago—. Pero me desperté con el corazón acelerado, así que algo grave debe haber pasado en ese sueño.
-
-Santi se rió, agradeciendo el momento de humor en medio de la tensión acumulada del día.
-
-— Gracias por eso —dijo—. Necesitaba reírme un poco antes de mañana.
+En la televisión del comedor, sin volumen, un presentador francés hablaba delante de una imagen congelada de 2024: una curva, una valla rota, una bicicleta en la cuneta. Kuss se levantó, cogió el mando y la apagó sin decir nada. Nadie le preguntó por qué.
 
 ---
 
-Duarte, en la reunión técnica de esa noche, aprovechó el momento tranquilo para repasar con Ferretti la logística de comunicación del día siguiente, con varios medios internacionales solicitando acceso especial para cubrir el paso por el Tourmalet.
+En Girona, Cano escribió antes de dormir.
 
-— Hay pedidos de doce cadenas distintas para tener cámara fija en el punto exacto de la caída de 2024 —dijo Duarte—. ¿Autorizamos alguna, o cerramos todo el acceso?
+*Cano: Hace dos años yo vi lo del Tourmalet desde Yarumal en un teléfono prestado. Mañana lo voy a ver sabiendo lo que sé ahora.*
 
-Ferretti lo pensó un momento, consciente de que la decisión tenía implicaciones más allá de lo puramente logístico.
+*Santi: Guardá eso también. Es el progreso más raro de todos. No se mide en nada.*
 
-— Ninguna cámara fija en ese punto específico —dijo, finalmente—. Que filmen la carrera, que filmen la bajada completa si quieren. Pero no le vamos a dar a nadie el morbo de un plano fijo esperando a ver qué pasa. Eso se lo debemos a Santi, no a la audiencia.
+Hernando llamó a las nueve y media, más temprano que de costumbre. En Laureles eran las dos y media de la tarde y se oía la lluvia en el techo del patio.
 
-Duarte asintió, anotando la decisión sin cuestionarla, con el mismo profesionalismo que aplicaba a cada aspecto logístico del equipo.
+— Mañana no te voy a decir mucho antes de la etapa. Solo que voy a estar aquí. En el sofá. Con el cuaderno.
 
-— Una cosa más —agregó Duarte, antes de cerrar la carpeta—. La organización del Tour preguntó si Santi está dispuesto a dar una declaración breve al pie del puerto, antes de la salida de mañana. Algo simbólico, dijeron, sobre lo que representa volver a ese punto exacto.
+— Ya sé, pa.
 
-Ferretti lo consultó con la mirada antes de responder, y Santi, después de pensarlo un momento, asintió.
+Hernando se quedó callado un rato. Se oía la lluvia. Santi pensó que se había cortado.
 
-— Puedo hacerlo —dijo Santi—. Pero corta, y sin cámaras pegadas encima mientras la digo. Si voy a decir algo sobre eso, prefiero decirlo mirando a la gente, no a un lente.
+— Santiago.
 
-— Se lo transmito así a la organización —dijo Duarte, anotando la condición.
+Solo lo llamaba así cuando era importante.
 
-*Cabina de RTVE, previa de la etapa del día siguiente, adelanto especial de la noche.*
+— Diga.
 
-*— Mañana, por primera vez desde el accidente de 2024, Santiago Reyes va a volver a bajar el Tourmalet en carrera. Toda Europa recuerda las imágenes de aquella tarde, y toda Europa va a estar pendiente de esa misma curva mañana.*
+— No tenés nada que demostrarle a esa montaña. Mañana es una carrera. Una. —Otra pausa—. Te quiero, mijo. Pase lo que pase.
 
-*— Y hay que decirlo con respeto: esto no es solo una etapa más del Tour. Esto es, para este corredor en particular, un cierre de un círculo que empezó hace casi dos años, en la montaña más simbólica de los Pirineos.*
-
----
-
-En Girona, Cano vio la etapa tranquila con menos atención que las anteriores, sabiendo que el verdadero examen llegaría al día siguiente, aunque igual encontró un momento para escribirle a Santi antes de dormir.
-
-*Cano: Etapa tranquila hoy, imagino que la cabeza ya está en el Tourmalet. ¿Cómo te sentís?*
-
-*Santi: Nervioso, para ser sincero. Pero de los nervios buenos, los que significan que todavía me importa. Mañana te cuento cómo se sintió de verdad, cuando ya haya pasado.*
-
-Cano, después de guardar el teléfono, se quedó pensando en la conversación un rato más de lo habitual, sin poder evitar recordar la primera vez que había escuchado hablar del accidente del Tourmalet, meses antes de siquiera conocer a Santi en persona, cuando todavía era un corredor amateur en Yarumal que seguía las noticias del ciclismo europeo desde la pantalla de un teléfono prestado.
-
-*Cano: Hace dos años yo veía esto desde Yarumal, sin imaginar que algún día iba a estar del otro lado del mensaje. Mañana voy a estar mirando con otros ojos, sabiendo lo que sé ahora.*
-
-*Santi: Ese es el progreso más raro de todos, el que no se mide en vatios ni en segundos. Guardalo también en la libreta.*
-
-En Laureles, Hernando cerró la llamada nocturna con su hijo más temprano que de costumbre, sintiendo que ambos necesitaban descansar antes del día que los dos, de maneras distintas, llevaban catorce meses esperando enfrentar.
-
-— Mañana no voy a decir mucho antes de la etapa —le dijo Hernando—. Solo quiero que sepas que voy a estar en el sofá, con el cuaderno abierto, como siempre. Pase lo que pase en esa bajada.
-
-— Eso es lo único que necesito saber, papá —dijo Santi—. Que vas a estar ahí, mirando, como siempre.
-
-Antes de colgar, Hernando dudó un momento, como si quisiera agregar algo más pero no encontrara la forma exacta de decirlo.
-
-— Una cosa, Santiago —dijo, finalmente, usando el nombre completo que solo usaba en los momentos más serios—. No tenés nada que demostrarle a esa montaña. Ya le ganaste, el día que decidiste volver a subir a una bicicleta. Mañana es solo una carrera más.
-
-— Gracias, papá —dijo Santi, sintiendo que esas palabras eran, quizás, exactamente lo que necesitaba escuchar antes de dormir—. Eso me lo voy a llevar a la cama.
-
-— Andá, entonces —dijo Hernando—. Descansá. Yo también me voy a dormir, aunque dudo que lo logre del todo. Y Santiago — una cosa más.
-
-— Decime.
-
-— Te quiero, hijo. Pase lo que pase mañana.
-
-— Yo también te quiero, papá. Hasta mañana.
+— Yo también, pa.
 
 ---
 
-Esa noche, en la habitación del hotel de Pau, Mariana encontró a Santi despierto mucho después de la hora en que normalmente ya dormía, con la mirada perdida en el techo de la habitación.
+A las once y media seguía despierto. Mariana lo notó por la respiración, que no se le hacía lenta, y se dio la vuelta en la cama.
 
-— ¿No podés dormir? —preguntó Mariana, sentándose a su lado.
+— ¿Qué pasa?
 
-— Sigo viendo la curva —admitió Santi—. La misma curva de siempre, la de 2024. Sé que mañana no va a ser exactamente la misma, sé que el cuerpo está preparado, que Rusconi hizo todo lo posible para que esto no me tome por sorpresa. Pero igual la veo, cuando cierro los ojos.
+— Veo la curva. —Santi miraba el techo—. Cierro los ojos y está ahí. La misma valla.
 
-— ¿Querés hablar de eso, o preferís que te distraiga con otra cosa? —preguntó Mariana.
+— ¿Quieres hablar de eso o quieres que te distraiga?
 
-— Distraeme —dijo Santi, con una media sonrisa cansada—. Contame del mercado de Girona, de la próxima exposición, de lo que sea. Mañana ya voy a tener tiempo de sobra para pensar en esa curva. Esta noche, no.
+— Distráeme.
 
-Mariana empezó a hablar, en voz baja, de cosas sin ninguna relación con el ciclismo ni con el Tourmalet, describiendo con detalle la próxima exposición que estaba planeando para el otoño, una serie de retratos de ciclistas amateurs de Girona, gente común que salía a rodar los domingos sin ninguna cámara ni ningún patrocinador esperándolos al final, solo por el placer simple de la bicicleta.
+Mariana le habló en voz baja de la exposición que preparaba para el otoño. Retratos de ciclistas aficionados de Girona: un panadero que salía a rodar a las cinco antes de abrir, dos hermanas jubiladas con bicicletas de los años ochenta, un chico sin piernas que subía Rocacorba con una handbike los domingos. Gente que hacía eso sin que nadie la mirara. Le describió la luz de las fotos, la hora, el color de los maillots desteñidos por cien lavadoras.
 
-— Me gusta esa idea —murmuró Santi, ya con los ojos cerrados—. Fotografiar a la gente que hace esto sin que nadie los mire.
+— Me gusta —murmuró Santi—. La gente que lo hace sin que nadie mire.
 
-— Es lo que más me interesa fotografiar, en el fondo —dijo Mariana, en voz todavía más baja, notando que el sueño ya casi lo vencía—. La gente que hace las cosas sin que nadie los mire. Vos también empezaste así, alguna vez, aunque ya casi ni te acuerdes.
+— Es lo que más me interesa fotografiar. —Mariana bajó todavía más la voz—. Tú también empezaste así. Aunque ya no te acuerdes.
 
-Santi no respondió. Su respiración, poco a poco, se fue haciendo más lenta y profunda, y el sueño finalmente llegó, unas horas antes de la etapa que todo el pelotón, de maneras muy distintas, llevaba esperando desde la presentación del recorrido en octubre del año anterior.
+No contestó. La respiración se le fue haciendo larga, honda, hasta que el pecho subía y bajaba como el de un niño.
 
-Mariana se quedó despierta un rato más, mirándolo dormir, pensando en la curva que mañana iba a tener que enfrentar, y en todas las curvas invisibles que ya había enfrentado, sin cámaras ni público, solo para llegar hasta esa cama, en esa habitación, la noche antes del Tourmalet.
+Mariana se quedó despierta un rato. Por la ventana se veía, muy lejos, la línea negra de los Pirineos contra un cielo con menos estrellas que en San José de la Montaña. En algún punto de esa línea estaba la curva. Pensó en todas las otras curvas que él había bajado ese año sin que nadie las filmara: la primera vez que se puso de pie sin andador, la primera vez que salió a la calle con la bicicleta, la primera vez que dijo en voz alta que quería volver. Ninguna había salido en la tele.
 
----
+Se durmió pensando en eso, con la mano en su espalda, entre los omóplatos, justo donde él se apretaba a veces sin darse cuenta.
