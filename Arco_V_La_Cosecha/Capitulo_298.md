@@ -1,201 +1,125 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 298 — La puerta de los Alpes (22 de julio de 2026)
+### Capítulo 298 — Los piñones (22 de julio de 2026)
 
 ---
 
-*Chambéry-Voiron, Francia. 22 de julio de dos mil veintiséis. Etapa 17, 174,7 km, llana.*
+*Chambéry-Voiron, Francia. 22 de julio de dos mil veintiséis. Etapa 17, 174,7 km.*
 
 ---
 
-Con Pogačar de amarillo —Santi segundo a veintinueve segundos, Remco tercero a cuatro minutos y medio—, la decimoséptima etapa ofrecía el último respiro llano antes de que el Tour se adentrara definitivamente en los Alpes, con Chambéry como puerta simbólica de entrada al terreno donde, según todas las proyecciones de Rusconi, se iba a decidir el resultado final de la carrera.
+Rusconi le hizo agacharse a tocar la punta de los pies en mitad de la habitación, antes del desayuno, todavía en calzoncillos. Después a girar el tronco a un lado y al otro. Después a tumbarse boca abajo en la alfombra, y le recorrió la columna con dos dedos, vértebra a vértebra, apretando, hasta que llegó a la que importaba y se quedó ahí.
 
-La reunión matutina tuvo un tono distinto al de la crono del día anterior: más liviano, con el equipo completo aliviado de que la prueba más temida ya hubiera quedado atrás.
+— ¿Aquí?
 
-— Hoy, simplemente, llegamos tranquilos —dijo Rusconi—. Espalda recuperada lo máximo posible, piernas frescas para mañana. El Galibier y el resto de los Alpes no van a esperar a que estemos descansados.
+— Un poco.
 
-Santi, con la espalda todavía sensible pero considerablemente mejor después de la sesión de fisioterapia de la noche anterior, asintió con un alivio genuino.
+— ¿Un poco como ayer a las nueve de la noche o un poco como el martes por la mañana?
 
-— Se siente mejor hoy —confirmó Santi—. No perfecto, pero mucho mejor que ayer a esta hora.
+— Como el martes.
 
-Ganna, revisando los últimos ajustes de posición para las etapas de montaña que se aproximaban, agregó una nota técnica final.
+Rusconi apartó los dedos.
 
-— En las subidas, la posición es distinta, menos agresiva —dijo Ganna—. Ahí el problema de la espalda pesa menos. Los Alpes deberían sentirse más parecidos a los Pirineos que a la crono de ayer.
+— Entonces ya no existe. —Se levantó y se limpió las rodillas—. Lo de ayer fue de la crono. En la montaña no te tumbas. En la montaña la espalda va abierta. No la vas a sentir hasta el domingo en París, y en París me da igual.
 
-Rusconi, aprovechando el ambiente más relajado de la reunión, proyectó por primera vez el perfil completo de los cuatro días de montaña que se aproximaban, con el Galibier, los dos ascensos al Alpe d'Huez y Orcières-Merlette marcados en distintos colores.
+En el autobús, con las cortinas corridas y el aire acondicionado a tope, proyectó en la pantalla tres perfiles, uno al lado del otro. Nada más. Orcières-Merlette. El Alpe d'Huez. El Alpe d'Huez dos veces el mismo día, con Sarenne en medio.
 
-— Esto es lo que llevamos meses esperando —dijo Rusconi, señalando cada etapa—. Cuatro días, casi doce mil metros de desnivel acumulado en total. Nunca en la historia reciente del Tour la general se decidió en un tramo tan concentrado de dificultad.
+— Tres —dijo—. Después, París, que no cuenta.
 
-— ¿Algún día en particular donde debamos atacar con todo? —preguntó Tiberi.
+— Veintiún segundos —dijo Arnheim—. Siete por montaña.
 
-— Todos son importantes, pero el Alpe d'Huez del día diecinueve va a ser el más decisivo, según mis proyecciones —dijo Rusconi—. Ahí es donde quiero que lo demos absolutamente todo, sin guardar nada para después.
+Rusconi se giró hacia él despacio.
 
-Santi escuchó la descripción con la misma concentración de siempre, archivando cada detalle para los días que se aproximaban.
+— No. —Apagó la pantalla—. Esa cuenta es la de alguien que tiene miedo. Nadie va a por siete segundos a una montaña. En Orcières vamos a por todo lo que haya. Si hay cinco, cinco. Si hay cuarenta, cuarenta. Si mañana hay veintidós, se acaba el Tour mañana y el Alpe lo subimos de paseo.
 
-— Entonces hoy descansamos la cabeza también, no solo el cuerpo —dijo Santi—. Mañana empieza a pesar de verdad.
+Nadie se rió. Kuss, sentado en la última fila con la pierna vendada estirada en el pasillo, levantó la mano sin mirar a nadie.
 
----
+— En el Alpe, el sábado. —Kuss habló despacio—. Ponme el último.
 
-La salida de Chambéry, con los Alpes ya visibles en el horizonte como una promesa concreta de lo que se aproximaba, tuvo un desarrollo tranquilo, con una fuga de cinco corredores saliendo temprano sin generar demasiada preocupación en el pelotón principal.
+Rusconi lo miró.
 
-*— Última etapa llana antes de que el Tour entre en su tramo más decisivo —dijo el comentarista de RTVE, con las cámaras mostrando los primeros contrafuertes alpinos recortándose contra el cielo—. Mañana empieza la batalla final, con el Galibier como primer gran examen.*
+— Tienes la cadera abierta.
 
-En el pelotón principal, Pogačar y Santi rodaron juntos buena parte de la etapa, con una conversación relajada que contrastaba con la tensión de la jornada anterior.
-
-— ¿Cómo seguís, después de ayer? —preguntó Pogačar, con una preocupación genuina que trascendía la rivalidad deportiva.
-
-— Mejor de lo que esperaba —dijo Santi—. El cuerpo se recupera rápido, cuando el problema es puntual y no una lesión activa.
-
-— Me alegra escuchar eso —dijo Pogačar—. Prefiero ganarte en los Alpes con las piernas, no por una lesión que te limite.
-
-Del Toro, rodando cerca de ellos con el resto del pelotón, escuchó parte de la conversación con una sonrisa que no pudo disimular.
-
-— Ustedes dos hablan de la pelea más importante del año como si estuvieran charlando del clima —comentó del Toro—. Nunca me voy a acostumbrar del todo a esa tranquilidad que manejan.
-
-— Se entrena, con los años —dijo Pogačar, riendo—. Vos también vas a llegar a ese punto, cuando tengas tu propia pelea de este nivel.
-
-— Ojalá sea pronto —dijo del Toro, con una ambición que ya no intentaba esconder.
-
-Seixas, sumándose brevemente a la conversación desde un tramo cercano, agregó su propia perspectiva con la honestidad directa de sus diecinueve años.
-
-— Yo todavía estoy aprendiendo a manejar los nervios de una etapa cualquiera —admitió Seixas—. No me imagino lo que debe ser cargar con veintinueve segundos de diferencia, en la última semana de un Tour así de parejo.
-
-— Se maneja un día a la vez, nada más —dijo Santi, con la simpleza de quien había repetido esa frase incontables veces ese año—. Ninguna otra fórmula funciona mejor que esa.
+— En la cadera no se sube.
 
 ---
 
-Los últimos treinta kilómetros, con la fuga todavía manteniendo una ventaja cómoda, vieron organizarse a los equipos de sprint para la disputa final, con Jasper Philipsen perfilándose como el favorito claro de la jornada.
+Del valle de Chambéry al de Voiron, la carretera pasaba por debajo de la Chartreuse, unas paredes de roca gris que caían a pico desde los bosques, con cascadas finas como hilos colgando de las cornisas, y en algún sitio, arriba, escondido, el monasterio de los monjes que hacían el licor verde que Ferretti bebía en Navidad. Hacía calor de tormenta. Por la tarde, sobre el Vercors, se fueron amontonando nubes negras con los bordes blancos, pero no llovió.
 
-Arroyave, ya con varios intentos previos de infiltrarse en la pelea de sprint, decidió esta vez conservar energía completa, consciente de que los Alpes que se aproximaban iban a exigir cada gramo de fuerza disponible.
+Fue el día más tranquilo del Tour. Una fuga de cinco que nadie quiso. El pelotón a cuarenta por hora, en fila de a dos, charlando. Santi se fue hasta el final del grupo, donde nunca iba, solo para ver cómo era aquello, y encontró a Arroyave rodando con las manos encima del manillar y la cara al sol.
 
-— Hoy guardo todo para mañana —le confirmó Arroyave a Rusconi, por radio—. No tiene sentido gastar nada en un sprint que probablemente no voy a ganar de todos modos.
+— ¿No vas a meterte en el sprint?
 
-— Decisión inteligente —confirmó Rusconi—. Los Alpes van a necesitar a todo el equipo al máximo.
+— Hoy no. —Arroyave no abrió los ojos—. Hoy guardo. Mañana te subo el primer puerto entero si hace falta.
 
-Christen, escuchando el intercambio entre Arroyave y Rusconi, preguntó algo que reflejaba su propia inexperiencia en este tipo de decisiones estratégicas.
+Rodaron un rato juntos, sin hablar. Un pueblo. Un puente sobre el Guiers, verde y rápido. Un hombre en la cuneta con un cartel que decía en español, con faltas, SANTI ERES NUESTRO PADRE.
 
-— ¿Cómo se sabe cuándo conviene arriesgar en un sprint y cuándo conviene guardar todo? —preguntó Christen.
+— ¿Te acordás de la Porvenir? —preguntó Arroyave, de repente.
 
-— Se aprende mirando el calendario completo, no solo la etapa del día —dijo Rusconi—. Hoy, con cuatro días de montaña brutal por delante, cualquier energía gastada en un sprint sin premio real es energía que le robamos al equipo cuando de verdad importe.
+— Me la recordás cada vez que podés.
 
-— Tiene sentido —dijo Christen, guardando la lección con la misma seriedad de siempre.
+— No eso. Lo otro. —Arroyave abrió los ojos—. Arriba, en Boyacá, después de la meta. Yo te dije una cosa. Me fui a Europa y no me acordé nunca más de lo que te había dicho. Ayer, en la crono, viéndote en la tele del autobús, me acordé. Y no me sale.
 
-Kuss, todavía con las abrasiones de la caída de Vingegaard visibles en el brazo, se sumó a la conversación con una perspectiva marcada por lo vivido dos días atrás.
+— Volver habiendo ido.
 
-— Y a veces ni siquiera guardando energía alcanza —dijo Kuss, con un tono más grave—. A veces el cuerpo simplemente decide por vos, sin pedir permiso. Por eso hay que disfrutar cada día que se puede correr entero, sin sobresaltos.
+Arroyave giró la cabeza.
 
-El grupo quedó en silencio un momento, con el recuerdo todavía fresco de la caída pesando sobre la conversación, hasta que Buitrago retomó el hilo con una nota más esperanzadora.
+— Eso. ¿Cómo te acordás?
 
-— Por suerte hoy fue uno de esos días tranquilos —dijo Buitrago—. Aprovechémoslo.
+— Lo tengo anotado. —Santi miraba la carretera—. En una libreta. Esa misma noche. Con la fecha.
 
-Buitrago, sumándose a la conversación, agregó una perspectiva más personal.
+Arroyave lo miró un rato largo.
 
-— Yo tardé dos temporadas en entender bien esa lógica —admitió Buitrago—. Los primeros años quería pelear cada sprint, cada posición, sin pensar en el panorama completo. Con el tiempo, aprendés a elegir mejor las batallas.
+— Dios mío —dijo al fin—. Vos sos igual que tu papá.
 
-*Cabina de RTVE, últimos kilómetros.*
-
-*— Y aquí llega el momento decisivo, con Philipsen bien protegido por su tren. Después de una temporada más discreta de lo habitual, busca reivindicarse en este Tour.*
-
-El sprint final, disputado en una recta amplia a las afueras de Voiron, lo ganó Philipsen con una autoridad que no dejó dudas, superando a sus rivales directos en los últimos doscientos metros con una potencia que recordaba a sus mejores temporadas.
+Ganó Philipsen, al final, en una recta ancha a las afueras de Voiron con las fachadas de las fábricas de papel viejas a un lado, y levantó los dos brazos y se tapó la cara con las manos al pasar la línea, como un hombre que no se cree algo. Santi entró en el grupo. Veintiún segundos.
 
 ---
 
-En la zona de meta, con la clasificación general sin ningún cambio entre los favoritos, Philipsen celebró la victoria con una emoción especial, después de varias temporadas sin lograr una victoria de esta magnitud.
+En San José de la Montaña, Restrepo había subido una escalera a la pared del gimnasio para colgar una sábana blanca.
 
-— Necesitaba esto más de lo que cualquiera puede imaginar —dijo Philipsen, todavía con la respiración entrecortada—. Los últimos años fueron difíciles, con lesiones y bajones de forma. Ganar una etapa de Tour otra vez se siente como volver a empezar.
+— ¿Y eso? —preguntó Hernando por el teléfono, cuando Restrepo le mandó la foto.
 
-Su director deportivo, presente en la conferencia, agregó una perspectiva sobre el proceso de recuperación que había llevado a este momento.
+— El proyector de la parroquia. El padre lo presta para el sábado. —Restrepo se oía jadeante, todavía en la escalera—. La pantalla del gimnasio es muy chiquita. Va a venir gente de Yarumal, de Santa Rosa, de Angostura. Andrés ya les avisó a todos por el grupo del pueblo. Hay un bus que sale a las cinco de la mañana.
 
-— Trabajamos casi dos años en silencio, sin resultados grandes, para llegar a este día —dijo el director—. A veces el ciclismo también premia la paciencia, no solo el talento explosivo.
+— ¿A las cinco?
 
-Arroyave, que había terminado la etapa en un discreto pero cómodo grupo principal sin arriesgar nada, se acercó a felicitar a Philipsen con el respeto habitual entre corredores del pelotón.
+— La etapa empieza a las seis y media. Eso dicen ellos. Que quieren ver la salida. —Restrepo se rió—. Les dije que la salida no tiene nada. Dicen que no importa.
 
-— Bien merecida, después de tanto trabajo —le dijo Arroyave—. Se nota cuando alguien pelea de verdad para volver.
+Hernando colgó y se quedó mirando la foto: la sábana torcida, la escalera, el mapa de Francia en la otra pared con la chinche roja clavada en Voiron, a un dedo de los Alpes.
 
-— Gracias, hermano —dijo Philipsen, todavía con la emoción visible—. Significa mucho escuchar eso.
+— ¿Vamos a subir? —preguntó Carmen desde la puerta.
 
-Un periodista belga, compatriota del ganador, le preguntó por su opinión sobre lo que se aproximaba al día siguiente.
+Hernando lo pensó. San José estaba a dos horas por la carretera vieja. El sábado, con medio norte de Antioquia subiendo para ver un Tour en una sábana.
 
-— Mañana empieza el verdadero Tour para los favoritos de la general —dijo Philipsen—. Nosotros, los sprinters, ya cumplimos nuestra función en esta primera parte. Ahora toca disfrutar del espectáculo desde el pelotón, sufriendo cada subida, pero disfrutando igual.
+— No. —Cerró el teléfono—. El sábado lo vemos aquí. Usted y yo. En el sofá. Como siempre.
 
----
+— ¿Por qué?
 
-*Cabina de RTVE, análisis post-etapa.*
+Hernando no supo explicarlo. Pensó que si iba a San José y salía mal, no quería que salieran mal cien personas a la vez delante de él. Pensó que si salía bien, tampoco. Que había cosas que uno solo podía ver con una persona al lado. No dijo nada de eso.
 
-*— Última victoria de sprint puro de este Tour, probablemente, con los Alpes esperando a partir de mañana. Philipsen se lleva un triunfo emotivo después de una temporada complicada.*
+— Porque sí.
 
-*— Y ahora sí, toda la atención se dirige hacia los próximos cuatro días. Galibier, Alpe d'Huez dos veces consecutivas. El tramo más exigente de todo el recorrido, con solo veintinueve segundos separando a los dos favoritos principales.*
-
-*— Y no hay que olvidar a Remco, tercero, a cuatro minutos y medio, aunque a esta altura ya corre más por consolidar el podio que por soñar con el amarillo. Este tipo de terreno puede generar sorpresas que nadie anticipa del todo.*
+Carmen asintió como si lo hubiera dicho todo.
 
 ---
 
-En la rueda de prensa oficial, breve dado el carácter de transición de la etapa, un periodista italiano aprovechó la ocasión para preguntarle a Santi sobre sus expectativas para los Alpes que se aproximaban.
+Esa noche, el hotel estaba en las afueras de Voiron, un edificio de cristal de una cadena de hoteles junto a una rotonda, con una gasolinera enfrente y, detrás de la gasolinera, la pared del Vercors poniéndose morada con el último sol.
 
-— Veintinueve segundos, con cuatro etapas de alta montaña por delante. ¿Cómo lo estás mirando?
+Santi se acostó a las nueve y media. Mariana se quedó leyendo con la lamparita. Por la ventana entreabierta, desde el aparcamiento, llegaba un ruido que Santi tardó un rato en reconocer: un zumbido seco, metálico, un trinquete corriendo libre, parando, corriendo otra vez.
 
-— Con la misma calma de siempre, aunque por dentro sienta la ansiedad normal de cualquiera en mi posición —dijo Santi—. Sabemos que en la montaña tenemos más margen para atacar que Pogačar para defender sin gastar. La aritmética todavía está de nuestro lado, aunque el número actual no lo parezca.
+Se levantó y miró. Abajo, bajo una farola, Koen tenía las ocho bicicletas colgadas en el soporte del camión, una al lado de otra, y estaba cambiando los casetes. Quitaba los de llano, los pequeños, apretados, y ponía los de montaña, con el piñón grande como un plato de postre. Con la llave, con el látigo, sin prisa. Al terminar cada una, hacía girar la rueda hacia atrás con la mano y la escuchaba con la cabeza ladeada, como un afinador de pianos.
 
-— ¿Y el Galibier específicamente? —insistió el periodista.
+— ¿Qué es? —preguntó Mariana, sin levantar la vista del libro.
 
-— El Galibier va a ser brutal, para todos —dijo Santi—. Pero prefiero enfrentar un puerto brutal donde tengo margen de maniobra, a una crono donde el margen ya estaba limitado desde el principio.
+— Koen. Está poniendo los piñones de montaña.
 
-Pogačar, consultado sobre la misma pregunta, ofreció una perspectiva que reflejaba el respeto mutuo construido durante tres semanas de competencia directa.
+— ¿Y eso suena así?
 
-— Veintinueve segundos no es nada, con lo que viene —admitió Pogačar—. Sé que Santiago va a atacar, probablemente varias veces, en los próximos días. Mi trabajo es defender lo mejor posible, sabiendo que un solo error puede costarme todo lo que construí hasta ahora.
+— Eso suena así.
 
-— ¿Sentís que tenés la ventaja psicológica, llevando el amarillo? —preguntó otro periodista.
+Se quedó en la ventana hasta que Koen llegó a la octava bici, la suya. La reconoció por el número en la tija. Koen la trató igual que a las otras, ni más rápido ni más despacio. Cambió el casete, apretó, hizo girar la rueda hacia atrás y escuchó.
 
-— El amarillo pesa de las dos formas —dijo Pogačar—. Da confianza, pero también presión extra. No sé si es una ventaja real, tan cerca del final.
+El trinquete corrió en la oscuridad, seco, limpio, hasta que la rueda se paró sola.
 
----
-
-En Girona, Cano vio la etapa tranquila con expectativa creciente, sabiendo que los días siguientes iban a ser los más importantes de todo el Tour.
-
-*Cano: Mañana empieza lo grande. ¿Nervioso?*
-
-*Santi: Ansioso, más que nervioso. Llevo meses esperando llegar a esta parte del Tour con la general todavía abierta. Ahora que estamos acá, solo quiero que empiece de una vez.*
-
-*Cano: Voy a estar con la libreta lista los cuatro días. Restrepo me dijo que va a organizar algo especial en la Fundación para el Alpe d'Huez, con pantalla gigante y todo.*
-
-*Santi: Me encanta esa idea. Mandame fotos si podés, quiero verlo aunque sea en fotos después de la etapa.*
-
-*Cano: Contá con eso.*
-
-En Laureles, Hernando aprovechó la etapa tranquila para preparar, con especial cuidado, las páginas del cuaderno reservadas para los próximos cuatro días, sabiendo que iban a necesitar mucho espacio para todo lo que se aproximaba.
-
-— Cuatro días que van a definir el año entero —le dijo a Carmen, mientras revisaba el perfil del Galibier en la pantalla—. Nunca vi un Tour llegar tan apretado a esta altura.
-
-— Vamos a estar despiertos hasta tarde, entonces, las próximas noches —dijo Carmen, sonriendo—. Como en los viejos tiempos, cuando era chico y corría el Porvenir.
-
-— Como en los viejos tiempos —confirmó Hernando—. Aunque esta vez, con mucho más en juego.
-
-Restrepo llamó esa misma noche, confirmando los planes para el Alpe d'Huez que ya había adelantado a Cano.
-
-— Vamos a poner la pantalla más grande que tenemos en el gimnasio nuevo —le contó Restrepo a Hernando—. Va a venir medio Yarumal a ver esa etapa, calculo.
-
-— Avisame si necesitás algo de nuestra parte —dijo Hernando—. Aunque sea para llevar café para todo el que se quede despierto hasta tarde viendo la transmisión.
-
-— Con las ganas que le tenés vos al café, seguro sobra para todos —bromeó Restrepo, arrancando una risa compartida entre los dos viejos amigos.
-
----
-
-Esa noche, en el hotel al pie de los Alpes, Santi encontró un momento de calma junto a Mariana antes de dormir, con la montaña más grande del recorrido esperando, silenciosa, al otro lado de la ventana.
-
-— Mañana empieza de verdad —dijo Santi, mirando hacia la oscuridad donde se recortaban las primeras siluetas alpinas.
-
-— Ya empezó hace tres semanas, en Barcelona —dijo Mariana, sonriendo—. Pero entiendo lo que querés decir. Esto se siente distinto.
-
-— Se siente como el examen final de todo lo que construimos desde octubre —admitió Santi—. Todo lo demás fue preparación para estos cuatro días.
-
-Mariana le tomó la mano, sin decir nada más, mientras afuera, los Alpes esperaban en silencio, indiferentes a la magnitud de lo que estaba a punto de decidirse en sus laderas durante los días siguientes.
-
-— ¿Sabés qué pensé, mientras entrábamos a Chambéry esta tarde? —dijo Santi, rompiendo el silencio un momento después—. Que hace catorce meses no sabía si iba a volver a ver montañas así desde una bicicleta, en vez de desde una cama de hospital.
-
-— Y ahora estás acá, a punto de pelear un Tour de Francia en esas mismas montañas —dijo Mariana—. Es difícil de creer, incluso para mí, que estuve presente en cada paso del camino.
-
-— Pase lo que pase estos cuatro días —dijo Santi—, ya gané esto. Estar acá, con posibilidades reales, después de todo lo que pasó. Lo demás es, en el mejor sentido posible, un extra.
-
-Mariana lo besó suavemente antes de apagar la última luz de la habitación, dejando que el silencio de la montaña, cargado de expectativa, envolviera el resto de la noche.
-
----
+Koen asintió para sí mismo, apagó la lámpara frontal y se fue a dormir.
