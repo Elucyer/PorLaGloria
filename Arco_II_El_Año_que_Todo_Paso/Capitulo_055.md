@@ -286,7 +286,7 @@ Apagaron las luces a las diez y cuarto.
 
 ---
 
-La Clínica Las Américas en El Poblado tenía la sala de espera quirúrgica en el tercer piso — una sala rectangular con sillas de plástico azul y una pantalla donde aparecían los nombres de los pacientes y el estado del procedimiento: *EN ESPERA, EN PREPARACIÓN, EN QUIRÓFANO, EN RECUPERACIÓN.* El nombre de Hernando Reyes Cano apareció en la pantalla a las seis cincuenta y cinco, cuando el anestesista terminó la valoración preoperatoria y lo llevaron a la preparación.
+La Clínica Las Américas en El Poblado tenía la sala de espera quirúrgica en el tercer piso — una sala rectangular con sillas de plástico azul y una pantalla donde aparecían los nombres de los pacientes y el estado del procedimiento: *EN ESPERA, EN PREPARACIÓN, EN QUIRÓFANO, EN RECUPERACIÓN.* El nombre de Hernando Reyes Corrales apareció en la pantalla a las seis cincuenta y cinco, cuando el anestesista terminó la valoración preoperatoria y lo llevaron a la preparación.
 
 Santi y Carmen se quedaron en la sala de espera.
 
@@ -318,7 +318,7 @@ Carmen lo pensó.
 
 Santi asintió.
 
-A las diez y veintitrés, el nombre de Hernando Reyes Cano en la pantalla pasó de *EN QUIRÓFANO* a *EN RECUPERACIÓN.*
+A las diez y veintitrés, el nombre de Hernando Reyes Corrales en la pantalla pasó de *EN QUIRÓFANO* a *EN RECUPERACIÓN.*
 
 Carmen exhaló.
 
@@ -366,7 +366,7 @@ Carmen y Santi se quedaron en la sala de espera.
 
 —Voy a buscar algo en la cafetería.
 
-Fue a la cafetería del primer piso y compró dos sánduches de queso y dos jugos de mora y volvió a la sala de espera y se los comió con Carmen sin hablar, mirando la pantalla donde el nombre de Hernando Reyes Cano seguía en *EN RECUPERACIÓN*, y afuera el sol de las once de la mañana de junio en Medellín que entraba por los ventanales de la sala de espera con esa luz de temporada de lluvias que en el Valle de Aburrá no es lluvia constante sino lluvia a deshora — una hora de aguacero y tres de sol y luego otro aguacero y así.
+Fue a la cafetería del primer piso y compró dos sánduches de queso y dos jugos de mora y volvió a la sala de espera y se los comió con Carmen sin hablar, mirando la pantalla donde el nombre de Hernando Reyes Corrales seguía en *EN RECUPERACIÓN*, y afuera el sol de las once de la mañana de junio en Medellín que entraba por los ventanales de la sala de espera con esa luz de temporada de lluvias que en el Valle de Aburrá no es lluvia constante sino lluvia a deshora — una hora de aguacero y tres de sol y luego otro aguacero y así.
 
 A las tres y cuarto los dejaron subir.
 

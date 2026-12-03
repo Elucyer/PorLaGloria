@@ -6,7 +6,7 @@
 
 El jueves veintisiete de diciembre, a las diez de la mañana, en el consultorio del cirujano en la Clínica Las Américas.
 
-El mismo médico. El mismo consultorio. Las mismas sillas azules en la sala de espera con la pantalla que mostraba los nombres de los pacientes y sus estados. Esta vez el nombre de Hernando Reyes Cano apareció en la lista desde el principio — ya no era el de la urgencia, ya no era el estado EN QUIRÓFANO. Era una consulta de control. Una cita de seguimiento. El tipo de cita que los médicos dan cuando el paciente ya no es una urgencia sino una historia de éxito vigilada.
+El mismo médico. El mismo consultorio. Las mismas sillas azules en la sala de espera con la pantalla que mostraba los nombres de los pacientes y sus estados. Esta vez el nombre de Hernando Reyes Corrales apareció en la lista desde el principio — ya no era el de la urgencia, ya no era el estado EN QUIRÓFANO. Era una consulta de control. Una cita de seguimiento. El tipo de cita que los médicos dan cuando el paciente ya no es una urgencia sino una historia de éxito vigilada.
 
 Santi había llegado con ellos.
 
