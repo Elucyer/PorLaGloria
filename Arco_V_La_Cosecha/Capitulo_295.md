@@ -1,189 +1,181 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 295 — El terreno de Pogačar (18 de julio de 2026)
+### Capítulo 295 — La percha vacía (18 de julio de 2026)
 
 ---
 
-*Mulhouse-Le Markstein, Francia. 18 de julio de dos mil veintiséis. Etapa 14, 155,3 km, montaña — Vosgos, Col du Haag y final en alto de Le Markstein.*
+*Mulhouse-Le Markstein, Francia. 18 de julio de dos mil veintiséis. Etapa 14, 155,3 km. Petit Ballon, Col du Haag y final en Le Markstein.*
 
 ---
 
-Con Santi de amarillo —Pogačar segundo a tres segundos, Vingegaard tercero a un minuto treinta y siete, Remco cuarto a un minuto cuarenta y uno—, la decimocuarta etapa entraba de lleno en los Vosgos, terreno donde Pogačar ya había demostrado, en ediciones anteriores, una superioridad que ningún otro corredor del pelotón había logrado igualar.
+— Visma va a intentar algo antes del Haag —dijo Ferretti—. Lo sé porque yo, en su lugar, lo intentaría. Van a tres minutos y medio. Ya no tienen nada que cuidar.
 
-La reunión matutina tuvo la intensidad táctica habitual de los días de montaña importante, con Rusconi repasando por última vez cada detalle del recorrido.
+Estaban en el autobús, aparcado en una explanada de Mulhouse junto a un museo del automóvil, con las cortinas corridas y el aire acondicionado zumbando. Fuera se oía a la gente golpeando los cristales con los nudillos, pidiendo que alguien saliera a firmar.
 
-— Col du Haag a treinta kilómetros de meta, después Le Markstein en el tramo final —dijo Rusconi—. Corto, empedrado en partes, exactamente como hablamos ayer. Pogačar va a atacar ahí, casi con seguridad. La pregunta es si va a ser al pie o más arriba.
+— ¿Y si se van? —preguntó Kuss.
 
-Santi, con el plan del día ya interiorizado, asintió con la concentración habitual.
+— Que se vayan. No damos un relevo. —Ferretti cerró la carpeta—. Lo cierra UAE. Tadej no le regala un minuto a nadie, y menos hoy.
 
-— Lo sigo donde sea que ataque —dijo, simplemente—. Ya funcionó en Les Angles. Va a funcionar de nuevo.
+Santi estaba sentado en el último asiento con el maillot amarillo todavía doblado sobre las rodillas. Tres segundos. Hacía cuatro días que lo llevaba y cada mañana le parecía más pequeño, como si encogiera en la lavadora.
 
-Ferretti, con un informe reciente sobre los movimientos de Vingegaard y Remco de la noche anterior, compartió con el equipo una información que consideraba relevante.
+Rusconi se sentó a su lado.
 
-— Tenemos indicios de que Vingegaard puede intentar algo temprano, antes del Col du Haag —dijo Ferretti—. Si eso pasa, no gastamos nada persiguiendo. Que se ocupe UAE, si les interesa. Nosotros guardamos energía para el terreno decisivo.
+— Él va a atacar en el último kilómetro. Lo ha hecho en catorce de los diecinueve finales parecidos que tengo. —Bajó la voz—. Tus piernas de hoy son las de anteayer, más dos días de llano. Están bien. No son las del martes.
 
-— ¿Y si Remco se suma también? —preguntó Buitrago.
+— ¿Y las suyas?
 
-— Igual —dijo Rusconi—. Con dos atacando temprano en terreno ondulado, sin la potencia de Pogačar para sostenerlo, lo más probable es que se agoten antes de llegar al puerto de verdad. No mordamos ese anzuelo.
-
-Arnheim, con el rol de protección asignado para los primeros kilómetros, confirmó su parte del plan.
-
-— Yo mantengo a Santi cerca de la cabeza, sin gastar de más —dijo Arnheim—. Listo para reaccionar si hace falta, pero sin iniciar nada por nuestra cuenta.
+— Las suyas también son las de anteayer. —Rusconi se encogió de hombros—. Pero hoy corre en una carretera donde ya ganó. Eso no sale en ningún número.
 
 ---
 
-La salida de Mulhouse, con el pelotón completo consciente de la importancia de la jornada, tuvo un ritmo alto desde temprano, con Vingegaard y su equipo intentando, tal como habían planeado la noche anterior, un ataque prematuro en un tramo ondulado a sesenta kilómetros de meta.
+Vingegaard se fue en el Petit Ballon, a sesenta y dos de meta, con dos compañeros que tiraron hasta reventar y lo dejaron solo en mitad de la subida, entre abetos tan altos y tan juntos que la carretera parecía un pasillo. Se fue sin mirar atrás, de pie, con ese pedaleo suyo que parecía no costarle nada y que costaba todo.
 
-*— ¡Y ataca Vingegaard, mucho antes de lo esperado! Un movimiento arriesgado, buscando sorprender antes de que empiece el terreno decisivo.*
+El grupo no se movió. Arnheim levantó una mano, sin girarse, y los ocho se quedaron donde estaban, en la cuarta, quinta fila, como un bloque de piedra en mitad de un río. Durante un minuto nadie hizo nada. Después, desde atrás, subió el blanco de UAE.
 
-El ataque, sin embargo, no prosperó: el equipo de Pogačar, con del Toro liderando la persecución, cerró la diferencia en apenas cinco kilómetros, neutralizando el intento antes de que pudiera generar ninguna ventaja real.
+Era del Toro.
 
-— Buen intento, pero no alcanzó —confirmó Rusconi, viendo la escena desde el coche—. Ahora va a llegar cansado al Col du Haag. Nosotros no gastamos nada en esa persecución. Ventaja para nosotros.
+Se puso delante con la cara seria y empezó a tirar. No miró a nadie. Al pasar junto a Santi, sin levantar la vista del manillar, dijo:
 
-En el grupo principal, Santi observó todo el episodio sin necesitar mover un solo músculo de más, exactamente como Ferretti había anticipado en la reunión matutina.
+— Hoy no es mi día, güey. Hoy trabajo.
 
-— Se ve que UAE tenía ganas de mostrar músculo hoy —comentó Santi, por radio, mientras del Toro y sus compañeros regresaban al pelotón después de neutralizar el ataque—. Nosotros, mientras tanto, ahorramos cada vatio.
+Tiró nueve kilómetros. Santi lo vio durante todo ese rato desde la sexta posición: la espalda doblada, los codos abiertos, el sudor cayéndole de la barbilla en hilos. A los nueve kilómetros, en el descenso del Petit Ballon, Vingegaard estaba otra vez a la vista, a veinte segundos, y a los once lo cogieron en una curva cerrada junto a un aserradero que olía a resina recién cortada. Del Toro se apartó y se dejó caer hasta el final del grupo, vacío, con la boca abierta.
 
-— Exactamente el plan —confirmó Rusconi—. Dejá que los demás gasten energía peleando entre ellos. Nosotros vamos a estar frescos cuando de verdad importe.
+Vingegaard no dijo nada. Se metió en el grupo y bebió.
 
-Remco, que había decidido no sumarse al ataque de Vingegaard, observó el desenlace con una expresión que sugería que su propia lectura había sido la correcta.
-
-— Me alegra no haber gastado nada en eso —le dijo a su director deportivo—. El terreno bueno todavía está por venir.
+— Le ha costado un minuto de su vida —dijo Rusconi por la radio—. Lo vas a ver en el Haag.
 
 ---
 
-El pie del Col du Haag llegó con el grupo de favoritos reducido a diez corredores, con Vingegaard visiblemente afectado por el esfuerzo del ataque fallido, y Remco, que finalmente había decidido no sumarse al movimiento de Vingegaard, todavía con piernas frescas.
+El Col du Haag empezaba en un pueblo de casas con entramado de madera y geranios rojos en cada ventana, y en cuanto salía del pueblo se metía en el bosque y ya no salía. Asfalto rugoso, con parches. Una carretera estrecha, de un carril y medio, en la que la gente se apretaba a los dos lados hasta dejar un pasillo justo para una bicicleta. Banderas de Alsacia, blancas y rojas. Muchas eslovenas. Un grupo de daneses con cuernos de plástico. Y, en una curva, una sola bandera de Colombia, enorme, sostenida por tres chicos con acento de Cali que gritaron su nombre como si se lo debieran.
 
-*Cabina de RTVE, pie del Col du Haag.*
+Kuss tiró los primeros cuatro kilómetros. Detrás, el grupo se fue deshaciendo sin ruido: un corredor que se quedaba, otro, uno de Ineos que se sentó de golpe como si le hubieran pinchado la rueda. A siete de la cima Kuss se apartó, y Buitrago tomó el relevo y aguantó dos kilómetros más con la cabeza colgando.
 
-*— Y aquí llega el momento que todos esperaban. Terreno conocido de Pogačar, con el resto de favoritos todavía sin saber exactamente qué esperar de su ataque.*
+Entonces se quedó Vingegaard.
 
-Pogačar atacó a media subida, en el tramo empedrado que Rusconi había marcado como zona de riesgo, con una explosividad que tomó por sorpresa incluso a los corredores más atentos del grupo.
+Santi no lo vio. Lo supo por el ruido: un hueco en el sonido de las cadenas detrás de él, y después la voz de Rusconi.
 
-— ¡Ataca Pogačar! —confirmó Rusconi por radio—. Andá, Santi. Ahora.
+— Jonas se queda. Quince metros. Veinte.
 
-Santi respondió de inmediato, cerrando el hueco con la misma inmediatez que había mostrado en cada confrontación directa del Tour, mientras Vingegaard, ya sin fuerzas después del esfuerzo previo, quedaba definitivamente descolgado del grupo de cabeza.
+Remco aguantó un kilómetro más, pegado a la rueda de Pogačar, con la cabeza baja y los hombros cuadrados, hasta que en la rampa al once se quedó también, sin aspavientos, un metro, dos, cinco.
 
----
+Quedaban dos.
 
-Los dos, Santi y Pogačar, coronaron juntos el Col du Haag, con Remco a quince segundos, luchando por no perder más terreno del ya acumulado, y Vingegaard más de un minuto atrás, con su plan de ataque temprano convertido en un costo que iba a pagar durante el resto de la etapa.
+Pogačar no se giró. Iba delante, sentado, con las manos arriba, mirando la carretera. A un kilómetro y medio de la cima se levantó. Santi se levantó con él. Cuarenta pedaladas. Cincuenta. Pogačar se sentó. Santi se sentó. No se habían separado ni un palmo.
 
-El descenso técnico del Col du Haag, con curvas cerradas que exigían la misma precisión que Santi había mostrado en el Tourmalet, transcurrió sin sobresaltos, con los dos líderes manteniéndose juntos hasta el pie de Le Markstein.
+— No era ese —dijo Rusconi—. Era para ver cómo estás.
 
-*— Y bajan juntos, sin ningún riesgo innecesario. Dos corredores que ya se conocen de memoria, después de tantas etapas compartidas en la punta de la carrera.*
+— Ya sé.
 
-En el coche del equipo, Rusconi aprovechó el tramo de descenso, sin ninguna acción táctica inmediata que requerir, para revisar con Ferretti los datos acumulados de la etapa hasta ese punto.
-
-— Vingegaard perdió casi un minuto en el Col du Haag, sumado a lo que ya venía perdiendo —dijo Rusconi—. Prácticamente fuera de la pelea por el podio, si esto sigue así.
-
-— Una lástima, para alguien de su nivel —dijo Ferretti—. Pero así es este deporte. Un error de cálculo, en el momento equivocado, puede costar carísimo.
+Coronaron juntos, entre dos filas de gente que les gritaba en alemán, en francés, en esloveno, con el bosque abriéndose de golpe y el cielo apareciendo arriba, enorme, blanco de calor.
 
 ---
 
-En el ascenso final hacia Le Markstein, Pogačar probó dos ataques sucesivos, ambos respondidos por Santi con la misma inmediatez de siempre, hasta que en el último kilómetro, en una rampa final que superaba el diez por ciento, el esloveno encontró finalmente el hueco que necesitaba.
+Arriba no había bosque. Había pastos.
 
-— ¡Se va Pogačar! —confirmó Rusconi, con la voz tensa—. Aguantá lo que puedas, Santi. No te quiebres del todo.
+La carretera de las crestas corría por la cumbre de los Vosgos, abierta, sin un árbol, entre praderas amarillentas y vacas de cuernos cortos que levantaban la cabeza al verlos pasar. A la izquierda, muy abajo, se veía la llanura de Alsacia entera, borrosa de calor, y más allá, una línea azul: la Selva Negra. Soplaba un viento del oeste que les pegaba en la cara.
 
-Santi resistió el ataque sin poder cerrar la diferencia por completo, cediendo seis segundos en los últimos cuatrocientos metros, cruzando la línea justo detrás de Pogačar, que celebraba una victoria de etapa en su terreno predilecto.
+Cinco kilómetros hasta el Markstein. Remco a veinte segundos.
 
----
+Pogačar se giró por primera vez.
 
-Los tiempos oficiales, con la bonificación de la victoria sumada a los seis segundos cedidos en meta, devolvieron el maillot amarillo a Pogačar: nueve segundos de ventaja sobre Santi, con Remco tercero a cinco minutos y Vingegaard cuarto, cada vez más lejos de la pelea principal.
+— ¿Relevos?
 
-En la zona de meta, Pogačar buscó a Santi con el respeto habitual entre los dos.
+Santi lo pensó un segundo. Si no tiraban, Remco volvía. Si volvía Remco, había otro hombre en el último kilómetro, otra rueda, otro cálculo. Si tiraban, llegaban los dos solos y el último kilómetro era de los dos.
 
-— Terreno de casa, al final se notó —dijo Pogačar—. Pero me costó más de lo que esperaba. Nueve segundos, otra vez estamos en terreno de nada.
+— Relevos.
 
-— Once, seis, nueve —dijo Santi, repasando mentalmente los márgenes de las últimas confrontaciones—. Nunca más de once segundos entre nosotros dos, en todo el Tour. Esto se va a decidir por muy poco, al final.
+Tiraron. Pogačar un poco más largo, Santi un poco más corto, sin hablar, con el viento empujándoles contra el pecho. En la radio, Rusconi contaba el hueco: veinte, veintiocho, treinta y cinco. En una curva, al pasar uno al lado del otro en el cambio de relevo, se miraron un instante, y Santi pensó que era la cosa más rara que había hecho nunca sobre una bicicleta: ayudar a alguien a llevarlo hasta el sitio donde lo iba a atacar.
 
-Remco, llegando a la zona de meta varios minutos después junto a un grupo reducido, se acercó también a saludar a ambos, con una expresión que mezclaba frustración contenida y determinación renovada.
-
-— Ustedes dos están jugando otro partido —dijo Remco, con una sonrisa que no ocultaba del todo la incomodidad—. Yo sigo acá, tratando de no perder más terreno del que ya perdí.
-
-— Todavía queda mucho Tour, Remco —dijo Santi—. No te des por vencido tan rápido.
-
-— No me doy por vencido —dijo Remco—. Solo soy realista sobre lo que estoy viendo. Ustedes dos están en otro nivel esta temporada.
+Pogačar debió de pensar lo mismo, porque sonrió.
 
 ---
 
-*Cabina de RTVE, análisis post-etapa.*
+El último kilómetro del Markstein salía de la carretera de las crestas por una rampa corta, giraba a la derecha entre los edificios bajos de la estación de esquí cerrada en verano, y terminaba en una recta de cuatrocientos metros con la línea al fondo y las vallas cubiertas de lonas.
 
-*— Victoria de Pogačar en su terreno favorito, aunque con menos autoridad de la esperada. Reyes volvió a demostrar que puede seguirle el ritmo incluso donde el esloveno es históricamente más fuerte.*
+Santi se colocó a su rueda. Sabía dónde. Lo sabía desde la reunión de la noche, desde los catorce de diecinueve finales de Rusconi, desde Les Angles. Lo sabía y no servía de nada saberlo.
 
-*— Y hay que hablar del costo del ataque fallido de Vingegaard. Una decisión arriesgada que, en vez de generar una ventaja, terminó costándole tiempo extra en el Col du Haag. A veces el riesgo no paga, y hoy fue uno de esos días para el danés.*
+A cuatrocientos metros, en la salida de la curva, Pogačar se levantó.
 
-*— Y también hay que destacar algo que se está volviendo costumbre en este Tour: no importa el terreno, no importa quién tenga la ventaja histórica en un puerto específico, la diferencia entre Reyes y Pogačar sigue sin superar los once segundos, en ninguna dirección. Esto ya es, oficialmente, el Tour más parejo del siglo entre dos corredores de este nivel.*
+No fue un ataque como los de los otros días. No tuvo nada de brusco. Simplemente empezó a ir más rápido, y después más, y después más, como un coche que mete marchas. Santi se levantó detrás. Medio metro. Un metro. Apretó. Las piernas le contestaron con algo espeso y lento, una respuesta que llegaba con retraso, como una voz en una llamada de larga distancia. Dos metros. Tres. Vio la espalda de Pogačar alejarse sin prisa, un poco cada pedalada. Cinco metros. No se rindió. No ganó nada tampoco. Mantuvo el hueco en cinco, en seis, en siete, mientras la línea se acercaba y las lonas de las vallas se llenaban de golpes y el ruido le entraba por el casco hasta los dientes.
 
----
+Pogačar cruzó con los dos brazos arriba y la cabeza hacia atrás.
 
-En la rueda de prensa oficial, un periodista danés preguntó directamente a Vingegaard por la decisión de atacar temprano.
+Santi cruzó ocho segundos después. No miró el reloj. No hacía falta.
 
-— Sabíamos que era arriesgado, pero necesitábamos intentar algo distinto —dijo Vingegaard, con honestidad—. No funcionó, y lo pagué en el Col du Haag. Pero prefiero arriesgar e intentar algo, a quedarme quieto viendo cómo la diferencia crece etapa tras etapa sin hacer nada.
+Ocho en la línea. Diez de bonificación contra seis. Doce en total.
 
-Santi, consultado sobre el margen cada vez más ajustado con Pogačar, ofreció una reflexión que resumía bien el estado de la pelea a esa altura del Tour.
-
-— Esto ya no se trata de quién es más fuerte en un día específico —dijo Santi—. Se trata de quién comete menos errores en veintiún días completos. Hoy cedí seis segundos en el último kilómetro. Mañana, o en cualquier otro día, puedo recuperarlos. Así ha sido este Tour entero, y así va a seguir siendo hasta París.
-
-Un periodista italiano, dirigiéndose a Pogačar, le preguntó por su lectura del margen cada vez más reducido entre ambos corredores.
-
-— Nueve segundos después de catorce etapas —dijo Pogačar, casi con incredulidad genuina—. Nunca corrí un Tour tan parejo en toda mi carrera, ni siquiera contra Vingegaard en sus mejores años. Esto es distinto a todo lo que viví antes.
-
-— ¿Eso te genera más presión, o menos? —insistió el periodista.
-
-— Las dos cosas, a la vez —admitió Pogačar—. Más presión, porque un solo error puede costar todo. Y menos, en cierto sentido, porque ya no hay margen para calcular de más. Solo queda correr lo mejor posible, cada día, y ver qué pasa al final.
+Tenía tres.
 
 ---
 
-En Girona, Cano vio la etapa completa con la libreta llena de anotaciones sobre el ataque fallido de Vingegaard y la respuesta de Santi en el Col du Haag.
+Se quedó sentado en el suelo, detrás de la línea, con la espalda contra una valla y la bicicleta tirada a un lado, mientras un auxiliar le ponía una toalla mojada en la nuca. Respiraba con la boca muy abierta. No pensaba en nada. Tardó en darse cuenta de que alguien estaba de pie delante de él.
 
-*Cano: Vingegaard se arriesgó y le salió mal. ¿Vos hubieras hecho lo mismo, en su lugar?*
+Pogačar le tendió la mano para levantarlo.
 
-*Santi: Probablemente no, con la diferencia que tenía. Pero entiendo por qué lo hizo. A veces, cuando sentís que el tiempo se te escapa, hay que arriesgar aunque la lógica diga que no conviene.*
+— Nueve.
 
-*Cano: Tiene sentido. ¿Y el ataque final de Pogačar en Le Markstein? Se vio brutal, en la última rampa.*
+— Ya lo sé.
 
-*Santi: Lo fue. Diez por ciento después de ciento cincuenta kilómetros, con las piernas ya cargadas de todo el día. Ahí es donde se nota la diferencia entre un buen escalador y uno excepcional.*
+— Cinco, nueve, cuatro, once, tres, nueve. —Pogačar fue contando con los dedos—. Nunca más de once. Ni una vez.
 
-*Cano: Algún día quiero sentir eso en carne propia, aunque sea una sola vez.*
+— Lo has contado.
 
-*Santi: Vas a llegar ahí, si seguís con la misma disciplina de este año. Paciencia, Andrés.*
+— Claro que lo he contado. —Lo levantó de un tirón—. Tú también.
 
-En Laureles, Hernando anotó el resultado del día con el detalle habitual, aunque esta vez con una nota adicional sobre el costo del riesgo de Vingegaard.
+Remco llegó cuarenta segundos después que él, con la cara roja y los dientes apretados, y pasó junto a ellos sin pararse. Vingegaard llegó a un minuto veintisiete de Pogačar, solo, despacio, y se bajó de la bicicleta antes de que nadie se la pidiera. Se quedó un rato de pie junto a su auxiliar, con las manos en las caderas, mirando el suelo. Santi lo vio desde lejos. No se acercó.
 
-— Nueve segundos, otra vez tan ajustado —le dijo a Carmen, cerrando el cuaderno—. Este Tour va a terminar decidiéndose por nada, como en 2023.
-
-— ¿Te preocupa que esta vez termine del otro lado? —preguntó Carmen, con la honestidad directa que solo ella se permitía en esas conversaciones.
-
-Hernando lo pensó un momento antes de responder, con la misma sinceridad que aplicaba a cada pregunta importante de su esposa.
-
-— Un poco, siempre —admitió—. Pero confío en él más de lo que confío en cualquier número o cualquier pronóstico. Ganó cosas mucho más difíciles que un Tour de Francia este último año y medio.
-
-— Eso es cierto —dijo Carmen, apoyando la cabeza en su hombro—. Pase lo que pase en París, ya ganó lo más importante hace tiempo.
+En el podio, una azafata le puso a Pogačar el maillot amarillo por la cabeza, y Pogačar se lo ajustó tirando del bajo hacia abajo, con dos dedos, como se ajusta uno una camisa recién planchada que ya conoce.
 
 ---
 
-Esa noche, en el hotel de Le Markstein, Santi encontró a Mariana esperándolo con la cena ya servida, sabiendo que las piernas no le iban a alcanzar para bajar al comedor común.
+En Laureles eran las once de la mañana. Hernando abrió el cuaderno y escribió: *Etapa 14. Pogačar gana. Pierde el amarillo por 9".* Lo miró. Debajo, más pequeño: *Tiró con él en la cresta. Bien hecho.*
 
-— Nueve segundos —dijo Santi, sentándose con cuidado—. Perdí el amarillo, pero no perdí la pelea.
+Carmen, desde la cocina:
 
-— ¿Cómo te sentís con eso? —preguntó Mariana.
+— ¿Mucho?
 
-— Tranquilo, la verdad —dijo Santi—. Prefiero perder nueve segundos en los Vosgos, terreno de él, que en cualquier otro lado. Todavía queda mucho Tour, y todavía tengo cartas para jugar.
+— Nueve segundos.
 
-Mariana le sirvió agua, sentándose a su lado con la calma habitual.
+— ¿Eso es mucho?
 
-— ¿Y la crono, en unos días? —preguntó.
+— Depende de quién lo cuente.
 
-— Esa va a doler —admitió Santi—. Pero ya lo sabíamos desde antes de empezar. Lo único que puedo hacer es minimizar el daño, y confiar en que el resto del Tour me da margen para compensar.
+A la hora de almuerzo llegó un mensaje de Restrepo, con una foto: el mapa de Francia en la pared del gimnasio, la chinche roja clavada en mitad de los Vosgos, y al lado un niño de unos nueve años con los brazos cruzados y la cara de estar a punto de llorar.
 
-Se quedaron un rato más en silencio, con el cansancio del día pesando sobre los dos, hasta que Mariana retomó la conversación con algo que llevaba pensando desde la meta.
+*Restrepo: Le tocó moverla hoy a Juan Esteban. No quería. Dice que si la movía, era como aceptar. Le dije que la chinche no sabe quién va de amarillo. Que solo sabe dónde está la carrera. La movió.*
 
-— Vi la cara de Vingegaard, en la zona mixta —dijo Mariana—. Se lo notaba devastado, más de lo que las palabras que dijo en la rueda de prensa dejaban entender.
+Hernando le mostró la foto a Carmen. Carmen la miró un rato largo.
 
-— Es duro, ver que un plan no funciona, sabiendo que quedan pocas oportunidades para intentar algo distinto —dijo Santi—. Yo también pasé por eso, en 2024, aunque de una forma mucho más grave. Sé lo que se siente.
+— Igualito —dijo.
 
-— ¿Le vas a decir algo? —preguntó Mariana.
+— ¿A quién?
 
-— Ya le dije lo que tenía que decirle, en la zona de meta —dijo Santi—. El resto, tiene que procesarlo él solo, a su manera. Cada uno encuentra su propio camino para seguir adelante después de un golpe así.
+— A tu hijo a esa edad. Con esa cara. Cuando perdía en las canicas.
 
-Mariana asintió, apagando finalmente la luz de la mesa de noche, mientras afuera, en algún otro hotel de la región, Vingegaard revisaba una y otra vez los números de la etapa, buscando, sin encontrarla todavía, la forma de convertir ese golpe en algo que todavía pudiera usar a su favor antes de que el Tour llegara a su fin.
+---
+
+El hotel estaba en la misma estación, un edificio de madera oscura con balcones corridos y una chimenea apagada en el salón. Desde la habitación se veían los pastos de la cresta bajando hacia el valle y, al fondo, las luces de Alsacia encendiéndose una a una.
+
+Mariana estaba sentada en la cama con las piernas cruzadas. No dijo nada cuando él entró. Esperó a que se duchara, a que se tumbara, a que pusiera las piernas en alto contra la pared.
+
+— ¿Cómo estás?
+
+— Bien. —Santi lo pensó—. Raro. Hoy no he hecho nada mal. Lo he hecho todo bien. Y he perdido doce segundos.
+
+— Eso pasa.
+
+— Ya lo sé que pasa. —Se rió por la nariz—. No me había pasado nunca contra él. Siempre que perdí contra él fue porque hice algo mal.
+
+Mariana se tumbó a su lado.
+
+— ¿Y el martes?
+
+El martes era la crono. Évian–Thonon. Veintiséis kilómetros junto al lago, llanos, rectos, media hora tumbado sobre el manillar, y a los quince minutos, puntual como un tren, el pinchazo en la espalda.
+
+— El martes pierdo —dijo Santi—. Lo que no sé es cuánto.
+
+Mariana no contestó. Le pasó la mano por el pelo todavía húmedo.
+
+En la puerta del armario había una percha vacía. Mariana no la había quitado. Santi la miró un rato, colgando torcida del tirador, con el gancho de alambre brillando un poco a la luz de la lámpara, y pensó que no estaba vacía. Que estaba esperando.
+
+Apagó la luz.

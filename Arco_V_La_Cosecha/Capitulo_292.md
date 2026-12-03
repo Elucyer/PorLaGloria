@@ -222,7 +222,7 @@ Ganó Mauro Schmid, desde la fuga, en un sprint de cinco en las afueras de Belfo
 
 En la reunión de la noche, Rusconi puso el perfil del día siguiente en la pared del salón del hotel y se quedó un rato callado, con el láser apagado en la mano.
 
-— El Col du Haag. —Encendió el puntero—. Once kilómetros. Carretera estrecha de bosque, asfalto rugoso, pendientes al ocho, al nueve, con un tramo al once en el medio. Arriba, una bajada técnica de seis kilómetros y después el Markstein, que no es un puerto: es un final. Un kilómetro al seis, curva, recta, línea.
+— El Col du Haag. —Encendió el puntero—. Once kilómetros. Carretera estrecha de bosque, asfalto rugoso, pendientes al ocho, al nueve, con un tramo al once en el medio. Arriba, la carretera de las crestas: cinco kilómetros por los pastos, picando hacia abajo, con viento. Y después el Markstein, que no es un puerto: es un final. Una rampa, una curva, una recta, la línea.
 
 — ¿Empedrado? —preguntó Buitrago—. Leí que tenía un tramo empedrado.
 
