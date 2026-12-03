@@ -1,219 +1,207 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 300 — Veintiuna curvas (24 de julio de 2026)
+### Capítulo 300 — Cuarenta segundos (24 de julio de 2026)
 
 ---
 
-*Gap-Alpe d'Huez, Francia. 24 de julio de dos mil veintiséis. Etapa 19, 127,9 km, montaña — final en alto en el Alpe d'Huez, veintiuna curvas numeradas.*
+*Gap-Alpe d'Huez, Francia. 24 de julio de dos mil veintiséis. Etapa 19, 127,9 km. Final en alto: 13,8 km al 8,1 %, veintiuna curvas.*
 
 ---
 
-Con Pogačar de amarillo —Santi segundo a diez segundos, Remco tercero a más de cinco minutos—, la decimonovena etapa, la más corta de todo el recorrido pero la más esperada por toda Europa desde la presentación del Tour en octubre, subía por primera vez en esta edición la montaña más mítica del ciclismo mundial.
+— Dos segundos —dijo Rusconi—. Olvidaos de los dos segundos.
 
-La reunión matutina tuvo una densidad distinta a la de cualquier otro día del Tour, con el comedor del hotel en completo silencio mientras Rusconi proyectaba, por última vez, el perfil de las veintiuna curvas numeradas que separaban el pie de la montaña de la línea de meta.
+Estaban en el comedor del hotel de Gap, que olía a pan tostado y a lejía, con los ocho sentados alrededor de una mesa larga y el staff de pie contra la pared. Rusconi no había encendido nada. Tenía en la mano una tiza que había pedido en recepción, y en la pizarra de los menús, donde por la mañana ponía *Omelette du jour*, había escrito tres números grandes.
 
-— Ciento veintisiete kilómetros, pero solo importa el final —dijo Rusconi, con una seriedad que no necesitaba adornos—. Trece coma ocho kilómetros al ocho coma uno por ciento de media. La montaña más famosa del ciclismo, en el día más importante de este Tour.
+10. 6. 4.
 
-Ferretti, de pie junto a la pantalla, se dirigió directamente a Santi con una calma que escondía la magnitud del momento.
+— Esto es lo único que importa hoy. —Golpeó los números con la tiza—. Si Tadej y tú llegáis juntos y gana uno de la fuga, nadie bonifica nada. Se queda todo como está. Dos segundos para él. Y mañana sale de amarillo.
 
-— Diez segundos —dijo Ferretti—. Todo lo que construimos desde octubre converge en esta tarde. No hay ningún plan más allá de este: dar todo lo que tenés, sin guardar nada para mañana.
+Nadie dijo nada. Kuss, con la cadera vendada bajo el pantalón del chándal, se inclinó hacia delante.
 
-Santi, con la misma determinación tranquila que había mostrado en cada momento decisivo del año, asintió sin necesitar más palabras.
+— Entonces hay que cazar la fuga.
 
-— Estoy listo —dijo, simplemente—. Más listo de lo que estuve nunca para nada.
+— Entonces hay que cazar la fuga. —Rusconi dejó la tiza—. Y él lo sabe igual que nosotros. Va a querer lo mismo. Hoy, durante una hora, vais a ser el mismo equipo. Hasta que dejéis de serlo.
 
-Rusconi, cerrando la reunión con el último dato técnico relevante, agregó una nota específica sobre la fuga del día.
-
-— Va a salir un grupo grande temprano, casi seguro —dijo—. No nos importa mientras no comprometa la pelea por el amarillo. Dejen que se vayan, y guarden todo para el pie del Alpe.
-
-Ganna, presente en la reunión pese a no tener un rol directo en el ascenso final, pidió la palabra con algo que consideraba importante decir antes de que el equipo se dispersara.
-
-— Quiero decir algo, ya que estamos todos acá —dijo Ganna, con una seriedad poco habitual en él—. Llevo veinte años en este deporte, gané casi todo lo que se puede ganar contra el crono. Nunca sentí la anticipación que siento hoy, mirando esta reunión. Lo que va a pasar esta tarde va a quedar en la historia, gane quien gane.
-
-Kuss, sentado junto a él, asintió con la misma solemnidad.
-
-— Corrí este puerto varias veces en mi carrera —agregó Kuss—. Nunca lo vi tan cargado de expectativa como hoy. Toda Europa va a estar mirando esta montaña esta tarde.
-
-Santi escuchó ambos comentarios con la concentración de quien absorbe cada palabra sin necesitar responder de inmediato, guardando la energía emocional para el esfuerzo que se aproximaba.
-
-— Entonces vamos a darles algo que valga la pena recordar —dijo, finalmente, con una calma que escondía una determinación absoluta.
+Ferretti estaba sentado al final de la mesa, con las gafas en la frente y una taza de café vacía entre las manos. No había dicho nada en toda la reunión. Cuando Rusconi terminó, se levantó, dio la vuelta a la mesa despacio y se paró detrás de Santi. Le puso una mano en el hombro. No dijo nada. Después se fue a la puerta y salió, y lo oyeron bajar la escalera hacia el aparcamiento, y nadie se rió, porque nadie sabía qué había querido decir y todos lo sabían.
 
 ---
 
-La salida de Gap, bajo un sol intenso de julio que prometía condiciones extremas para el ascenso final, tuvo el desarrollo esperado: un grupo de catorce corredores, sin ningún favorito de la general entre ellos, escapándose en los primeros veinte kilómetros con el beneplácito táctico de todos los equipos principales.
+Del Col Bayard a La Mure, y de La Mure al Ornon, el calor fue subiendo con la carretera. Se fue una fuga de catorce en los primeros veinte kilómetros, con nombres que no importaban a nadie salvo a sus madres y a sus directores, y UAE la dejó ir hasta los cuatro minutos y después la sujetó, como en Solaison, con una correa larga.
 
-*— Día histórico en potencia, el de hoy —dijo el comentarista de RTVE, con las cámaras mostrando el paisaje alpino bajo un cielo despejado—. El Alpe d'Huez, con sus veintiuna curvas legendarias, recibe por primera vez en esta edición a los mejores corredores del mundo, en la etapa más corta pero más decisiva del recorrido.*
+En el descenso del Ornon, hacia el valle de la Romanche, Santi vio por primera vez el Alpe.
 
-El grupo de fugados, trabajando en conjunto durante gran parte de la etapa, amplió su ventaja hasta los tres minutos y veinte segundos al pie del Alpe d'Huez, el mismo margen, casi exacto, con el que Pogačar había remontado una fuga similar en ediciones anteriores del Tour.
+No era una montaña. Era una pared. Una ladera inmensa, gris y verde, al otro lado del valle, que subía desde el fondo del río hasta el cielo, y en ella, como dibujadas con un lápiz por un niño, las lazadas blancas de la carretera, una encima de otra, una encima de otra, hasta perderse arriba entre los edificios de la estación, que desde ahí abajo parecían terrones de azúcar puestos al sol. Y en toda la carretera, en cada lazada, de abajo a arriba, sin un solo hueco, gente. Una línea de colores que temblaba con el calor.
 
-En el pelotón principal, durante los kilómetros de transición hacia el pie de la montaña, Santi y Pogačar rodaron cerca uno del otro, sin necesitar palabras, ambos conscientes de que cualquier conversación previa era innecesaria después de tres semanas de conocerse en la carretera con una profundidad que pocos rivales llegaban a alcanzar.
+— Dios mío —dijo Buitrago, a su lado.
 
-Remco, observando el silencio cargado entre ambos, comentó algo con su director deportivo, por radio, mientras se aproximaban al pie del ascenso.
+Santi no dijo nada. Pensó en su papá, que no la había subido nunca, que se la sabía de memoria por la tele de los noventa, en el televisor de la tienda de la esquina, en San José, y que de toda ella solo le había contado una cosa, cuando Santi tenía ocho años: *que en la curva siete los holandeses le echan cerveza a los corredores, y que él siempre se había preguntado si estaba fría*.
 
-— Se ve en la cara de los dos que ya se dijeron todo lo que tenían que decirse, sin abrir la boca —dijo Remco—. Yo también quiero llegar a ese nivel algún día, donde no haga falta ni hablar para saber exactamente a qué atenerme con un rival.
-
-— Ese nivel se construye con años, Remco —respondió el director—. Vos también vas a llegar, si seguís este camino.
+En Le Bourg-d'Oisans, al pie, la fuga tenía tres minutos y veinte.
 
 ---
 
-El pie de la montaña, con el pelotón de favoritos todavía compacto pero visiblemente tenso, marcó el inicio de la subida más esperada de toda la temporada, con la curva veintiuno —la primera en el sentido del ascenso— apareciendo ante los corredores como el umbral simbólico de todo lo que se aproximaba.
+Kuss se puso delante en la curva veintiuno.
 
-*Cabina de RTVE, curva veintiuno.*
+Nadie se lo había pedido. Rusconi había dicho Buitrago, después Tiberi, después Kuss. Kuss se puso el primero, en la primera rampa, la del diez por ciento, la que te da la bienvenida a golpes, y empezó a tirar con la cadera vendada y la cara blanca, y Rusconi en la radio no dijo nada. Lo dejó.
 
-*— Y empieza el ascenso. Veintiuna curvas por delante, cada una con el nombre de un ganador histórico de esta etapa mítica. La ventaja de la fuga: tres minutos veinte.*
+Kuss subió seis curvas. Seis placas con nombres, los de los que habían ganado ahí, uno por curva, clavados en un poste como lápidas. En cada una, la fuga perdía diez segundos. Detrás, el grupo de favoritos se iba quedando en los huesos sin que nadie atacara, solo por el peso de Kuss delante, que iba como un tractor, sin cambiar nunca el ritmo, sin levantarse nunca, con la mirada clavada en un punto del asfalto a tres metros de la rueda.
 
-Buitrago y Kuss tiraron del grupo de favoritos durante las primeras cinco curvas, marcando un ritmo alto que empezó a reducir progresivamente el pelotón, hasta que sus propias piernas, ya desgastadas por tres semanas de Tour, no pudieron sostener más el esfuerzo.
+En la curva quince se apartó. Santi pasó a su lado y lo vio de reojo, un segundo: la boca abierta, los ojos cerrados, la mancha oscura en la cadera que había traspasado la venda y el culotte y ahora le bajaba por la pierna.
 
-Con el trabajo de equipo prácticamente agotado en ambos bandos, Santi y Pogačar quedaron al frente del grupo de favoritos, con Remco, del Toro y Carapaz apenas unos metros detrás, luchando por no perder el contacto con el ritmo que los dos líderes principales empezaban a imponer.
+— *Go* —le dijo Kuss, sin abrir los ojos.
 
----
+Buitrago tiró dos curvas más. Después Santi se quedó solo con Pogačar, Remco, Carapaz y del Toro, y la fuga a un minuto cincuenta.
 
-La persecución a la fuga, con Santi y Pogačar alternando relevos en un acuerdo tácito de colaboración mutua —ambos con el mismo interés en cazar a los escapados antes de definir la etapa entre ellos dos—, redujo la ventaja de tres minutos veinte a dos minutos en la mitad del ascenso, curva por curva, con cada cartel histórico pasando a un ritmo que ningún cronometrista había registrado antes en ese tramo específico.
+Pogačar se giró.
 
-*— ¡La ventaja se derrumba! Dos minutos a mitad de montaña, con Reyes y Pogačar devorando la fuga metro a metro, en una persecución que no tiene precedentes recientes en esta etapa.*
+No hizo falta decir nada. Lo habían hablado sin hablarlo en el Markstein, entre las vacas. Pogačar se puso delante y tiró. Después Santi. Después Pogačar. Relevos cortos, secos, de doscientos metros, de pie, con el público abriéndose delante de ellos como el agua delante de un barco y cerrándose detrás. Del Toro aguantó dos curvas. Carapaz, tres. Remco, en la curva doce, se quedó sentado, mirando cómo se iban, con la cabeza ladeada y la boca torcida, como un hombre que ve marcharse un tren al que sabía desde el principio que no iba a subir.
 
-*— Y hay que decir algo importante: estos dos no están esperando el final para definir esto. Están cazando juntos, gastando energía juntos, en una muestra de nivel que pocas veces se vio en esta montaña.*
+— Un minuto diez —dijo Rusconi—. Cincuenta. Treinta y cinco.
 
-En la curva doce, con la ventaja de la fuga reducida a cincuenta segundos, Remco, del Toro y Carapaz finalmente perdieron el contacto con el ritmo de los dos líderes, quedando el resto de la etapa reducida, definitivamente, a una confrontación de solo dos nombres.
-
-— No puedo seguir ese ritmo, ninguno de los tres —le confirmó del Toro a Carapaz, mientras ambos observaban a Santi y Pogačar alejarse en la distancia—. Esto ya no es nuestra pelea.
-
-— Nunca lo fue, en realidad —dijo Carapaz, con la experiencia de años en el pelotón—. Desde Barcelona, esto siempre fue de esos dos. Nosotros solo estábamos de testigos privilegiados.
-
-Remco, escuchando el intercambio sin poder aportar mucho más que su propio esfuerzo por no perder más terreno del necesario, sintió una mezcla de frustración y admiración genuina por lo que presenciaba.
-
-— Algún día —se dijo a sí mismo, en voz baja, sin que nadie más lo escuchara—. Algún día voy a estar ahí adelante, en un día así.
+En la curva nueve cazaron al primero de la fuga, un francés de un equipo pequeño que se apartó a la cuneta y les aplaudió con la mano libre al pasar. En la ocho, a dos más. En la siete, la curva de los holandeses, la carretera desapareció.
 
 ---
 
-A cuatro kilómetros de meta, con la fuga ya prácticamente absorbida, Santi y Pogačar alcanzaron al último corredor superviviente del grupo escapado, ya sin fuerzas, que ambos rebasaron juntos sin ninguna consideración táctica adicional, con la carretera abierta por delante, solo ellos dos, en el tramo más mítico del ciclismo mundial.
+Era un ruido que no se oía. Se sentía en el pecho, en los dientes, en las manos. Una masa naranja de veinte mil personas apretadas en una sola curva, con bengalas de humo naranja y bocinas y altavoces colgados de una iglesia pequeña, y la carretera, que tenía siete metros de ancho, reducida a un pasillo de medio metro entre dos paredes de cuerpos que se abrían en el último momento. Alguien le echó cerveza en la espalda. Estaba fría. Pensó en su papá.
 
-— Estamos solos —confirmó Rusconi por radio, con una tensión que no intentó disimular—. Los dos. Ahora sí empieza la verdadera pelea.
+Pogačar atacó a la salida de la curva siete.
 
-Pogačar atacó primero, en la curva siete, con una explosividad que reflejaba tres semanas de rivalidad acumulada, buscando la ventaja definitiva antes de que las piernas de ambos empezaran a fallar por el desgaste combinado del esfuerzo de persecución.
+Fue el ataque de siempre, el de los últimos cinco años, el que salía en todos los resúmenes: de pie, de golpe, sin aviso, con las caderas meciéndose a los lados y las manos abajo en el manillar. Santi lo vio salir y no pensó. Las piernas se levantaron solas. Cincuenta metros. Cerró en cincuenta metros. Se sentó a su rueda.
 
-*— ¡Ataca Pogačar! ¡El primer movimiento real de esta batalla final!*
+Pogačar no se giró.
 
-Santi respondió de inmediato, cerrando el hueco en apenas cincuenta metros, sin ninguna vacilación, con la misma inmediatez que había mostrado en cada confrontación directa del Tour desde Les Angles.
+En la curva cinco, Santi contestó. No fue un ataque; fue una punzada. Diez pedaladas, fuerte, para ver. Pogačar cerró. Le costó. Santi lo oyó en la respiración, que se le rompió en dos, un jadeo y luego otro.
 
----
+— Cuatro kilómetros —dijo Rusconi—. Quedan tres de la fuga. A veinte segundos.
 
-En la curva cinco, Santi devolvió el ataque, una punzada corta que Pogačar respondió con un esfuerzo visible, ambos ya al límite absoluto de sus posibilidades físicas después de un día entero de persecución y ataques cruzados.
+En la curva tres, Pogačar otra vez. Más corto. Santi cerró sin perder la rueda. En la curva dos cazaron a otro de la fuga, que ni los miró. En la uno, la última, quedaban dos delante, a diez segundos, y Santi ya no sentía las piernas. Sentía otra cosa. Sentía el cuerpo como un vaso lleno hasta el borde, temblando, a punto de derramarse.
 
-— ¡Contraataque de Reyes! ¡Y otra vez, respuesta inmediata de Pogačar!
+A un kilómetro y medio, en la entrada de la estación, entre los edificios de apartamentos y las tiendas de alquiler de esquís con los escaparates llenos de bicicletas, los cazaron. Un belga y un español. El español les dijo algo al pasar, *venga, venga*, como si fuera de su equipo.
 
-En la curva tres, con apenas dos kilómetros restantes, Pogačar intentó un tercer movimiento, más corto que los anteriores, que Santi neutralizó sin perder ni un centímetro de rueda, ambos corredores ya visiblemente exhaustos, con el público apostado a ambos lados de la carretera gritando cada metro con una intensidad que ningún micrófono podía capturar completamente.
-
-*— ¡Esto ya no tiene comparación con nada de lo que vimos en las últimas décadas de este deporte! ¡Ataque tras ataque, respuesta tras respuesta, sin que ninguno de los dos ceda ni un solo metro!*
-
-En el coche del equipo, Rusconi y Ferretti seguían la transmisión con una tensión que ninguno de los dos intentaba disimular, mientras Mariana, sentada en el asiento trasero con el permiso especial que Koen le había gestionado para esa etapa específica, apretaba las manos contra las rodillas sin poder apartar la vista de la pequeña pantalla.
-
-— Nunca lo vi atacar así, tantas veces seguidas, en un mismo día —dijo Mariana, con la voz temblando—. ¿Va a aguantar?
-
-— Va a aguantar —dijo Rusconi, con una confianza que no admitía dudas—. Entrenamos exactamente para este momento durante meses. El cuerpo sabe lo que tiene que hacer, aunque la mente esté al límite.
-
-Ferretti, sin apartar los ojos de la carretera, agregó algo más, casi para sí mismo.
-
-— Catorce meses para llegar a este día —murmuró Ferretti—. Que sea lo que tenga que ser.
+Ya no quedaba nadie delante.
 
 ---
 
-La curva final, con el arco de meta ya visible en la distancia, vio a Santi y Pogačar llegar juntos, codo con codo, sin fuerzas para ningún ataque adicional, ambos entregando hasta la última gota de energía disponible en sus cuerpos completamente vaciados.
+La pancarta del último kilómetro. Una curva a la derecha. Un repecho corto, duro, entre vallas. Otra curva. Y la recta.
 
-Los últimos trescientos metros, en una recta final rodeada de un público que superaba, según cálculos posteriores de la organización, las cien mil personas apostadas en la montaña, transcurrieron con los dos corredores pedaleando prácticamente al mismo ritmo exacto, sin que ninguno lograra una ventaja real.
+Iban juntos. Santi por la izquierda, Pogačar por la derecha, a medio metro uno del otro. Ninguno atacaba. Ninguno podía. Iban de pie, los dos, sin ritmo, cada uno con su propio movimiento roto, con las bicis bamboleándose de un lado a otro como borrachos, y la gente golpeando las lonas de las vallas con las palmas tan fuerte que el ruido era como granizo sobre un techo de chapa.
 
-*— ¡No hay diferencia! ¡Llegan juntos a la línea, y ni las cámaras de televisión pueden determinar quién cruzó primero!*
+Trescientos metros.
 
-Cruzaron la línea tan pegados que ni ellos, ni el público, ni las motos de televisión, ni los propios comisarios de carrera pudieron determinar de inmediato quién había ganado la etapa más esperada de la temporada.
+Santi miró la línea. Pensó: *ahora*. Y no pudo. Las piernas no le hicieron caso. Se quedó donde estaba, a la par.
 
----
+Doscientos.
 
-El Alpe d'Huez entero quedó en un silencio extraño, cargado de una expectativa que ningún otro momento del deporte podía igualar, mientras la organización revisaba, cuadro por cuadro, la imagen de la foto finish, en un proceso que se extendió durante cuarenta segundos completos —cuarenta segundos donde ni Santi ni Pogačar se bajaron de la bicicleta, ambos todavía sobre el pedal, esperando, con la respiración entrecortada, la confirmación de un resultado que ninguno de los dos podía anticipar.
+Pogačar lanzó el sprint. Santi lo vio por el rabillo del ojo, el hombro amarillo adelantándose un palmo, dos. Y entonces algo, no las piernas, algo más abajo de las piernas, algo que no tenía nombre, lo empujó. Se levantó otra vez. Apretó. El hombro amarillo dejó de adelantarse. Volvió a su altura. Lo pasó un dedo. Volvió a pasarlo él. Cien metros. Cincuenta. Santi no veía nada, solo una mancha blanca al fondo que era la pancarta de meta y un ruido blanco que era el mundo. Veinte metros. Echó la bici hacia delante con los brazos, como le había enseñado Ospina en la carretera de San José, *el último metro se gana con las manos, no con las piernas*, y sintió que Pogačar hacía exactamente lo mismo a medio metro, en el mismo instante, como en un espejo.
 
-*— Cuarenta segundos. La organización lleva cuarenta segundos revisando la imagen, y toda la montaña sigue en silencio, esperando.*
+La línea pasó por debajo.
 
-*— Nunca vi algo así en todos mis años cubriendo este deporte. Dos corredores, todavía sobre la bicicleta, esperando saber cuál de los dos acaba de escribir su nombre en la historia de esta montaña.*
-
-Finalmente, el marcador oficial confirmó la diferencia real: Santi le había ganado a Pogačar por centímetros, la rueda delantera asomando una fracción antes en el último lanzamiento del esprint, un margen tan mínimo que solo la tecnología más avanzada de fotofinish pudo detectarlo con certeza absoluta.
-
-*— ¡REYES GANA! ¡Por centímetros, después de cuarenta segundos de espera, Santiago Reyes se lleva la etapa más grande de su carrera, en el Alpe d'Huez!*
-
-El Alpe entero, la montaña más mítica del ciclismo, estalló en una celebración que no distinguió entre banderas ni nacionalidades, con el público completo reconociendo, por igual, la magnitud de lo que acababan de presenciar los dos corredores, sin importar cuál de ellos había cruzado primero.
+No supo quién.
 
 ---
 
-Santi, todavía sobre la bicicleta, con las piernas temblando por el esfuerzo y la incredulidad del resultado apenas confirmado, se dejó caer hacia un costado, sostenido de inmediato por los brazos de Arnheim, que había llegado minutos después con el resto del pelotón disperso.
+Siguió rodando sin pedalear, despacio, hasta que la bici se paró sola contra una valla. Se quedó ahí, de pie, con las dos manos en el manillar y la cabeza colgando entre los brazos. Respiraba como si se ahogara. Alguien le puso una mano en la espalda. Un auxiliar de la organización, un hombre mayor con el pelo blanco y un chaleco naranja, que le dijo algo en francés y no le soltó.
 
-— Ganaste —le dijo Arnheim, con la voz quebrada por la emoción—. Ganaste el Alpe d'Huez.
+A diez metros, Pogačar estaba igual. Apoyado en la misma valla. Con la cabeza entre los brazos.
 
-Pogačar, todavía procesando la diferencia mínima, se acercó a Santi con una sonrisa que combinaba la decepción deportiva y un respeto que trascendía cualquier rivalidad.
+En la pantalla gigante, encima de la meta, apareció una imagen congelada. La línea. Dos ruedas.
 
-— Centímetros —dijo Pogačar, extendiendo la mano—. Nunca en mi carrera perdí algo por un margen tan pequeño. Y nunca me sentí tan orgulloso de perder.
+La montaña entera se calló.
 
-— No fue solo mío, esto —dijo Santi, todavía sin poder controlar del todo la respiración—. Fue tuyo también. Los dos escribimos esto juntos, hoy.
+No fue de golpe. Fue como una ola al revés. Empezó en la meta, en las primeras filas, que vieron la pantalla, y se fue extendiendo hacia atrás, hacia abajo, curva a curva, a medida que la gente se daba cuenta de que la gente de arriba se había callado. En diez segundos, cien mil personas en silencio. Santi oyó, por primera vez en una hora, su propia respiración. Oyó un helicóptero, muy alto. Oyó a un niño, en algún sitio detrás de la valla, preguntar algo, y a su madre mandarlo callar.
 
-Se abrazaron en medio de la carretera, con el público completo del Alpe d'Huez rugiendo alrededor de ellos, en una imagen que la prensa internacional reproduciría al día siguiente en cada portada deportiva del mundo.
+En la pantalla, la imagen se amplió. Las dos ruedas delanteras, de perfil. Blanco y negro. Una línea vertical.
 
----
+Quince segundos.
 
-Los tiempos oficiales, con la bonificación de la victoria sumada al resultado del esprint, confirmaron el cambio en la clasificación general: Santi tomaba el maillot amarillo por primera vez en el Tour, con seis segundos de ventaja sobre Pogačar, en el cambio de manos más dramático que el ciclismo mundial había presenciado en años.
+Santi levantó la cabeza y miró a Pogačar. Pogačar lo estaba mirando. Ninguno de los dos dijo nada. Pogačar tenía la cara gris, los ojos enrojecidos, y en el pelo, debajo del casco, una costra blanca de sal. Levantó un poco las cejas. Santi levantó un poco las suyas.
 
-*Cabina de RTVE, análisis post-etapa.*
+Veinticinco segundos.
 
-*— Lo que acabamos de ver no tiene comparación posible con nada de las últimas décadas. Una fuga cazada juntos, ataques cruzados sin ceder ni un metro, y un final decidido por centímetros después de cuarenta segundos de suspenso absoluto.*
+En Laureles, Carmen, sin darse cuenta, contaba en voz baja. *Veintiséis. Veintisiete.* Hernando le apretaba la mano tan fuerte que le dolían los anillos. No le dijo que la soltara.
 
-*— Y hay que decirlo con todas las letras: esta etapa va a quedar en la historia del Alpe d'Huez, junto a los nombres más grandes que subieron esta montaña. Reyes escribió el suyo hoy, en las condiciones más dramáticas posibles.*
+Treinta.
 
----
+En San José de la Montaña, en la cancha de microfútbol, con el proyector de la parroquia contra la pared blanca del colegio, cuatrocientas personas de Yarumal, de Santa Rosa, de Angostura, de San José, sentadas en el suelo de cemento y en las gradas y en los techos de los carros, no hacían ningún ruido. Valentina estaba en la primera fila, de pie, con la chinche roja en la mano, apretada en el puño.
 
-En la rueda de prensa oficial, con Santi vestido de amarillo por primera vez desde Foix, un periodista francés hizo la pregunta que resumía el sentimiento de toda Europa.
+Treinta y cinco.
 
-— ¿Cómo se procesa haber ganado la etapa más importante de tu carrera por centímetros, después de cuarenta segundos sin saber el resultado?
+Pogačar se rió. Fue una risa corta, sin sonido, de puro cansancio, con los hombros. Santi no supo de qué se reía. Se rió también.
 
-Santi se tomó un momento largo antes de responder, todavía visiblemente afectado por la magnitud física y emocional del esfuerzo.
+Cuarenta.
 
-— Esos cuarenta segundos fueron los más largos de toda mi carrera, más largos incluso que cualquier momento del Tourmalet —dijo, finalmente—. No sabía qué había pasado. Solo sabía que había dado absolutamente todo lo que tenía, y que fuera cual fuera el resultado, no me iba a quedar nada guardado con qué reprocharme.
+Y entonces el altavoz de la meta, que llevaba cuarenta segundos con un zumbido abierto, dijo un nombre.
 
-— ¿Qué significa este amarillo, comparado con cualquier otro de tu carrera? —preguntó otro periodista.
-
-— Significa que catorce meses después de estar tirado en un terraplén de los Pirineos, sin saber si iba a volver a competir, estoy acá, con el maillot amarillo del Tour de Francia, después de la etapa más dura que corrí en mi vida —dijo Santi, con la voz quebrada por una emoción que no intentó esconder—. No sé si hay palabras suficientes para explicar lo que esto significa.
-
-Pogačar, sentado junto a él, agregó algo antes de que la conferencia terminara.
-
-— Quiero decir una sola cosa —dijo Pogačar—. Perdí hoy, por el margen más pequeño posible, en el día más grande de mi carrera también, aunque el resultado no me favoreciera. Esto es exactamente lo que este deporte debería ser siempre. Gracias, Santiago, por hacerme parte de esto.
+*Reyes.*
 
 ---
 
-En Girona, Cano vio la etapa completa sin poder escribir una sola palabra en la libreta durante los cuarenta segundos de espera, con las manos temblando tanto que el bolígrafo se le cayó al suelo dos veces.
+No lo celebró. No pudo. Se dejó caer, sin más, al lado de la valla, sentado en el asfalto, con la bici encima de las piernas, y el hombre del chaleco naranja se agachó con él para que no se golpeara la cabeza. El ruido volvió. No volvió como ruido: volvió como algo físico, como un golpe de viento que te tumba.
 
-*Cano: No puedo ni escribir. Lloré. Lloré en serio, viendo eso.*
+Pogačar fue el primero en llegar. Se agachó delante de él. Le quitó la bici de encima de las piernas y la dejó apoyada en la valla con cuidado.
 
-*Santi: Yo también lloré, arriba de la montaña, cuando confirmaron el resultado. No hay nada de qué avergonzarse en eso.*
+— Una rueda.
 
-En Laureles, el gimnasio nuevo de la Fundación, repleto hasta desbordar según había anticipado Restrepo, estalló en un grito colectivo cuando el marcador finalmente confirmó el resultado, con Hernando y Carmen abrazados frente a la pantalla, rodeados de decenas de chicos del programa gritando el nombre de Santi con una euforia que ningún otro momento del año había generado.
+— No sé.
 
-— ¡GANÓ! —gritó Hernando, con lágrimas corriendo libremente por su cara, sin ningún intento de contenerlas frente a los chicos que lo rodeaban—. ¡GANÓ EL ALPE D'HUEZ!
+— Menos que una rueda. —Pogačar se sentó en el asfalto a su lado, con la espalda contra la valla, y estiró las piernas—. Un tubular. Medio tubular.
 
-Restrepo, también con los ojos húmedos, abrazó a Hernando en medio de la celebración general del gimnasio.
+Se quedaron sentados los dos en el suelo, uno al lado del otro, sin decir nada más, mientras los fotógrafos se peleaban por ponerse delante y los auxiliares intentaban hacerles sitio y nadie se atrevía a levantarlos. Por encima de las cabezas, en la pantalla, repetían la imagen de las dos ruedas una y otra vez.
 
-— Lo logró, Hernando —dijo Restrepo—. Después de todo, lo logró.
+— Dos —dijo Pogačar, al rato, sin mirarlo.
+
+Santi hizo la cuenta. Igual tiempo. Diez contra seis. Cuatro. Estaba a dos detrás. Ahora iba dos delante.
+
+— Dos —dijo.
+
+— Mañana otra vez aquí.
+
+— Mañana otra vez.
+
+— Dos veces. —Pogačar cerró los ojos con la cabeza apoyada en la valla—. Qué locura, Santiago. Qué locura.
+
+Arnheim llegó siete minutos después, con el grupo de los gregarios, y tuvo que saltar la valla para llegar hasta él. Se arrodilló en el suelo y le cogió la cara con las dos manos, sin decir nada, y apoyó la frente en la suya. Después vino Kuss, cojeando. Después Ganna, que no había subido con ellos, que había subido en el autobús de los últimos, y que apartó a dos fotógrafos con un brazo y se quedó de pie delante de Santi, enorme, tapándole el sol.
+
+— Lo vi en la tele de un bar en la curva dieciséis —dijo Ganna—. Me bajé de la bici. Me lo vi entero allí, con una cerveza en la mano. —Se secó la cara con el antebrazo—. No te lo voy a perdonar nunca, que me hayas hecho beber una cerveza en mitad de una etapa del Tour.
+
+---
+
+Mariana estaba en la fila de fotógrafos, al otro lado de la línea, con la acreditación del equipo colgada del cuello. Había estado tumbada en el suelo, en el asfalto caliente, con la cámara a ras de carretera, como los demás, y había disparado sin mirar. No sabía lo que había hecho. Durante los cuarenta segundos no miró la cámara. Miró la pantalla, como todos.
+
+Cuando el altavoz dijo el nombre, se quedó sentada en el asfalto con la cámara en el regazo, y no se levantó, y no lloró, y una fotógrafa holandesa que tenía al lado, que no la conocía de nada, le pasó un brazo por los hombros y se quedó así un rato con ella.
+
+Esa noche miró las fotos. Tenía ochenta y tres de los últimos cien metros. En ninguna se veía quién había ganado. En todas se veían los dos.
 
 ---
 
-Esa noche, en el hotel al pie del Alpe d'Huez, con el maillot amarillo colgado en el lugar más visible de la habitación, Santi se sentó junto a Mariana, todavía sin poder procesar del todo la magnitud de lo vivido esa tarde.
+En el podio le pusieron el amarillo por tercera vez en el Tour. Se lo había puesto en Foix y se lo había quitado el Tourmalet. Se lo había puesto en Le Lioran y se lo había quitado el Markstein. Ahora se lo ponía en el Alpe d'Huez, por dos segundos, la víspera del Alpe d'Huez.
 
-— Amarillo —dijo Santi, tocando la tela con una reverencia que no había mostrado con ningún otro maillot de la temporada—. En el Alpe d'Huez. Por centímetros.
+Remco había llegado a cincuenta y cuatro segundos. Seguía tercero, a cinco minutos cuarenta y cinco. En la zona mixta, un periodista belga le preguntó qué había sentido viendo el final en la pantalla de la meta.
 
-— Te vi cruzar la línea, y no supe si habías ganado hasta que vi tu cara, cuarenta segundos después —dijo Mariana—. Nunca sentí un silencio tan largo en toda mi vida.
+— Envidia. —Remco no se paró—. Y otra cosa que no sé cómo se llama.
 
-— Yo tampoco supe qué había pasado, hasta que escuché el rugido del público —admitió Santi—. Ese sonido me dijo todo antes que cualquier marcador oficial.
+En Laureles, Hernando escribió en el cuaderno. Le temblaba la mano y no le importó. *Etapa 19. Alpe d'Huez. Gana. Por un tubular. 40 segundos sin saber.* Y debajo: *Amarillo por 2".* Y debajo de eso, después de un rato largo, con el bolígrafo quieto encima del papel: *La curva siete. La cerveza.*
 
-Mariana lo abrazó con fuerza, sin preocuparse ya por el cansancio muscular, sintiendo la emoción compartida de un día que ninguno de los dos iba a olvidar jamás.
+Carmen lo leyó por encima del hombro.
 
-— Mañana hay revancha, en la misma montaña —dijo Santi, con una sonrisa cansada pero genuina—. Pogačar no se va a quedar tranquilo con esto.
+— ¿Qué es lo de la cerveza?
 
-— Lo sé —dijo Mariana—. Pero esta noche, solo por esta noche, dejá que esto sea suficiente. Ya ganaste algo que nadie te puede quitar, pase lo que pase mañana.
+— Una cosa que le conté una vez. —Hernando cerró el cuaderno—. Cuando tenía ocho años. No sé si se acuerda.
 
-Santi cerró los ojos, sintiendo el peso simbólico del maillot amarillo sobre una silla cercana, mientras afuera, el Alpe d'Huez entero seguía celebrando hasta bien entrada la madrugada, la montaña más mítica del ciclismo mundial convertida, por una noche, en el escenario del momento más grande de la carrera de Santiago Reyes Cardona.
+En Girona, en la residencia del equipo de desarrollo, la vecina del piso de abajo subió a quejarse a las once y media de la mañana porque alguien estaba gritando como si lo estuvieran matando. Cano le abrió la puerta con los ojos rojos y la cara mojada, y la vecina, que era una señora de setenta años con una bata de flores, lo miró, miró la tele por encima de su hombro, y le preguntó en catalán si había ganado el colombiano. Cano dijo que sí. La señora asintió, le dijo que se callara un poco, por favor, y se volvió a bajar.
 
 ---
+
+El hotel estaba en lo alto, en la estación, un chalet de madera con balcones de flores, y desde la ventana se veía el valle entero hundiéndose en la sombra y, abajo, muy abajo, las luces de Le Bourg-d'Oisans, donde mañana empezaba todo otra vez.
+
+Mariana había colgado el maillot amarillo en la puerta del armario. En la misma percha. Santi lo supo porque la reconoció: era la percha de alambre torcida del hotel del Markstein, que Mariana se había llevado en la maleta sin decirle nada, y que llevaba seis días viajando con ellos, vacía, envuelta en una camiseta.
+
+— ¿La trajiste?
+
+— Estaba esperando —dijo Mariana.
+
+Santi se sentó en la cama y se quedó mirando el maillot colgado de la percha torcida. No lo tocó. Afuera, en las calles de la estación, todavía se oía a la gente cantando, holandeses y colombianos y eslovenos mezclados, una canción que ninguno sabía en el idioma de los otros.
+
+Mañana, dos veces la misma montaña. Dos segundos.
+
+Se acostó sin apagar la lámpara, de lado, mirando la percha, y se quedó dormido así, mirándola, como un niño se duerme mirando el regalo que no quiere que se lleven por la noche.
