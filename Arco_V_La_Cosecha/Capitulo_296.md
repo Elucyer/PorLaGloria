@@ -1,213 +1,217 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 296 — La caída de Jonas (19-20 de julio de 2026)
+### Capítulo 296 — Neutralizados (19-20 de julio de 2026)
 
 ---
 
-*Champagnole-Plateau de Solaison, Francia. 19 de julio de dos mil veintiséis. Etapa 15, 183,9 km, montaña. Seguida del segundo día de descanso, 20 de julio.*
+*Champagnole-Plateau de Solaison, Francia. 19 de julio de dos mil veintiséis. Etapa 15, 183,9 km. Y segundo día de descanso, en Évian-les-Bains.*
 
 ---
 
-Con Pogačar de amarillo —Santi segundo a nueve segundos, Remco tercero a cinco minutos, Vingegaard cuarto a más de cinco minutos tras el fallido ataque de los Vosgos—, la decimoquinta etapa cerraba la segunda semana con un final en alto exigente antes del último día de descanso del Tour.
+Remco estaba sentado en el escalón de su autobús, en la plaza de Champagnole, con los codos en las rodillas y la gorra al revés, mirando el suelo entre las zapatillas. No firmaba autógrafos. No hablaba con nadie. Santi lo vio al pasar camino del podio de firmas y pensó que tenía la cara de alguien que ha tomado una decisión durante la noche y todavía no se la ha contado a su cuerpo.
 
-La reunión matutina tuvo el tono habitual de los días de montaña, con Rusconi repasando el perfil final hacia Plateau de Solaison, un ascenso constante de dificultad media que, según sus proyecciones, no debería alterar dramáticamente la pelea entre Santi y Pogačar.
+A los doce kilómetros, en la primera cuesta del Jura, saltó una fuga de catorce. A los quince, Remco saltó detrás con dos compañeros.
 
-— Nada que sugiera un ataque decisivo hoy, pero hay que estar atentos igual —dijo Rusconi—. Después de dos semanas de carrera, el desgaste acumulado puede generar sorpresas en cualquier terreno, por moderado que parezca en el papel.
+— Remco va —dijo Ferretti por la radio—. Con dos. Van a cruzar.
 
-Santi, con las piernas todavía sintiendo el esfuerzo de Le Markstein, asintió con la concentración habitual, sin saber que esa etapa iba a quedar marcada, para todo el pelotón, por algo completamente distinto a cualquier lectura táctica.
+Cruzaron. En el pelotón hubo un segundo de silencio y después un murmullo en seis idiomas. Un hombre a cinco minutos del amarillo, metido en la fuga del día en la última etapa de montaña antes de la crono.
 
-Ferretti, cerrando la reunión, agregó una última nota sobre la logística del día siguiente, el segundo y último descanso del Tour.
+— ¿Qué hacemos? —preguntó Arnheim.
 
-— Después de hoy, un día entero sin carrera —dijo Ferretti—. Aprovechen para recuperar lo que haga falta. La última semana va a ser la más dura de todas, con la crono y los Alpes esperando.
+— Nada. Es el amarillo el que tiene que perseguir. —Ferretti tardó un segundo—. Si UAE pide ayuda, se la damos. Si no la pide, nada.
 
-Arroyave, todavía procesando el ritmo de las últimas dos semanas, sonrió con el cansancio acumulado visible en la cara.
-
-— No puedo creer que ya estemos en la última semana —dijo Arroyave—. Se siente como si hubiéramos salido de Barcelona hace apenas unos días.
-
-— Y al mismo tiempo, como si hubiera pasado un año entero —agregó Buitrago, arrancando una risa cansada de todo el equipo.
+UAE no la pidió. Se puso delante con cuatro hombres y dejó la fuga entre dos y tres minutos durante cien kilómetros, como quien lleva un perro sujeto con una correa larga. Los pueblos del Jura pasaban con sus queserías y sus campanarios de tejas de colores, y luego el Jura se acabó, y el pelotón bajó hacia el valle del Arve, hacia los Alpes, que ya llenaban todo el horizonte delante de ellos, grises, con nieve en las crestas.
 
 ---
 
-La etapa transcurrió con normalidad durante la mayor parte del recorrido, con una fuga de seis corredores y el pelotón principal manteniendo un ritmo controlado, hasta que, a veinte kilómetros de meta, en una curva cerrada con mobiliario urbano al pie del ascenso final, ocurrió algo que cambió por completo el carácter de la jornada.
+Fue a veinte de meta, en la bajada hacia Bonneville, a sesenta y cinco por hora.
 
-Vingegaard, todavía luchando por recuperar algo de terreno después del golpe de los Vosgos, perdió el control de la rueda delantera en la entrada de la curva, cayendo con fuerza contra el asfalto y arrastrando en el mismo incidente a otros corredores, entre ellos Sepp Kuss y, del equipo UAE, a Isaac del Toro y Brandon McNulty.
+Santi iba en la octava posición, detrás de Ganna. Una curva a la derecha, larga, con una isleta de piedra en la salida y una señal de tráfico plantada en ella. Pasó. Detrás de él, oyó el ruido.
 
-*— ¡Caída en el pelotón! ¡Y parece grave, varios corredores en el suelo!*
+Una caída tiene un ruido. No se parece a nada. No es un golpe, es muchos golpes a la vez, metal contra asfalto, carbono contra metal, un roce largo como de tela rasgándose, y debajo, más bajo, algo que no es metal ni carbono ni tela. Santi lo había oído muchas veces. Lo había oído una vez desde dentro. No se giró. Sintió las manos frías en el manillar, de golpe, como si hubiera metido los dedos en agua de deshielo.
 
-*— Vingegaard está entre ellos, Laurent. No se mueve todavía.*
+— Caída —dijo Rusconi—. Atrás. Grande.
 
-En el pelotón de favoritos, varios metros por delante del lugar del accidente, Santi escuchó la confirmación por radio con un nudo en el estómago que reconoció de inmediato, un eco físico y directo de su propia experiencia dos años atrás.
+Después, nada. Diez segundos. Quince.
 
-— Vingegaard cayó —confirmó Rusconi, con la voz tensa—. Todavía no sabemos la gravedad. Kuss también está en el suelo.
+— Jonas. Jonas está en el suelo. —Otra pausa—. Y Sepp.
 
-En la cabina de RTVE, los dos comentaristas, que llevaban toda la etapa narrando con el tono relajado habitual de una jornada sin grandes sobresaltos, cambiaron de registro de inmediato.
+Santi se giró entonces. La carretera detrás de él estaba vacía hasta la curva. Más allá de la curva no se veía nada.
 
-*— Hay que decirlo con la seriedad que merece: no sabemos todavía la gravedad de esto. Pero la imagen de Vingegaard inmóvil en el asfalto no es una buena señal.*
+Pogačar iba a su izquierda. También se había girado. Se miraron. Pogačar tenía la boca entreabierta y los ojos muy quietos.
 
-*— Ojalá se confirme que es algo menor. Este pelotón ya vivió suficiente drama con caídas graves en los últimos años. No hace falta otro capítulo así.*
+— ¿Paramos? —dijo Pogačar.
 
-Del Toro y McNulty, los dos corredores de UAE involucrados en el mismo incidente, lograron levantarse con raspones visibles pero sin lesiones de mayor gravedad, continuando la etapa con el cuerpo dolorido pero funcional.
+— Paramos.
 
----
+Pogačar levantó la mano y se sentó en el sillín. Santi hizo lo mismo. Ganna, delante, lo vio por el rabillo del ojo y dejó de pedalear. En diez segundos el grupo entero de cabeza, cuarenta corredores, rodaba a treinta por hora, sin que nadie lo hubiera dicho, con la gente de las cunetas aplaudiendo sin entender qué aplaudían.
 
-El pelotón de cabeza, informado progresivamente de la magnitud del incidente, redujo el ritmo de manera espontánea, sin ninguna instrucción oficial de la organización, en un gesto de respeto que ya empezaba a ser costumbre en las grandes caídas del pelotón moderno.
+— ¿Y la fuga? —preguntó Arnheim.
 
-— Bajen el ritmo —dijo Santi, por radio, dirigiéndose tanto a su propio equipo como, indirectamente, a cualquiera que pudiera escucharlo en el canal compartido—. No quiero ganar tiempo así, con alguien tirado en el asfalto.
-
-Pogačar, rodando junto a él, asintió sin necesitar palabras, y el grupo completo de favoritos moderó la marcha durante varios minutos, mientras la ambulancia y el personal médico de la carrera llegaban al lugar exacto del accidente.
-
-Kuss, con raspones visibles pero consciente, se levantó por su propia cuenta minutos después, decidido a continuar la etapa pese al dolor evidente. Vingegaard, en cambio, permaneció en el suelo, con el equipo médico trabajando sobre él con una urgencia que no dejaba dudas sobre la gravedad del golpe.
-
-Kuss, subiéndose de nuevo a la bicicleta con el cuerpo dolorido, alcanzó al grupo principal varios minutos después, con la cara todavía contraída por el dolor de las abrasiones recientes.
-
-— ¿Cómo está Jonas? —preguntó Kuss, por radio, a Rusconi, apenas logró estabilizar el ritmo, con la voz cargada de una preocupación que trascendía cualquier rivalidad deportiva de años pasados.
-
-— Todavía lo están atendiendo, no tenemos más detalles por ahora —respondió Rusconi—. ¿Vos cómo estás?
-
-— Dolorido, pero entero —dijo Kuss—. Avisame apenas sepan algo más de él. Corrimos juntos muchos años. Esto no es fácil de ver, aunque ahora estemos en equipos distintos.
-
-Kuss, escuchando la respuesta incompleta, sintió una angustia que no tenía nada que ver con el dolor físico de sus propias heridas, pedaleando el resto de la etapa con la mente puesta más en su antiguo compañero caído que en cualquier resultado deportivo propio.
+— La fuga no sabe nada —dijo Ferretti—. Y aunque lo sepa. Está delante. Es su carrera.
 
 ---
 
-Remco, que se encontraba en un grupo ligeramente adelantado en el momento de la caída, aprovechó la neutralización táctica del pelotón principal para sumarse a una fuga reducida que, con el desarrollo de los acontecimientos, terminó definiendo la etapa.
+Kuss volvió al grupo en el pie de Solaison, cinco minutos después, con el culotte roto desde la cadera hasta la rodilla y la pierna en carne viva, brillando, llena de gravilla. Tenía el codo vendado de cualquier manera, con una gasa que el médico de la carrera le había puesto desde la ventanilla del coche. Se puso al lado de Santi sin decir nada.
 
-*Cabina de RTVE, tramo final.*
+— ¿Estás bien?
 
-*— Y mientras todo el pelotón procesa la gravedad de lo que acaba de pasar, Evenepoel sigue adelante, en la fuga, ajeno por completo al drama que se desarrolla a sus espaldas.*
+— Sí. —Kuss miraba al frente—. Jonas no se movía.
 
-*— No hay que juzgarlo por eso. Simplemente no tenía la información completa en el momento, y la carrera, técnicamente, sigue en marcha.*
+Santi no contestó. Empezaron a subir.
 
-Pogačar, que había escuchado por radio la confirmación de que Vingegaard ya estaba consciente y en manos del equipo médico, decidió, en los últimos cinco kilómetros, romper también la neutralización tácita del grupo principal, bridging solo hacia la fuga reducida con un esfuerzo que sorprendió incluso a su propio equipo.
+Solaison eran once kilómetros al nueve por ciento, sin un respiro, una carretera estrecha que trepaba en zigzag por una ladera de prados tan inclinados que las vacas parecían colgadas. Ni Pogačar ni Santi atacaron. No lo hablaron. Subieron uno al lado del otro, con del Toro detrás de su jefe, pálido, con la cadera ensangrentada y el maillot de UAE rasgado en el hombro, sin quedarse, sin pedir nada, y detrás los demás, un grupo de quince que se fue deshaciendo solo, por el peso de la pendiente, sin que nadie lo empujara.
 
-— No lo vamos a perseguir —confirmó Santi por radio, sin ninguna duda—. Que vaya. Si tiene ganas de correr después de lo que acabamos de ver, que corra.
+Seguía siendo una subida de once kilómetros al nueve. A ritmo, sin ataques, era igual de dura. Santi sentía las piernas del Markstein todavía metidas en los muslos, y el sudor le caía en los ojos, y en algún punto, a mitad de subida, se dio cuenta de que estaba sufriendo de verdad y de que no le importaba, porque estaba pensando en otra cosa: en una isleta de piedra, en una señal de tráfico, en una curva hacia Luz-Saint-Sauveur.
 
-Pogačar alcanzó al grupo de cabeza a dos kilómetros de meta, y en el sprint final superó a Remco por medio cuerpo, ganando la etapa con una autoridad que, en cualquier otro contexto, hubiera generado una celebración mucho más efusiva de la que finalmente mostró, consciente ya, para entonces, de la gravedad de lo ocurrido más atrás en la carretera.
+A tres de meta, Ferretti habló.
 
-Cruzó la línea sin levantar los brazos, con una expresión seria que contrastaba con la victoria conseguida, mirando hacia atrás en la carretera antes incluso de que el cronómetro terminara de confirmar su tiempo.
+— Remco va a ganar. Con casi dos minutos. Se pone a tres de Tadej.
 
-— No es el momento de festejar esto como cualquier otra victoria —dijo Pogačar, apenas bajó de la bicicleta, dirigiéndose a los primeros periodistas que se acercaron—. Gané la etapa, sí. Pero un compañero del pelotón está camino al hospital. Eso pesa más que cualquier celebración.
+— Que se ponga.
 
-Remco, segundo en el sprint, se acercó a Pogačar un momento después, sin ningún rencor deportivo por la derrota.
+— Lo digo para que lo sepas. —Ferretti hizo una pausa—. Mañana en la crono va a salir tercero, con tres minutos. Y es el mejor contrarrelojista que hay.
 
-— Hiciste bien en ir —le dijo Remco—. Yo también sentí que quedarme quieto, después de lo de Jonas, no tenía sentido. Mejor correr con eso adentro que rodar pensando en otra cosa.
+— Que se ponga —repitió Santi.
 
----
-
-Santi y Pogačar, con el resto del grupo de favoritos, cruzaron la meta varios minutos después, sin ninguna pelea real por los puestos de honor, con la clasificación general sin cambios entre ellos dos.
-
-En la zona de meta, la noticia oficial llegó pocos minutos después: Vingegaard sufría una fractura de clavícula, con abrasiones múltiples, y debía abandonar el Tour de inmediato para someterse a una cirugía en un hospital cercano.
-
-Santi, al recibir la confirmación, sintió una punzada de reconocimiento que no pudo evitar, un espejo directo de su propia experiencia dos años atrás en el Tourmalet.
-
-— Sé exactamente lo que está sintiendo ahora mismo —dijo Santi, en voz baja, más para sí mismo que para cualquiera que lo escuchara—. Ese momento exacto donde entendés que el Tour, tu Tour, se terminó de golpe, sin ningún aviso.
-
-Ferretti, escuchando el comentario, le puso una mano en el hombro.
-
-— Andá a verlo, si podés —dijo Ferretti—. Antes de que se lo lleven al hospital. Creo que necesita escuchar eso de alguien que ya pasó por lo mismo.
+Pogačar, a su lado, lo había oído todo. No dijo nada. En el último kilómetro, en las rampas finales, entre la gente que había llenado la cumbre durante todo el día y que ahora no sabía si gritar, se pusieron los dos delante del grupo y cruzaron la línea juntos, con del Toro dos metros detrás. Nadie levantó los brazos.
 
 ---
 
-Santi encontró a Vingegaard todavía en la zona médica, con el brazo inmovilizado y el rostro pálido por el shock y el dolor, esperando el traslado hacia el hospital.
+Remco había llegado un minuto y cincuenta segundos antes. Ganó solo, después de soltar a sus compañeros de fuga a cinco kilómetros de la cima, y cruzó la meta con un puño cerrado, a la altura del pecho, nada más. Cuando Santi llegó, Remco estaba de pie junto a la valla, con una toalla en la cabeza, buscándolo.
 
-— Jonas —dijo Santi, acercándose con cuidado.
+— ¿Jonas?
 
-Vingegaard lo miró, con una mezcla de dolor físico y una tristeza mucho más profunda que ningún analgésico podía tocar.
+— No sé.
 
-— Se terminó —dijo Vingegaard, con la voz quebrada—. Así, de la nada. Un segundo estaba peleando el podio, y al siguiente estoy acá, esperando una ambulancia.
+— Me lo dijeron en la radio a dos kilómetros. —Remco se quitó la toalla—. Yo no sabía nada. Yo iba delante, yo...
 
-— Lo sé —dijo Santi—. Sé exactamente lo que estás sintiendo. Yo estuve ahí, hace dos años, en una curva parecida a esta.
+— Ya sé. —Santi lo miró—. Ganaste bien.
 
-— ¿Y cómo se sigue después de esto? —preguntó Vingegaard, con una vulnerabilidad que rara vez mostraba en público.
+Remco se quedó un momento con la toalla en la mano, sin saber qué hacer con ella. Después asintió, una vez, y se fue hacia el podio.
 
-Santi se tomó un momento antes de responder, buscando las palabras que él mismo hubiera necesitado escuchar en ese momento exacto, dos años atrás.
+En Laureles, cuando la realización mostró la curva por primera vez, la isleta, la señal de tráfico y los cuerpos en el suelo, pasaron nueve segundos sin que el comentarista dijera ningún nombre. Hernando se levantó del sofá. No se dio cuenta de que se levantaba. Se quedó de pie con el cuaderno colgándole de una mano, abierto, mirando una pantalla llena de maillots de colores tirados en el asfalto, buscando uno.
 
-— Se sigue, un día a la vez, sin apurar nada —dijo Santi—. El cuerpo va a sanar más rápido de lo que la cabeza va a aceptar que ya sanó. Dale tiempo a las dos cosas. Y cuando estés listo para volver, vas a volver más fuerte de lo que eras antes. A mí me pasó así, y no tengo ninguna razón para pensar que a vos te va a pasar distinto.
+Carmen le cogió la otra mano.
 
-Vingegaard asintió, con los ojos húmedos que no intentó esconder del todo.
+— No es él.
 
-— Gracias, Santiago —dijo—. En serio.
+— No sé.
 
-— Cuando estés en Dinamarca, recuperándote, escribime —dijo Santi—. No hace falta que sea sobre ciclismo. A veces ayuda simplemente saber que alguien más entiende, sin necesitar explicar nada.
+— No es él, Hernando. Mírame. Va delante. Lo están enseñando delante. Mírame.
 
-El equipo médico, ya listo para el traslado, le indicó a Santi que debía retirarse para poder trasladar a Vingegaard con seguridad. Santi se apartó, pero antes de irse del todo, se giró una última vez.
-
-— Una cosa más, Jonas —dijo Santi—. Cuando tengas ganas de volver a correr, aunque falten meses, avisame. Te voy a estar esperando en alguna carretera, para lo que sea.
-
-Vingegaard sonrió, apenas, a pesar del dolor.
-
-— Gracias, Santiago —repitió, mientras el equipo médico terminaba de prepararlo para el traslado—. No lo voy a olvidar.
-
-Pogačar, que había esperado a cierta distancia sin querer interrumpir la conversación, se acercó también cuando Santi se alejó del área médica.
-
-— ¿Cómo está? —preguntó Pogačar.
-
-— Roto, en todo sentido —dijo Santi—. Pero va a volver. Los que de verdad quieren este deporte siempre vuelven.
-
-— Como vos —dijo Pogačar, con un respeto genuino en la voz.
-
-— Como yo —confirmó Santi.
+Hernando no la miró. Siguió mirando la pantalla hasta que el comentarista dijo: *Vingegaard*. Entonces se sentó. Se quedó sentado mucho rato sin escribir nada. Cuando por fin abrió el cuaderno, escribió solo: *Etapa 15. Cae Vingegaard. Pararon.*
 
 ---
 
-*Día de descanso, 20 de julio.*
+Esa noche, el comunicado de Visma llegó a las nueve y diez: fractura de clavícula izquierda, abrasiones múltiples, operación al día siguiente en Annecy. Abandona el Tour.
 
-El segundo y último día de descanso del Tour tuvo un ambiente distinto al primero, con la noticia de Vingegaard todavía pesando sobre todo el pelotón, incluso en los equipos que no tenían ninguna relación directa con el corredor danés.
+Kuss lo leyó en el comedor, con la pierna vendada estirada sobre una silla. Dejó el teléfono boca abajo y se quedó mirando el plato. Habían corrido juntos cinco años. Kuss había subido delante de él más puertos de los que podía contar.
 
-Rusconi, en la revisión médica matutina, aprovechó el momento para hablar con Santi sobre el impacto emocional de lo vivido el día anterior.
+— Mañana quiero ir a verlo —le dijo a Ferretti.
 
-— ¿Cómo estás, después de lo de ayer? —preguntó Rusconi, con una preocupación que iba más allá de los números habituales.
+Ferretti no lo pensó.
 
-— Removido, un poco —admitió Santi—. Verlo ahí, en el suelo, me llevó directo a esa tarde en el Tourmalet. Pero también sentí algo distinto esta vez: pude ayudar, en vez de ser el que necesitaba ayuda.
+— Te llevo yo.
 
-— Eso también es parte de haber sanado —dijo Rusconi—. Poder estar presente para otro, en un momento así, sin que te derrumbe a vos mismo.
+— Voy con ustedes —dijo Santi.
 
-Duarte, en un mensaje breve enviado a todo el equipo esa mañana, informó que la organización del Tour había confirmado que Vingegaard ya estaba estable después de la cirugía, con un pronóstico de recuperación de varios meses, similar en su naturaleza al que Santi mismo había enfrentado dos años atrás.
+Ferretti lo miró. Mañana era el día de descanso antes de la crono. Mañana era veinte de julio.
 
-— Igual que vos, casi al día —comentó Ferretti, leyendo el mensaje junto a Santi—. Va a tener un camino largo por delante.
+— Va bene —dijo—. Pero a las doce estás de vuelta en la mesa de masajes.
 
-— Ya sabe que no está solo en eso —dijo Santi—. Se lo dije ayer, y se lo voy a repetir todas las veces que haga falta.
+Antes de dormir, le llegó un mensaje de del Toro. Una foto: su cadera vista desde arriba, una gasa enorme, del tamaño de un plato, con una mancha marrón en el centro.
 
----
+*Del Toro: Ya me levanté, güey. Como tú.*
 
-Por la tarde, con el equipo completo aprovechando el descanso de la manera habitual, Santi escribió un mensaje largo a Hernando, contándole con detalle la conversación con Vingegaard en la zona médica.
+*Santi: Yo tardé más.*
 
-*Santi: Le dije las mismas cosas que vos me decías a mí, en el hospital de Tarbes. No sabía que las tenía tan guardadas hasta que las escuché salir de mi propia boca.*
-
-*Hernando: Esas palabras se guardan para siempre, una vez que las necesitás de verdad. Me alegra que hayas podido devolver algo de lo que recibiste, aunque sea a un rival.*
-
-*Santi: Rival en la carretera, nada más. Hoy, en esa zona médica, no había ninguna rivalidad. Solo dos personas que entendían lo mismo.*
-
-En Girona, Cano, que había seguido la etapa con la libreta abierta como cada día, se quedó sin palabras frente a la pantalla en el momento de la caída, incapaz de anotar nada durante varios minutos.
-
-*Cano: No sé qué escribir hoy. Se me hace raro anotar números después de ver algo así.*
-
-*Santi: No hace falta que anotes nada hoy. Algunos días, lo importante no se mide en segundos ni en vatios. Guardá la libreta, y mañana seguimos.*
-
-En Laureles, Hernando vio la caída con un nudo en la garganta que le devolvió, de golpe, cada segundo de angustia vivido dos años atrás en la misma posición, del otro lado de una carretera similar.
-
-— Se me heló la sangre, Carmen —dijo Hernando, todavía procesando la escena—. Por un instante, antes de que confirmaran quién era, pensé que podía ser Santiago otra vez.
-
-— A mí también —admitió Carmen, abrazándolo—. Menos mal que esta vez no fue así.
+*Del Toro: Ya sé. Por eso lo digo.*
 
 ---
 
-Esa noche, con el Tour retomando la marcha al día siguiente, Santi se sentó junto a Mariana en el balcón del hotel, procesando en silencio la magnitud de los dos últimos días.
+El veinte de julio amaneció con el lago Lemán liso como un espejo, sin una arruga, y la orilla suiza al otro lado azul y nítida, tan cerca que parecía que se podía ir nadando.
 
-— Fue un día raro, ayer —dijo Santi, finalmente—. Ganamos terreno en la general, sin quererlo, por algo que le pasó a otra persona. Se siente incómodo, aunque no hicimos nada mal.
+Dos años.
 
-— No ganaron nada que no fuera ya de ustedes por mérito propio —dijo Mariana—. Lo que le pasó a Vingegaard es una tragedia aparte, no un regalo. Nadie en su sano juicio confundiría esas dos cosas.
+Santi se despertó a las seis y lo supo antes de abrir los ojos. No lo dijo. Mariana, a su lado, tampoco. Bajó a desayunar y nadie dijo nada en la mesa, y supo que todos lo sabían porque nadie dijo nada con un cuidado excesivo, pasándose el pan y el café como si estuvieran en un velorio de alguien que no había muerto.
 
-— Lo sé —dijo Santi—. Pero igual pesa. Verlo ahí, tan parecido a como estuve yo, me recordó lo frágil que es todo esto, incluso cuando parece que todo está bajo control.
+Solo Arroyave, al levantarse, le apretó el hombro al pasar. Una vez. Fuerte.
 
-Mariana le tomó la mano, sin decir nada más, dejando que el silencio de la noche hiciera el resto del trabajo, mientras a lo lejos, en algún hospital de la región, Vingegaard empezaba su propio y largo camino de regreso, con las palabras de Santi todavía frescas en la memoria.
+En el coche hacia Annecy, Ferretti conducía y Kuss iba delante, con la pierna estirada. Santi iba detrás, mirando el lago desaparecer y aparecer entre los árboles. En un cruce vio un cartel azul: GENÈVE 32. Se le quedó en los ojos un rato después de pasarlo. Treinta y dos kilómetros. Ahí había pasado meses, en una habitación del cuarto piso con una ventana que daba a un aparcamiento, aprendiendo a mover los dedos de los pies.
 
-Antes de dormir, Santi recibió un último mensaje, esta vez del propio Vingegaard, enviado desde la habitación del hospital con la mano que todavía podía mover con libertad.
-
-*Vingegaard: Ya me instalaron en la habitación. Duele, pero menos de lo que pensé que iba a doler. Gracias por lo de hoy. En serio.*
-
-*Santi: Cuando quieras hablar, estoy acá. Descansá, Jonas. Lo peor ya pasó.*
-
-Guardó el teléfono, apagó la luz, y se quedó un momento más despierto, pensando en la extraña simetría de haber estado, dos años atrás, del otro lado exacto de esa misma conversación, y en lo distinto que se sentía ahora poder ofrecer, en vez de solo recibir, las palabras que tanto habían ayudado en su propio momento más oscuro.
+Nadie dijo nada en el coche. Ferretti puso la radio, una emisora francesa de música vieja, y la dejó baja.
 
 ---
+
+Vingegaard estaba en una habitación individual, sentado en la cama con el brazo izquierdo en cabestrillo contra el pecho y la cara llena de raspones con costras ya oscuras. Lo habían operado a las ocho. Tenía la mirada un poco lenta de la anestesia.
+
+Kuss entró primero. Santi se quedó en el pasillo, junto a una máquina de café que hacía un ruido de nevera vieja, y los oyó hablar en inglés, bajo, sin entender las palabras. Oyó a Kuss reírse una vez. Oyó un silencio largo.
+
+Después Kuss salió y le hizo un gesto con la cabeza.
+
+Santi entró. Vingegaard lo miró desde la cama.
+
+— Hoy hace dos años —dijo Vingegaard.
+
+Santi se quedó en la puerta.
+
+— Lo leí esta mañana. En el teléfono. —Vingegaard movió un poco el brazo bueno—. Estaba aquí tumbado sin poder dormir y lo leí. Y pensé: lo mío es una clavícula. No me voy a quejar delante de él.
+
+— Quéjate. —Santi se acercó a la cama—. Duele igual.
+
+— No duele igual.
+
+— Duele igual el primer día. —Santi se sentó en la silla de las visitas—. Después cada uno cuenta sus días.
+
+Vingegaard lo miró un rato largo. Tenía los ojos muy azules, muy claros, y una costra en la ceja que le daba un aire de boxeador.
+
+— ¿Cuántos contaste tú?
+
+— Quinientos setenta y ocho. Hasta Andalucía.
+
+Vingegaard cerró los ojos.
+
+— Yo voy a contar cuarenta. —Los abrió—. Y en cada uno me voy a acordar de que tú contaste quinientos setenta y ocho.
+
+No dijeron mucho más. Hablaron de la crono de mañana, de que Vingegaard la iba a ver desde la cama, de que el lago era bonito y el hospital feo. Al salir, Vingegaard levantó la mano buena desde la cama.
+
+— Mañana, a los quince minutos. —Se tocó la espalda con el pulgar, a la altura de los riñones—. Lo sé. Todo el mundo lo sabe. Que no te dé vergüenza.
+
+Santi se quedó con la mano en el picaporte.
+
+— No me da vergüenza.
+
+— Bien. —Vingegaard se recostó en la almohada—. A mí sí me daría.
+
+---
+
+A las doce estaba en la mesa de masajes. A las cinco salió con el equipo a rodar una hora junto al lago, en la bici de crono, a ritmo suave, y a los quince minutos sintió el aviso, una presión pequeña, una moneda apoyada en la vértebra. Se incorporó. Siguió. Rusconi, en el coche detrás, no dijo nada por la radio.
+
+Hernando llamó a las siete de la tarde, que eran las doce del mediodía en Laureles. No dijo nada de la fecha. Preguntó por la pierna de Kuss, por el danés, por la comida del hotel. Santi le contó lo de la clavícula, lo de los cuarenta días, lo de los quinientos setenta y ocho.
+
+Hernando se quedó callado.
+
+— Pa.
+
+— Aquí estoy.
+
+— Dos años hoy.
+
+— Ya sé, mijo. —La voz de Hernando se fue un poco y volvió—. Tu mamá prendió una vela esta mañana. No le digás que te conté. Dice que no es por el accidente. Que es por lo otro. Por lo que vino después.
+
+— Dígale que gracias.
+
+— Díselo tú. Está aquí al lado, haciendo como que no oye.
+
+Santi oyó a Carmen decir algo al fondo, algo que sonó a *bobo*, y oyó a Hernando reírse.
+
+Por la noche salió al balcón. El lago estaba negro y en la otra orilla brillaban las luces de Lausana, una cinta de luces amarillas que subía por la ladera. A la izquierda, mucho más lejos, donde el lago se estrechaba y se perdía, había un resplandor naranja en el cielo bajo. Ginebra. No se veía la clínica. No hacía falta.
+
+Mariana salió y se apoyó en la barandilla a su lado.
+
+— ¿Qué miras?
+
+— Dónde estaba.
+
+Mariana miró hacia el resplandor. No preguntó nada más. Se quedaron ahí hasta que empezó a refrescar, y después entraron, y Santi puso la alarma a las siete, y antes de dormirse se tocó la espalda con el pulgar, a la altura de la vértebra, como había hecho Vingegaard, y la dejó ahí un rato, como quien pone la mano sobre un perro que duerme.
