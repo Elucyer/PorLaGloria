@@ -1,203 +1,259 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 292 — Números y silencios (15 de julio de 2026)
+### Capítulo 292 — El terreno (15-17 de julio de 2026)
 
 ---
 
-*Vichy-Nevers, Francia. 15 de julio de dos mil veintiséis. Etapa 11, 161,3 km, llana.*
+*Vichy-Nevers, Nevers-Chalon-sur-Saône y Dole-Belfort, Francia. 15-17 de julio de dos mil veintiséis. Etapas 11, 12 y 13.*
 
 ---
 
-Con Santi de amarillo tras el Macizo Central —Pogačar segundo a tres segundos, Vingegaard tercero a tres minutos treinta y seis, Remco cuarto a cuatro minutos seis—, la undécima etapa ofrecía un día llano de transición, con el pelotón completo todavía procesando la magnitud de lo ocurrido el día anterior en los diez repechos del Macizo Central.
+Se despertó con las piernas llenas de arena mojada.
 
-La reunión matutina, más corta que de costumbre, tuvo un tono distinto: el equipo entero mostraba el cansancio físico de una etapa que había exigido un desgaste inusual incluso para los gregarios que no habían participado directamente en los ataques.
+No era dolor. Era peso. Se sentó en el borde de la cama y se quedó mirando los muslos como si fueran de otro, dos cosas que alguien le había prestado para la noche y se había olvidado de pasar a recoger. El maillot amarillo estaba colgado en la puerta del armario, igual que en Foix, y esta vez no se quedó mirándolo. Se lo puso después del desayuno sin pensarlo, como se pone uno la camisa del colegio.
 
-— Hoy no hace falta ningún plan complicado —dijo Rusconi, revisando el perfil completamente llano—. Protegemos el amarillo, cuidamos las piernas, y dejamos que el pelotón decida el sprint sin nuestra intervención.
+En el comedor del hotel de Vichy, que tenía lámparas de araña y un piano tapado con una sábana, los ocho comían en silencio. Tiberi fue el primero en hablar.
 
-Vingegaard, presente en el pensamiento de todos aunque ausente de la conversación directa del equipo, había perdido más de un minuto y medio el día anterior, una diferencia que su propio director deportivo describió, en una entrevista breve esa mañana, como "el momento en que empezamos a correr por el podio, no por la victoria".
+— Esta noche soñé que subía repechos. Uno detrás de otro. —Untó mantequilla en el pan—. Me desperté y estaba en la cama dando pedales.
 
-Santi, todavía sintiendo en el cuerpo el desgaste acumulado del día anterior, asintió con un cansancio que no intentaba disimular.
+— Eso es que todavía estabas en la etapa —dijo Kuss.
 
-— Hoy no tengo ni un ataque más en las piernas, la verdad —admitió, con una sonrisa cansada—. Menos mal que no hace falta.
+— Eso es que todavía estoy.
 
-Arroyave, sentado junto a él, aprovechó el momento distendido para bromear con Santi sobre el esfuerzo del día anterior.
+Rusconi entró con la tablet y no la encendió. La dejó boca abajo sobre la mesa.
 
-— Nunca te vi tan callado en un bus, después de una etapa, como ayer —le dijo Arroyave—. Ni para cenar tenías ganas de hablar.
+— Ayer gastaste más que en ningún día de tu vida. Lo tengo medido. —Miró a Santi—. Hoy no existes. Te metes en el medio del grupo, comes cada veinte minutos y no miras a nadie. Si alguien ataca, que ataque.
 
-— Nunca gasté tanto en un solo día, en toda mi carrera —admitió Santi—. Ni siquiera en el día que gané el Tour en 2023 sentí este nivel de vaciamiento total.
+— ¿Y si es Tadej?
 
-— Bueno, ahí tenés otra medalla invisible para agregar a la colección —dijo Arroyave, riendo—. La del día que dejaste todo, literalmente todo, en el asfalto.
-
-Ferretti, revisando la lista de corredores peligrosos del día, agregó una última instrucción antes de cerrar la reunión.
-
-— Ojo con el viento cruzado a mitad de etapa —dijo—. No queremos ningún susto por distracción, después de un día tan grande como el de ayer.
-
-Buitrago, todavía con el cuerpo pesado por el esfuerzo del Macizo Central, levantó la mano con una pregunta que resumía el sentimiento general de buena parte del equipo.
-
-— ¿Hay alguna sesión de recuperación específica hoy, después de la etapa? —preguntó Buitrago—. Siento las piernas distintas a cualquier otro día de este Tour.
-
-— Masaje doble para todos esta noche, y una cena con más carbohidratos de lo habitual —confirmó Rusconi—. Ayer exigimos algo que el cuerpo no está acostumbrado a dar, ni siquiera en un Tour. Hoy toca pagar esa cuenta con descanso, no con más esfuerzo.
-
-Tiberi, sentado junto a Buitrago, asintió con el mismo cansancio compartido.
-
-— Yo ni ataqué ayer y siento las piernas como si hubiera atacado seis veces —dijo Tiberi, arrancando una risa cansada del resto de la mesa—. No sé cómo hace Santi para sentirse mejor que nosotros.
-
-— No me siento mejor, che —dijo Santi, riendo—. Solo disimulo mejor el cansancio frente a las cámaras.
+— Tadej está igual que tú. —Rusconi se sirvió un café—. Peor. Él no sabía que iba a pasar.
 
 ---
 
-La salida de Vichy, bajo un cielo nublado que ofrecía un respiro bienvenido después de varios días de calor intenso, tuvo un desarrollo tranquilo, con una fuga de seis corredores saliendo temprano y el pelotón principal manteniendo un ritmo relajado durante buena parte de la mañana.
+Lo supo en la zona neutralizada, cuando todavía rodaban a paso de paseo entre los balnearios blancos y los parques con kioscos de música. Pogačar se le puso al lado con el arcoíris abierto hasta el esternón y lo miró de arriba abajo.
 
-*— Día de recuperación colectiva, después de la locura de ayer en el Macizo Central —dijo el comentarista de RTVE, con el pelotón avanzando en una fila cómoda por las llanuras del centro de Francia—. Toda Europa sigue hablando de los seis ataques de Reyes. Hoy, en cambio, toca simplemente digerir lo que vimos.*
+— ¿Desde cuándo?
 
-En el pelotón principal, Pogačar aprovechó la tranquilidad del día para acercarse a Santi, con una curiosidad genuina sobre los detalles técnicos del plan del día anterior.
+— ¿Desde cuándo qué?
 
-— ¿Cuántas veces lo entrenaron, ese patrón de ataques? —preguntó Pogačar.
+— Lo de ayer. Seis veces. Eso no se inventa en un día de descanso.
 
-— Meses —dijo Santi—. Desde febrero, en simulaciones de fatiga acumulada. Rusconi diseñó el protocolo pensando específicamente en un terreno como el de ayer.
+Santi tardó en contestar.
 
-— Impresionante trabajo de tu preparador —admitió Pogačar—. Voy a tener que revisar qué estamos haciendo nosotros distinto, o peor, para el resto del Tour.
+— Desde febrero.
 
-Del Toro, rodando cerca de ellos con el resto del grupo, se sumó brevemente a la conversación, todavía procesando el esfuerzo del día anterior en sus propias piernas.
+— Febrero. —Pogačar asintió despacio, como si confirmara algo que ya sospechaba—. Yo en febrero estaba en Emiratos comiendo dátiles.
 
-— Yo no dormí bien anoche, pensando en esos ataques —admitió del Toro—. Cada vez que cerraba los ojos veía el perfil de esos diez repechos otra vez.
+— Ya lo sé. Te vi en Instagram.
 
-— Bienvenido al club de los que no van a olvidar esta etapa en mucho tiempo —dijo Pogačar, con una media sonrisa que no ocultaba del todo el propio desgaste—. Yo tampoco dormí demasiado, la verdad.
+Pogačar se rió de verdad, con la cabeza hacia atrás, y dos corredores de Lidl se giraron a mirarlo.
 
-Remco, unos metros más adelante, escuchó parte de la conversación sin sumarse directamente, pero con una expresión que sugería que también él seguía procesando la magnitud de lo ocurrido el día anterior.
+— No me lo vas a hacer dos veces.
 
-— A este ritmo, no sé si me va a alcanzar con correr mi propia carrera prudente —le dijo a su director deportivo, por radio, en un tono más bajo del habitual—. Capaz hay que arriesgar algo más, antes de que sea demasiado tarde.
+— No. —Santi miraba al frente—. La segunda va a ser otra cosa.
 
----
+Pogačar no contestó. Se quedó a su lado unos metros más, y después, cuando bajaron la bandera, se dejó caer hacia su equipo sin despedirse.
 
-El viento cruzado anticipado por Ferretti llegó a mitad de etapa, generando un abanico breve que el pelotón resolvió sin sobresaltos, con todos los favoritos de la general manteniéndose atentos pero sin ningún incidente relevante.
+La etapa fue lo que Rusconi había pedido: nada. Una fuga de tres bretones que nunca tuvo más de dos minutos, el Allier ancho y lento a la derecha, campos de trigo ya cortado con las pacas redondas tiradas como fichas de un juego que nadie había terminado. Ferretti había anunciado viento de costado a mitad de etapa y el viento no llegó; los árboles de las cunetas estuvieron quietos toda la tarde, y Arnheim, que se había pasado la mañana estudiando los mapas de las rachas, pareció casi decepcionado.
 
-— Todos adelante, todos a salvo —confirmó Rusconi por radio, con el alivio habitual de esos momentos—. Bien hecho, equipo.
+Vingegaard iba en la cola del grupo, rodeado de sus amarillos y negros, sin hablar con nadie. En una cuesta corta, a sesenta de meta, Santi lo vio por encima del hombro: la boca cerrada, la mirada en el asfalto, a un metro de la rueda de su gregario. Había perdido más de dos minutos en el Macizo Central. Iba tercero, a tres minutos treinta y seis. Iba como un hombre que hace cuentas y no le salen.
 
-Christen, en su primer paso por un abanico real de Tour, sintió el nerviosismo propio de la inexperiencia, aunque logró mantenerse en el grupo correcto gracias a la guía constante de Arnheim a su lado.
-
-— Quedate pegado a mi rueda, sin pensar en nada más —le había dicho Arnheim, segundos antes de que el viento partiera el pelotón—. Yo leo el terreno, vos solo seguime.
-
-— Entendido —dijo Christen, con la voz tensa por la concentración—. Gracias por la ayuda.
-
-— Para eso estamos —dijo Arnheim—. El día que vos tengas la experiencia, vas a hacer lo mismo por algún corredor más joven que venga atrás.
-
-Los últimos treinta kilómetros, con la fuga ya prácticamente neutralizada, vieron organizarse a los equipos de sprint para la disputa final, con varios velocistas de segundo nivel buscando su oportunidad en un día donde Merlier, con las piernas todavía cargadas de sus dos victorias anteriores, no se perfilaba como el favorito claro.
-
-*Cabina de RTVE, últimos kilómetros.*
-
-*— Y aquí llega el momento decisivo, con un sprint que parece más abierto que los anteriores. Merlier no se ve con la misma frescura de días atrás.*
-
-*— Oportunidad para alguno de los sprinters secundarios, entonces. Este tipo de días, con el favorito lógico algo desgastado, suelen dar sorpresas.*
-
-El sprint final, disputado en una recta amplia a las afueras de Nevers, lo ganó Søren Wærenskjold con una potencia que sorprendió a buena parte del pelotón, superando a Olav Kooij en los últimos metros en una definición reñida que mantuvo en vilo a la organización hasta la confirmación del fotofinish.
+Ganó Wærenskjold en una recta ancha a la entrada de Nevers, con un sprint que pareció empezar demasiado pronto y no terminó nunca. Santi entró en el grupo, a la cola, con las piernas todavía de arena. Tres segundos sobre Pogačar. Igual que por la mañana.
 
 ---
 
-En la zona de meta, con la clasificación general sin ningún cambio, Wærenskjold celebró su primera victoria de etapa en un Tour de Francia con una emoción que no intentó ocultar frente a las cámaras.
+Julián llamó esa noche, cuando Santi ya estaba en la cama con las piernas en alto contra la pared.
 
-— Nunca imaginé ganar una etapa así, en un Tour tan dominado por la pelea de la general —dijo Wærenskjold, todavía con la respiración entrecortada—. Aproveché que Merlier no estaba en su mejor día, y el equipo hizo un trabajo perfecto para colocarme en la posición correcta.
+— ¿Sabés qué hora era acá cuando atacaste la sexta vez?
 
-Su director deportivo, presente en la conferencia, agregó una perspectiva más técnica sobre la victoria.
+— Las diez y media.
 
-— Llevamos toda la temporada trabajando este tipo de finales con Søren —dijo el director—. Hoy todo se alineó: la fatiga general del pelotón, el posicionamiento perfecto, y una lectura precisa del momento exacto para lanzar el sprint. No fue casualidad, aunque se sienta como un golpe de suerte desde afuera.
+— Las diez y veintiocho de un martes. —Julián hablaba rápido, como cuando tenía algo guardado—. En la oficina pusieron el final en el proyector de la sala de juntas. Mi jefe es hincha de Millonarios y no sabe ni qué es un puerto de tercera, y cuando cruzaste la meta se paró encima de la silla. Encima de la silla, Santi.
 
-Un periodista noruego, compatriota del ganador, le preguntó por su opinión sobre el duelo que dominaba las portadas de toda Europa.
+— ¿Y vos?
 
-— Desde adentro del pelotón, se siente todavía más grande de lo que se ve por televisión —dijo Wærenskjold—. Ayer, viendo pasar a Reyes y Pogačar atacándose repecho tras repecho, sentí que estaba presenciando algo que voy a contar durante el resto de mi carrera.
+— Yo me fui al baño a llorar como un bobo. No le digás a nadie.
 
-Kooij, llegando segundo por muy poco margen, aceptó la derrota con deportividad, aunque con cierta frustración visible por lo ajustado de la definición.
+Santi se rió con los ojos cerrados.
 
-— Un día más donde no fue suficiente —dijo Kooij, encogiéndose de hombros—. Wærenskjold estuvo mejor colocado en el momento exacto. Así es el sprint, a veces se gana por centímetros y a veces se pierde por los mismos centímetros.
+— Otra cosa. —Julián bajó la voz—. Restrepo me mandó un video. Lo de la chinche.
 
-Un periodista le preguntó si el desgaste del pelotón, después del Macizo Central, había cambiado la dinámica del sprint respecto a etapas anteriores.
+— Ya sé lo de la chinche.
 
-— Totalmente —confirmó Kooij—. Los trenes no estaban tan afinados como en días anteriores. Se notaba el cansancio general, incluso en los equipos de sprint puro. Eso abrió la puerta a sorpresas como la de hoy.
+— No sabés lo de la niña. Valentina. La movió hasta Le Lioran y después no se quería ir de la pared. Se quedó ahí parada, con el dedo encima, como si la chinche se fuera a escapar. Restrepo la tuvo que llevar de la mano a la pista. —Pausa—. Y después a Restrepo se le ocurrió que los pelados hicieran seis ataques seguidos en la pista. Para que vieran.
 
----
+— ¿Y?
 
-*Cabina de RTVE, análisis post-etapa.*
+— Al tercero estaban todos tirados en el pasto pidiendo agua. Uno vomitó. Dice Restrepo que es el mejor día que ha tenido el gimnasio desde que abrió.
 
-*— Día tranquilo en la general, como se esperaba, con una victoria merecida para Wærenskjold, que viene demostrando una progresión constante durante toda la temporada.*
+Santi se quedó callado un rato. Por la ventana entraba el ruido de una terraza, cubiertos, una mujer riéndose en francés.
 
-*— Y mañana, otro día llano, antes de que el recorrido empiece a inclinarse de nuevo hacia el terreno ondulado en los días siguientes. El pelotón va a aprovechar este pequeño respiro antes de que la carrera vuelva a ponerse seria.*
+— Quiero hacer un episodio de eso —dijo Julián—. De la chinche. De los pelados. No del Tour. De eso.
 
-En la rueda de prensa oficial, breve dado el carácter tranquilo de la jornada, un periodista alemán aprovechó la ocasión para preguntarle a Santi sobre la gestión del cansancio acumulado, un tema que empezaba a preocupar a varios equipos de cara a la tercera semana.
+— Hacelo.
 
-— Después de un esfuerzo como el de ayer, ¿cómo se maneja la fatiga en los días siguientes? —preguntó el periodista.
+— ¿No te molesta?
 
-— Con paciencia, y confiando en el trabajo de Rusconi —dijo Santi—. El cuerpo necesita procesar lo que le pedimos ayer. Hoy, simplemente, dejamos que eso pase, sin exigir nada extra.
+— Hacelo. —Santi abrió los ojos—. Pero a la niña no la pongás a hablar si no quiere.
 
-— ¿Preocupa la crono de la tercera semana, sabiendo que ahí tu posición aerodinámica puede jugar en contra? —insistió el periodista, tocando un tema que la prensa llevaba semanas especulando.
-
-Santi se tomó un segundo antes de responder, consciente de que cualquier palabra sobre ese tema específico iba a generar titulares al día siguiente.
-
-— Es un desafío real, no lo voy a negar —dijo, finalmente—. Pero ya lo sabíamos desde antes de empezar este Tour. Vamos a llegar a esa etapa preparados para minimizar el daño, no sorprendidos por algo que no habíamos anticipado.
+— No la voy a poner a hablar. —Julián se rió—. Va a hablar sola. Ya la oí. No para.
 
 ---
 
-En Girona, Cano vio la etapa tranquila con menos intensidad que la anterior, aprovechando el día sin sobresaltos para procesar, con más calma, todo lo que había presenciado el día anterior en el Macizo Central.
+El jueves, el pelotón cruzó Borgoña entre viñedos alineados como renglones de un cuaderno, colinas enteras peinadas en la misma dirección, con muros bajos de piedra y casitas de herramientas en las esquinas de las parcelas y nombres pintados en los portones que Santi había visto en etiquetas de botellas de restaurante y nunca había pensado que fueran sitios. Hacía calor seco. En los pueblos olía a bodega, a madera vieja y a algo dulce y agrio que no supo nombrar.
 
-*Cano: Todavía estoy asimilando lo de ayer. Releí mis notas tres veces esta mañana. Seis ataques es una locura que no sé cómo explicarle a nadie que no lo haya visto.*
+A esa hora, en Laureles, eran las siete de la mañana y Hernando estaba colando el café cuando sonó el teléfono.
 
-*Santi: No hace falta que lo expliques del todo. Algunas cosas de este deporte se entienden mejor viviéndolas que contándolas. Vos ya viviste bastante este año, aunque haya sido desde una pantalla.*
+— Firmamos ayer —dijo Restrepo, sin saludar—. El terreno. En Yarumal.
 
-*Cano: Es verdad. Igual, con estas notas, algún día voy a poder explicarle a algún pibe más joven que yo lo que significó ver esto en vivo. Como un testigo, más que como un simple espectador.*
+Hernando dejó la olleta sobre la estufa apagada.
 
-*Santi: Esa es exactamente la actitud correcta. Guardá todo. Nunca se sabe cuándo esas notas van a servir para algo más grande de lo que imaginás ahora.*
+— ¿Cuál?
 
-En Laureles, Restrepo organizó una pequeña charla informal con los chicos de la Fundación sobre la etapa del día anterior, aprovechando el interés genuino que había despertado entre los más jóvenes del programa.
+— La bodega vieja de los Ochoa, la que da a la plaza de ferias. Tiene patio. Tiene un lote atrás donde cabe una pista. El techo hay que tumbarlo, pero las paredes aguantan. —Restrepo respiraba como si hubiera subido una escalera—. Los papeles estaban desde mayo. El notario se fue de vacaciones. Ayer volvió y firmamos a las cuatro de la tarde, con el sol dando en la ventana, y yo pensando que el muchacho estaba en Francia sin saber nada.
 
-— ¿Ustedes podrían atacar seis veces seguidas, en una sola sesión de entrenamiento? —les preguntó Restrepo, con una sonrisa desafiante.
+Hernando no dijo nada. Carmen salió del cuarto en bata, con el pelo recogido de cualquier manera, y lo vio de pie junto a la estufa con el teléfono en la oreja y la otra mano apoyada en el mesón.
 
-— ¡Sí! —gritaron varios al mismo tiempo, con la confianza despreocupada de la infancia.
+— ¿Qué pasó?
 
-— Vamos a probarlo esta tarde, entonces —dijo Restrepo, riendo—. Aunque les advierto que no va a ser tan fácil como se ve en la televisión.
+Hernando levantó un dedo. *Espere.*
 
-La sesión, improvisada en la pista de tierra detrás del gimnasio nuevo, terminó con la mayoría de los chicos rendidos después del tercer intento, entre risas y quejas exageradas que Restrepo filmó con el teléfono para mandárselas después a Santi.
+— ¿Cuándo se empieza? —preguntó.
 
-*Restrepo: Mirá el nivel de resistencia de la próxima generación. Tres ataques y ya piden agua.*
+— La primera piedra en agosto. Cuando él vuelva. Si quiere venir.
 
-*Santi: Jajaja, decíles que a esa edad yo tampoco aguantaba más de dos. Que sigan entrenando, que el tiempo hace el resto.*
+— Va a querer.
 
----
+Colgó. Se quedó mirando el café, que ya no salía humo. Carmen le puso la mano en la espalda.
 
-Esa noche, en el hotel de Nevers, con el equipo completo recuperándose del desgaste acumulado de los últimos días, Santi encontró un momento de calma para llamar a Julián, con quien no hablaba en persona desde antes del inicio del Tour.
+— En Yarumal —dijo Hernando—. Al lado de la plaza de ferias.
 
-— Seis ataques —dijo Julián, apenas atendió la llamada—. Ya tengo medio guion armado para el próximo episodio del podcast, apenas termine el Tour.
+— El pueblo de Andrés.
 
-— Todavía falta mucho Tour para eso, Julián —dijo Santi, riendo—. No adelantes conclusiones.
+— El pueblo de Andrés.
 
-— No adelanto nada —dijo Julián—. Solo digo que, pase lo que pase de acá en adelante, ya tenés material de sobra para un capítulo entero. La gente en Colombia habla de otra cosa que no sea esto.
-
-— ¿Cómo se vive allá, todo esto? —preguntó Santi, con curiosidad genuina.
-
-— Como algo que no se veía desde 2023, honestamente —dijo Julián—. Bares llenos a las seis de la mañana para ver una crono por equipos. Profesores suspendiendo clases para poner la transmisión en el salón. Es otro nivel de atención, comparado con el año pasado.
-
-Santi se quedó en silencio un momento, procesando la dimensión de algo que, desde adentro de la carrera, era difícil de medir con precisión.
-
-— Gracias por contarme eso —dijo, finalmente—. A veces necesito que alguien de afuera me recuerde lo que esto significa, más allá de los segundos y las etapas.
-
-— Para eso están los amigos, Santiago —dijo Julián—. Descansá. Mañana hay otra etapa, y algo me dice que la necesitás tranquila, después de la locura de esta semana.
-
-Antes de despedirse, Julián agregó algo que llevaba días queriendo mencionar, con el tono más serio que solía reservar para las conversaciones realmente importantes.
-
-— Che, una cosa más —dijo Julián—. Restrepo me contó lo de la chinche en el mapa de la Fundación. Estuve pensando en hacer un episodio especial del podcast sobre eso, sobre lo que representa este Tour para los chicos del programa, más allá del resultado deportivo. ¿Te parece bien, o preferís que no mezcle esas dos cosas?
-
-Santi lo pensó un momento, sopesando la idea con el mismo cuidado que aplicaba a cada decisión que involucraba a la Fundación.
-
-— Me parece perfecto —dijo, finalmente—. De hecho, creo que es exactamente el tipo de historia que debería contarse más, en vez de tanto número y tanta clasificación. Armalo con calma, sin apuro. Cuando el Tour termine, va a haber tiempo de sobra para grabarlo bien.
-
-— Así lo voy a hacer —confirmó Julián—. Buenas noches, campeón. Nos vemos en un rato, la caravana se filtra hasta acá con cada trasnochada.
+No le escribió a Santi enseguida. Esperó, como esperaba siempre, a que terminara la etapa. Se sentó en el sofá con el café frío y el cuaderno cerrado sobre las rodillas, y vio a su hijo pasar entre los viñedos de Borgoña en una pantalla de cuarenta pulgadas, una mancha amarilla en mitad de un río de colores, y no escribió nada en el cuaderno en toda la mañana.
 
 ---
 
-Rusconi, revisando los datos de recuperación de todo el equipo antes de irse a dormir, se detuvo un momento en los números específicos de Santi, comparándolos con los proyectados semanas atrás.
+A treinta de meta, Arroyave se fue para adelante.
 
-— Frecuencia cardíaca en reposo, un poco elevada esta noche, pero dentro de lo esperado después de un esfuerzo como el de ayer —anotó Rusconi, en su propio registro privado—. Mañana debería normalizarse, si el descanso funciona como corresponde.
+Esta vez nadie le dijo nada por la radio. Santi lo vio salir por el lateral derecho con Tiberi a la rueda y meterse entre los trenes de los velocistas como si fuera uno de ellos, codo con codo con gente que pesaba quince kilos más. En los últimos kilómetros de Chalon, una avenida larga junto al Saona con plátanos de sombra y gente encaramada en los semáforos, Santi lo perdió de vista.
 
-Cerró la laptop y se quedó un momento pensando en el perfil de las etapas que se aproximaban, con el Macizo Central ya superado con éxito y los Vosgos, todavía a varios días de distancia, esperando como el próximo gran examen del recorrido.
+Ganó Merlier. Su tercera del Tour. Levantó un solo brazo, el derecho, sin girar la cabeza, como un hombre que firma un cheque.
 
-— Un día a la vez —se dijo a sí mismo, repitiendo la frase que llevaba meses usando como mantra personal—. Un día a la vez, hasta que ya no quede ningún día más por correr.
+Arroyave entró quinto.
 
-Afuera, en el pasillo del hotel, el resto del equipo empezaba a dispersarse hacia sus propias habitaciones, con el cansancio compartido de una semana entera que, de a poco, empezaba a acercarse a su ecuador, y con la certeza silenciosa de que lo mejor y lo más difícil de ese Tour, probablemente, todavía estaba por llegar.
+En la zona de meta estaba sentado en el bordillo, con el casco entre las rodillas y la cara roja hasta las orejas, sin decir nada. Merlier pasó a su lado camino del podio, se detuvo y le tendió la mano para levantarlo.
+
+— Te dije. Top cinco.
+
+— Me dijo con un poco más de oficio.
+
+— Pues ya tienes un poco más de oficio. —Merlier lo dejó de pie y se fue sin mirar atrás.
+
+Arroyave se quedó parado en medio del vallado, entre los fotógrafos y los masajistas, con la mano todavía abierta. Santi llegó caminando con la bici.
+
+— Quinto —dijo Arroyave—. Quinto en un sprint del Tour, parce. Yo. Que en la Porvenir no sabía ni dónde poner las manos en una bajada.
+
+— Me ganaste la Porvenir igual.
+
+— Por cuatro segundos. —Arroyave se rió—. No me lo vas a dejar de recordar nunca.
+
+— Vos sos el que lo recuerda.
+
+---
+
+El mensaje de Hernando llegó en el bus, mientras Koen limpiaba las cadenas en el aparcamiento con un cepillo de dientes y el olor del desengrasante se metía por las rejillas.
+
+*Hernando: Restrepo firmó ayer el terreno del segundo gimnasio. En Yarumal, la bodega vieja junto a la plaza de ferias. Primera piedra en agosto. Dice que si querés estar.*
+
+Santi lo leyó dos veces. Después buscó a Cano en los contactos y lo llamó, aunque sabía que a esa hora en Girona Cano estaría rodando con los del equipo de desarrollo.
+
+Contestó al cuarto tono, jadeando. Se oía viento y el chasquido de un cambio.
+
+— ¿Pasó algo?
+
+— Restrepo compró un terreno para otro gimnasio.
+
+— Ah, bueno. —Cano jadeó otra vez—. Qué bien. ¿Dónde?
+
+— En Yarumal. La bodega de los Ochoa.
+
+Del otro lado dejó de oírse el viento. Cano se había parado. Santi oyó un coche pasar cerca, el clic de una zapatilla saliendo del pedal.
+
+— ¿La de la plaza de ferias?
+
+— Esa.
+
+Cano no dijo nada durante tanto rato que Santi miró la pantalla para ver si se había cortado.
+
+— Ahí bajábamos los sábados a ver llegar los camiones del ganado —dijo al fin—. Con mi abuelo. Nos sentábamos en el muro de esa bodega. Yo tenía seis años.
+
+— Primera piedra en agosto.
+
+— Voy a estar. —Cano carraspeó—. Aunque me tenga que ir nadando.
+
+Colgaron sin despedirse. Santi se quedó con el teléfono en la mano, mirando por la ventana del bus a Koen, que había terminado con las cadenas y ahora pasaba un trapo por los cuadros, uno por uno, despacio, como quien peina a un niño.
+
+---
+
+El viernes fue el día más largo del Tour: doscientos cinco kilómetros desde Dole hasta Belfort, saliendo del llano por el Jura, entre bosques de abetos y prados de vacas montbéliardes con los cencerros sonando en las curvas, pueblos de tejados grises y fuentes de piedra con flores. Doscientos cinco kilómetros sin un solo puerto que importara, y con los Vosgos esperando al día siguiente al final de todo.
+
+Se fue una fuga de once y nadie la persiguió. Ganna y Kuss se turnaron delante del pelotón a un ritmo de domingo, sin tirar, solo poniéndose ahí para que nadie más tuviera que hacerlo. Hubo un rato, en la mitad de la etapa, en que Santi se dio cuenta de que llevaba veinte minutos sin pensar en nada. Ni en Pogačar, ni en los segundos, ni en el Markstein. Solo en la rueda de Ganna y en el ruido de los cencerros. Le pareció un lujo tan grande que tuvo miedo de que se acabara si lo pensaba, y se acabó.
+
+Remco se le puso al lado en una recta entre abetos, con el maillot abierto y la cara quemada por tres semanas de sol.
+
+— Mañana Tadej juega en casa.
+
+— Ya lo sé.
+
+— Ganó en el Markstein hace tres años. Conoce cada bache. —Remco bebió de un bidón sin dejar de mirarlo—. Ustedes dos se van a destrozar mañana y yo voy a estar detrás mirando.
+
+— ¿Y eso te gusta?
+
+— No. —Remco tiró el bidón vacío a la cuneta—. Pero por una vez no soy yo el que se destroza.
+
+Se fue hacia su equipo. Santi pensó que era la frase más honesta que le había oído en tres semanas.
+
+Ganó Mauro Schmid, desde la fuga, en un sprint de cinco en las afueras de Belfort, al pie de la ciudadela, con el gran león de piedra mirando desde la roca hacia una Alemania que no se veía. El pelotón llegó nueve minutos después, entero. Santi seguía de amarillo. Tres segundos.
+
+---
+
+En la reunión de la noche, Rusconi puso el perfil del día siguiente en la pared del salón del hotel y se quedó un rato callado, con el láser apagado en la mano.
+
+— El Col du Haag. —Encendió el puntero—. Once kilómetros. Carretera estrecha de bosque, asfalto rugoso, pendientes al ocho, al nueve, con un tramo al once en el medio. Arriba, una bajada técnica de seis kilómetros y después el Markstein, que no es un puerto: es un final. Un kilómetro al seis, curva, recta, línea.
+
+— ¿Empedrado? —preguntó Buitrago—. Leí que tenía un tramo empedrado.
+
+— Leíste mal. —Rusconi ni lo miró—. Asfalto malo. Eso es todo. No te inventes problemas que no tienes. Ya tienes uno de verdad.
+
+Señaló el último kilómetro.
+
+— Él va a atacar aquí. Siempre ataca aquí en este tipo de final. Tú lo sabes. Él sabe que tú lo sabes. —Apagó el puntero—. Mañana no se trata de leerlo. Se trata de cuánto le queda a cada uno después de ayer, de anteayer y del martes.
+
+Nadie preguntó nada más.
+
+---
+
+Mariana lo esperaba en la habitación con el portátil abierto en la cama. Había pasado el día con el equipo de comunicación, en el coche de prensa, y tenía cuatrocientas fotos de las que le gustaban tres.
+
+— Mira esta.
+
+Era una foto de la mañana, en la salida de Dole: un niño de unos ocho años con una gorra de un equipo que ya no existía, subido a los hombros de su padre, con los ojos cerrados. No miraba a nadie. Detrás, desenfocado, pasaba el pelotón.
+
+— ¿Por qué tiene los ojos cerrados?
+
+— Le pregunté al papá. —Mariana cerró el portátil—. Dijo que el niño quería oír cómo suena el pelotón. Que en la tele no suena igual.
+
+Santi se tumbó a su lado. Pensó en el ruido del pelotón, que él ya no oía, de tanto estar dentro: el zumbido de doscientas cadenas, el siseo de los neumáticos, los gritos en seis idiomas, los frenos. Un niño con los ojos cerrados en la cuneta oía algo que él había olvidado que existía.
+
+El teléfono vibró en la mesilla.
+
+*Hernando: Restrepo pregunta si de verdad vas a estar en la primera piedra. Dice que no quiere organizarla si no venís. Yo ya le dije que sí, pero quiere oírlo de vos.*
+
+*Santi: Decile que ahí voy a estar. Gane o pierda.*
+
+Dejó el teléfono boca abajo. Mariana ya se había dormido, con el brazo encima del portátil cerrado.
+
+A nueve mil kilómetros, en la pared de un gimnasio de San José de la Montaña, un niño cuyo nombre Santi no sabía había movido esa tarde la chinche roja hasta Belfort, y se había quedado en el borde derecho del mapa, casi fuera de Francia, apretada contra la frontera como si quisiera seguir.
