@@ -1,161 +1,155 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 281 — La víspera (2-4 de julio de 2026)
+### Capítulo 281 — La víspera (2-3 de julio de 2026)
 
 ---
 
-*Barcelona, España. 2-4 de julio de dos mil veintiséis.*
+*Barcelona, España. 2-3 de julio de dos mil veintiséis.*
 
 ---
 
-El Tour de Francia 2026 arrancaba, por primera vez en su historia reciente, con una salida completa en territorio español — Barcelona entera convertida, durante tres días, en la capital temporal del ciclismo mundial, con la crono por equipos recién programada para el sábado, todavía a dos días de distancia de la presentación oficial que abría, formalmente, la semana de fiesta previa a la carrera más larga y más esperada de la temporada.
+La presentación de equipos fue el jueves a las seis y media de la tarde, en la avenida de Gaudí, con la Sagrada Família a un lado, llena de grúas, y el recinto de Sant Pau al otro, con sus cúpulas de cerámica verde brillando al sol bajo. Hacía treinta y dos grados. La gente llevaba desde el mediodía pegada a las vallas, con abanicos de cartón que repartía un patrocinador y banderas de todos los colores, y cuando pasaba un equipo por la pasarela el ruido rebotaba en las fachadas como en un cañón.
 
-La presentación oficial de equipos se hizo el jueves 2 de julio, a las seis y media de la tarde, sobre la avenida de Gaudí, entre el recinto modernista de Sant Pau y la Sagrada Família, con los veintidós equipos del pelotón desfilando uno por uno ante una multitud que Duarte calculó, sin exagerar demasiado, en más de ochenta mil personas — "la más grande que vi nunca para una presentación de Tour".
+Santi esperó su turno detrás del escenario, entre cables y cajas de luces, con los otros siete en fila. Arnheim le arreglaba el cuello del maillot a Tiberi. Soler hacía estiramientos de gemelos contra un andamio. Ganna, que medía casi dos metros, miraba la multitud por encima de todos con cara de no creérselo.
 
-Santi subió al escenario con el resto de la escuadra de ocho, y cuando el presentador leyó su nombre, el rugido del público —una mezcla de acentos españoles, colombianos, y de toda Europa reunida en una sola ciudad por una sola razón— se sostuvo más tiempo del protocolar, obligando al presentador a esperar antes de continuar.
+— ¿Cuántos hay? —le preguntó Kuss a Duarte.
 
-— Catorce meses después del Tourmalet —dijo el presentador, cuando el ruido finalmente bajó—, Santiago Reyes vuelve a una salida de Tour de Francia como uno de los grandes favoritos. Señoras y señores, el regreso más esperado del pelotón mundial.
+— La policía dice ochenta mil.
 
-Detrás del escenario, esperando su turno de bajar hacia la zona de firma de autógrafos, Santi se encontró un momento con Ferretti, que llevaba puesta, por primera vez en meses, una expresión que no era la de cálculo táctico habitual.
+— ¿Y tú qué dices?
 
-— Hace un año, en esta misma época, no sabíamos si esto iba a pasar nunca —dijo Ferretti, mirando la multitud desde un costado del escenario—. Y ahora estás acá, con veintidós mil personas gritando tu nombre en un idioma distinto cada minuto.
+— Que no he visto nada igual. —Duarte se secó la frente con un pañuelo—. Ni en Florencia.
 
-— Todavía me cuesta creerlo del todo —admitió Santi.
+Subieron. El presentador leyó los nombres uno por uno, y cuando llegó al último, el ruido se volvió otra cosa. No terminaba. Santi se quedó en el centro del escenario sin saber dónde poner las manos, oyendo su nombre en acentos que no sabía distinguir, catalán, francés, paisa, alguien que gritaba *¡Reyes, carajo!* desde la primera fila con una bandera de Colombia atada al cuello como una capa. El presentador tuvo que esperar con el micrófono bajado.
 
-— Creelo —dijo Ferretti—. Porque a partir de mañana, esa multitud va a esperar que lo confirmes con la bicicleta, no con las palabras. Pero eso ya lo sabés mejor que nadie.
+— Casi dos años después del Tourmalet —dijo, cuando pudo—, Santiago Reyes vuelve a la salida del Tour.
 
-Un poco antes, cuando le tocó el turno a UAE Team Emirates XRG, Santi había visto a del Toro subir al escenario junto a Pogačar, con la escuadra completa del equipo detrás — confirmación pública de que Isaac también correría este Tour, no como gregario de lujo, sino con ambición propia de podio, tal como lo había anticipado toda la primavera.
+Al bajar, Ferretti lo esperaba al pie de la escalera, fuera de la vista del público, con las manos en los bolsillos.
 
-La escuadra completa bajó del escenario media hora después, hacia una zona reservada donde el equipo entero, incluidos los que no viajaban en la escuadra de ocho pero habían acompañado la presentación desde Girona por videollamada grupal, celebró el momento con una copa de cava que Duarte había conseguido, según explicó, "por las buenas y por las malas, con la organización del Tour".
+— Hace un año no sabíamos si esto iba a pasar.
+
+— Todavía no me lo creo.
+
+— Créetelo esta noche. —Ferretti le puso una mano en la nuca—. Mañana ya no lo quieren oír. Lo quieren ver.
+
+Antes, cuando había pasado UAE, Santi había visto desde un lateral a del Toro subir detrás de Pogačar, con el pelo recién cortado y la mandíbula apretada, y había pensado en una pradera con vacas detrás de una cerca eléctrica.
 
 ---
 
-Al día siguiente, viernes 3 de julio, con la ciudad todavía resonando de la fiesta de la presentación, se organizó en la sala de prensa oficial del Tour la única conferencia conjunta de toda la carrera: Pogačar, Vingegaard y Santi, sentados en la misma mesa por primera vez desde Como, con Remco Evenepoel un asiento más allá, completando el cuarteto que toda Europa llevaba meses esperando ver junto.
+El viernes, la organización juntó a los cuatro en la sala de prensa del Palau de Congressos: Pogačar, Vingegaard, Remco y Santi, por primera vez en la misma mesa. Detrás tenían un panel con el logo del Tour y una foto gigante del Tourmalet que alguien no había pensado bien. Santi se sentó de espaldas a ella.
 
-Fue Pogačar quien rompió el hielo, antes de que ningún periodista hiciera la primera pregunta.
+Pogačar habló antes de que nadie preguntara nada.
 
-— Antes de que empiecen —dijo Pogačar, mirando a Santi con una media sonrisa—, quiero decir algo. Nueve meses de columnas de prensa hablando de nosotros dos sin que nos hayamos cruzado en una sola carretera. Se terminó. Bienvenido a la fiesta de verdad.
+— Nueve meses de periódicos hablando de nosotros dos sin vernos en una carretera. —Miró a Santi y sonrió—. Ya está. Bienvenido.
 
-— Llegué con hambre —dijo Santi—. Espero que la fiesta esté a la altura de lo que se escribió sobre ella.
+— Vengo con hambre.
 
-Vingegaard, más callado que los otros dos, esperó su turno con la paciencia que lo caracterizaba.
+— Lo sé. Leo los resultados.
 
-— Yo vengo de ganar un Grand Tour hace un mes —dijo, cuando le tocó hablar—. Algunos van a decir que eso me deja cansado para esto. Yo prefiero pensar que me deja con la confianza de saber exactamente cómo se siente ganar tres semanas seguidas, en este mismo momento del año.
+Vingegaard esperó su turno con las manos juntas sobre la mesa. Tenía todavía en la cara la marca del sol del Giro, un moreno de corredor que se cortaba en seco en la frente.
 
-Remco, el último en hablar, esperó un silencio deliberado antes de tomar el micrófono.
+— Dicen que el Giro me deja cansado. —Se encogió de hombros—. Yo creo que me deja sabiendo cómo se gana una grande. Este año ya lo hice una vez.
 
-— Todos hablaron de los otros tres —dijo Remco, con una calma que no ocultaba del todo la ironía—. Yo solo voy a decir una cosa: en Como terminé segundo, detrás de Tadej, delante de Santiago. Nadie mencionó mi nombre en ninguna de las columnas de esta primavera. Prefiero que sea así. Voy a dejar que la carretera hable por mí, como siempre debió ser.
+Remco esperó. Dejó pasar un silencio demasiado largo antes de inclinarse sobre el micrófono.
 
-La sala se quedó en un silencio cargado, hasta que un periodista italiano rompió el hielo con la primera pregunta formal, dirigida a los cuatro por igual.
+— Todos han hablado de los otros. Solo voy a decir una cosa. En Como fui segundo. Detrás de Tadej. Delante de Santiago. —Hizo una pausa—. En toda la primavera nadie ha escrito mi nombre en una columna. Me parece bien. Así no tengo que contestar a nadie hasta que hable la carretera.
 
-— ¿Alguno de ustedes cuatro está dispuesto a nombrar, hoy, a quién considera su rival principal de esta carrera?
+La sala se quedó callada. Un periodista italiano rompió el silencio preguntando a los cuatro quién era su rival principal.
 
-Pogačar fue el primero en responder, sin dudar.
+— Todos. —Pogačar se rascó la oreja—. Pero si tengo que elegir uno, el que más ganas tengo de ver de cerca en la montaña es Santiago.
 
-— Todos son mis rivales —dijo—. Pero si tengo que elegir uno solo, elijo al que tengo más ganas de ver de cerca en la montaña. Ese es Santiago. Nueve meses esperando esto.
+— Es mutuo.
 
-— Es mutuo —dijo Santi, sin necesitar pensarlo.
+— Yo no elijo —dijo Vingegaard—. Elíjanlo ustedes dentro de tres semanas.
 
-— Yo elijo no elegir —dijo Vingegaard, con la sonrisa mínima de quien disfruta la ambigüedad—. Prefiero que ustedes lo decidan después de ver las tres semanas completas.
+Remco no contestó. Bebió agua.
 
-Remco no respondió esa pregunta específica, y su silencio, según escribieron después media docena de periodistas, dijo más que cualquier frase que hubiera podido pronunciar.
+Al final, un francés con gafas de pasta les preguntó qué iban a recordar de esa carrera dentro de veinte años, pasara lo que pasara. Pogačar hizo una broma sobre las piernas. Vingegaard dijo que a su hija. Remco dijo que dependía.
 
-Un periodista francés, hacia el final de la conferencia, hizo la pregunta que cerró la sesión con una nota distinta a todo lo anterior.
+Santi tardó.
 
-— Para los cuatro: ¿qué van a recordar de esta carrera, sea cual sea el resultado, dentro de veinte años?
+— Que estuve. —Miró la mesa, no a la sala—. Hace un año no sabía si iba a poder decir eso.
 
-Santi fue el primero en responder esta vez.
+Nadie hizo otra pregunta.
 
-— Voy a recordar que estuve acá —dijo, simplemente—. Que después de todo lo que pasó, volví a estar en esta mesa, compitiendo por lo más grande que existe en este deporte. Eso, gane o pierda, ya es más de lo que hace un año pensaba que iba a poder decir nunca.
+En el pasillo, cuando se dispersaban hacia los coches de cada equipo, Pogačar lo alcanzó y caminó a su lado unos metros, con las manos en los bolsillos del chándal.
 
-La sala entera se quedó en silencio un momento, incluso Remco, incluso Pogačar, reconociendo en esa respuesta algo que trascendía la rivalidad deportiva pura.
+— Eso del final. ¿Lo decías en serio o era para la prensa?
 
-Al salir de la sala, ya lejos de los micrófonos oficiales, Pogačar alcanzó a Santi en el pasillo, caminando a su lado un tramo corto antes de que cada uno se separara hacia su propio equipo.
+— En serio.
 
-— Esa respuesta que diste, al final —dijo Pogačar—. La dijiste en serio, no como estrategia de prensa.
+— Ya. —Pogačar miró al suelo—. Esta mañana se lo dije a los míos. Estos dos años, un Tour sin ti de verdad no era el Tour. Ahora sí.
 
-— La dije completamente en serio —confirmó Santi.
-
-— Me alegra que estés acá para decirla —dijo Pogačar, con una seriedad que contrastaba con la ligereza habitual de sus intercambios—. Se lo dije a mi propio equipo esta mañana: un Tour sin vos compitiendo de verdad nunca hubiera sido lo mismo, estos últimos dos años. Ahora sí va a ser lo que se supone que tiene que ser.
+Se pararon en la puerta. Afuera esperaban dos coches con el motor en marcha y una nube de fotógrafos detrás de una cinta.
 
 — Mañana empieza —dijo Santi.
 
-— Mañana empieza —confirmó Pogačar, extendiendo la mano—. Que gane el mejor, y que los dos sepamos, al final, que lo dimos todo.
+— Mañana. —Pogačar le tendió la mano—. Que gane el mejor. Y que al final los dos sepamos que no nos guardamos nada.
 
-Se dieron la mano en el pasillo vacío, sin cámaras ni periodistas alrededor, en un gesto que ninguno de los dos hubiera podido replicar de la misma forma frente a un micrófono.
-
----
-
-Esa noche, en la habitación del hotel, con el ruido de Barcelona todavía filtrándose por la ventana, Santi abrió el archivo de audio que Julián le había entregado meses atrás, en la cena de fin de año en Laureles — la cápsula de tiempo con los mensajes grabados de cada persona importante de su vida, guardada específicamente para esa noche.
-
-— ¿Estás seguro de que querés escucharlo ahora? —preguntó Mariana, sentándose junto a él en la cama.
-
-— Estoy seguro —dijo Santi—. Julián dijo que era para la víspera del Tour. Es esta noche.
-
-Presionó play, y la voz de Rodrigo llenó la habitación primero, con el humor de siempre disfrazando algo más profundo, seguida de Restrepo hablando de los niños de la fundación, de Carmen diciendo que estar vivo siempre había sido suficiente, de Hernando cerrando con la frase sobre un día a la vez convertido en un año entero que valió la pena. Y finalmente, la voz de Mariana, grabada meses atrás, prometiendo que su elección de quedarse nunca había sido un sacrificio.
-
-Cuando terminó el último mensaje, Santi se quedó en silencio un momento largo, con los ojos húmedos que no intentó esconder.
-
-— Grabado hace siete meses, y todavía dice exactamente lo que necesitaba escuchar hoy —dijo, finalmente.
-
-— Julián sabía lo que hacía, guardando esto para esta noche específica —dijo Mariana.
-
-Santi se levantó de la cama y caminó hasta la ventana, mirando las luces de Barcelona todavía activas a esa hora, con el murmullo lejano de la ciudad celebrando la llegada del Tour.
-
-— ¿Sabés qué es lo más raro de todo esto? —dijo Santi, sin darse vuelta—. Que hace exactamente un año, para estas fechas, yo estaba en Laureles, sin poder pedalear más de treinta minutos seguidos, preguntándome si algún día iba a volver a sentir esto.
-
-— ¿Y ahora? —preguntó Mariana, acercándose a la ventana también.
-
-— Ahora estoy en Barcelona, con la escuadra de ocho más fuerte que tuve nunca, a doce horas de la salida del Tour de Francia —dijo Santi—. Si alguien me hubiera dicho eso hace un año, no le hubiera creído ni una palabra.
-
-— Yo tampoco te hubiera creído, la verdad —admitió Mariana—. Pero acá estamos.
-
-Se quedaron un rato más en la ventana, en silencio, mirando la ciudad, hasta que Santi rompió el silencio con algo que llevaba pensando desde la conferencia de prensa.
-
-— ¿Viste la cara de Remco, cuando dijo lo de que nadie mencionó su nombre? —preguntó Santi.
-
-— La vi —dijo Mariana—. Se notó que le dolía, aunque lo dijera con calma.
-
-— Le debo algo de Como que todavía no le pagué —dijo Santi—. Se lo dije en marzo, y todavía lo pienso. En algún momento de este Tour, si se da la oportunidad, se lo voy a pagar en la carretera.
-
-— ¿Cómo? —preguntó Mariana.
-
-— Todavía no sé —admitió Santi—. Pero lo voy a saber cuando llegue el momento. Siempre lo supe, este año, cuando llegó el momento.
+Se dieron la mano dentro, donde los fotógrafos no llegaban.
 
 ---
 
-Antes de dormir, Santi recibió un último mensaje, esta vez de Hernando, que llevaba los dos últimos días siguiendo todo por streaming desde Laureles, con Carmen a su lado.
+Esa noche, en la habitación del hotel, Santi sacó el teléfono y buscó un archivo que llevaba seis meses sin tocar. Julián se lo había dado en Laureles, en la cena de fin de año, con una condición: que lo abriera la víspera del Tour, y no antes.
 
-*Hernando: Vimos todo, estos dos días. La presentación del jueves, la rueda de prensa de hoy, todo. Tu mamá lloró cuando el presentador dijo lo del Tourmalet. Yo también, un poco, aunque no se lo diga a nadie más que a vos.*
+— ¿Ahora? —Mariana estaba sentada en la cama con las piernas cruzadas, quitándose los pendientes.
 
-*Santi: Mañana empieza de verdad, papá.*
+— Julián dijo la víspera. Es hoy.
 
-*Hernando: Mañana empieza, sí. Pero quiero que sepas algo, antes de que arranque: pase lo que pase en estas tres semanas, ya ganaste algo que ningún resultado te puede quitar. Volviste. Eso ya es la victoria más grande de tu carrera, y las que vengan después, buenas o malas, se construyen sobre esa base.*
+Le dio al play.
 
-*Santi: Gracias, papá. Te aviso cómo sale la crono de mañana.*
+Primero Rodrigo, con la voz más ronca que antes de la operación, haciendo un chiste malo sobre el maillot amarillo y un aguacate que Santi no entendió y que lo hizo reír igual. Después Restrepo, desde el gimnasio, con niños gritando detrás. Después Carmen, que solo dijo que estar vivo siempre había sido suficiente y que lo demás era ganancia, y que se pusiera bloqueador. Después Hernando, despacio, como dictando, hablando de un día a la vez que se había convertido en un año entero. Y al final una voz que Santi no esperaba.
 
-*Hernando: Ahí voy a estar, con el cuaderno abierto, como siempre.*
+*"Santi. Soy yo. Te grabo esto en el baño de tus papás porque es el único sitio sin ruido. Solo quiero decirte que quedarme nunca fue un sacrificio. Ni un día. Ahora sal y gana. O no ganes. Me da igual. Pero sal."*
 
-En su propio hotel, a pocas cuadras del de Santi, Seixas grabó una nota de voz que se guardó para sí mismo, sin enviarla a nadie, más como un ritual privado que como un mensaje.
+Mariana se tapó la cara con las manos.
 
-*"Mañana empieza mi primer Tour de Francia. Todavía no sé si estoy listo para pelear la general contra estos cuatro, pero voy a correr cada etapa como si lo estuviera. Reyes, Pogačar, Vingegaard, Remco. El nivel que tengo que alcanzar está ahí, en esa carretera, y esta vez lo voy a medir con mi propio cuerpo, no desde una pantalla."*
+— Se me había olvidado que grabé eso.
 
-En su hotel del equipo UAE, del Toro hizo algo parecido, aunque con destinatario esta vez: le escribió a Santi un último mensaje antes de la salida, breve, sin necesitar más palabras.
+— A mí no.
 
-*Del Toro: Suerte mañana. Nos vemos en la carretera, esta vez de verdad, no solo en los mensajes. Voy a estar cerca, aunque sea peleando por otra cosa.*
+Se quedaron un rato sin hablar. Por la ventana entraba el ruido de Barcelona a las once de la noche, motos, un grupo cantando algo en la calle, una sirena lejos. Santi fue hasta la ventana y se quedó mirando las luces del Eixample, en cuadrícula, hasta el mar.
 
-*Santi: Gracias, Isaac. Que gane el mejor de los dos, cuando se crucen los caminos.*
+— Hace un año estaba en Laureles haciendo series de diez minutos en el rodillo —dijo, sin girarse—. Diez minutos. Y después me tenía que acostar.
 
-En Girona, Cano se quedó despierto hasta tarde, con la libreta azul abierta sobre las piernas, escribiendo la última entrada antes de la salida del Tour más esperado de la temporada.
+— Me acuerdo.
 
-*3 de julio de 2026. Mañana empieza el Tour sin mí en la carretera, pero con todo lo que aprendí este año viajando con el equipo hasta Barcelona, en la cabeza. El año que viene, distinto. Esta noche, guardo esta espera también, como todo lo demás.*
+— Y mañana salgo con el mejor equipo que he tenido en mi vida.
 
-Santi guardó el teléfono, apagó la luz, y se quedó despierto un rato más, con Mariana ya dormida a su lado, pensando en Pogačar, en Vingegaard, en Remco, en del Toro y en Seixas corriendo su propio Tour a pocos kilómetros de distancia, en Cano viendo la carrera desde Girona con la libreta azul lista, en Rusconi calculando números en algún hotel cercano, en su padre despierto en Laureles con el cuaderno de tapas gastadas abierto sobre las piernas.
+Mariana se acercó y se puso a su lado.
 
-Mañana empezaba el Tour de Francia más esperado en años. Y por primera vez desde el Tourmalet, Santi se durmió sin ningún miedo real adentro — solo la impaciencia tranquila de quien, después de un año entero construyendo, finalmente estaba listo para descubrir hasta dónde alcanzaba todo lo construido.
+— Viste la cara de Remco. —No era una pregunta.
 
-Afuera, Barcelona seguía despierta hasta tarde, con banderas de una docena de países colgadas de los balcones del centro, con las terrazas llenas de aficionados discutiendo pronósticos que ningún experto podía calcular con certeza, con la ciudad entera vibrando de una expectativa que llevaba meses construyéndose, carrera tras carrera, columna tras columna, sin que nadie hasta esa noche hubiera podido verla completa en una sola carretera.
+— Le duele que nadie lo nombre.
 
-Mañana, por fin, todas las vías paralelas se iban a juntar. Y nadie, ni siquiera los cuatro hombres que las habían recorrido durante toda la primavera, sabía todavía, con certeza, hacia dónde las iba a llevar el camino compartido que empezaba al amanecer.
+— Le debes algo de Como.
+
+— Ya sé. —Santi apoyó la frente en el cristal, que estaba tibio—. No sé todavía cómo. Pero cuando llegue el momento lo voy a saber.
 
 ---
+
+Hernando escribió pasada la medianoche. En Laureles serían las cinco de la tarde.
+
+*Hernando: Vimos todo. La presentación, la rueda de prensa. Su mamá lloró cuando dijeron lo del Tourmalet. Yo un poquito. Pero eso no se lo diga a nadie.*
+
+*Santi: Mañana empieza, pa.*
+
+*Hernando: Ya sé. Aquí voy a estar con el cuaderno.*
+
+A seis calles, en otro hotel, Seixas grabó una nota de voz que no le mandó a nadie.
+
+*"Primer Tour. No sé si estoy listo para pelear con esos cuatro. Voy a correr como si lo estuviera. Esta vez lo mido con las piernas, no en una pantalla."*
+
+Del Toro sí mandó un mensaje.
+
+*Del Toro: Mañana nos vemos de verdad. Ya no en el teléfono.*
+
+*Santi: Por fin.*
+
+En Girona, Cano estaba sentado en la cama de su habitación de la residencia, con la libreta azul abierta sobre las rodillas y la ventana abierta por el calor.
+
+*3 de julio. Mañana empieza el Tour sin mí. Lo voy a ver entero desde aquí. El año que viene, otra cosa. Esta noche guardo también esta espera.*
+
+Santi apagó la luz. Mariana ya respiraba despacio a su lado. Abajo, en la calle, alguien seguía cantando, más lejos, cada vez más lejos, hasta que ya no se distinguía si era una canción o el ruido de la ciudad. Pensó en los cuatro de la mesa, en del Toro, en Seixas, en Cano con su libreta, en Hernando con su cuaderno a ocho mil kilómetros. Pensó que tenía que tener miedo y no lo encontró. Encontró otra cosa, más impaciente.
+
+Se durmió antes de ponerle nombre.

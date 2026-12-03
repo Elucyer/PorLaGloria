@@ -8,140 +8,140 @@
 
 ---
 
-El bloque final antes del Tour arrancó el veintidós de junio con una sesión que Rusconi llevaba meses diseñando: una simulación completa de tercera semana, cinco días consecutivos de entrenamiento con volumen creciente, terminando cada jornada con un esfuerzo específico a la intensidad exacta que Rusconi proyectaba para las etapas decisivas de julio.
+— Esto no es entrenar —dijo Rusconi el lunes a las siete, en el aparcamiento de la sede, con el aliento todavía oliendo a café—. Esto es fabricar el cansancio de la etapa diecinueve. Cinco días. Cada día más largo que el anterior, y al final de cada uno, cuando ya no les quede nada, veinte minutos a ritmo de Alpe d'Huez. Va a doler de una forma que no conocen.
 
-— Esto no es entrenamiento normal —le advirtió Rusconi a todo el equipo, la mañana del primer día—. Esto es fabricar, artificialmente, el cansancio que el cuerpo va a sentir en la etapa diecinueve de un Tour real. Va a doler de una forma distinta a cualquier otra cosa que hicieron este año.
+Cano levantó la mano desde atrás, como en el colegio.
 
-Santi, escuchando la advertencia con la misma seriedad que aplicaba a cada palabra de Rusconi desde enero, sintió, por primera vez en meses, algo parecido a los nervios genuinos de antes de una carrera importante.
+— ¿Por qué ahora y no antes?
 
-— ¿Por qué ahora, y no antes? —preguntó Cano, sentado un poco más atrás.
+— Porque antes te habría roto la primavera. El cuerpo no aguanta dos fondos así tan cerca. —Rusconi se subió la cremallera del cortavientos—. Esto lo tengo apuntado en el calendario desde el dos de enero. A esta hora. En este aparcamiento.
 
-— Porque hacerlo antes hubiera arruinado el pico de forma para las carreras de primavera —dijo Rusconi—. El cuerpo no puede sostener dos picos de fatiga extrema en la misma temporada, tan cerca uno del otro. Todo esto estaba calculado desde el primer día de enero, incluyendo el momento exacto de este bloque.
+El primer día fueron cinco horas. El segundo, seis. El tercero, seis y media con Rocacorba al final dos veces, la segunda a umbral, con la carretera estrecha entre encinas y el sol de junio cayendo a plomo sobre el asfalto que olía a alquitrán blando. Santi terminó con la boca llena de sal y las piernas haciendo un ruido sordo cada vez que bajaba una escalera. No sentía algo así desde los peores meses de la vuelta, en el invierno de 2025, cuando cada sesión era una pregunta sin respuesta.
 
----
-
-El tercer día del bloque, con las piernas ya cargadas de un cansancio que Santi no sentía desde los peores días de la reconstrucción de 2025, Rusconi programó una sesión específica en el túnel de viento de Ginebra, revisando la posición aerodinámica que iba a usar en la crono decisiva del Tour, aunque todavía no supieran, con exactitud, en qué etapa iba a caer esa crono dentro del recorrido.
-
-— La posición sigue siendo un problema, en cierto sentido —admitió Rusconi, revisando los datos en la pantalla del túnel—. No por el CdA, que mejoramos muchísimo desde 2023. Por la vieja fractura de T7. A partir de los veinte minutos en esta posición, empezás a compensar de forma inconsciente, y eso te cuesta vatios que no deberías estar perdiendo.
-
-— ¿Hay alguna solución? —preguntó Santi, aunque sospechaba la respuesta.
-
-— Ninguna mágica —dijo Rusconi, con la honestidad directa de siempre—. Ajustamos el sillín dos milímetros, eso ayuda un poco. Pero la realidad es que esa fractura va a seguir ahí, cobrando su cuenta, cada vez que pases mucho tiempo en esa posición específica. Lo único que podemos hacer es minimizar el daño, no eliminarlo.
-
-Santi escuchó esa evaluación con la calma de quien ya había hecho las paces, meses atrás, con las limitaciones permanentes que el Tourmalet había dejado en su cuerpo.
-
-— Entonces vamos a tener que ganar el Tour a pesar de esa crono, no gracias a ella —dijo, finalmente.
-
-— Probablemente —confirmó Rusconi—. Pero eso ya lo sabíamos desde octubre. No es una noticia nueva. Es solo la confirmación de algo que ya habíamos aceptado.
+La diferencia era que esta vez el dolor tenía un propósito con fecha.
 
 ---
 
-El veintiséis de junio, con el equipo entero de vuelta en Girona después del bloque de Ginebra, Ferretti convocó la reunión más esperada de todo el mes: la confirmación oficial de la escuadra de ocho que iba a viajar a Barcelona para la salida del Tour.
+El miércoles por la tarde, entre dos sesiones, Rusconi lo llevó al túnel de viento con la bicicleta de crono. Santi se pasó una hora y media inmóvil sobre los acoples, delante de un ventilador del tamaño de un avión, mientras dos ingenieros movían sensores y Rusconi miraba los números en una pantalla con los brazos cruzados.
 
-— Ya todos saben, más o menos, quiénes van a estar —dijo Ferretti, frente a la sala completa de veintiocho corredores—. Pero quiero decirlo en voz alta, con nombre y apellido, porque cada uno de los que no viaje a Francia merece escuchar por qué se tomó esta decisión, no solo enterarse por una lista pegada en una pared.
+— El CdA está mejor que nunca. —Rusconi no sonaba contento—. El problema no es ese.
 
-Leyó los ocho nombres uno por uno, con una pausa breve después de cada uno: Santi, como líder. Luca Arnheim, el veterano que llevaba desde 2020 en el equipo, capitán de ruta. David Arroyave, el lugarteniente colombiano. Filippo Ganna, para la crono y el llano. Sepp Kuss, para la montaña. Santiago Buitrago, segunda carta de montaña. Antonio Tiberi, el que conocía cada carretera de memoria. Y, en el último lugar, Marc Soler, la experiencia de ocho temporadas en el pelotón europeo, incluyendo tres Tours de Francia ya corridos.
+— Ya sé cuál es.
 
-Cano, sentado al fondo de la sala, escuchó la lista completa sin encontrar su propio nombre, y sintió algo que no supo nombrar del todo hasta esa noche: no era sorpresa. Era la confirmación tranquila de algo que, en el fondo, ya sabía.
+— Quince minutos. A los quince minutos en esta posición, la espalda empieza a compensar sin que te des cuenta. Bajas un hombro. Abres la rodilla. Pierdes vatios que no tendrías por qué perder. —Rusconi señaló una línea en la pantalla que se torcía hacia abajo a partir de cierto punto, como una rama—. Évian–Thonon son veintiséis kilómetros. Treinta minutos. Quince de ellos con la espalda cobrando.
 
-Ferretti, terminada la reunión formal, buscó a Cano antes de que se fuera, y se sentó junto a él en la misma sala ya vacía.
+— ¿Y no hay nada?
 
-— Sé que esperabas quizás otra cosa —dijo Ferretti—. Quiero que entiendas por qué no fuiste, no que simplemente lo aceptes sin explicación.
+— Dos milímetros de sillín. Un poco ayuda. Nada más. —Rusconi apagó la pantalla—. Esa vértebra va a seguir ahí. Solo podemos pagar menos, no dejar de pagar.
 
-— No hace falta que me lo expliquen —dijo Cano—. Soler tiene ocho años de carrera. Yo tengo seis meses. Hasta yo mismo, si tuviera que elegir, lo elegiría a él antes que a mí.
+Santi se bajó de la bicicleta. Tenía las cervicales rígidas y una marca roja en los antebrazos de los apoyos.
 
-— Aun así, te lo voy a explicar, porque te lo merecés —dijo Ferretti—. El Tour de Francia no perdona la inexperiencia, en ningún puesto de la escuadra, ni siquiera en los roles de apoyo. Un error de lectura en un abanico, una posición mal calculada en un descenso con lluvia, algo que en cualquier otra carrera del año se paga con segundos, en el Tour se puede pagar con una caída grave. No es un premio ni un castigo. Es una decisión de riesgo, nada más.
+— Entonces el Tour lo tengo que ganar a pesar de esa crono.
 
-— Lo entiendo —dijo Cano, y lo decía en serio—. ¿Puedo preguntar algo, ya que estamos?
-
-— Preguntá.
-
-— ¿El año que viene? —preguntó Cano, con la misma honestidad directa de siempre.
-
-Ferretti sonrió, con la satisfacción de quien encuentra, en la pregunta, exactamente la ambición que esperaba encontrar.
-
-— El año que viene, si seguís progresando como progresaste este, no tengo ninguna duda —dijo Ferretti—. Este año hiciste lo más difícil: te ganaste el respeto de todo un equipo en seis meses. El Tour va a esperar. No se va a ninguna parte.
+— Eso lo sabemos desde octubre. —Rusconi le tiró una toalla—. Hoy solo lo hemos medido.
 
 ---
 
-Esa noche, Cano llamó a Restrepo, con una voz más tranquila de lo que él mismo esperaba tener.
+El viernes veintiséis, Ferretti reunió a los veintiocho corredores del equipo en la sala grande de la sede. Había sillas plegables, una pizarra borrada a medias, y por la ventana se oía el ruido de una desbrozadora en el solar de al lado.
 
-— No voy al Tour este año, profe —dijo Cano, apenas Restrepo atendió—. Va Soler. Tiene más experiencia, y Ferretti tiene razón en eso.
+— Todos saben más o menos quién va —dijo Ferretti—. Pero lo voy a leer en voz alta. El que no vaya se merece oír su nombre ausente de mi boca, no de una lista en la pared.
 
-Restrepo se quedó un momento en silencio, del otro lado de la línea, antes de responder con la calma de siempre.
+Leyó despacio, con una pausa después de cada nombre.
 
-— ¿Y cómo estás vos con eso? —preguntó Restrepo.
+— Santiago Reyes. Luca Arnheim, capitán de ruta. David Arroyave. Filippo Ganna. Sepp Kuss. Santiago Buitrago. Antonio Tiberi. —Ferretti levantó la vista del papel—. Marc Soler.
 
-— Mejor de lo que esperaba estar —admitió Cano—. Hace un año yo ni siquiera era profesional. Hoy formo parte del plantel más fuerte de Europa, y estuve a un nombre de distancia de correr el Tour de Francia en mi primera temporada. Eso ya es más de lo que soñé cuando salí de Yarumal.
+Cano estaba en la última fila. Escuchó los ocho nombres y no oyó el suyo, y lo que sintió no fue sorpresa. Fue algo más tranquilo y más pesado a la vez, como cuando se confirma una cosa que uno ya sabía pero no se había dicho.
 
-— Esa es la respuesta correcta —dijo Restrepo, con orgullo genuino en la voz—. Guardala. Y guardá también las ganas de que el año que viene sea distinto, porque esas ganas son las que te van a llevar hasta ahí.
+Christen, a su lado, le dio un golpe suave con la rodilla. Tampoco iba.
 
-— Ya las tengo guardadas —dijo Cano—. En la libreta azul, como todo lo importante de este año.
+Cuando la sala se vació, Ferretti cogió dos sillas plegables y se sentó con Cano junto a la ventana. La desbrozadora seguía.
 
----
+— Te lo voy a explicar.
 
-Santi, que se había enterado por Ferretti de la conversación completa con Cano, lo buscó esa misma noche en el comedor del hotel, encontrándolo cenando solo, sin la tristeza que Santi medio esperaba encontrar.
+— No hace falta. Soler tiene años de esto. Yo tengo seis meses. Yo también lo elegiría a él.
 
-— ¿Cómo estás con la decisión? —preguntó Santi, sentándose enfrente.
+— Te lo voy a explicar igual, porque te lo has ganado. —Ferretti cruzó las piernas—. En el Tour un error en un abanico, una mala posición en una bajada con lluvia, algo que en otra carrera se paga con segundos, se paga con un hueso. No es un castigo. Es riesgo. Nada más.
 
-— Mejor de lo que hubiera estado en enero, si me preguntaban esto mismo —dijo Cano—. En enero, no ir al Tour me hubiera parecido una confirmación de que no pertenecía acá. Ahora lo entiendo distinto: es una decisión de riesgo, no un juicio sobre mí.
+Cano asintió.
 
-— Eso es exactamente lo que es —confirmó Santi—. Yo tampoco fui a mi primer Tour de Francia en mi primer año de profesional. Nadie va. El cuerpo aguanta, pero la cabeza todavía no leyó suficientes carreras como para tomar las mil decisiones pequeñas que un Tour exige cada día.
+— ¿Y el año que viene?
 
-— ¿Cuándo fue tu primer Tour, entonces? —preguntó Cano.
+Ferretti sonrió por primera vez en toda la mañana.
 
-— Tercer año —dijo Santi—. Y todavía sentí que llegaba corto de experiencia, en varios momentos de esas tres semanas. Vos vas a llegar mejor preparado que yo, en tu momento, porque vas a tener este año entero de aprendizaje acumulado antes de subirte al avión.
-
-Cano asintió, guardando la comparación con la misma seriedad de siempre.
-
-— ¿Puedo pedirte algo, ya que estamos? —dijo Cano—. Cuando estés en el Tour, si hay algún momento donde pienses en el equipo entero, no solo en la pelea con Pogačar, ¿te acordás de mandarnos algo? A los que quedamos acá, seguimos el Tour como cualquier otro colombiano, pegados a la pantalla.
-
-— Te lo prometo —dijo Santi—. Y vos seguí entrenando como si el año que viene ya estuviera decidido. Porque, de mi parte, ya lo está.
+— Si sigues como este año, no tengo ninguna duda. Lo más difícil ya lo hiciste: te ganaste a este vestuario en seis meses. El Tour no se va a ninguna parte.
 
 ---
 
-El treinta de junio, con la escuadra de ocho ya confirmada y el resto del equipo despidiéndose para sus propios objetivos de verano, Koen organizó la revisión final de cada bicicleta, un ritual que llevaba haciendo desde 2023 antes de cada Tour, con una minuciosidad que ningún otro momento del calendario recibía.
+Esa noche Cano llamó a Restrepo. En San José de la Montaña era media tarde y se oían detrás, en el gimnasio, ruedas girando en los rodillos y la voz de un niño contando en voz alta.
 
-— Cada tornillo, cada cable, cada milímetro de esta bicicleta lo revisé personalmente tres veces —le dijo Koen a Santi, mostrándole la bicicleta terminada—. Sé que decís que confiás en mí sin necesitar verlo. Pero igual quiero que lo veas, cada año, antes de salir. Es mi forma de decir que estoy con vos en esto, aunque no suba a ninguna montaña.
+— No voy al Tour, profe.
 
-Santi pasó la mano por el cuadro de la bicicleta, sintiendo el peso simbólico del gesto más allá de lo mecánico.
+Restrepo tardó un momento.
 
-— Nunca dudé de vos, Koen —dijo Santi—. Ni una sola vez, en todos estos años.
+— ¿Y vos cómo estás?
 
-— Lo sé —dijo Koen—. Por eso hago esto cada año. No porque dude yo. Porque quiero que las últimas dudas, si es que existen en algún rincón de tu cabeza, se vayan antes de que subas al avión.
+— Mejor de lo que pensaba. —Cano se sentó en el borde de la cama—. Hace un año no era ni profesional. Hoy estuve a un nombre del Tour. Eso es más de lo que soñaba cuando salí de Yarumal.
+
+— Esa es la respuesta. —Restrepo bajó la voz—. Guardala. Y guardá las ganas de que el año que viene sea otra cosa.
+
+— Ya las tengo guardadas. En la libreta.
+
+Santi lo encontró después en el comedor de la residencia, cenando solo un plato de pasta sin nada encima. Se sentó enfrente con un vaso de agua.
+
+— ¿Cómo estás?
+
+— En enero me habría parecido que no pertenecía aquí. Ahora no. Es una decisión de riesgo. No es sobre mí.
+
+— Yo no corrí el Tour hasta mi tercer año. Y todavía llegué corto en muchas cosas.
+
+Cano enrolló pasta en el tenedor y no se la comió.
+
+— ¿Me puedo pedir algo? Si en algún momento del Tour te acordás de los que quedamos aquí, mandá algo. Lo vamos a ver como cualquier colombiano, pegados a la pantalla.
+
+— Te lo prometo.
+
+— Y no se lo digas a nadie, pero voy a ver todas las etapas con la libreta abierta.
+
+— Ya lo sé —dijo Santi—. Por eso te lo prometo.
+
+---
+
+El martes treinta, Koen le pidió a Santi que bajara al taller. Había tres bicicletas colgadas del soporte, la de ruta, la de repuesto y la de crono, limpias hasta brillar bajo los fluorescentes, con el olor a desengrasante y a goma nueva flotando en el aire.
+
+— Cada tornillo, tres veces. Cada cable. —Koen se limpió las manos en un trapo que estaba más sucio que sus manos—. Ya sé que dices que confías en mí sin mirarlas. Pero quiero que las mires. Cada año.
+
+Santi pasó la mano por el tubo superior de la de ruta. Estaba frío.
+
+— Nunca dudé de ti.
+
+— Ya. —Koen colgó el trapo de un clavo—. No lo hago por mis dudas. Lo hago por si te queda alguna a ti en un rincón. Que se quede aquí abajo antes del avión.
 
 ---
 
-El primero de julio, la noche antes del vuelo a Barcelona — dos días antes de la presentación oficial de equipos, programada para la tarde del 2 de julio en la Sagrada Família — el equipo completo se reunió por última vez en la sede de Girona, con Duarte presentando el itinerario final de los próximos veintitrés días y Rusconi repasando, una última vez, los números completos de la temporada.
+La última noche antes de Barcelona, el primero de julio, cenaron todos en la sede: los ocho del Tour, los que se quedaban, el staff, Mariana. Duarte repasó el itinerario de los veintitrés días siguientes con una hoja de cálculo proyectada en la pared que nadie miraba. Rusconi cerró con los números de la temporada.
 
-— Cinco victorias de general en la primavera. Ningún resultado por debajo del podio en toda la temporada —dijo Rusconi, cerrando la presentación—. Llegamos al Tour en la mejor forma física de la carrera de Santiago, según cada número que medimos. Lo que pase a partir de mañana ya no depende de nosotros solamente. Depende también de la carretera, del clima, de la suerte, de tres rivales que llegan igual de preparados. Pero la preparación, la parte que sí controlamos, está completa.
+— Cinco carreras, cinco victorias. Ningún resultado fuera del podio. —Bajó la tapa del portátil—. La parte que controlamos está hecha. Desde mañana, la carretera, el tiempo, la suerte y tres señores que llegan tan preparados como nosotros.
 
-Santi, escuchando el resumen desde su lugar en la mesa, con Mariana a su lado y el resto del equipo alrededor, sintió la misma certeza tranquila que llevaba construyendo desde febrero, ahora finalmente lista para ser puesta a prueba.
+En el postre, Ganna se levantó con la copa en la mano. Nadie lo había visto nunca pedir silencio.
 
-— Mañana empieza el camino hacia el Tour —dijo Santi, levantando su copa en un brindis breve, sin necesitar más palabras—. Por todo lo que construimos para llegar hasta acá.
+— Firmé en enero pensando que venía a poner mi crono en un proyecto ambicioso. —Hablaba en su castellano lleno de erres italianas, despacio—. Mañana me voy a Francia sabiendo que he puesto algo más. Nunca en mi carrera he estado en un vestuario como este.
 
-La sala entera levantó sus copas, y esa noche, por última vez antes de Barcelona, el equipo completo cenó junto, sin hablar de tácticas ni de rivales, solo de la temporada que habían construido juntos, un día a la vez, desde un enero que ya parecía, en la memoria de todos, pertenecer a otra vida completamente distinta.
+Se sentó. Kuss levantó la copa sin decir nada, y después Buitrago, Tiberi, Soler, Arroyave, Arnheim, Christen, uno detrás de otro, en silencio, alrededor de la mesa, hasta llegar a Cano.
 
-Hacia el final de la cena, Ganna se levantó con una copa en la mano, pidiendo silencio con un gesto poco habitual en él.
-
-— Quiero decir algo, ya que nadie más lo va a decir —dijo Ganna—. Firmé por este equipo en enero pensando que venía a sumar mi crono a un proyecto ambicioso. Me voy a Francia mañana sabiendo que sumé algo más grande que eso. Nunca en ocho temporadas de carrera sentí un vestuario como este.
-
-Kuss, sentado junto a él, levantó su propia copa en silencio, sin necesitar agregar palabras, y el gesto se replicó alrededor de toda la mesa — Buitrago, Tiberi, Soler, Christen, Arroyave, Arnheim, cada uno levantando su copa por turno, hasta llegar a Cano, que cerró la ronda con una frase corta.
-
-— Por el año que viene, entonces —dijo Cano, mirando a Santi—. Y por este, que aunque no lo corra en la carretera, lo voy a sentir tan mío como cualquier otro.
-
-Santi, mirando la mesa completa, sintió algo que llevaba meses sin permitirse sentir del todo: la certeza tranquila de que, pasara lo que pasara en las tres semanas siguientes, ya había construido algo que ningún resultado de julio, bueno o malo, iba a poder deshacer.
+— Por el año que viene. —Cano miró a Santi—. Y por este. Aunque no lo corra, lo voy a sentir mío.
 
 ---
 
-Esa noche, ya en el apartamento, mientras terminaba de armar la maleta para el vuelo del día siguiente, Mariana lo encontró parado frente al calendario de la nevera, mirando la última casilla, la que decía simplemente "TOUR" en el marcador rojo de Rusconi.
+Ya en el apartamento, pasada la medianoche, con las maletas cerradas junto a la puerta, Mariana lo encontró de pie frente a la nevera, mirando la última casilla del calendario.
 
-— ¿Nervioso? —preguntó Mariana.
+— ¿Nervioso?
 
-— Nervioso, no —dijo Santi, después de pensarlo—. Listo. Es raro sentir las dos cosas por separado, después de un año entero donde siempre venían juntas.
+— No. —Santi lo pensó—. Listo. Es raro sentir las dos cosas por separado. Todo el año vinieron juntas.
 
-— Eso también es un progreso, entonces —dijo Mariana, apoyando la cabeza en su hombro.
+Mariana le apoyó la barbilla en el hombro. Por la ventana abierta entraba el ruido de una moto lejos, y después el de los grillos del patio de abajo, que no paraban nunca en verano.
 
-— El último de la primavera —confirmó Santi—. Mañana volamos a Barcelona. Ahí empieza otro tipo de progreso completamente distinto.
+— Mañana, Barcelona.
 
----
+— Mañana, Barcelona.
+
+Apagó la luz de la cocina. La palabra en rojo se quedó un momento brillando en la oscuridad, con la luz de la calle encima, y después ya no se veía.

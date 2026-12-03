@@ -8,154 +8,142 @@
 
 ---
 
-Kuss, la noche antes de la crono por equipos, reunió a todo el grupo en una sala pequeña del hotel de Aix-les-Bains, algo que no era su costumbre habitual — el estadounidense prefería, casi siempre, guardar sus observaciones para la carretera misma, no para discursos previos.
+La noche antes de la crono por equipos, Kuss pidió que se quedaran todos en el comedor después del postre. Nadie recordaba haberlo oído pedir nada así.
 
-— Quiero decir algo antes de mañana —dijo Kuss, con la sala entera prestando atención inmediata, porque cuando Kuss hablaba de más, siempre valía la pena escuchar—. Corrí crono por equipos con Visma durante años. Ganamos varias. Y lo que siempre funcionó no fue la potencia individual de cada uno. Fue la confianza ciega en que el que va adelante sabe exactamente cuánto podés aguantar vos, sin que se lo tengas que decir. Mañana, no midan su propio esfuerzo. Midan el del compañero que tienen adelante, y confíen en que el de atrás está haciendo lo mismo con ustedes.
+Eran siete: Santi, Ganna, Kuss, Buitrago, Arroyave, Christen y Cano. Los camareros recogían las mesas de al lado haciendo ruido con los cubiertos.
 
-Ganna asintió, tomando la posta del discurso con la autoridad de quien iba a liderar el tren desde el primer kilómetro.
+— Corrí muchas cronos por equipos —dijo Kuss, con las manos en los bolsillos de la chaqueta—. Ganamos varias. Nunca fue por los vatios de cada uno. Fue porque el que iba delante sabía cuánto aguantaba el de atrás sin que se lo dijera. Mañana no miren su potenciómetro. Miren la espalda del que tienen delante. Y confíen en que el de atrás está mirando la suya.
 
-— Yo marco el ritmo de salida —dijo Ganna—. Después de eso, esto ya no es mío. Es de los ocho.
+Se sentó. Fue todo.
 
-La cuarta etapa, una crono por equipos de veintitrés kilómetros entre Aix-les-Bains y el lago de Bourget, fue el primer momento de la semana donde el superequipo entero, no solo Santi, tuvo la oportunidad de mostrar de qué estaba hecho como conjunto.
+Ganna asintió desde la otra punta.
 
-— Esta etapa la ganamos o la ganamos —dijo Ferretti, en la reunión previa, con un humor seco que arrancó risas nerviosas—. Tenemos al mejor crono especialista del mundo marcando el ritmo. No hay excusa posible.
-
-Ganna lideró el tren desde el primer kilómetro, con Kuss, Tiberi, Soler, Christen, Buitrago, Arroyave y Santi turnándose detrás en una formación que Koen había ensayado durante semanas en Girona, cada relevo calculado al segundo, cada corredor sabiendo exactamente cuánto tiempo podía tirar antes de ceder el lugar.
-
-Cruzaron la meta con el mejor tiempo del día, doce segundos por delante del equipo de del Toro, que también había alineado a sus mejores hombres para la ocasión.
-
-— Doce segundos, con ocho hombres tirando —dijo Rusconi, revisando los datos esa noche—. Eso no es una victoria de un corredor. Es una victoria de ingeniería colectiva. Quiero que todos entiendan lo que acaban de lograr.
-
-Cano, que había hecho su primer relevo serio en una crono por equipos de ese nivel, todavía no podía creer del todo el resultado.
-
-— Nunca sentí algo así —le dijo a Buitrago, en el bus—. Ocho tipos moviéndose como si fueran uno solo.
-
-— Así se siente un equipo de verdad —dijo Buitrago—. Guardate esa sensación. No todos los equipos de tu carrera te la van a dar.
-
-Julián, que había viajado a Francia esa semana específicamente para cubrir la crono por equipos con más detalle del habitual, grabó un fragmento corto esa misma noche desde el hotel, entrevistando a Koen sobre el trabajo detrás de la formación perfecta.
-
-— Meses de práctica, en realidad —le explicó Koen, con el orgullo discreto de un mecánico que rara vez recibía atención de las cámaras—. Cada relevo, cada distancia entre ruedas, cada momento exacto de cambio de posición. Lo ensayamos en Girona hasta que salió automático, sin que nadie tuviera que pensarlo en plena carrera.
-
-— ¿Y hoy salió como lo planearon? —preguntó Julián.
-
-— Salió mejor —dijo Koen, sonriendo—. Eso casi nunca pasa. Generalmente la realidad te devuelve algo peor que el plan. Hoy fue al revés.
+— Yo hago los dos primeros kilómetros. Después ya no es mío. Es de los siete.
 
 ---
 
-La quinta etapa, un recorrido de media montaña por el macizo de la Chartreuse, transcurrió sin sobresaltos mayores hasta que, a quince kilómetros de meta, un grupo de seis corredores intentó una fuga tardía que por un momento amenazó con complicar la general.
+Veintitrés kilómetros alrededor del lago de Bourget, con el agua quieta y gris a la derecha y las paredes de roca de la Dent du Chat a la izquierda. Había viento de cara en la orilla oeste, el tramo que Ferretti había marcado en rojo en la pizarra.
 
-Del Toro, atento como en cada jornada de esa semana, fue el primero en reaccionar, saliendo del pelotón principal para cerrar personalmente el hueco, sin esperar a que su propio equipo organizara la persecución.
+Ganna salió como si lo hubieran disparado. Durante dos kilómetros nadie pudo hacer otra cosa que aguantar su rueda. Después empezaron los relevos: Kuss, Arroyave, Christen, Buitrago, Santi, Cano, otra vez Ganna. Treinta segundos delante cada uno, la mano en la cadera para avisar, el que salía se abría a la izquierda y se dejaba caer hasta la cola, buscando la rueda del último sin mirar.
 
-— Está gastando energía que no necesitaba gastar hoy —dijo Rusconi, observando la maniobra—. O confía demasiado en su propia forma, o está empezando a sentir la presión de la semana.
+Cano iba en sexta posición. En el kilómetro once le tocó el primer relevo largo con viento de cara y sintió que se le abrían las costuras del cuerpo. Treinta segundos. Contó cada uno. Cuando se abrió para dejar pasar a Ganna, tenía la boca llena de un sabor a hierro y vio, a su derecha, una barca de pescadores que no se movía. Se acordaría de esa barca toda la vida sin saber por qué.
 
-Santi, que había visto la misma inquietud en del Toro desde la segunda etapa, tenía su propia teoría.
+— Bien, Andrés —dijo Kuss al pasarle por al lado. Nada más.
 
-— No es presión —dijo—. Es impaciencia. Quiere que pase algo importante, y como todavía no pasó nada decisivo, él mismo está tratando de generarlo.
+Cruzaron la meta con el mejor tiempo. Doce segundos sobre UAE.
 
-La etapa terminó sin cambios en la clasificación general, con del Toro visiblemente más cansado que el resto del pelotón de favoritos al cruzar la meta, un detalle que no pasó desapercibido para ningún director deportivo del circuito.
+En el bus, Cano no podía dejar de mover la pierna.
 
----
+— Siete tipos como si fueran uno.
 
-Fue en la sexta etapa, sin embargo, cuando la semana se rompió de verdad: un recorrido exigente hacia Albertville, con dos puertos de categoría especial antes del descenso final, donde del Toro, después de haber gastado más de lo prudente en los días anteriores, sufrió su primera crisis real de la temporada.
+— Guárdate eso —le dijo Buitrago, quitándose las zapatillas—. No todos los equipos de tu carrera te lo van a dar.
 
-A ocho kilómetros de la cima del segundo puerto, mientras Santi marcaba un ritmo constante en el grupo de favoritos, del Toro empezó a perder posiciones, primero de a poco, después de manera evidente, hasta quedar completamente descolgado del grupo principal.
+Koen, en el camión, limpiaba las ruedas lenticulares con un trapo. Cuando Julián le pidió por videollamada un fragmento para el podcast, se encogió de hombros.
 
-— Se rompió —dijo Rusconi por radio, con la voz seria de quien confirma algo que llevaba días anticipando—. Gastó demasiado esta semana, en etapas que no lo requerían. Ahora está pagando la cuenta completa.
-
-Santi no atacó para sacarle más tiempo del necesario, algo que Ferretti notó y comentó esa misma noche, con una mezcla de sorpresa y aprobación.
-
-— Pudiste haberle sacado dos minutos más hoy, fácil —le dijo Ferretti—. ¿Por qué no lo hiciste?
-
-— Porque no hacía falta —dijo Santi—. La general ya estaba resuelta con el margen que tenía. Sacarle más tiempo a alguien que ya está sufriendo, sin ninguna necesidad táctica real, no es competir. Es otra cosa que no me interesa ser.
-
-Mariana, que había fotografiado la etapa entera desde el coche de prensa, había capturado el momento exacto en que del Toro se descolgaba del grupo — la cara descompuesta, los hombros caídos, la mirada perdida de alguien que sabe, antes de que el cuerpo termine de confirmarlo, que el día ya está perdido. No publicó esa foto. La guardó, sin embargo, en una carpeta aparte, pensando que algún día, cuando la historia completa de ese muchacho se terminara de escribir, esa imagen iba a significar algo más de lo que significaba esa tarde.
-
-— Es difícil fotografiar el sufrimiento de alguien que no es tu propio corredor —le confesó a Ferretti, esa noche, en la cena—. Con Santi ya aprendí a hacerlo sin sentir que invado algo privado. Con del Toro, hoy, sentí que estaba robando un momento que no me correspondía.
-
-— Fotografiaste exactamente lo que hace falta fotografiar —dijo Ferretti—. El ciclismo no es solo la victoria. Es también esto: el momento en que el cuerpo dice basta, delante de todo el mundo, sin posibilidad de esconderlo. Esa foto, algún día, va a valer más de lo que valen mil fotos de podio.
+— Lo ensayamos en Girona hasta que salió sin pensar. Normalmente la carrera te devuelve algo peor que el ensayo. Hoy fue al revés. —Dejó el trapo—. Eso casi nunca pasa. No te acostumbres.
 
 ---
 
-Esa noche, en el hotel de Albertville, del Toro se quedó solo en su habitación durante más tiempo del habitual, sin bajar a cenar con el resto del equipo, algo que su director deportivo mencionó con preocupación en la reunión técnica de UAE.
+En la quinta etapa, por la Chartreuse, una fuga de seis se quedó a cuarenta segundos a quince kilómetros de meta. No era peligrosa para nadie. Del Toro salió a cerrarla él solo, sin esperar a sus compañeros, y la tuvo cosida en tres kilómetros. Llegó a meta con la cara gris.
 
-Santi, enterado del detalle por un mensaje casual de Ganna —que mantenía buena relación con varios mecánicos de equipos rivales—, decidió hacer algo que no era habitual entre corredores de equipos distintos en plena competencia: le escribió un mensaje directo.
+— Está gastando lo que no tiene que gastar —dijo Rusconi en el coche.
 
-*Santi: Vi la etapa. Duro día. Pasa, y a veces pasa justo cuando uno menos lo espera. No dejes que un mal día te haga dudar de toda la semana buena que veníamos viendo de vos.*
+— No es presión —dijo Santi por la radio—. Es impaciencia. Quiere que pase algo y como no pasa nada, lo quiere hacer pasar él.
 
-Del Toro tardó casi una hora en responder, y cuando lo hizo, el mensaje reflejaba un cansancio que iba mucho más allá de lo físico.
+La sexta etapa iba a Albertville por dos puertos largos, el último con diecisiete kilómetros de pinos y curvas de herradura que olían a resina recalentada. A ocho de la cima, con Kuss marcando el ritmo delante de Santi, del Toro empezó a quedarse. Primero un metro. Luego cinco. Luego una bicicleta entera de hueco que no cerraba, con los hombros moviéndose de lado a lado.
 
-*Del Toro: Gracias. La verdad es que no sé si fue un mal día o si simplemente no estoy al nivel que necesito para pelearte de verdad. Todavía.*
+Santi lo vio por debajo del brazo.
 
-*Santi: Esa palabra final es la que importa. "Todavía." Yo estuve en tu lugar, más de una vez, en carreras que ya ni te acordás. El nivel se construye, no aparece de un día para el otro. Vos ya demostraste más esta semana que en toda tu temporada anterior. Un mal día no borra eso.*
+— Se rompió —dijo Rusconi—. Tres días gastando lo que no tenía. Ahora paga.
 
-*Del Toro: Ojalá lo sienta así mañana en la salida.*
+— Puedo irme. Le saco dos minutos más.
 
-*Santi: Vas a sentirlo. Dormí. Mañana es otro día, literalmente.*
+— No. —Rusconi lo dijo sin levantar la voz—. Ritmo de Kuss hasta arriba. Ni un vatio más. La general ya la tienes. Esos vatios los quiero en julio.
+
+Santi apretó los dientes. Tenía las piernas llenas, notaba que podía. Se quedó en la rueda de Kuss.
+
+Del Toro llegó a Albertville a un minuto y cincuenta. Mariana, desde el coche de prensa, lo había fotografiado en el momento exacto en que se descolgaba: la boca abierta, los ojos fijos en el asfalto un metro delante de la rueda, como quien busca algo que se le cayó. No la publicó. La guardó en una carpeta aparte que no tenía nombre.
+
+En la cena se lo contó a Ferretti.
+
+— Con Santi ya aprendí a fotografiar cuando sufre sin sentir que me meto donde no debo. Con del Toro hoy sentí que le robaba algo.
+
+— Lo fotografiaste porque estaba ahí. —Ferretti se sirvió agua—. Esa foto algún día va a decir algo que hoy todavía no dice. Guárdala.
+
+---
+
+Esa noche Ganna le contó a Santi, de pasada, que un mecánico de UAE le había dicho que del Toro no había bajado a cenar.
+
+Santi tardó un rato con el teléfono en la mano antes de escribir.
+
+*Santi: Duro día. Pasa, y pasa cuando uno menos lo espera. No dejés que un mal día te borre la semana.*
+
+La respuesta tardó casi una hora.
+
+*Del Toro: No sé si fue un mal día o si no tengo el nivel para pelearte. Todavía.*
+
+*Santi: Esa última palabra es la que importa.*
+
+*Del Toro: Ojalá mañana la sienta así.*
+
+Santi dejó el teléfono en la mesilla. Mariana, desde el otro lado de la cama, lo había leído todo por encima de su hombro sin disimular.
+
+— Esto que tienes con ellos, con del Toro, con Seixas, es distinto de lo que tienes con Pogačar.
+
+— ¿Distinto cómo?
+
+— Con Pogačar es entre iguales. Con estos es otra cosa. —Mariana apagó la lámpara—. Es lo que Clarke tuvo contigo en Bélgica, cuando tenías dieciocho.
+
+Santi se quedó mirando el techo a oscuras. No lo había pensado así. No dijo nada, y ella no esperó a que dijera nada.
 
 ---
 
-La séptima etapa, un recorrido de transición hacia el pie de los Alpes altos, prometía ser un día tranquilo, con todos los equipos favoritos guardando energía para la jornada decisiva del día siguiente — hasta que, en una curva rápida y seca a mitad de etapa, Seixas tomó una curva a más velocidad de la que el asfalto le permitía, y la rueda delantera se le escapó de golpe.
+La séptima etapa era de transición, ciento sesenta kilómetros hacia el pie de los Alpes altos, un día para no perder nada. A mitad de carrera, en una curva rápida a la izquierda con el asfalto seco y brillante, a Seixas se le fue la rueda delantera.
 
-Cayó de costado, deslizándose varios metros sobre el pavimento reseco, con el pelotón entero conteniendo el aliento por radio mientras las motos médicas se acercaban al lugar.
+Santi iba diez puestos detrás. Oyó el golpe, ese ruido seco de carbono y piel contra el asfalto que en el pelotón todos reconocen sin mirar, y después lo vio deslizarse de costado sobre la carretera, con la bicicleta separándose de él como si tuviera vida propia. Miró el suelo. Buscó la línea libre. Pasó por la izquierda.
 
-— Seixas está en el piso —dijo Rusconi, con la voz tensa, viendo la repetición en la pantalla del coche—. Se ve mal, pero se está levantando solo.
+— Seixas al suelo —dijo Rusconi—. Se está levantando.
 
-Contra todo pronóstico, Seixas se puso de pie, revisó la bicicleta con la ayuda de un mecánico de su equipo, y volvió a subirse, con la ropa rasgada y raspones visibles en el brazo y la cadera, para lanzar una persecución que el pelotón entero terminó comentando esa noche como uno de los gestos más valientes de toda la temporada.
+El francés se puso de pie con el maillot roto en la cadera y una mancha roja que le bajaba por el brazo. Un mecánico le enderezó el manillar a golpes contra la rodilla. Volvió a subirse. Persiguió solo durante veinte kilómetros, y después con dos compañeros que lo esperaron, y alcanzó el pelotón a doce de meta con la cara blanca y la boca apretada. Cruzó la línea sin mirar a las cámaras.
 
-Remontó, kilómetro a kilómetro, hasta reconectar con el grupo principal antes de la meta, cruzando la línea con el rostro descompuesto por el dolor pero decidido, delante de las cámaras, a no mostrar ni un segundo de duda.
+Esa noche Santi le escribió.
 
-— No sé cómo hizo eso —le dijo Santi a Rusconi, esa noche, todavía impresionado—. Yo he visto caídas fuertes. Esa recuperación, en el mismo día, es de otro nivel de carácter.
+*Santi: Vi la caída y vi lo que hiciste después. Cuidate.*
 
-Esa misma noche, Santi le escribió un mensaje corto, sin esperar demasiado a cambio.
-
-*Santi: Vi la caída y la remontada. Eso que hiciste hoy vale más que cualquier etapa que puedas ganar esta semana. Cuidate.*
-
-*Seixas: Gracias. Mañana igual voy a estar en la salida. No pienso bajarme así como así.*
-
-Del Toro, recuperado parcialmente del golpe de Albertville, terminó esa misma séptima etapa en el pelotón principal, sin sobresaltos, con la mirada ya puesta en la etapa reina del día siguiente.
-
-Esa tarde, en la reunión técnica, Ferretti repasó con todo el equipo el plan completo para la última jornada, con un detalle específico que no era habitual en sus instrucciones.
-
-— Mañana quiero que dejemos correr a del Toro, si ataca —dijo Ferretti, sorprendiendo a más de uno en la sala—. No de forma evidente, no regalando nada que la prensa después pueda cuestionar como un arreglo. Pero si la etapa se puede ganar sin necesidad de perseguirlo hasta el final, prefiero que la gane él a que la ganemos nosotros aplastando a alguien que ya tuvo su mal día esta semana.
-
-— ¿Eso no contradice todo lo que nos enseñaste sobre competir al máximo, siempre? —preguntó Tiberi, genuinamente confundido.
-
-— Competir al máximo no significa aplastar cada oportunidad ajena, sin distinción —dijo Ferretti—. Significa saber, también, cuándo una victoria vale más que otra. Mañana, la general ya la tenemos resuelta. Lo único que queda en juego es la etapa, y hay formas de ganar que valen más que el resultado mismo, y formas de perder que suman más de lo que restan.
-
-Rusconi, escuchando el intercambio, agregó su propia perspectiva, más técnica que emocional.
-
-— Además, desde el punto de vista físico, no tiene ningún sentido gastar energía extra un día antes de terminar la carrera, si el objetivo real de todos nosotros está en julio, no acá —dijo—. Cada vatio que ahorremos mañana es un vatio que vamos a tener disponible dentro de tres semanas.
-
-— Mañana es la última oportunidad de la semana —le dijo Rusconi a Santi, más tarde esa noche, ya a solas—. Del Toro va a atacar, sin ninguna duda. Necesita salvar la semana con algo grande, después del mal día de Albertville.
-
-— Voy a estar esperándolo —dijo Santi—. Pero esta vez, no voy a dejar que la etapa se le escape del todo. Se merece pelear una etapa de verdad, después de lo que mostró toda la semana, aunque termine perdiendo la general por un margen amplio.
-
-Esa misma noche, del Toro le escribió a Santi de nuevo, sin que nadie se lo pidiera, con un mensaje distinto en tono al de la noche anterior.
-
-*Del Toro: Dormí bien, al final. Gracias por el mensaje de ayer. Mañana voy a atacar en la última subida. No sé si va a alcanzar, pero voy a intentarlo con todo lo que tengo.*
-
-*Santi: Eso es lo único que se le puede pedir a un día de carrera. Buena suerte mañana. En serio.*
-
-*Del Toro: Rara esta amistad que se está armando entre los dos, corriendo en equipos distintos, peleando la misma general.*
-
-*Santi: No tan rara. Los mejores rivales que tuve en mi carrera terminaron siendo, con el tiempo, algo parecido a esto. Pogačar me dedicó un Tour una vez, en el peor momento de mi vida. Estas cosas pasan más seguido de lo que la gente imagina, en este deporte.*
-
-*Del Toro: Espero llegar a ese punto con vos algún día. Todavía falta, pero espero llegar.*
-
-Santi guardó el teléfono, pensando en la rareza genuina de ese vínculo — la rivalidad deportiva más pura, corriendo en paralelo con algo que empezaba a parecerse, cada semana un poco más, a un respeto mutuo que trascendía los colores del maillot.
-
-Mariana, que había visto el intercambio de mensajes por encima del hombro de Santi, sin proponérselo, hizo un comentario que se quedó dando vueltas en la cabeza de Santi el resto de la noche.
-
-— Esto que estás construyendo con del Toro, con Seixas, incluso con Ayuso en Andalucía —dijo Mariana—, es distinto a lo que tuviste con Pogačar o con Vingegaard, en su momento. Con ellos siempre hubo respeto, pero también una distancia, una formalidad de rivales de la misma generación. Con estos más jóvenes hay algo más parecido a lo que Clarke tuvo con vos, hace años.
-
-Santi se quedó pensando esa comparación, sorprendido de no haberla hecho él mismo antes.
-
-— Tenés razón —dijo, finalmente—. No lo había pensado así, pero tenés razón. De alguna forma, sin buscarlo, terminé siendo para ellos algo parecido a lo que Clarke fue para mí en Bélgica.
-
-— ¿Te gusta esa idea? —preguntó Mariana.
-
-— Me gusta mucho —dijo Santi—. Más de lo que esperaba que me fuera a gustar, la verdad.
-
-Se quedaron un rato más en silencio, con la ventana del hotel entreabierta y el aire fresco de la montaña entrando de a poco, hasta que el cansancio acumulado de la semana terminó de vencerlos a los dos, ya cerca de la medianoche, con la etapa reina esperando, apenas unas horas después, al otro lado del sueño, y con ella, la última oportunidad de la semana para que del Toro encontrara, de una vez, la etapa que llevaba días persiguiendo.
+*Seixas: Mañana estoy en la salida. No me bajo así.*
 
 ---
+
+La reunión técnica de la víspera fue corta. Ferretti repasó el perfil: Les Saisies, la Colombière, y al final Plateau de Solaison, once kilómetros al nueve por ciento.
+
+— La general está hecha —dijo—. Mañana nadie tiene que hacer nada heroico.
+
+— Del Toro va a atacar —dijo Rusconi—. Necesita salvar la semana con algo grande.
+
+Ferretti se quitó las gafas y se frotó los ojos.
+
+— Si ataca y la etapa se le puede quedar sin que tengamos que matarnos, que se la quede. No es un regalo. Es economía.
+
+Santi, sentado al fondo con la gorra puesta, levantó la cabeza.
+
+— Si ataca, lo voy a buscar.
+
+La sala se quedó callada. Christen miró a Kuss. Kuss miró el suelo.
+
+— No te estoy pidiendo que le regales nada, Santiago.
+
+— Ya sé. Pero si lo dejo ir sabiendo que lo puedo alcanzar, se lo estoy regalando igual. Y él lo va a saber. —Santi se quitó la gorra—. Ayer Rusconi me frenó en Albertville y tenía razón. Mañana es otra cosa. Mañana es la última subida antes de julio y quiero saber cuánto tengo.
+
+Ferretti lo miró un largo rato. Después se volvió a poner las gafas.
+
+— Allora. Pero si a cinco de meta no lo tienes, lo dejas.
+
+— Lo voy a tener.
+
+Pasadas las once, con la luz ya apagada, el teléfono vibró sobre la mesilla.
+
+*Del Toro: Dormí bien al final. Mañana ataco. No sé si alcanza. Pero voy con todo.*
+
+Santi lo leyó dos veces. Pensó en contestarle que él también iba con todo. No lo hizo.
+
+*Santi: Suerte. En serio.*
