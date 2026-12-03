@@ -1,193 +1,211 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 301 — La revancha inmediata (25 de julio de 2026)
+### Capítulo 301 — Medio tubular (25 de julio de 2026)
 
 ---
 
-*Le Bourg-d'Oisans-Alpe d'Huez, Francia. 25 de julio de dos mil veintiséis. Etapa 20, 170,9 km, montaña — doble ascenso al Alpe d'Huez.*
+*Le Bourg-d'Oisans-Alpe d'Huez, Francia. 25 de julio de dos mil veintiséis. Etapa 20, 170,9 km. Croix de Fer, Alpe d'Huez, Col de Sarenne y Alpe d'Huez.*
 
 ---
 
-Con Santi de amarillo por primera vez en el Tour —Pogačar segundo a seis segundos—, la vigésima etapa proponía algo que ningún Tour de Francia había hecho antes: subir el Alpe d'Huez dos veces en menos de veinticuatro horas, con un recorrido que bajaba la montaña por primera vez para volver a subirla, en la revancha inmediata que toda Europa esperaba después del drama de la tarde anterior.
+Se despertó antes de la alarma con las piernas llenas de plomo.
 
-La reunión matutina tuvo un tono distinto al de cualquier otro día, con el equipo completo todavía procesando la magnitud emocional de la etapa anterior, pero con la concentración táctica intacta para lo que se aproximaba.
+No arena, como en Nevers. Plomo. Algo que no se movía cuando él se movía, que se quedaba atrás, en la cama, un segundo más que el resto del cuerpo. Se sentó. Se quedó sentado. Desde la ventana, el valle estaba lleno de una niebla blanca que tapaba Le Bourg-d'Oisans entero, y por encima de la niebla asomaban las cumbres, rosadas, con el primer sol.
 
-— Amarillo por seis segundos, y hay que defenderlo hoy en la misma montaña que nos lo dio —dijo Rusconi, con la seriedad habitual—. Pogačar va a atacar, no hay ninguna duda de eso. La pregunta es cuándo, y con cuánta desesperación.
+El maillot amarillo seguía en la percha torcida. Lo miró y no le dio nada. Ni alegría ni miedo. Era una prenda colgada en una puerta.
 
-Santi, con el cuerpo todavía sintiendo el desgaste del día anterior pero con una determinación renovada, escuchó el análisis con la misma concentración de siempre.
+Rusconi lo esperaba en el pasillo, sentado en el suelo con la espalda contra la pared y la tablet en las rodillas. Se levantó al verlo.
 
-— Ayer dimos todo lo que teníamos —dijo Santi—. Hoy hay que encontrar un poco más, de algún lado.
+— No te voy a mentir.
 
-Ferretti, consciente del desgaste físico y emocional acumulado, agregó una nota de cautela que reflejaba su experiencia.
+— Ya sé.
 
-— No hace falta atacar hoy, Santi —dijo Ferretti—. Defender el amarillo también es una victoria. No te sientas obligado a repetir el espectáculo de ayer si el cuerpo no responde igual.
+— Variabilidad, la peor del Tour. Frecuencia en reposo, ocho pulsaciones por encima de lo normal. —Rusconi bajó la tablet—. Los suyos no los tengo. Pero lo vi ayer en la meta. Los suyos son malos también. Solo que no tanto.
 
-— Lo tengo en cuenta —dijo Santi—. Pero voy a escuchar lo que las piernas me digan cuando llegue el momento, no lo que la cabeza planifique de antemano.
+— ¿Cuánto?
 
-Rusconi, revisando los datos de recuperación de Santi de esa misma mañana, compartió una lectura técnica que templaba un poco el optimismo general del equipo.
+— Lo suficiente para que hoy no ataques. —Rusconi lo miró a los ojos—. Hoy defiendes. Dos segundos. Te pegas a su rueda en el último Alpe y no la sueltas aunque te arranque las piernas. Y si al final hay sprint, sprintas. Nada más.
 
-— Los números no mienten —dijo Rusconi, con la honestidad habitual—. El desgaste de ayer fue real, y no se recupera del todo en doce horas, por más protocolo de recuperación que hayamos aplicado anoche. Hoy puede ser un día de administrar, más que de atacar.
+— ¿Y si me suelta?
 
-— Entendido —dijo Santi—. Pero eso no significa que no vaya a pelear cada segundo que pueda.
+Rusconi tardó en contestar.
 
-— Nadie espera que no pelees —dijo Rusconi—. Solo quiero que pelees con información real, no con la euforia de ayer todavía en el cuerpo.
-
-Arroyave, escuchando el intercambio, agregó una perspectiva desde su propio rol de apoyo.
-
-— Nosotros vamos a estar ahí para lo que necesites, Santi, hasta donde el cuerpo nos dé —dijo Arroyave—. Ayer diste algo que nadie olvida. Hoy, lo que sea que puedas dar, ya alcanza y sobra.
+— Entonces nos vemos en París igual.
 
 ---
 
-La salida de Le Bourg-d'Oisans, con el Alpe d'Huez visible desde el primer kilómetro como un recordatorio constante de lo vivido el día anterior, tuvo un desarrollo activo desde temprano, con una fuga numerosa saliendo con la clara intención de disputar la victoria de etapa, sabiendo que los dos favoritos principales probablemente se marcarían mutuamente durante todo el recorrido.
+En el autobús, bajando las veintiuna curvas hacia el valle, nadie habló. Las placas de los ganadores pasaban por la ventanilla al revés, de la uno a la veintiuna, y en las cunetas todavía había latas de cerveza aplastadas, banderas tiradas, una pancarta de cartón con su nombre mal escrito pisada por cien zapatillas. En la curva siete, la iglesia pequeña, cerrada, con los barrenderos del ayuntamiento limpiando la plaza con mangueras.
 
-*— Día histórico en su formato, el de hoy: primera vez que el Tour de Francia sube el Alpe d'Huez dos veces en la misma edición, con apenas un día de diferencia —dijo el comentarista de RTVE, con las cámaras mostrando el recorrido que bajaba primero la montaña antes de completar la vuelta que la subiría de nuevo—. Después de lo que vimos ayer, es difícil imaginar que esto pueda superarse. Pero este deporte siempre encuentra la forma de sorprender.*
+Ferretti estaba sentado delante, junto al conductor. No se giró en toda la bajada. En la última curva, cuando ya se veía el pueblo, dijo, sin girarse:
 
-Richard Carapaz, con el respaldo de su equipo y una ambición renovada después de haber quedado descolgado el día anterior, se sumó a la fuga numerosa con la clara intención de buscar la victoria de etapa desde adelante, aprovechando que los ojos de todo el mundo estarían puestos en la pelea entre Santi y Pogačar.
+— Luca.
 
----
+— *Sì.*
 
-El primer descenso del Alpe d'Huez, técnico pero conocido por todo el pelotón después de la experiencia del día anterior, transcurrió sin sobresaltos, con el grupo de favoritos manteniéndose compacto hasta el pie del segundo ascenso, donde la verdadera batalla del día estaba destinada a producirse.
+— Sarenne.
 
-Carapaz, mientras tanto, consolidaba su ventaja en la fuga, construyendo un colchón que, según los cálculos de Rusconi, podía resultar decisivo para la victoria de etapa independientemente de lo que ocurriera en la pelea principal.
-
-— Carapaz con casi cuatro minutos —informó Rusconi, por radio, al pie del segundo ascenso—. Probablemente la etapa sea suya. Nuestra pelea es otra.
-
-Del Toro y Seixas, ambos todavía procesando el desgaste del día anterior, rodaban juntos en un grupo intermedio, sin fuerzas reales para sumarse a la pelea principal pero decididos a terminar la etapa con dignidad.
-
-— ¿Viste algo así en tu vida, lo de ayer? —le preguntó Seixas a del Toro, mientras ambos luchaban por mantener un ritmo sostenible.
-
-— Nunca, y no sé si lo voy a volver a ver —admitió del Toro—. Tuvimos la suerte de estar ahí, aunque sea como testigos de lejos.
-
-— Suerte rara, la de sufrir subiendo una montaña mientras dos genios se destrozan adelante —dijo Seixas, con una sonrisa cansada.
-
-— La mejor clase de suerte que existe, en este deporte —dijo del Toro, riendo pese al esfuerzo.
+Arnheim no contestó. Asintió una vez. Santi lo vio desde atrás y no entendió hasta mucho más tarde.
 
 ---
 
-Pogačar, consciente de que esta era probablemente su última oportunidad real de revertir el resultado antes de que el Tour se decidiera en Alpe d'Huez la etapa anterior, atacó desde la base misma del segundo ascenso, sin esperar ningún desarrollo previo de la etapa, con una desesperación calculada que reflejaba la urgencia de la situación.
+La Croix de Fer por la mañana fue una procesión. Una fuga de veintidós, con Carapaz dentro, y UAE delante, y los equipos de los sprinters ya pensando en París, rodando a ritmo de montaña media entre prados con marmotas que silbaban desde las piedras. Santi subió a rueda de Ganna y después a rueda de Tiberi sin mirar nada, sin pensar nada, contando las pedaladas para no escuchar las piernas.
 
-*— ¡Ataca Pogačar, desde la base! ¡No espera nada, sale con todo desde el primer metro del segundo ascenso!*
+La primera subida al Alpe fue más lenta que la del día anterior y más ruidosa. La gente no se había ido. Había dormido en la montaña, en tiendas de campaña y en las autocaravanas y en el suelo, y ahora estaba otra vez en las curvas, con las caras quemadas y las voces rotas. En la curva siete, la de los holandeses, le volvieron a echar cerveza. Caliente, esta vez.
 
-Santi respondió de inmediato, pero con un esfuerzo visiblemente mayor al del día anterior, con las piernas cargadas del desgaste acumulado de veinte etapas consecutivas y, específicamente, del esfuerzo extraordinario del día previo.
+Pogačar no atacó. Iba a su lado, con del Toro delante, y lo miraba de vez en cuando de reojo, como se mira un cielo que amenaza lluvia.
 
-— Cerrá el hueco, pero cuidate —advirtió Rusconi, por radio, notando en los datos de potencia una fatiga que no había visto en Santi en ningún otro momento del Tour—. No te quiebres del todo. Administrá lo que tengas.
-
----
-
-Durante los primeros diez kilómetros del segundo ascenso, Santi resistió cada ataque de Pogačar, cediendo pequeñas porciones de terreno que recuperaba con esfuerzo en los tramos siguientes, en una batalla de desgaste que reflejaba, con crudeza, el costo físico acumulado de tres semanas de Tour extremadamente exigentes.
-
-*— Y hay que decir algo distinto a lo de ayer: hoy Reyes está sufriendo visiblemente más para responder. El esfuerzo del Alpe d'Huez de ayer parece estar cobrando su cuenta.*
-
-En el tramo del Col de Sarenne, una variante técnica que el recorrido de este año incorporaba a mitad del segundo ascenso, con apenas cinco kilómetros restantes hasta la meta, Pogačar lanzó el ataque más decisivo del día, aprovechando un tramo de pendiente irregular donde el desgaste de Santi se hizo, finalmente, evidente.
-
-— ¡Pogačar encuentra el hueco! ¡Y esta vez no lo vuelve a cerrar del todo!
-
-Santi luchó por mantener el ritmo, cediendo terreno de manera progresiva pero controlada, consciente de que el cuerpo, después de dos días consecutivos de esfuerzo extremo en la misma montaña, había llegado finalmente a su límite físico real.
+Arriba, en la estación, la carretera no bajaba por donde había subido. Giraba a la derecha, salía del pueblo por detrás, entre los últimos chalets, y se metía en la montaña desnuda: el Col de Sarenne.
 
 ---
 
-Los últimos cinco kilómetros, con Pogačar ampliando la diferencia de manera constante pero sin lograr una ventaja demoledora, vieron a Santi administrar el desgaste con la misma inteligencia que había mostrado durante todo el Tour, minimizando la pérdida sin arriesgar una crisis mayor que pudiera comprometer el resultado final de la carrera.
+Era otra cosa. Una carretera de un solo carril, sin vallas, sin muros, sin nada, colgada sobre un vacío de prados y pedreras, con el asfalto agrietado como una piel vieja, parches de grava suelta en las curvas, baches donde cabía una rueda entera. Nadie la limpiaba. Nadie la subía en coche si podía evitarlo. Por ahí había que bajar, primero cuatro kilómetros por las crestas y después en picado, hasta el lago del Chambon, para volver al valle y empezar otra vez.
 
-Carapaz, líder de la fuga del día durante buena parte de la etapa, todavía sostenía una ventaja de casi un minuto a dos kilómetros de meta, con el resto de sus compañeros de escapada ya descolgados, cuando Pogačar, tirando de Santi en la persecución final de su propio duelo, terminó de devorar esa diferencia sin siquiera proponérselo como objetivo separado.
+Arnheim se puso delante.
 
-*— ¡Pogačar atrapa a Carapaz! No estaba persiguiendo la etapa, estaba persiguiendo a Reyes, pero el resultado es el mismo: la fuga se cierra a metros de la meta.*
+No lo hablaron. Arnheim bajó la cabeza, entró primero en la primera curva, y Santi entró detrás, a un metro, sin pensar. Arnheim tomaba las curvas por fuera, abiertas, frenando antes de lo que hacía falta, eligiendo una línea limpia entre las grietas, y Santi iba detrás pisando exactamente donde pisaba él, como un niño que camina sobre las huellas de su padre en la nieve. A su derecha, el vacío. No lo miró. Miró la rueda de Arnheim. Solo la rueda de Arnheim.
 
-Pogačar, con las piernas todavía cargadas de la persecución completa a Santi, encontró un último resto de energía para superar a Carapaz en un sprint corto y desparejo, cruzando la línea con los brazos apenas levantados, más por inercia que por celebración real.
+Pogačar los adelantó en la tercera curva, con del Toro, más rápido, y se fue. Arnheim no lo siguió.
 
-*— ¡Y gana Pogačar! Una victoria de etapa que ni siquiera buscaba, subproducto de una persecución que tenía un objetivo completamente distinto.*
+— Déjalo —dijo, sin girarse—. Abajo hay doce kilómetros de valle. Lo cogemos en el valle.
 
-Carapaz, segundo, todavía tratando de procesar cómo el corredor que perseguía a otro rival lo había alcanzado y superado en los últimos metros, se acercó a saludar a Pogačar con una mezcla de frustración deportiva y respeto genuino.
+En una curva cerrada a la izquierda, a mitad de bajada, una curva sin nada al otro lado, Santi sintió que Arnheim frenaba más fuerte, mucho más, casi parándose, y lo imitó, y tomaron la curva a veinte por hora, y Santi pensó en otra curva, en otro verano, y Arnheim, como si lo hubiera oído, le dijo, sin girarse:
 
-— Tenía la etapa ganada, hasta que decidiste que también la querías vos —le dijo Carapaz, medio en broma, medio en serio.
+— Aquí no. Aquí no, Santi. Aquí no hay nada.
 
-— No la buscaba, te lo juro —dijo Pogačar, todavía recuperando el aliento—. Estaba persiguiendo otra cosa. Vos apareciste en el camino.
+Llegaron abajo. Pogačar estaba a veinticinco segundos. Ganna y Tiberi, que habían bajado detrás, se pusieron delante en el valle de la Romanche y lo cerraron en seis kilómetros, en fila, con la cabeza baja, tirando a sesenta, sin decir una palabra.
 
-— Llevaba toda la temporada esperando una oportunidad así —dijo Carapaz, en la breve entrevista de pie de podio, ya con humor sobre lo ocurrido—. Y la tuve, hasta que el líder del Tour decidió que también la quería.
-
-Santi cruzó la línea pocos segundos después de Pogačar, visiblemente agotado pero con la clasificación general todavía completamente abierta.
+Arnheim se dejó caer hasta el final del grupo. Santi lo buscó con la mirada. Arnheim iba con la cara mojada, y no era sudor, y no le importó que lo viera.
 
 ---
 
-Los tiempos oficiales confirmaron el resultado final: Pogačar recuperaba el liderato con una ventaja de apenas cuatro segundos sobre Santi, el margen más pequeño de todo el Tour hasta ese momento, con una sola etapa restante antes de la llegada ceremonial a París.
+En la curva veintiuna, la primera, la del diez por ciento, Pogačar atacó.
 
-En la zona de meta, Pogačar buscó a Santi de inmediato, con una expresión que mezclaba el alivio de haber recuperado el amarillo y el respeto genuino por la batalla que ambos acababan de librar.
+Atacó desde abajo, desde la primera rampa, de pie, sin esperar a nada. No era un ataque para ganar la etapa. Carapaz iba delante, solo, a un minuto diez, y ni lo miraba. Era un ataque para soltarlo a él.
 
-— Cuatro segundos —dijo Pogačar, todavía recuperando el aliento—. Después de todo lo que pasó ayer y hoy, se reduce a cuatro segundos para mañana.
+Santi se levantó detrás. El plomo de las piernas se levantó con él, un segundo tarde. Cerró. Le costó. Le costó lo que no le había costado nunca, y cuando por fin estuvo a su rueda, se dio cuenta de que tenía la boca abierta y no recordaba haberla abierto.
 
-— Diste todo lo que tenías hoy, se notó desde el primer ataque —dijo Santi, con una sinceridad que no ocultaba el propio cansancio extremo—. Yo di lo que me quedaba, después de ayer. No fue suficiente, pero no me arrepiento de nada.
+Pogačar se sentó.
 
-— Mañana es solo ceremonial, ¿verdad? —preguntó Pogačar, casi como confirmación de algo que ambos ya sabían.
+En la diecinueve, otra vez.
 
-— Mañana es ceremonial —confirmó Santi—. El Tour se decidió acá, en esta montaña, en estos dos días. Lo que pase mañana en París es solo el cierre formal de algo que ya está escrito.
+En la diecisiete, otra vez.
 
-Remco, llegando a la zona de meta varios minutos después junto a del Toro y Seixas, se acercó también a saludar a ambos protagonistas, con una expresión que mezclaba respeto y una ambición renovada de cara al año siguiente.
+Santi dejó de contar las curvas. Contaba los ataques. Cinco. Seis. Cada vez que Pogačar se levantaba, el hueco se abría un poco más que la vez anterior, y cada vez Santi tardaba un poco más en cerrarlo, y cada vez lo cerraba. Tres metros. Cinco. Siete. Cerrado. Ocho. Cerrado. Diez metros en la curva doce, diez metros eternos, con el público metiéndose en medio, y Santi vio la espalda amarilla, no, no era amarilla, la amarilla era la suya, vio la espalda blanca de Pogačar irse y pensó *ya está*, y no fue ya está, y no supo cómo, y diez pedaladas después estaba otra vez a su rueda, oyendo su respiración.
 
-— Los dos días más grandes que vi en este deporte, sin exagerar —dijo Remco—. El año que viene, quiero estar en esa pelea, no mirándola desde unos minutos atrás.
+— Siete —dijo Rusconi en la radio, muy bajo—. Lleva siete. Y no te suelta. No te suelta.
 
-— Vas a estar —dijo Santi, con sinceridad—. Corriste un Tour sólido, sin errores. Eso, con el tiempo, se convierte en resultados grandes.
+En la curva siete, la cerveza. No la sintió.
 
-— Eso espero —dijo Remco—. Felicitaciones a los dos, de verdad. Fue un honor compartir carretera con ustedes estas tres semanas.
+A tres kilómetros, Pogačar dejó de atacar. Se sentó, y se giró, y lo miró. Fue una mirada larga, de dos segundos, muy cerca. Santi no supo leerla. Después Pogačar miró hacia delante, hacia arriba, hacia las curvas que quedaban, y Santi entendió: Carapaz.
 
----
+Carapaz iba a treinta segundos. Solo.
 
-*Cabina de RTVE, análisis post-etapa.*
+Pogačar se puso a tirar. No para soltarlo a él. Para cazar a Carapaz. Diez segundos de bonificación al ganador; si ganaba Carapaz, para nadie. Santi no podía relevar. No podía nada. Se quedó a su rueda, mirando el bote de la rueda trasera de Pogačar sobre el asfalto, oyendo cómo la gente se callaba un segundo al ver pasar a Carapaz y volvía a gritar al verlos llegar a ellos. Veinte segundos. Doce. Siete.
 
-*— Pogačar recupera el amarillo por el margen más pequeño de su carrera, después de dos días consecutivos de batalla en la montaña más mítica del ciclismo mundial.*
+En la entrada de la estación, a quinientos metros, entre los mismos edificios de apartamentos y las mismas tiendas de esquís que el día anterior, cazaron a Carapaz.
 
-*— Y hay que ponerlo en contexto: cuatro segundos, después de tres mil quinientos kilómetros de carrera. Este es, sin ninguna duda, el Tour de Francia más apretado que este deporte presenció en generaciones.*
-
----
-
-En la rueda de prensa oficial, con Pogačar nuevamente de amarillo mientras Santi se sentaba junto a él con el cuerpo visiblemente exhausto, un periodista italiano preguntó directamente sobre el significado de esos cuatro segundos finales.
-
-— Cuatro segundos, después de todo lo que pasó estas tres semanas. ¿Cómo se digiere una diferencia tan mínima?
-
-— Se digiere con la certeza de que no hubo nada más que pudiera haber hecho distinto —dijo Santi, con una calma que reflejaba una paz genuina, más allá de la decepción deportiva—. Di todo lo que tenía, cada día, desde Barcelona hasta hoy. Si eso no alcanzó por cuatro segundos, no es porque falló algo. Es porque Pogačar también dio todo lo que tenía, y resultó ser, por un margen mínimo, un poco más.
-
-— ¿Y qué le queda a este Tour, entonces, más allá del resultado? —preguntó otro periodista.
-
-— Le queda la historia de dos corredores que se llevaron el uno al otro a un nivel que ninguno hubiera alcanzado solo —dijo Santi—. Eso vale más que cualquier segundo de diferencia, aunque hoy todavía me duela un poco no haberlo cerrado del otro lado.
+Carapaz no se apartó. Se pegó a la rueda de Pogačar, la segunda posición, por delante de Santi, con la cara de hombre que ha estado solo dos horas y no va a regalar nada a nadie. Y Santi se quedó tercero.
 
 ---
 
-En Girona, Cano vio la etapa completa con una mezcla de tensión y orgullo, escribiendo en la libreta con una letra más pausada que la eufórica del día anterior.
+La recta otra vez. Las vallas otra vez. Las mismas lonas, el mismo granizo de palmas, el mismo arco blanco al fondo.
 
-*Cano: Cuatro segundos. Después de todo lo de ayer, todavía cuatro segundos. No puedo imaginar la presión de mañana, aunque sea ceremonial.*
+Pogačar lanzó a doscientos. Carapaz salió de su rueda por la izquierda. Santi salió de la rueda de Carapaz por la derecha.
 
-*Santi: La presión ya pasó, en realidad. Mañana es celebrar lo que se construyó, no pelear nada nuevo. Eso también es un alivio enorme, después de estos dos días.*
+Pogačar se fue. Un metro. Dos. Iba a ganar, eso Santi lo vio enseguida, era imposible ya. No pensó en Pogačar. Pensó en Carapaz, en la rueda de Carapaz, en el hombro azul de Carapaz a su izquierda, en el seis. El seis era suyo o era de Carapaz. El seis era la diferencia entre dos segundos y cuatro. Apretó. Lo que no tenía. Lo que había gastado en siete ataques, en el Alpe de ayer, en Orcières, en el Lioran, en tres semanas. Apretó desde algún sitio donde ya no había nada. El hombro azul no se movió. Estaba ahí. Ni delante ni detrás. Ahí. Veinte metros. Diez. Echó la bici hacia delante con las manos, como el día anterior, como le había enseñado Ospina.
 
-En Laureles, Hernando, todavía procesando la euforia del día anterior, anotó el resultado con una mezcla de decepción y orgullo que reflejaba bien el sentimiento de toda la familia.
+Y esta vez vio la rueda de Carapaz pasar la línea primero. Lo vio. No hizo falta foto.
 
-— Cuatro segundos, Carmen —dijo Hernando, cerrando el cuaderno—. Tan cerca, y aun así no alcanzó del todo.
-
-— Pero ganó el Alpe d'Huez ayer, con todo lo que eso significa —dijo Carmen—. Nadie le puede quitar eso, gane o pierda mañana en París.
-
-— Tenés razón —admitió Hernando, con una sonrisa que reemplazaba lentamente la decepción inicial—. Ya ganó lo más importante hace tiempo, en realidad.
-
-Restrepo llamó esa misma noche, todavía con la energía de la celebración del día anterior fresca en la voz, aunque templada por el resultado de la jornada.
-
-— Los chicos preguntaron si mañana también va a haber transmisión especial —le contó Restrepo a Hernando—. Les dije que sí, aunque sea solo ceremonial. Quieren verlo cruzar la meta en París, sea como sea.
-
-— Ahí vamos a estar todos, entonces —dijo Hernando—. Aunque ya no se juegue nada, quiero verlo entrar a esa avenida con mis propios ojos, aunque sea por streaming.
-
-— Yo también —dijo Restrepo—. Nos vemos mañana, entonces, una vez más frente a esa pantalla grande.
+Medio tubular.
 
 ---
 
-Esa noche, en el hotel de Alpe d'Huez, con el cuerpo completamente agotado después de dos días consecutivos de esfuerzo extremo, Santi se recostó junto a Mariana, sintiendo una paz que contrastaba con la decepción lógica de haber perdido el amarillo por tan poco.
+Se quedó apoyado en la misma valla del día anterior. No. En otra. Un metro más allá. Con la cabeza entre los brazos. Respiraba. Oyó el altavoz decir el nombre de Pogačar, y después el de Carapaz, y después el suyo. Mismo tiempo. Los tres.
 
-— Cuatro segundos —dijo Santi, mirando el techo de la habitación—. Se siente raro, estar en paz con perder algo por tan poco.
+No hizo la cuenta. La hizo el cuerpo, solo, sin que él se lo pidiera, como hacía siempre, desde que tenía diecisiete años y estaba sentado en el asfalto de una montaña de Boyacá. Igual tiempo. Diez contra cuatro. Seis. Llevaba dos. Ahora debía cuatro.
 
-— No perdiste nada que no fuera ya tuyo, en el sentido que importa —dijo Mariana—. Corriste el Tour más grande de tu carrera, con o sin el resultado final que esperabas.
+Cuatro.
 
-— Tenés razón —dijo Santi, después de pensarlo—. Hace un año y medio, ni siquiera sabía si iba a poder volver a subir a una bicicleta. Hoy, perdí un Tour de Francia por cuatro segundos, después de dar absolutamente todo lo que tenía. Eso ya es más de lo que cualquiera podría haber pedido.
+Alguien se sentó en el suelo, a su lado, contra la valla. No levantó la cabeza para ver quién era. Notó un hombro contra el suyo. Olía a linimento y a sudor y a cerveza.
 
-Mariana lo abrazó con cuidado, sintiendo el cansancio físico y emocional de dos días que iban a quedar grabados, para siempre, en la historia de ese deporte, mientras afuera, el Alpe d'Huez, ya en silencio después de dos jornadas de celebración ininterrumpida, esperaba el amanecer que llevaría al pelotón completo hacia la última etapa, la más simbólica de todas, en dirección a París.
+Era Arroyave. Había llegado con el grupo de los gregarios, a doce minutos, y había saltado la valla.
 
-Antes de dormir, Santi recibió un último mensaje de Cano, breve pero cargado del mismo cariño de siempre.
+No dijo nada. Durante mucho rato, no dijo nada. Se quedó sentado en el asfalto a su lado, mirando al frente, con las piernas estiradas y las zapatillas apuntando al cielo.
 
-*Cano: Cuatro segundos no borran nada de lo que hiciste estas tres semanas. Ya sos el corredor que siempre soñaste ser, con o sin el amarillo en París.*
+— Cuatro —dijo al fin.
 
-Santi leyó el mensaje dos veces, sintiendo una gratitud profunda por esas palabras exactas, antes de guardar el teléfono y cerrar los ojos, con Mariana ya dormida a su lado y el peso de dos días históricos finalmente empezando a asentarse en un cuerpo que, después de tres semanas completas de Tour, por fin podía permitirse descansar sin ninguna etapa decisiva esperando al día siguiente.
+— Cuatro.
+
+Arroyave no dijo nada más. No le hacía falta. Le puso la mano en la rodilla y la dejó ahí.
 
 ---
+
+Carapaz vino a buscarlo antes del podio. Se agachó delante de él con la gorra en la mano, retorciéndola.
+
+— No sabía la cuenta. —Hablaba bajo, con su acento de la sierra del Carchi—. Te lo juro, hermano. Yo iba por mi segundo. No sabía.
+
+— Yo sí la sabía. —Santi levantó la cabeza—. Corriste tu carrera, Richard. Hiciste bien.
+
+Carapaz se quedó un momento agachado, mirándolo. Después le puso la mano en la nuca, la apretó, una vez, y se levantó.
+
+Pogačar no vino enseguida. Estaba en el podio, con el maillot amarillo, el de la víspera de París, el que ya no se cambia. No sonreía. Levantó el trofeo de la etapa a media altura, sin ganas, y lo bajó. Desde abajo, entre las vallas, Santi lo vio buscar algo con la mirada entre la gente, y supo que lo buscaba a él, y no se levantó.
+
+Vino después. Ya sin el podio, sin las azafatas, con el amarillo arrugado y la gorra del patrocinador puesta al revés.
+
+— Lo siento.
+
+— No lo sientes nada.
+
+Pogačar se rió, sin ganas, por la nariz. Se sentó en el suelo, al otro lado, donde no estaba Arroyave.
+
+— No. No lo siento. —Miró al frente—. Pero algo siento. No sé qué es.
+
+— Yo tampoco.
+
+— Cinco, nueve, cuatro, once, tres, nueve, veintiuno, dos, dos. —Pogačar fue contando con los dedos, despacio—. Y cuatro.
+
+— Nunca más de veintiuno.
+
+— Nunca más de veintiuno. —Pogačar se quedó callado—. Mañana no se ataca en París.
+
+— No se ataca en París.
+
+Remco había terminado a un minuto y cincuenta. Tercero en la general, a siete minutos cuarenta y cinco. Su primer podio en el Tour desde 2024. Lo celebró en la zona mixta con una frase que esa noche estaba en todas las portadas de Bélgica: *Estoy en el podio del Tour más grande de la historia. Y estoy a siete minutos del segundo. Pensadlo.*
+
+---
+
+En Laureles, Hernando abrió el cuaderno. Escribió: *Etapa 20.* Y se quedó con el bolígrafo encima del papel.
+
+Carmen lo vio así, inmóvil, con el bolígrafo en el aire, durante un minuto entero. Después se levantó del sofá, fue a la cocina, puso agua a calentar, sacó dos tazas del armario. No le preguntó nada.
+
+Cuando volvió con el café, Hernando había escrito: *Pogačar gana. Carapaz 2º. Tercero. Mismo tiempo. Las bonificaciones. A 4".*
+
+Y debajo, nada.
+
+En San José de la Montaña, en la cancha de microfútbol, la gente de Yarumal se volvió a subir al bus de las cinco sin hacer mucho ruido. Valentina se quedó delante del mapa, con la chinche roja en la mano, sin saber dónde ponerla. Restrepo se agachó a su lado.
+
+— En el mismo sitio —le dijo—. Es la misma montaña.
+
+Valentina la clavó en el Alpe d'Huez, en el agujero exacto del día anterior, y la chinche entró sola, sin apretar.
+
+---
+
+Esa noche, en la habitación del chalet de la estación, el amarillo ya no estaba. Lo habían devuelto, como se devuelve, a la organización, en una bolsa de plástico. En la puerta del armario seguía la percha de alambre torcida del Markstein, vacía otra vez.
+
+Mariana no la había quitado. No dijo nada de ella. Estaba sentada en la cama con las piernas cruzadas, la cámara apagada al lado, y esperó a que él hablara.
+
+Santi no habló. Se duchó. Se tumbó. Puso las piernas en alto contra la pared, como cada noche desde Barcelona. Por la ventana entraba el ruido de la estación, más bajo que la noche anterior: alguna canción suelta, un coche, una persiana bajando.
+
+— Cuatro —dijo Mariana.
+
+— Cuatro.
+
+— ¿Quieres hablar de eso?
+
+— No. —Santi miraba el techo—. Mañana.
+
+Mariana asintió. Apagó la lámpara de su lado.
+
+Santi se quedó un rato con los ojos abiertos en la oscuridad. Después se levantó, sin hacer ruido, fue hasta el armario, descolgó la percha torcida y la miró a la luz de la luna que entraba por la ventana. Un trozo de alambre. Dos euros. Un gancho mal doblado.
+
+La envolvió en una camiseta, como había hecho Mariana en el Markstein, y la metió en el fondo de la maleta.
