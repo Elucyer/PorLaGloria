@@ -221,6 +221,11 @@ Realista y cinematográfico. Primera persona en algunos capítulos clave, tercer
 
 **La rivalidad Pogačar-Santi:** presente en cada carrera donde coinciden. Ninguno puede correr sin pensar en el otro. No es odio — es el reconocimiento entre dos corredores que saben que el otro es el único que puede hacerlos mejores de lo que son solos.
 
+**Convención realidad/ficción en las carreras:**
+- **Hasta 2025 (Arcos I–IV), recorridos libres.** Los Grand Tours que corre Santi usan salidas y puertos reales, pero el orden de etapas, las fechas de cada puerto y las cronos se construyen para la historia. Ejemplo: el Tour 2024 de la novela sale de Florencia (real), pero la crono de Gruyères (E16) y el Tourmalet del 20 de julio (E19) son ficticios; en la realidad el Tourmalet fue la etapa 14 (13 de julio) y el 20 de julio se corrió Niza–Col de la Couillole. No corregir: dentro de la novela no hay contradicción.
+- **Desde 2026 (Arco V en adelante), recorrido real.** Calendario, fechas, etapas, distancias y los hechos ajenos a Santi (ganadores de etapas llanas, la caída de Vingegaard en la etapa 15 del Tour 2026) son los reales. Se reescriben solo las etapas donde Santi cambia la carrera, y cada divergencia queda anotada en el MAPA del arco correspondiente.
+- Los palmarés de los rivales reales se ajustan a lo que Santi les quitó: en la novela, Pogačar gana su **4.º** Tour en 2026 (no el 5.º real), porque Santi ganó 2020 y 2023.
+
 Influencias: *El corredor* de Tim Krabbé para la experiencia interna de la carrera. *Fiebre en las gradas* de Nick Hornby para la relación entre deporte e identidad. García Márquez siempre presente en el trasfondo colombiano.
 
 ---

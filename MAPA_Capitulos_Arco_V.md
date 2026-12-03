@@ -114,12 +114,13 @@ A ~20 km de meta, en una curva cerrada llena de mobiliario urbano al pie de la s
 3. **Evenepoel termina 3.º** (no 2.º como en la realidad) — Santi ocupa el 2.º puesto y todos los demás bajan un lugar. Coherente con el agravio de Como: Remco corre un Tour brillante y sigue sin ser la noticia.
 4. **Del Toro 4.º, Seixas 5.º** — resultados reales sin alterar en su fondo, solo desplazados una posición por la inserción de Santi.
 5. **Construcción etapa por etapa: ver tabla completa abajo.**
+6. **Etapa 15, cómo gana Remco (divergencia deliberada, dic. 2026).** En la realidad Remco no ganó desde la fuga: Pogačar, del Toro y él llegaron juntos a los últimos 7 km, Remco aguantó dos ataques de del Toro en los últimos 800 m y le ganó el sprint a Pogačar a igual tiempo (del Toro 3.º a 6"); ese día pasó a 2.º de la general. En la ficción, con Santi y Pogačar neutralizando juntos tras la caída de Vingegaard, Remco se cuela en la fuga y gana con 1'50" — necesario para que se acerque a ~3'00" y siga vivo en la pelea por el podio. Se mantiene el ganador real; cambia la manera.
 
 ---
 
 ## TOUR DE FRANCIA 2026 FICTICIO — CONSTRUCCIÓN ETAPA POR ETAPA
 
-> Base: recorrido y corredores reales (ver tabla de arriba). Se conservan intactas todas las etapas llanas/de sprint (ganadores reales sin cambios — Merlier, Pedersen, Kooij, Van der Poel, Wærenskjold, Schmid, Philipsen). Las etapas de montaña, la crono y la evolución del maillot amarillo se reescriben con Santi insertado en la pelea. Mecánica central pedida: Vingegaard lidera solo el día 1 (CRE, real); desde ahí el maillot se lo turnan **únicamente Santi y Pogačar**; el margen varía etapa a etapa; se decide en la crono (Santi pierde 20" por dolor de posición — la vieja T7 del Tourmalet protestando en la posición aerodinámica) y se cierra con **Pogačar ganador por 4 segundos**.
+> Base: recorrido y corredores reales (ver tabla de arriba). Se conservan intactas todas las etapas llanas/de sprint (ganadores reales sin cambios — Merlier, Pedersen, Kooij, Van der Poel, Wærenskjold, Schmid, Philipsen). Las etapas de montaña, la crono y la evolución del maillot amarillo se reescriben con Santi insertado en la pelea. Mecánica central pedida: Vingegaard lidera el día 1 (CRE, real) y del Toro el día 2 (real); desde la etapa 3 el maillot se lo turnan **únicamente Santi y Pogačar**; el margen varía etapa a etapa; se decide en la crono (Santi pierde 12" por dolor de posición — la vieja T7 del Tourmalet protestando en la posición aerodinámica) y se cierra con **Pogačar ganador por 4 segundos**.
 
 | Etapa | Recorrido | Lo que pasa en la ficción | Maillot amarillo | Santi vs. Pogačar (d; + = Santi detrás) |
 |---|---|---|---|---|
@@ -133,7 +134,7 @@ A ~20 km de meta, en una curva cerrada llena de mobiliario urbano al pie de la s
 | 10 | Aurillac→Le Lioran (14 jul, fiesta nacional) | Los seis ataques de Santi en los diez repechos; gana por 10" a Pogačar 2.º | **Santi** | −3" (Ving a 3'36", Remco a 4'06" de Santi) |
 | 11-13 | Nevers, Chalon, Belfort | Wærenskjold, Merlier (3.ª), Schmid (reales) | Santi | −3" |
 | 14 | Mulhouse→Le Markstein | Vingegaard ataca en el Petit Ballon y lo cierra del Toro; Pogačar gana por 8" a Santi 2.º tras hacer relevos los dos por la cresta | **Pogačar** | +9" (Remco ~5'00", Ving ~5'10") |
-| 15 | Champagnole→Plateau de Solaison | **Caída de Vingegaard (real), abandona.** Pogačar y Santi neutralizan juntos; **Remco gana desde la fuga** (real) con 1'50". Del Toro y Kuss también caen. | Pogačar | +9" (Remco ~3'00") |
+| 15 | Champagnole→Plateau de Solaison | **Caída de Vingegaard (real), abandona.** Pogačar y Santi neutralizan juntos; **Remco gana desde la fuga** con 1'50" (la victoria es real; la forma no: en la realidad ganó en el grupo de favoritos, al sprint ante Pogačar a igual tiempo, del Toro 3.º a 6" — ver divergencia 6). Del Toro y Kuss también caen. | Pogačar | +9" (Remco ~3'00") |
 | — | 20 jul, descanso (Évian) | Segundo aniversario del Tourmalet. Santi y Kuss visitan a Vingegaard en Annecy. | | |
 | 16 | **Évian→Thonon (CRI, 26,1 km)** | **Remco gana** (real). T7 a los 15'06"; Santi pierde **12"** con Pogačar (rango previsto por Rusconi: 10–20"). Orden de salida: Remco, Santi y Pogačar con 2' entre ellos. | Pogačar | +21" (Remco ~2'20") |
 | 17 | Chambéry→Voiron | Philipsen gana (real) | Pogačar | +21" |
