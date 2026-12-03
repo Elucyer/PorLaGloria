@@ -107,13 +107,17 @@ Tono: grandeza y vulnerabilidad simultáneas.
 
 ---
 
-#### ARCO V — "La Cosecha" (2025–2028) — Capítulos ~271 al ~290
+#### ARCO V — "La Cosecha" (2026–2028) — Capítulos 266 al ~330
 
-La recuperación en 2026. Segunda victoria en el Tour (2026). Tercera (2027). Cuarta — contra Remco, la batalla más táctica de la novela (2028). La muerte de Ferretti por enfermedad: el segundo duelo más importante de la novela.
+**Canon vigente en `MAPA_Capitulos_Arco_V.md`** (sustituye el plan anterior de esta sección: ya no hay Tours ganados en 2026 y 2027, y Ferretti no muere).
 
-Tono: cada Tour tiene su propio color y su propio enemigo.
+- **2026 — La guerra anunciada.** El superequipo; una primavera de victorias (Andalucía, Tirreno, Itzulia, Flèche, Auvergne-Rhône-Alpes). El Tour de Francia: seis cambios de amarillo entre Santi y Pogačar, cuatro etapas para cada uno, y **Pogačar gana por 4"**, el margen más pequeño de la historia (anterior: 8", 1989) — eco de los 4" con que Arroyave le ganó la Porvenir 2017. La derrota más cara de su carrera, deportiva y comercial.
+- **2027 — El año de en medio.** Paciencia y desgaste.
+- **2028 — La cosecha.** Tercer Tour de Francia: el cierre del arco de regreso.
 
-**Estado:** No iniciado.
+Tono: guerra y herida; "la cosecha se gana al final". Santi habla y decide con más filo que en arcos anteriores.
+
+**Estado:** En curso (caps. 266–299 escritos: primavera 2026 y Tour de Francia 2026).
 
 ---
 
@@ -133,7 +137,7 @@ Tono: el más humano de todos. La épica se vuelve interior.
 
 **Doña Carmen Cardona** — La madre. Nunca fue a una carrera en vivo hasta el Tour de 2027. La escena de ella viendo a Santi entrar en París es uno de los tres momentos más emotivos de la novela. Siempre con el ajiaco cuando Santi vuelve a Colombia.
 
-**Maurizio Ferretti** — Director deportivo italiano. Figura paterna real. Habla en italiano cuando lo que dice importa. Muere de enfermedad en el Arco V — el segundo duelo más importante de la novela.
+**Maurizio Ferretti** — Director deportivo italiano. Figura paterna real. Habla en italiano cuando lo que dice importa. No muere en el Arco V (cambio de canon; ver `MAPA_Capitulos_Arco_V.md`).
 
 **Julián Estrada** — Periodista deportivo, amigo de Santi desde el colegio en San José de la Montaña. Estudió periodismo en la Javeriana de Bogotá. Crea y conduce el podcast "Aprender a Matar" desde abril de 2020. Estuvo en la barrera del Lieja 2021 con la cara pintada de amarillo y azul, el número 52 en la mejilla, llorando.
 

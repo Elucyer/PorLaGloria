@@ -2,6 +2,8 @@
 
 37 capítulos · ~102.000 palabras · enero–julio 2026 (primavera + Tour de Francia etapa por etapa)
 
+> **Estado (dic. 2026): revisión aplicada.** Los 37 capítulos se reescribieron con el tono del piloto (escena antes que resumen, voces diferenciadas, cabinas de RTVE y ruedas de prensa casi eliminadas, sin moraleja). Se corrigieron todas las incoherencias de este informe: libro de cuentas de la general (Pogačar +4" final; seis cambios de amarillo), T7 a los 15 minutos, crono de Évian (Remco gana, Santi pierde 12"), etapa 15 (Remco desde la fuga), geografía del Tourmalet, Col du Haag y Sarenne, "catorce meses" → "dos años", Christen fuera del Tour, segundo gimnasio (terreno en Yarumal, 15 jul), voseo solo para antioqueños. Se fusionaron los días de llano y el volumen quedó en **34 capítulos (266–299)**. Las referencias de número de capítulo de este informe usan la **numeración antigua**; equivalencias: 289+290→289, 291→290, 292+293+294→291, 295→292, 296→293, 297→294, 298→295, 299→296, 300→297, 301→298, 302→299. Canon actualizado en `MAPA_Capitulos_Arco_V.md`.
+
 Orden de la revisión: estructura → continuidad → ritmo → personajes → diálogo → prosa → gramática.
 
 ---
