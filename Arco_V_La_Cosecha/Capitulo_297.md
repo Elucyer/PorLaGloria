@@ -1,193 +1,229 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 297 — Veinte segundos (21 de julio de 2026)
+### Capítulo 297 — Doce segundos (21 de julio de 2026)
 
 ---
 
-*Évian-les-Bains-Thonon-les-Bains, Francia. 21 de julio de dos mil veintiséis. Etapa 16, 26,1 km, crono individual.*
+*Évian-les-Bains-Thonon-les-Bains, Francia. 21 de julio de dos mil veintiséis. Etapa 16, contrarreloj individual, 26,1 km.*
 
 ---
 
-Con Pogačar de amarillo —Santi segundo a nueve segundos, Remco tercero a cinco minutos—, la decimosexta etapa, la crono decisiva de la tercera semana, representaba el examen que Santi llevaba meses temiendo enfrentar: veintiséis kilómetros contrarreloj, en la posición aerodinámica exacta que la vieja fractura de T7 castigaba sin excepción, a partir de los primeros veinte minutos de esfuerzo sostenido.
+Rusconi no trajo la tablet. Trajo una hoja de papel doblada en cuatro, escrita a mano con bolígrafo azul, y la desdobló sobre la mesa del desayuno entre la cafetera y el plato de Santi.
 
-La reunión matutina tuvo un tono distinto a cualquier otra del Tour: sin ninguna instrucción táctica sobre rivales ni sobre el pelotón, sino una conversación centrada exclusivamente en la gestión del propio cuerpo de Santi.
+— Cero a quince: posición completa. No te levantas por nada. No miras el potenciómetro. Lo miro yo. —Pasó el dedo a la siguiente línea—. Quince a fin: cuarenta segundos abajo, diez arriba. Cuarenta abajo, diez arriba. Como un metrónomo. En las subidas, arriba lo que haga falta. Y en los últimos dos kilómetros, abajo hasta la línea, duela lo que duela.
 
-— Sabemos lo que puede pasar, y no vamos a fingir que no lo sabemos —dijo Rusconi, con la honestidad directa que había definido cada conversación sobre este tema específico desde octubre—. Venimos viendo el mismo patrón desde la crono por equipos de Barcelona: ahí ya apareció una caída mínima de potencia después del kilómetro quince, en apenas diecinueve kilómetros de prueba. Hoy, en solitario y con el doble de distancia, ese punto va a llegar más o menos a los quince minutos de esfuerzo. La instrucción es simple: aguantá lo máximo posible en la posición óptima, y cuando el dolor te obligue a compensar, hacelo de forma controlada, no de golpe.
+— ¿Cuánto cuesta?
 
-Ganna, que había trabajado con Santi durante semanas en el ajuste fino de la posición, agregó los últimos detalles técnicos.
+— Entre diez y veinte segundos con él. —Rusconi dobló la hoja—. Si es menos de diez, es un milagro. Si es más de veinte, es que algo ha ido mal y lo sabremos los dos antes de la meta.
 
-— Ajustamos el sillín dos milímetros más esta semana, después de las pruebas del túnel de viento —dijo Ganna—. No va a eliminar el problema, pero puede ganar algún segundo extra antes de que el dolor se vuelva significativo.
+— ¿Y si llega antes de los quince?
 
-Santi, escuchando el análisis con la calma de quien ya había hecho las paces meses atrás con esa limitación específica, asintió sin ninguna ansiedad visible.
+— No llega antes. —Rusconi lo miró por encima de las gafas—. Lo tengo medido en cuarenta y tres esfuerzos desde noviembre. Llega entre quince cero dos y quince veinte. Nunca antes.
 
-— Vamos a perder tiempo hoy, lo sabemos desde hace meses —dijo Santi—. La pregunta no es si vamos a perder. Es cuánto, y si el resto del Tour me da margen para compensarlo en la montaña.
+— Pero si llega.
 
-Ferretti, escuchando la conversación con la seriedad habitual, agregó una perspectiva más amplia antes de cerrar la reunión.
+— Si llega, me lo dices. Y seguimos igual.
 
-— Quiero que todos entiendan algo, no solo Santi —dijo Ferretti, dirigiéndose al resto del equipo—. Hoy no es un día de fracaso si perdemos tiempo. Es un día de gestión inteligente de una limitación conocida. La diferencia entre esas dos lecturas es enorme, y quiero que la tengamos clara antes de subir a los coches.
+Santi cogió la hoja y se la guardó en el bolsillo del pantalón del chándal. No la iba a volver a mirar. No hacía falta. Pero le gustaba tenerla ahí, contra el muslo, como un billete de vuelta.
 
-Mariana, que había pedido permiso especial para acompañar parte del recorrido en el coche de seguimiento del equipo, se acercó a Santi antes de que se dirigiera hacia la zona de salida.
+Fuera, el lago estaba quieto y azul, con los barcos de vapor amarrados en el muelle de Évian, blancos, con sus ruedas de paletas y sus banderas suizas y francesas colgando sin viento. En la otra orilla se veían los viñedos de Lavaux bajando en terrazas hasta el agua.
 
-— Vas a estar bien —le dijo, simplemente, sin necesitar agregar nada más.
-
-— Lo sé —dijo Santi—. Aunque duela, lo sé.
+— Sin viento —dijo Ganna, que había bajado el último, todavía con la marca de la almohada en la cara—. Es lo peor. Con viento, al menos hay algo que pensar.
 
 ---
 
-Évian-les-Bains, a orillas del lago Léman, amaneció con un cielo despejado y sin viento, condiciones ideales para una crono que toda Europa llevaba semanas señalando como el momento decisivo de la pelea entre Santi y Pogačar.
+Ganna salió a las tres y doce, ciento catorce de la general, y Santi lo vio desde los rodillos, bajo el toldo del autobús, con los auriculares puestos y sin música dentro.
 
-*— Día de la verdad, en cierto sentido —dijo el comentarista de RTVE, con las cámaras mostrando el circuito trazado junto al lago—. Veintiséis kilómetros donde, según todos los análisis, la posición física de Reyes va a jugar un papel determinante en el resultado.*
+Era otra cosa, verlo. Ganna en la bici de crono no parecía un hombre en una bicicleta. Parecía una pieza de la bicicleta, una sola cosa de carbono y músculo que se movía hacia delante sin que se viera de dónde salía el movimiento. Los hombros quietos. La cabeza quieta. Solo las piernas, abajo, girando como un motor. Marcó el mejor tiempo en Thonon con treinta y un minutos y cuatro segundos, se sentó en la silla del líder provisional junto a la meta, y estuvo ahí sentado una hora y cuarenta minutos, con una toalla en los hombros y una botella de agua que no abrió.
 
-Los corredores salieron en orden inverso a la clasificación general, con los favoritos completando el recorrido en las últimas posiciones de la tarde, bajo un sol que empezaba a calentar el asfalto sin llegar a ser excesivo.
+Remco salió dos minutos antes que Santi. Al pasar junto al toldo de camino a la rampa, con el casco de crono puesto y la visera bajada, levantó la barbilla un centímetro hacia él. Santi levantó la suya. Eso fue todo.
 
-Remco, saliendo antes que los dos líderes principales, completó el recorrido con el mejor tiempo provisional de la jornada, confirmando, una vez más, su nivel excepcional contra el crono.
+Le ganó a Ganna por nueve segundos. Santi lo supo por el grito del público en Thonon, que llegó por la televisión del autobús con un retraso de dos segundos, y por Koen, que asomó la cabeza por la puerta.
 
-— Buen tiempo, el mejor de la jornada hasta ahora —le dijo Remco a su director deportivo, bajando de la bicicleta con la respiración todavía entrecortada—. Pero dudo que alcance para acercarme del todo a esos dos en la general. Ya perdí demasiado en la montaña.
+— Remco. Treinta minutos cincuenta y cinco. Ganna fuera de la silla.
 
-— Todavía quedan los Alpes, y hoy le sacaste tiempo a los dos —le recordó el director—. No te resignes tan rápido.
-
-— No me resigno —dijo Remco—. Solo soy realista sobre el nivel que están mostrando esos dos en la montaña, día tras día. Acá, al menos, hoy mande yo.
-
-Del Toro, completando también su propia crono con un resultado sólido dentro del contexto de su rol de apoyo, observó desde la zona de meta la salida de Santi con un interés genuino que superaba cualquier obligación táctica de su equipo.
-
-— Este es el momento que todos estábamos esperando ver —le comentó a Seixas, que había completado su propia crono minutos antes—. La prueba real de la fractura.
-
-— Ojalá aguante bien —dijo Seixas, con una preocupación genuina que sorprendió incluso a él mismo—. Ya no lo veo solo como un rival. Lo veo como alguien a quien realmente le deseo que le vaya bien.
+Santi se quitó los auriculares. Faltaban seis minutos para su salida.
 
 ---
 
-Santi salió con quince minutos de diferencia respecto a Pogačar, en la posición aerodinámica que Rusconi y Ganna habían perfeccionado durante semanas de trabajo específico, sintiendo, en los primeros kilómetros, una fluidez que le devolvió cierta esperanza.
+Mariana no estaba en la salida. Había cogido un autobús de línea a las doce, antes de que cerraran la carretera, y se había bajado en una parada sin nombre a la salida de un pueblo, junto a una recta larga que corría pegada al lago, con una fila de plátanos a un lado y el agua al otro. Rusconi le había marcado el punto en el mapa del teléfono, sin preguntarle para qué lo quería.
 
-— Primeros cinco kilómetros, buen ritmo —confirmó Rusconi por radio, siguiendo desde el coche—. Mejor tiempo intermedio de la jornada hasta ahora.
+— Más o menos aquí —le había dicho—. Kilómetro trece, catorce. Depende de cómo salga.
 
-*Cabina de RTVE, primer intermedio.*
+Había una pareja de jubilados con dos sillas plegables y una nevera de playa, un hombre con un perro, tres chicos con una bandera belga. Mariana se sentó en el bordillo con la cámara en el regazo. No la levantó en toda la tarde.
 
-*— ¡Y Reyes empieza fortísimo! Mejor tiempo provisional en el primer intermedio, superando incluso las proyecciones más optimistas.*
+— ¿Usted es de Colombia? —le preguntó en francés la mujer de las sillas, que había visto la pulsera tricolor.
 
-A los quince minutos exactos, tal como Rusconi había anticipado con precisión casi matemática, Santi empezó a sentir la primera punzada en la espalda, un dolor específico que conocía de memoria desde hacía dos años, y que ningún ajuste de posición podía eliminar del todo.
+— Sí.
 
-— Empezó —dijo Santi por radio, con la voz tensa por el esfuerzo y el dolor combinados—. Como siempre, en el mismo punto exacto.
+— ¿Viene por el de Colombia?
 
-— Aguantá lo que puedas en la posición óptima —respondió Rusconi—. Cuando ya no puedas más, compensá de forma controlada. No hay ninguna gloria en sostener el dolor más allá de lo razonable.
+— Sí.
 
-En el coche de seguimiento, Mariana observaba la transmisión en un pequeño monitor portátil, con las manos apretadas sobre las rodillas, incapaz de apartar la vista ni un segundo del cuerpo de Santi luchando contra el dolor en cada metro del recorrido.
-
-— Se le nota en los hombros —le dijo a Ferretti, que conducía el coche—. Aunque trate de disimularlo para las cámaras.
-
-— Lo conozco hace años, y a mí también me cuesta verlo así —admitió Ferretti, sin apartar los ojos de la carretera—. Pero confiá en el trabajo de meses que hicimos con Rusconi. Sabe exactamente hasta dónde puede empujar sin quebrarse del todo.
+La mujer asintió, sacó de la nevera un melocotón y se lo dio sin decir nada más.
 
 ---
 
-Los kilómetros siguientes, con el dolor intensificándose de manera progresiva, vieron a Santi ajustar ligeramente su posición cada pocos minutos, perdiendo aerodinámica pura a cambio de poder sostener la potencia en los músculos que todavía respondían sin restricciones.
+La rampa de salida estaba en el paseo de Évian, frente al casino, con las fachadas blancas de los hoteles de la Belle Époque detrás y el lago delante. El juez le puso la mano en el hombro. Cinco. Cuatro. Santi miró el asfalto. Tres. Pensó en la hoja en el bolsillo del chándal, que se había quedado en el autobús. Dos. Uno.
 
-*— Se nota el cambio en la postura, aunque sutil —observó el comentarista, con las cámaras mostrando el detalle desde una moto cercana—. Esto es exactamente lo que los analistas venían anticipando desde hace semanas.*
+Bajó la rampa y se tumbó sobre el manillar, y el mundo se redujo a un rectángulo de asfalto gris de dos metros delante de la rueda.
 
-*— Y hay que admirar la gestión, más allá del resultado final. No está sufriendo un colapso, está administrando un dolor conocido con una disciplina que pocos corredores podrían sostener bajo esta presión específica.*
+Los primeros quince minutos fueron lo más limpio que había hecho en una bicicleta de crono en su vida. Lo supo mientras pasaban. El cuerpo estaba plano, cerrado, quieto, los codos clavados en los apoyos, la cabeza hundida entre los hombros, y la potencia salía de las piernas sin que él tuviera que pedirla. El lago a la izquierda, brillando. Los plátanos pasando como postes. El público, un ruido continuo que subía y bajaba como el mar.
 
-Pogačar, saliendo quince minutos después de Santi, completó su propio recorrido sin ningún problema físico que reportar, con una posición aerodinámica que se mantuvo constante durante los veintiséis kilómetros completos, sin ninguna de las limitaciones que castigaban a su rival principal.
+— Kilómetro nueve —dijo Rusconi en el oído—. Cuatro segundos detrás de Remco. Perfecto. Perfecto.
 
----
+No contestó. No se contesta en una crono.
 
-En el último tramo, con el dolor ya en su punto más intenso, Santi encontró en la disciplina mental construida durante catorce meses de recuperación la fuerza para sostener un ritmo que, aunque inferior al de la primera mitad del recorrido, seguía siendo competitivo respecto al resto del pelotón.
+A los catorce minutos y cincuenta segundos empezó a esperarlo. No quería. Sabía que no tenía que hacerlo, que esperarlo era casi llamarlo, pero el cuerpo no le hizo caso: empezó a escuchar la espalda como se escucha una puerta en una casa vacía.
 
-— Últimos tres kilómetros —confirmó Rusconi—. Aguantá. Ya casi terminamos con esto.
+A los quince minutos y seis segundos llegó.
 
-Santi cruzó la línea en Thonon-les-Bains con un tiempo que, comparado con el de Pogačar, confirmó una pérdida de veinte segundos, más de lo que su nivel físico general hubiera sugerido en cualquier otra circunstancia, pero exactamente dentro del rango que Rusconi había proyectado meses atrás para ese escenario específico.
+No fue un pinchazo. Fue una moneda. Una moneda pequeña, fría, apoyada justo en el centro de la columna, a la altura de los omóplatos, que alguien empezaba a apretar con el pulgar. Despacio. Sin prisa. Sabiendo que tenía todo el tiempo del mundo.
 
-*— ¡Y el tiempo final confirma lo que todos temían, en la pelea que de verdad importa! Evenepoel se lleva la mejor crono del día, pero entre Pogačar y Reyes, es Pogačar quien manda: Reyes pierde veinte segundos, el hueco más grande entre ambos en todo lo que va de Tour.*
+— Ya —dijo Rusconi. Lo había visto en la potencia antes de que él lo dijera—. Cuarenta abajo.
 
----
+Cuarenta abajo. La moneda apretaba. Treinta y cinco. Treinta. Se le empezó a dormir el brazo izquierdo desde el codo, un hormigueo que bajaba hacia los dedos. Veinte. Diez.
 
-En la zona de meta, Pogačar, consciente de la naturaleza específica de esa diferencia, se acercó a Santi con una actitud que combinaba la satisfacción deportiva con un respeto genuino por lo que acababa de presenciar.
+— Arriba.
 
-— Veinte segundos —dijo Pogačar—. Ni siquiera fue el mejor tiempo del día, Remco nos pasó a los dos. Pero sé exactamente por qué te gané a vos específicamente, y no lo voy a festejar como festejaría cualquier otra ventaja.
+Se incorporó. Diez segundos con la espalda recta, las manos en los cuernos de la bici, respirando por la boca. La moneda aflojó un poco, no del todo. El aire le dio en el pecho como un golpe. Perdía velocidad; lo notaba en el ruido del viento, que bajaba de tono.
 
-— Festejalo igual —dijo Santi, todavía recuperando el aliento, con el dolor de la espalda todavía punzante—. Ganaste limpio. La fractura es mía, no es un problema tuyo. Correr inteligente contra las limitaciones del rival es parte de este deporte.
+— Abajo.
 
-— Aun así —insistió Pogačar—. Verte sostener ese ritmo, sabiendo lo que estaba pasando en tu espalda, fue algo que voy a recordar más que cualquier número de la crono de hoy.
-
-Ganna, llegando también a la zona de meta después de completar su propia crono, se acercó a Santi con el rostro serio, evaluando de inmediato el estado físico de su compañero.
-
-— ¿Cómo está la espalda? —preguntó Ganna, sin rodeos.
-
-— Duele, pero aguanta —dijo Santi—. Nada que un buen masaje y una noche de descanso no puedan aliviar, al menos para mañana.
-
-— Vamos directo a la fisioterapia apenas lleguemos al hotel —dijo Ganna—. No perdamos tiempo, cuanto antes empecemos a tratar esto, mejor va a responder el cuerpo en los Alpes.
+Abajo.
 
 ---
 
-Los tiempos oficiales confirmaron la nueva clasificación general: Pogačar líder, con veintinueve segundos de ventaja sobre Santi, el margen más amplio entre ambos en todo el Tour. Remco, dueño del mejor tiempo del día, recortó terreno a los dos y se acercó a cuatro minutos y medio del liderato, tercero pero de nuevo dentro de la conversación.
+En el kilómetro trece, Mariana oyó llegar el helicóptero antes que la moto, y la moto antes que a él.
 
-*Cabina de RTVE, análisis post-etapa.*
+Iba abajo cuando apareció en la curva, pegado al manillar, una sola cosa de carbono y músculo, como Ganna. Y a cuarenta metros de ella, justo cuando pasaba por delante de la pareja de las sillas, se levantó. Mariana lo vio subir los hombros, estirar la espalda, abrir la boca. Le vio la cara. Fue medio segundo. Después volvió a bajar y pasó delante de ella a cincuenta y dos por hora, a un metro del bordillo, y no la vio.
 
-*— Veintinueve segundos entre Pogačar y Reyes, el hueco más grande de todo el Tour entre estos dos corredores. Pero no nos olvidemos de Evenepoel, que se llevó la crono y recortó terreno a los dos: a cuatro minutos y medio del amarillo, lejos ya de la pelea por el podio, pero todavía corriendo el Tour más sólido de su carrera reciente.*
+La mujer de las sillas se había puesto de pie.
 
-*— Pero hay que ser justos con la lectura: esto no fue una crisis de forma. Fue el costo físico de una lesión conocida, gestionada con una inteligencia que merece reconocimiento, más allá del resultado numérico.*
+— *Il a mal* —dijo—. Le duele.
 
----
+— Sí —dijo Mariana.
 
-En la rueda de prensa oficial, con Pogačar nuevamente afianzado en el liderato, un periodista francés preguntó directamente a Santi sobre la gestión del dolor durante la crono.
+— ¿Y por qué sigue?
 
-— ¿En qué momento exacto se volvió insostenible el dolor? —preguntó el periodista.
+Mariana miró la carretera vacía por donde se había ido, la estela de aire que todavía movía las hojas de los plátanos.
 
-— A los quince minutos, casi con precisión de cronómetro —dijo Santi, con la honestidad habitual—. Rusconi lo predijo hace meses, y se cumplió exactamente como lo había proyectado. A partir de ahí, se trató de administrar, no de luchar contra algo que no se puede vencer del todo.
-
-— ¿Esto cambia tu estrategia para los Alpes? —insistió otro periodista.
-
-— Cambia la aritmética, no la estrategia —dijo Santi—. Ya sabíamos que esta crono nos iba a costar. El plan siempre fue recuperar en la montaña lo que perdiéramos acá. Veintinueve segundos es más de lo ideal, pero no es una diferencia imposible, con los Alpes todavía por delante.
-
-Pogačar, consultado sobre la misma pregunta, ofreció una perspectiva que sorprendió a más de un periodista en la sala.
-
-— Sinceramente, no sé si veintinueve segundos me alcanzan para dormir tranquilo esta noche —admitió Pogačar—. Vi lo que Santiago hizo hoy, con ese dolor, y sé lo que puede hacer en una montaña donde el cuerpo no tiene esa limitación específica. Esto todavía no está decidido, ni cerca.
-
-Un periodista esloveno, compatriota de Pogačar, le preguntó si consideraba que la ventaja obtenida era, de alguna forma, menos legítima por tratarse de una limitación física ajena a la forma general de Santi.
-
-— Para nada —respondió Pogačar, con firmeza—. Cada corredor llega a este Tour con su propio cuerpo, su propia historia, sus propias cicatrices. Yo no tengo esa fractura, y eso también es parte de mi propia historia. No hay nada ilegítimo en que las diferencias físicas de cada uno definan parte del resultado. Eso es, literalmente, el deporte.
+— Porque ya lo sabía.
 
 ---
 
-En Girona, Cano vio la crono completa con la libreta apretada en la mano, sintiendo cada segundo de la remontada con una angustia que no había experimentado en ninguna otra etapa del Tour.
+Los once minutos siguientes no los recordó nunca bien. Recordó partes. Una subida corta en el kilómetro dieciocho, entre muros de piedra y viñas, en la que estuvo de pie casi entero y sintió la moneda desaparecer, y la alegría absurda de que desapareciera, y el miedo de volver a bajar. Una voz de Rusconi: *Kilómetro veinte, Remco a veintiséis. Tadej acaba de pasar el catorce, seis segundos por delante de ti*. Un niño con la cara pintada de amarillo. Un olor a hierba cortada. El brazo izquierdo dormido hasta los dedos, tanto que en una rotonda tuvo miedo de no sentir el freno.
 
-*Cano: Se me hizo muy difícil ver eso, sabiendo lo que estaba pasando en tu espalda. ¿Cómo hiciste para no bajarte de la bicicleta?*
+Cuarenta abajo. Diez arriba.
 
-*Santi: Porque bajarme no hubiera cambiado nada, salvo perder más tiempo del necesario. El dolor estaba ahí, con bicicleta o sin ella. Mejor aprovecharlo pedaleando.*
+A dos kilómetros, en la entrada de Thonon, Rusconi dijo:
 
-En Laureles, Hernando siguió la etapa con el cuaderno temblando levemente en las manos, escribiendo cada intermedio con una angustia contenida que Carmen notó de inmediato a su lado.
+— Ahora abajo hasta la línea. Abajo. Lo que duela.
 
-— Se parece a como lo vi sufrir en la recuperación, el año pasado —dijo Hernando, sin apartar la vista de la pantalla—. Ese mismo tipo de dolor controlado, sin dejar que se note del todo.
+Bajó. La moneda ya no era una moneda. Era una mano entera, abierta, apretándole la espalda contra el cuadro. Las calles de Thonon pasaban grises y estrechas, con la gente colgada de las ventanas y las vallas golpeadas con las palmas, y él no las veía. Veía el rectángulo de asfalto delante de la rueda. Contaba. No sabía qué contaba. La pancarta del último kilómetro. Una curva a la izquierda. La recta, larga, con el lago al fondo, azul, quieto. La línea.
 
-— Pero esta vez no está solo, enfrentándolo —dijo Carmen, tomándole la mano—. Esta vez tiene un plan, y gente que lo entiende exactamente.
+Cruzó. Se incorporó tan de golpe que la bici dio un bandazo, y un auxiliar lo cogió del brazo antes de que se cayera.
 
-Restrepo llamó apenas terminó la transmisión, con la voz todavía cargada de la tensión acumulada durante los veintiséis kilómetros.
-
-— Los chicos de la Fundación siguieron cada segundo, en silencio, algo raro en ellos —le contó Restrepo a Hernando—. Cuando cruzó la meta, aplaudieron como si hubiera ganado, aunque perdiera tiempo. Entendieron perfecto lo que estaban viendo.
-
-— Esos chicos entienden más de lo que uno cree, a veces —dijo Hernando, con la voz todavía emocionada—. Decíles que Santiago se va a sentir orgulloso, cuando se entere de esa reacción.
+Treinta y un minutos, cuarenta y siete segundos. A cincuenta y dos de Remco.
 
 ---
 
-Esa noche, en el hotel de Thonon-les-Bains, Santi se recostó en la cama con cuidado, todavía sintiendo el eco del dolor en la espalda, mientras Rusconi le aplicaba, con la misma dedicación de siempre, el protocolo de recuperación específico para ese tipo de esfuerzo.
+Se sentó en una silla de plástico junto al autobús de prensa, con una toalla mojada en la nuca, el brazo izquierdo colgando y la mano abriéndose y cerrándose sola, intentando despertarse. Arnheim le puso delante una pantalla. No dijo nada. Se quedó a su lado, de pie.
 
-— Veintinueve segundos —dijo Santi, mirando el techo de la habitación—. Es más de lo que esperaba, si te soy sincero.
+Pogačar había salido dos minutos detrás de él. En la pantalla, el reloj del esloveno corría en la esquina, y debajo, en una línea verde, la diferencia con Santi en cada punto. Kilómetro nueve: dos segundos por delante. Kilómetro catorce: seis. Kilómetro veinte: nueve.
 
-— Es exactamente lo que proyectamos, dentro del margen de error normal —dijo Rusconi—. Y ahora viene la parte donde recuperamos eso, kilómetro a kilómetro, en terreno donde vos tenés ventaja y Pogačar no tiene ninguna excusa física para no responder.
+— Va bien —dijo Arnheim—. Muy bien.
 
-Mariana, sentada al otro lado de la cama, le acarició el pelo con cuidado, evitando cualquier zona sensible de la espalda.
+— Ya lo veo.
 
-— ¿Cómo te sentís, más allá de los números? —preguntó Mariana.
+En la recta final, con el lago al fondo, Pogačar apareció grande en la pantalla, la cara deformada por el esfuerzo, los dientes al aire. El reloj corría. Santi miró los números y no los entendió. Los miró otra vez.
 
-— Cansado, pero en paz —dijo Santi—. Hice lo que tenía que hacer hoy. Administré algo que no se puede vencer del todo. Mañana empieza otra pelea, en un terreno distinto, donde las reglas son otras.
+Treinta y un minutos, treinta y cinco segundos.
 
-— Los Alpes —dijo Mariana.
+Doce.
 
-— Los Alpes —confirmó Santi, cerrando los ojos con la certeza tranquila de quien ya había enfrentado el peor día posible y seguía, contra todo pronóstico, a solo veintinueve segundos de un sueño que todavía estaba completamente vivo.
+Se quedó mirando la pantalla mucho rato después de que pusieran la repetición. Doce segundos. Rusconi había dicho entre diez y veinte. Había dicho: si es menos de diez es un milagro. No había sido un milagro. Había sido el plan.
 
-Rusconi, antes de retirarse a su propia habitación, se quedó un momento más en la puerta, observando a Santi ya casi dormido.
+Ganna se acercó con la toalla todavía en los hombros. Se agachó delante de él, a su altura.
 
-— Una cosa más, antes de dejarte descansar —dijo Rusconi—. Lo de hoy, la forma en que administraste ese dolor sin perder la cabeza ni un segundo, es exactamente el tipo de carrera que vamos a necesitar en los Alpes, aunque ahí el dolor sea distinto. Guardá esa lección.
+— ¿Brazo?
 
-— Guardada —murmuró Santi, ya casi vencido por el sueño.
+— Dormido.
 
-Rusconi apagó la luz del pasillo y cerró la puerta con cuidado, dejando a Santi y Mariana en la oscuridad de la habitación, mientras afuera, sobre el lago Léman, las luces de Thonon-les-Bains se reflejaban en el agua tranquila, ajenas por completo a los veintinueve segundos que, a partir de esa noche, iban a definir el resto de una de las carreras más apretadas en la historia reciente del Tour de Francia.
+Ganna le cogió la mano izquierda y le apretó los dedos uno por uno, desde el meñique hasta el pulgar, con una seriedad de médico.
+
+— ¿Sientes?
+
+— Sí.
+
+— Bien. —Ganna le soltó la mano—. Doce segundos con una espalda rota contra el mejor del mundo. —Se levantó—. Yo hoy perdí nueve con Remco sin nada roto. Y estoy enfadado.
 
 ---
+
+Pogačar vino a buscarlo antes del podio, ya con el maillot amarillo puesto encima del mono de crono, sin cerrar.
+
+— Doce.
+
+— Doce.
+
+— Pensé que iban a ser treinta. —Pogačar se rascó la nuca—. Lo pensé esta mañana. Treinta, mínimo. Me hice la cuenta para los Alpes con treinta.
+
+— Lo siento.
+
+— No lo sientes nada. —Pogačar sonrió—. Veintiuno. Me quedan veintiuno y tres montañas.
+
+— A mí también.
+
+Pogačar se quedó mirándolo un momento con la cabeza un poco ladeada.
+
+— A los quince minutos, ¿verdad?
+
+Santi no contestó.
+
+— Acabo de verlo en la repetición, en la tele del autobús. Te levantaste en el trece. —Pogačar se dio la vuelta—. Ya sabía lo que era. Pero no sabía que se veía así.
+
+Remco ganó la etapa y subió a dos minutos veinte en la general. En el podio levantó el trofeo con una sola mano, sin sonreír demasiado, y al bajar le dijo a un periodista belga, en flamenco, algo que el periodista tradujo esa noche en su crónica: *Hoy he sido el más rápido. Pero los dos que tengo delante han corrido otra carrera, y en esa yo no estaba.*
+
+---
+
+En Laureles eran las once y media de la mañana. Hernando escribió en el cuaderno, con la letra pequeña y apretada de los días importantes: *Etapa 16. Crono. Pierde 12" con Pogačar. A los 15 minutos, como siempre. Lo hizo como lo hablaron.* Y debajo, solo: *Veintiuno.*
+
+Carmen estaba en la cocina, de espaldas, lavando una taza que ya estaba limpia.
+
+— ¿Le dolió mucho?
+
+— Sí.
+
+Carmen cerró el grifo.
+
+— Se le vio en la cara. En el lago. Cuando se paró así. —Hizo el gesto de alguien que se incorpora de golpe—. Ahí.
+
+— Ahí.
+
+Carmen se secó las manos en el delantal, despacio, un dedo después de otro, y se quedó mirando por la ventana de la cocina hacia el patio, hacia el níspero, sin decir nada más.
+
+---
+
+Esa noche, en el hotel de Thonon, Rusconi encendió por fin la tablet. Le enseñó a Santi la gráfica de potencia de la crono: una línea alta, plana, perfecta, durante quince minutos, y después una sierra, dientes regulares, cuarenta abajo, diez arriba, cuarenta abajo, diez arriba, hasta el final, donde la línea subía otra vez, recta, en los dos últimos kilómetros.
+
+En el minuto quince con seis segundos había un punto rojo.
+
+— Cuatro segundos antes que en Barcelona —dijo Rusconi—. Dentro del rango. —Pasó el dedo por la sierra—. Y esto. Esto es lo mejor que te he visto hacer en una bicicleta.
+
+— Perdí doce segundos.
+
+— Perdiste doce segundos haciendo esto. —Rusconi apagó la tablet—. Sin esto perdías cuarenta. Lo tengo medido.
+
+Mariana estaba sentada en la cama con las piernas cruzadas, la cámara al lado, sin una sola foto nueva en la tarjeta.
+
+— Estuve en el trece —dijo.
+
+Santi la miró.
+
+— En la recta del lago. Con los plátanos. —Mariana le pasó la mano por la espalda, despacio, a la altura de los omóplatos—. Te levantaste justo delante de mí. ¿Me viste?
+
+— No.
+
+— Mejor.
+
+Rusconi salió sin hacer ruido. Desde la ventana se veía el lago negro y la otra orilla encendida, y Santi pensó en los números que le quedaban: veintiún segundos, tres montañas. Orcières. El Alpe. El Alpe otra vez. Siete por montaña. Lo pensó así, en voz baja, sin decirlo, como se piensa el precio de algo que ya se ha decidido comprar.
