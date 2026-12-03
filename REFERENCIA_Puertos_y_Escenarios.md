@@ -116,7 +116,7 @@
 - **Pendiente máxima:** 14%
 - **Fecha en la novela:** Etapa 14 del Giro 2018, 29 de mayo de 2018
 - **Etapa real:** Prato allo Stelvio → Santa Cristina Val Gardena
-- **Característica narrativa:** El Pico #1 de la novela. Santi ataca en el Stelvio mientras Hernando muere en la zona mixta. El más alto de los Alpes pavimentado.
+- **Característica narrativa:** El Pico #1 de la novela. Santi ataca en el Stelvio mientras Hernando está en urgencias en Medellín (sobrevive). El más alto de los Alpes pavimentado.
 
 ### Monte Zoncolan (Friuli — Arco IV, Giro 2023)
 - **Altitud cima:** 1,730 m s.n.m.

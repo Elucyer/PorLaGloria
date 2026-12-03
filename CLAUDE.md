@@ -26,7 +26,7 @@ Este repositorio no contiene código — es una novela en proceso de escritura. 
 - **`REFERENCIA_Ciclistas_Contemporaneos.md`** — Fichas de corredores reales del pelotón (rivales de Santi en el Arco II).
 - **`PERFILES_Corredores.md`** — Perfiles detallados de personajes ciclistas.
 - **`GIRO_2018_Referencia.md`** — Datos del Giro de Italia 2018 (primer Giro de Santi).
-- **`GIRO_2019_Referencia.md`** — Datos del Giro de Italia 2019 (segundo Giro, donde muere Hernando).
+- **`GIRO_2019_Referencia.md`** — Datos del Giro de Italia 2019 (segundo Giro: Santi gana mientras Hernando está en la UCI en Medellín).
 - **`REGLAS_Geografia.md`** — Reglas de consistencia geográfica para no inventar datos.
 
 ---
@@ -59,7 +59,7 @@ Este repositorio no contiene código — es una novela en proceso de escritura. 
 ## Personajes principales
 
 - **Santiago "Santi" Reyes Cardona** — Protagonista. Nacido 14/02/2000, San José de la Montaña. Reservado, feroz, leal. Nunca dice más de lo necesario.
-- **Hernando Reyes** — El padre. Exgregario. Muere en el Arco II (Giro 2019, Stelvio). Presente en flashbacks durante toda la novela.
+- **Hernando Reyes** — El padre. Exgregario del RCN. Recaída del cáncer en el Giro 2019 (UCI en Medellín mientras Santi gana en el Stelvio); **sobrevive**, con remisión completa en noviembre de 2020. Vive en Laureles con Carmen y lleva un cuaderno con cada carrera de Santi.
 - **Mariana Castañeda** — La fotógrafa bogotana. Entra en el Arco III (nov. 2022). No sabe de ciclismo — eso es exactamente lo que Santi necesita.
 - **Maurizio Ferretti** — Director deportivo italiano. Figura paterna real. No muere en el Arco V (cambio de canon; ver MAPA_Capitulos_Arco_V.md).
 

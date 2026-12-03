@@ -135,7 +135,7 @@ Tono: el más humano de todos. La épica se vuelve interior.
 
 **Hernando Reyes Montoya** — El padre. Exgregario del RCN en los noventa. Miguel Indurain lo recordó en el episodio 7 del podcast como "el colombiano que trabajaba sin quejarse." Ver sección II para su trayectoria completa. Lleva un cuaderno donde registra cada carrera de Santi.
 
-**Doña Carmen Cardona** — La madre. Nunca fue a una carrera en vivo hasta el Tour de 2027. La escena de ella viendo a Santi entrar en París es uno de los tres momentos más emotivos de la novela. Siempre con el ajiaco cuando Santi vuelve a Colombia.
+**Doña Carmen Cardona** — La madre. Durante años vio las carreras desde la casa, por televisión. Su primer viaje a una gran vuelta fue el final del Giro 2021 en Milán, junto a Hernando (cap. 172), y ese mismo julio estuvo en los Campos Elíseos (cap. 182). Estaba en la subida del Tourmalet el 20 de julio de 2024, el día del accidente (caps. 251–252), y volvió a esa montaña en el Tour 2026 (cap. 287). Siempre con el ajiaco cuando Santi vuelve a Colombia.
 
 **Maurizio Ferretti** — Director deportivo italiano. Figura paterna real. Habla en italiano cuando lo que dice importa. No muere en el Arco V (cambio de canon; ver `MAPA_Capitulos_Arco_V.md`).
 
@@ -211,7 +211,7 @@ Hernando sobrevive. Remisión completa confirmada en noviembre de 2020.
 **PICO #2 — Madrid, último kilómetro de la Vuelta 2032**
 Santi ya tiene el Tour y el Giro de ese año. La Vuelta es el cierre de la Triple Corona. En el último kilómetro, en el Paseo de la Castellana, empieza a llorar encima de la bicicleta. El pelotón lo deja pasar. Hasta los rivales frenan. Es el único momento en 300 capítulos donde Santi pierde el control.
 
-Hernando, que lleva trece años sobreviviendo, está en las vallas con Carmen. Es la primera carrera de Santi que ve en vivo. Cuando Santi pasa llorando, Hernando levanta la mano. Santi no lo ve. Pero Carmen sí lo ve a él — a Hernando con la mano levantada y los ojos cerrados — y eso es suficiente.
+Hernando, que lleva trece años sobreviviendo, está en las vallas con Carmen. Lo han visto correr en persona otras veces —Milán y París en 2021, el Tourmalet de 2024 y el de 2026—, pero nunca así. Cuando Santi pasa llorando, Hernando levanta la mano. Santi no lo ve. Pero Carmen sí lo ve a él — a Hernando con la mano levantada y los ojos cerrados — y eso es suficiente.
 
 ---
 
