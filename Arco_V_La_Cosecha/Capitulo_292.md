@@ -1,259 +1,181 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 292 — El terreno (15-17 de julio de 2026)
+### Capítulo 292 — La percha vacía (18 de julio de 2026)
 
 ---
 
-*Vichy-Nevers, Nevers-Chalon-sur-Saône y Dole-Belfort, Francia. 15-17 de julio de dos mil veintiséis. Etapas 11, 12 y 13.*
+*Mulhouse-Le Markstein, Francia. 18 de julio de dos mil veintiséis. Etapa 14, 155,3 km. Petit Ballon, Col du Haag y final en Le Markstein.*
 
 ---
 
-Se despertó con las piernas llenas de arena mojada.
+— Visma va a intentar algo antes del Haag —dijo Ferretti—. Lo sé porque yo, en su lugar, lo intentaría. Van a tres minutos y medio. Ya no tienen nada que cuidar.
 
-No era dolor. Era peso. Se sentó en el borde de la cama y se quedó mirando los muslos como si fueran de otro, dos cosas que alguien le había prestado para la noche y se había olvidado de pasar a recoger. El maillot amarillo estaba colgado en la puerta del armario, igual que en Foix, y esta vez no se quedó mirándolo. Se lo puso después del desayuno sin pensarlo, como se pone uno la camisa del colegio.
+Estaban en el autobús, aparcado en una explanada de Mulhouse junto a un museo del automóvil, con las cortinas corridas y el aire acondicionado zumbando. Fuera se oía a la gente golpeando los cristales con los nudillos, pidiendo que alguien saliera a firmar.
 
-En el comedor del hotel de Vichy, que tenía lámparas de araña y un piano tapado con una sábana, los ocho comían en silencio. Tiberi fue el primero en hablar.
+— ¿Y si se van? —preguntó Kuss.
 
-— Esta noche soñé que subía repechos. Uno detrás de otro. —Untó mantequilla en el pan—. Me desperté y estaba en la cama dando pedales.
+— Que se vayan. No damos un relevo. —Ferretti cerró la carpeta—. Lo cierra UAE. Tadej no le regala un minuto a nadie, y menos hoy.
 
-— Eso es que todavía estabas en la etapa —dijo Kuss.
+Santi estaba sentado en el último asiento con el maillot amarillo todavía doblado sobre las rodillas. Tres segundos. Hacía cuatro días que lo llevaba y cada mañana le parecía más pequeño, como si encogiera en la lavadora.
 
-— Eso es que todavía estoy.
+Rusconi se sentó a su lado.
 
-Rusconi entró con la tablet y no la encendió. La dejó boca abajo sobre la mesa.
+— Él va a atacar en el último kilómetro. Lo ha hecho en catorce de los diecinueve finales parecidos que tengo. —Bajó la voz—. Tus piernas de hoy son las de anteayer, más dos días de llano. Están bien. No son las del martes.
 
-— Ayer gastaste más que en ningún día de tu vida. Lo tengo medido. —Miró a Santi—. Hoy no existes. Te metes en el medio del grupo, comes cada veinte minutos y no miras a nadie. Si alguien ataca, que ataque.
+— ¿Y las suyas?
 
-— ¿Y si es Tadej?
-
-— Tadej está igual que tú. —Rusconi se sirvió un café—. Peor. Él no sabía que iba a pasar.
+— Las suyas también son las de anteayer. —Rusconi se encogió de hombros—. Pero hoy corre en una carretera donde ya ganó. Eso no sale en ningún número.
 
 ---
 
-Lo supo en la zona neutralizada, cuando todavía rodaban a paso de paseo entre los balnearios blancos y los parques con kioscos de música. Pogačar se le puso al lado con el arcoíris abierto hasta el esternón y lo miró de arriba abajo.
+Vingegaard se fue en el Petit Ballon, a sesenta y dos de meta, con dos compañeros que tiraron hasta reventar y lo dejaron solo en mitad de la subida, entre abetos tan altos y tan juntos que la carretera parecía un pasillo. Se fue sin mirar atrás, de pie, con ese pedaleo suyo que parecía no costarle nada y que costaba todo.
 
-— ¿Desde cuándo?
+El grupo no se movió. Arnheim levantó una mano, sin girarse, y los ocho se quedaron donde estaban, en la cuarta, quinta fila, como un bloque de piedra en mitad de un río. Durante un minuto nadie hizo nada. Después, desde atrás, subió el blanco de UAE.
 
-— ¿Desde cuándo qué?
+Era del Toro.
 
-— Lo de ayer. Seis veces. Eso no se inventa en un día de descanso.
+Se puso delante con la cara seria y empezó a tirar. No miró a nadie. Al pasar junto a Santi, sin levantar la vista del manillar, dijo:
 
-Santi tardó en contestar.
+— Hoy no es mi día, güey. Hoy trabajo.
 
-— Desde febrero.
+Tiró nueve kilómetros. Santi lo vio durante todo ese rato desde la sexta posición: la espalda doblada, los codos abiertos, el sudor cayéndole de la barbilla en hilos. A los nueve kilómetros, en el descenso del Petit Ballon, Vingegaard estaba otra vez a la vista, a veinte segundos, y a los once lo cogieron en una curva cerrada junto a un aserradero que olía a resina recién cortada. Del Toro se apartó y se dejó caer hasta el final del grupo, vacío, con la boca abierta.
 
-— Febrero. —Pogačar asintió despacio, como si confirmara algo que ya sospechaba—. Yo en febrero estaba en Emiratos comiendo dátiles.
+Vingegaard no dijo nada. Se metió en el grupo y bebió.
 
-— Ya lo sé. Te vi en Instagram.
-
-Pogačar se rió de verdad, con la cabeza hacia atrás, y dos corredores de Lidl se giraron a mirarlo.
-
-— No me lo vas a hacer dos veces.
-
-— No. —Santi miraba al frente—. La segunda va a ser otra cosa.
-
-Pogačar no contestó. Se quedó a su lado unos metros más, y después, cuando bajaron la bandera, se dejó caer hacia su equipo sin despedirse.
-
-La etapa fue lo que Rusconi había pedido: nada. Una fuga de tres bretones que nunca tuvo más de dos minutos, el Allier ancho y lento a la derecha, campos de trigo ya cortado con las pacas redondas tiradas como fichas de un juego que nadie había terminado. Ferretti había anunciado viento de costado a mitad de etapa y el viento no llegó; los árboles de las cunetas estuvieron quietos toda la tarde, y Arnheim, que se había pasado la mañana estudiando los mapas de las rachas, pareció casi decepcionado.
-
-Vingegaard iba en la cola del grupo, rodeado de sus amarillos y negros, sin hablar con nadie. En una cuesta corta, a sesenta de meta, Santi lo vio por encima del hombro: la boca cerrada, la mirada en el asfalto, a un metro de la rueda de su gregario. Había perdido más de dos minutos en el Macizo Central. Iba tercero, a tres minutos treinta y seis. Iba como un hombre que hace cuentas y no le salen.
-
-Ganó Wærenskjold en una recta ancha a la entrada de Nevers, con un sprint que pareció empezar demasiado pronto y no terminó nunca. Santi entró en el grupo, a la cola, con las piernas todavía de arena. Tres segundos sobre Pogačar. Igual que por la mañana.
+— Le ha costado un minuto de su vida —dijo Rusconi por la radio—. Lo vas a ver en el Haag.
 
 ---
 
-Julián llamó esa noche, cuando Santi ya estaba en la cama con las piernas en alto contra la pared.
+El Col du Haag empezaba en un pueblo de casas con entramado de madera y geranios rojos en cada ventana, y en cuanto salía del pueblo se metía en el bosque y ya no salía. Asfalto rugoso, con parches. Una carretera estrecha, de un carril y medio, en la que la gente se apretaba a los dos lados hasta dejar un pasillo justo para una bicicleta. Banderas de Alsacia, blancas y rojas. Muchas eslovenas. Un grupo de daneses con cuernos de plástico. Y, en una curva, una sola bandera de Colombia, enorme, sostenida por tres chicos con acento de Cali que gritaron su nombre como si se lo debieran.
 
-— ¿Sabés qué hora era acá cuando atacaste la sexta vez?
+Kuss tiró los primeros cuatro kilómetros. Detrás, el grupo se fue deshaciendo sin ruido: un corredor que se quedaba, otro, uno de Ineos que se sentó de golpe como si le hubieran pinchado la rueda. A siete de la cima Kuss se apartó, y Buitrago tomó el relevo y aguantó dos kilómetros más con la cabeza colgando.
 
-— Las diez y media.
+Entonces se quedó Vingegaard.
 
-— Las diez y veintiocho de un martes. —Julián hablaba rápido, como cuando tenía algo guardado—. En la oficina pusieron el final en el proyector de la sala de juntas. Mi jefe es hincha de Millonarios y no sabe ni qué es un puerto de tercera, y cuando cruzaste la meta se paró encima de la silla. Encima de la silla, Santi.
+Santi no lo vio. Lo supo por el ruido: un hueco en el sonido de las cadenas detrás de él, y después la voz de Rusconi.
 
-— ¿Y vos?
+— Jonas se queda. Quince metros. Veinte.
 
-— Yo me fui al baño a llorar como un bobo. No le digás a nadie.
+Remco aguantó un kilómetro más, pegado a la rueda de Pogačar, con la cabeza baja y los hombros cuadrados, hasta que en la rampa al once se quedó también, sin aspavientos, un metro, dos, cinco.
 
-Santi se rió con los ojos cerrados.
+Quedaban dos.
 
-— Otra cosa. —Julián bajó la voz—. Restrepo me mandó un video. Lo de la chinche.
+Pogačar no se giró. Iba delante, sentado, con las manos arriba, mirando la carretera. A un kilómetro y medio de la cima se levantó. Santi se levantó con él. Cuarenta pedaladas. Cincuenta. Pogačar se sentó. Santi se sentó. No se habían separado ni un palmo.
 
-— Ya sé lo de la chinche.
+— No era ese —dijo Rusconi—. Era para ver cómo estás.
 
-— No sabés lo de la niña. Valentina. La movió hasta Le Lioran y después no se quería ir de la pared. Se quedó ahí parada, con el dedo encima, como si la chinche se fuera a escapar. Restrepo la tuvo que llevar de la mano a la pista. —Pausa—. Y después a Restrepo se le ocurrió que los pelados hicieran seis ataques seguidos en la pista. Para que vieran.
+— Ya sé.
 
-— ¿Y?
-
-— Al tercero estaban todos tirados en el pasto pidiendo agua. Uno vomitó. Dice Restrepo que es el mejor día que ha tenido el gimnasio desde que abrió.
-
-Santi se quedó callado un rato. Por la ventana entraba el ruido de una terraza, cubiertos, una mujer riéndose en francés.
-
-— Quiero hacer un episodio de eso —dijo Julián—. De la chinche. De los pelados. No del Tour. De eso.
-
-— Hacelo.
-
-— ¿No te molesta?
-
-— Hacelo. —Santi abrió los ojos—. Pero a la niña no la pongás a hablar si no quiere.
-
-— No la voy a poner a hablar. —Julián se rió—. Va a hablar sola. Ya la oí. No para.
+Coronaron juntos, entre dos filas de gente que les gritaba en alemán, en francés, en esloveno, con el bosque abriéndose de golpe y el cielo apareciendo arriba, enorme, blanco de calor.
 
 ---
 
-El jueves, el pelotón cruzó Borgoña entre viñedos alineados como renglones de un cuaderno, colinas enteras peinadas en la misma dirección, con muros bajos de piedra y casitas de herramientas en las esquinas de las parcelas y nombres pintados en los portones que Santi había visto en etiquetas de botellas de restaurante y nunca había pensado que fueran sitios. Hacía calor seco. En los pueblos olía a bodega, a madera vieja y a algo dulce y agrio que no supo nombrar.
+Arriba no había bosque. Había pastos.
 
-A esa hora, en Laureles, eran las siete de la mañana y Hernando estaba colando el café cuando sonó el teléfono.
+La carretera de las crestas corría por la cumbre de los Vosgos, abierta, sin un árbol, entre praderas amarillentas y vacas de cuernos cortos que levantaban la cabeza al verlos pasar. A la izquierda, muy abajo, se veía la llanura de Alsacia entera, borrosa de calor, y más allá, una línea azul: la Selva Negra. Soplaba un viento del oeste que les pegaba en la cara.
 
-— Firmamos ayer —dijo Restrepo, sin saludar—. El terreno. En Yarumal.
+Cinco kilómetros hasta el Markstein. Remco a veinte segundos.
 
-Hernando dejó la olleta sobre la estufa apagada.
+Pogačar se giró por primera vez.
 
-— ¿Cuál?
+— ¿Relevos?
 
-— La bodega vieja de los Ochoa, la que da a la plaza de ferias. Tiene patio. Tiene un lote atrás donde cabe una pista. El techo hay que tumbarlo, pero las paredes aguantan. —Restrepo respiraba como si hubiera subido una escalera—. Los papeles estaban desde mayo. El notario se fue de vacaciones. Ayer volvió y firmamos a las cuatro de la tarde, con el sol dando en la ventana, y yo pensando que el muchacho estaba en Francia sin saber nada.
+Santi lo pensó un segundo. Si no tiraban, Remco volvía. Si volvía Remco, había otro hombre en el último kilómetro, otra rueda, otro cálculo. Si tiraban, llegaban los dos solos y el último kilómetro era de los dos.
 
-Hernando no dijo nada. Carmen salió del cuarto en bata, con el pelo recogido de cualquier manera, y lo vio de pie junto a la estufa con el teléfono en la oreja y la otra mano apoyada en el mesón.
+— Relevos.
 
-— ¿Qué pasó?
+Tiraron. Pogačar un poco más largo, Santi un poco más corto, sin hablar, con el viento empujándoles contra el pecho. En la radio, Rusconi contaba el hueco: veinte, veintiocho, treinta y cinco. En una curva, al pasar uno al lado del otro en el cambio de relevo, se miraron un instante, y Santi pensó que era la cosa más rara que había hecho nunca sobre una bicicleta: ayudar a alguien a llevarlo hasta el sitio donde lo iba a atacar.
 
-Hernando levantó un dedo. *Espere.*
-
-— ¿Cuándo se empieza? —preguntó.
-
-— La primera piedra en agosto. Cuando él vuelva. Si quiere venir.
-
-— Va a querer.
-
-Colgó. Se quedó mirando el café, que ya no salía humo. Carmen le puso la mano en la espalda.
-
-— En Yarumal —dijo Hernando—. Al lado de la plaza de ferias.
-
-— El pueblo de Andrés.
-
-— El pueblo de Andrés.
-
-No le escribió a Santi enseguida. Esperó, como esperaba siempre, a que terminara la etapa. Se sentó en el sofá con el café frío y el cuaderno cerrado sobre las rodillas, y vio a su hijo pasar entre los viñedos de Borgoña en una pantalla de cuarenta pulgadas, una mancha amarilla en mitad de un río de colores, y no escribió nada en el cuaderno en toda la mañana.
+Pogačar debió de pensar lo mismo, porque sonrió.
 
 ---
 
-A treinta de meta, Arroyave se fue para adelante.
+El último kilómetro del Markstein salía de la carretera de las crestas por una rampa corta, giraba a la derecha entre los edificios bajos de la estación de esquí cerrada en verano, y terminaba en una recta de cuatrocientos metros con la línea al fondo y las vallas cubiertas de lonas.
 
-Esta vez nadie le dijo nada por la radio. Santi lo vio salir por el lateral derecho con Tiberi a la rueda y meterse entre los trenes de los velocistas como si fuera uno de ellos, codo con codo con gente que pesaba quince kilos más. En los últimos kilómetros de Chalon, una avenida larga junto al Saona con plátanos de sombra y gente encaramada en los semáforos, Santi lo perdió de vista.
+Santi se colocó a su rueda. Sabía dónde. Lo sabía desde la reunión de la noche, desde los catorce de diecinueve finales de Rusconi, desde Les Angles. Lo sabía y no servía de nada saberlo.
 
-Ganó Merlier. Su tercera del Tour. Levantó un solo brazo, el derecho, sin girar la cabeza, como un hombre que firma un cheque.
+A cuatrocientos metros, en la salida de la curva, Pogačar se levantó.
 
-Arroyave entró quinto.
+No fue un ataque como los de los otros días. No tuvo nada de brusco. Simplemente empezó a ir más rápido, y después más, y después más, como un coche que mete marchas. Santi se levantó detrás. Medio metro. Un metro. Apretó. Las piernas le contestaron con algo espeso y lento, una respuesta que llegaba con retraso, como una voz en una llamada de larga distancia. Dos metros. Tres. Vio la espalda de Pogačar alejarse sin prisa, un poco cada pedalada. Cinco metros. No se rindió. No ganó nada tampoco. Mantuvo el hueco en cinco, en seis, en siete, mientras la línea se acercaba y las lonas de las vallas se llenaban de golpes y el ruido le entraba por el casco hasta los dientes.
 
-En la zona de meta estaba sentado en el bordillo, con el casco entre las rodillas y la cara roja hasta las orejas, sin decir nada. Merlier pasó a su lado camino del podio, se detuvo y le tendió la mano para levantarlo.
+Pogačar cruzó con los dos brazos arriba y la cabeza hacia atrás.
 
-— Te dije. Top cinco.
+Santi cruzó ocho segundos después. No miró el reloj. No hacía falta.
 
-— Me dijo con un poco más de oficio.
+Ocho en la línea. Diez de bonificación contra seis. Doce en total.
 
-— Pues ya tienes un poco más de oficio. —Merlier lo dejó de pie y se fue sin mirar atrás.
-
-Arroyave se quedó parado en medio del vallado, entre los fotógrafos y los masajistas, con la mano todavía abierta. Santi llegó caminando con la bici.
-
-— Quinto —dijo Arroyave—. Quinto en un sprint del Tour, parce. Yo. Que en la Porvenir no sabía ni dónde poner las manos en una bajada.
-
-— Me ganaste la Porvenir igual.
-
-— Por cuatro segundos. —Arroyave se rió—. No me lo vas a dejar de recordar nunca.
-
-— Vos sos el que lo recuerda.
+Tenía tres.
 
 ---
 
-El mensaje de Hernando llegó en el bus, mientras Koen limpiaba las cadenas en el aparcamiento con un cepillo de dientes y el olor del desengrasante se metía por las rejillas.
+Se quedó sentado en el suelo, detrás de la línea, con la espalda contra una valla y la bicicleta tirada a un lado, mientras un auxiliar le ponía una toalla mojada en la nuca. Respiraba con la boca muy abierta. No pensaba en nada. Tardó en darse cuenta de que alguien estaba de pie delante de él.
 
-*Hernando: Restrepo firmó ayer el terreno del segundo gimnasio. En Yarumal, la bodega vieja junto a la plaza de ferias. Primera piedra en agosto. Dice que si querés estar.*
+Pogačar le tendió la mano para levantarlo.
 
-Santi lo leyó dos veces. Después buscó a Cano en los contactos y lo llamó, aunque sabía que a esa hora en Girona Cano estaría rodando con los del equipo de desarrollo.
-
-Contestó al cuarto tono, jadeando. Se oía viento y el chasquido de un cambio.
-
-— ¿Pasó algo?
-
-— Restrepo compró un terreno para otro gimnasio.
-
-— Ah, bueno. —Cano jadeó otra vez—. Qué bien. ¿Dónde?
-
-— En Yarumal. La bodega de los Ochoa.
-
-Del otro lado dejó de oírse el viento. Cano se había parado. Santi oyó un coche pasar cerca, el clic de una zapatilla saliendo del pedal.
-
-— ¿La de la plaza de ferias?
-
-— Esa.
-
-Cano no dijo nada durante tanto rato que Santi miró la pantalla para ver si se había cortado.
-
-— Ahí bajábamos los sábados a ver llegar los camiones del ganado —dijo al fin—. Con mi abuelo. Nos sentábamos en el muro de esa bodega. Yo tenía seis años.
-
-— Primera piedra en agosto.
-
-— Voy a estar. —Cano carraspeó—. Aunque me tenga que ir nadando.
-
-Colgaron sin despedirse. Santi se quedó con el teléfono en la mano, mirando por la ventana del bus a Koen, que había terminado con las cadenas y ahora pasaba un trapo por los cuadros, uno por uno, despacio, como quien peina a un niño.
-
----
-
-El viernes fue el día más largo del Tour: doscientos cinco kilómetros desde Dole hasta Belfort, saliendo del llano por el Jura, entre bosques de abetos y prados de vacas montbéliardes con los cencerros sonando en las curvas, pueblos de tejados grises y fuentes de piedra con flores. Doscientos cinco kilómetros sin un solo puerto que importara, y con los Vosgos esperando al día siguiente al final de todo.
-
-Se fue una fuga de once y nadie la persiguió. Ganna y Kuss se turnaron delante del pelotón a un ritmo de domingo, sin tirar, solo poniéndose ahí para que nadie más tuviera que hacerlo. Hubo un rato, en la mitad de la etapa, en que Santi se dio cuenta de que llevaba veinte minutos sin pensar en nada. Ni en Pogačar, ni en los segundos, ni en el Markstein. Solo en la rueda de Ganna y en el ruido de los cencerros. Le pareció un lujo tan grande que tuvo miedo de que se acabara si lo pensaba, y se acabó.
-
-Remco se le puso al lado en una recta entre abetos, con el maillot abierto y la cara quemada por tres semanas de sol.
-
-— Mañana Tadej juega en casa.
+— Nueve.
 
 — Ya lo sé.
 
-— Ganó en el Markstein hace tres años. Conoce cada bache. —Remco bebió de un bidón sin dejar de mirarlo—. Ustedes dos se van a destrozar mañana y yo voy a estar detrás mirando.
+— Cinco, nueve, cuatro, once, tres, nueve. —Pogačar fue contando con los dedos—. Nunca más de once. Ni una vez.
 
-— ¿Y eso te gusta?
+— Lo has contado.
 
-— No. —Remco tiró el bidón vacío a la cuneta—. Pero por una vez no soy yo el que se destroza.
+— Claro que lo he contado. —Lo levantó de un tirón—. Tú también.
 
-Se fue hacia su equipo. Santi pensó que era la frase más honesta que le había oído en tres semanas.
+Remco llegó cuarenta segundos después que él, con la cara roja y los dientes apretados, y pasó junto a ellos sin pararse. Vingegaard llegó a un minuto veintisiete de Pogačar, solo, despacio, y se bajó de la bicicleta antes de que nadie se la pidiera. Se quedó un rato de pie junto a su auxiliar, con las manos en las caderas, mirando el suelo. Santi lo vio desde lejos. No se acercó.
 
-Ganó Mauro Schmid, desde la fuga, en un sprint de cinco en las afueras de Belfort, al pie de la ciudadela, con el gran león de piedra mirando desde la roca hacia una Alemania que no se veía. El pelotón llegó nueve minutos después, entero. Santi seguía de amarillo. Tres segundos.
-
----
-
-En la reunión de la noche, Rusconi puso el perfil del día siguiente en la pared del salón del hotel y se quedó un rato callado, con el láser apagado en la mano.
-
-— El Col du Haag. —Encendió el puntero—. Once kilómetros. Carretera estrecha de bosque, asfalto rugoso, pendientes al ocho, al nueve, con un tramo al once en el medio. Arriba, la carretera de las crestas: cinco kilómetros por los pastos, picando hacia abajo, con viento. Y después el Markstein, que no es un puerto: es un final. Una rampa, una curva, una recta, la línea.
-
-— ¿Empedrado? —preguntó Buitrago—. Leí que tenía un tramo empedrado.
-
-— Leíste mal. —Rusconi ni lo miró—. Asfalto malo. Eso es todo. No te inventes problemas que no tienes. Ya tienes uno de verdad.
-
-Señaló el último kilómetro.
-
-— Él va a atacar aquí. Siempre ataca aquí en este tipo de final. Tú lo sabes. Él sabe que tú lo sabes. —Apagó el puntero—. Mañana no se trata de leerlo. Se trata de cuánto le queda a cada uno después de ayer, de anteayer y del martes.
-
-Nadie preguntó nada más.
+En el podio, una azafata le puso a Pogačar el maillot amarillo por la cabeza, y Pogačar se lo ajustó tirando del bajo hacia abajo, con dos dedos, como se ajusta uno una camisa recién planchada que ya conoce.
 
 ---
 
-Mariana lo esperaba en la habitación con el portátil abierto en la cama. Había pasado el día con el equipo de comunicación, en el coche de prensa, y tenía cuatrocientas fotos de las que le gustaban tres.
+En Laureles eran las once de la mañana. Hernando abrió el cuaderno y escribió: *Etapa 14. Pogačar gana. Pierde el amarillo por 9".* Lo miró. Debajo, más pequeño: *Tiró con él en la cresta. Bien hecho.*
 
-— Mira esta.
+Carmen, desde la cocina:
 
-Era una foto de la mañana, en la salida de Dole: un niño de unos ocho años con una gorra de un equipo que ya no existía, subido a los hombros de su padre, con los ojos cerrados. No miraba a nadie. Detrás, desenfocado, pasaba el pelotón.
+— ¿Mucho?
 
-— ¿Por qué tiene los ojos cerrados?
+— Nueve segundos.
 
-— Le pregunté al papá. —Mariana cerró el portátil—. Dijo que el niño quería oír cómo suena el pelotón. Que en la tele no suena igual.
+— ¿Eso es mucho?
 
-Santi se tumbó a su lado. Pensó en el ruido del pelotón, que él ya no oía, de tanto estar dentro: el zumbido de doscientas cadenas, el siseo de los neumáticos, los gritos en seis idiomas, los frenos. Un niño con los ojos cerrados en la cuneta oía algo que él había olvidado que existía.
+— Depende de quién lo cuente.
 
-El teléfono vibró en la mesilla.
+A la hora de almuerzo llegó un mensaje de Restrepo, con una foto: el mapa de Francia en la pared del gimnasio, la chinche roja clavada en mitad de los Vosgos, y al lado un niño de unos nueve años con los brazos cruzados y la cara de estar a punto de llorar.
 
-*Hernando: Restrepo pregunta si de verdad vas a estar en la primera piedra. Dice que no quiere organizarla si no venís. Yo ya le dije que sí, pero quiere oírlo de vos.*
+*Restrepo: Le tocó moverla hoy a Juan Esteban. No quería. Dice que si la movía, era como aceptar. Le dije que la chinche no sabe quién va de amarillo. Que solo sabe dónde está la carrera. La movió.*
 
-*Santi: Decile que ahí voy a estar. Gane o pierda.*
+Hernando le mostró la foto a Carmen. Carmen la miró un rato largo.
 
-Dejó el teléfono boca abajo. Mariana ya se había dormido, con el brazo encima del portátil cerrado.
+— Igualito —dijo.
 
-A nueve mil kilómetros, en la pared de un gimnasio de San José de la Montaña, un niño cuyo nombre Santi no sabía había movido esa tarde la chinche roja hasta Belfort, y se había quedado en el borde derecho del mapa, casi fuera de Francia, apretada contra la frontera como si quisiera seguir.
+— ¿A quién?
+
+— A tu hijo a esa edad. Con esa cara. Cuando perdía en las canicas.
+
+---
+
+El hotel estaba en la misma estación, un edificio de madera oscura con balcones corridos y una chimenea apagada en el salón. Desde la habitación se veían los pastos de la cresta bajando hacia el valle y, al fondo, las luces de Alsacia encendiéndose una a una.
+
+Mariana estaba sentada en la cama con las piernas cruzadas. No dijo nada cuando él entró. Esperó a que se duchara, a que se tumbara, a que pusiera las piernas en alto contra la pared.
+
+— ¿Cómo estás?
+
+— Bien. —Santi lo pensó—. Raro. Hoy no he hecho nada mal. Lo he hecho todo bien. Y he perdido doce segundos.
+
+— Eso pasa.
+
+— Ya lo sé que pasa. —Se rió por la nariz—. No me había pasado nunca contra él. Siempre que perdí contra él fue porque hice algo mal.
+
+Mariana se tumbó a su lado.
+
+— ¿Y el martes?
+
+El martes era la crono. Évian–Thonon. Veintiséis kilómetros junto al lago, llanos, rectos, media hora tumbado sobre el manillar, y a los quince minutos, puntual como un tren, el pinchazo en la espalda.
+
+— El martes pierdo —dijo Santi—. Lo que no sé es cuánto.
+
+Mariana no contestó. Le pasó la mano por el pelo todavía húmedo.
+
+En la puerta del armario había una percha vacía. Mariana no la había quitado. Santi la miró un rato, colgando torcida del tirador, con el gancho de alambre brillando un poco a la luz de la lámpara, y pensó que no estaba vacía. Que estaba esperando.
+
+Apagó la luz.

@@ -1,183 +1,233 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 299 — Diecinueve de vuelta (23 de julio de 2026)
+### Capítulo 299 — Cuatro segundos (26 de julio de 2026)
 
 ---
 
-*Voiron-Orcières-Merlette, Francia. 23 de julio de dos mil veintiséis. Etapa 18, 185,2 km. Final en alto: 7,1 km al 6,7 %.*
+*Montlhéry-París (Champs-Élysées), Francia. 26 de julio de dos mil veintiséis. Etapa 21, 88,7 km.*
 
 ---
 
-— Siete kilómetros al seis coma siete. —Rusconi tenía el perfil en la pantalla del autobús y no lo miraba; lo miraba a él—. No es un puerto de escaladores. Es demasiado tendido. Se sube con plato grande en los primeros tres. El que se queda a rueda ahí, descansa. El que tira, se mata.
+Lo primero que pensó al despertarse fue un número.
 
-— Entonces no se ataca —dijo Tiberi.
+No lo pensó: estaba ahí, antes que él, como está la luz en la habitación cuando uno abre los ojos. Cuatro. Se quedó boca arriba mirando el techo del hotel, un techo alto de escayola con una moldura de hojas de acanto en las esquinas y una mancha de humedad con forma de pájaro, y dejó que el número estuviera. No intentó echarlo. Sabía que no se iba.
 
-— Entonces se ataca dos veces. —Rusconi apagó la pantalla—. Una para que él cierre. Otra para ver si puede cerrar otra vez.
+Mariana dormía de lado, de espaldas a él. Por la ventana entraba el ruido de un camión de la basura, una persiana metálica subiendo, una voz que hablaba en portugués por teléfono en la acera. París un domingo a las siete de la mañana.
 
-Ferretti estaba de pie junto al conductor, con un café de máquina en un vaso de plástico. Lo había estado removiendo cinco minutos sin beberlo.
-
-— En esta carretera, en el setenta y uno, Ocaña le sacó ocho minutos a Merckx. —No se giró al decirlo—. Ocho minutos. Al Caníbal. Esa noche todo el mundo dijo que el Tour se había acabado.
-
-— ¿Y se acabó? —preguntó Arroyave.
-
-— No. —Ferretti bebió por fin—. Cuatro días después, Ocaña se cayó bajando el Menté, con el amarillo puesto, bajo una tormenta, y se fue a casa en un helicóptero.
-
-En el autobús no habló nadie. Kuss miraba por la ventana. Santi miraba a Ferretti, que seguía de espaldas, con el vaso en la mano.
-
-— No lo cuento por eso —dijo Ferretti al fin, y ahora sí se giró—. Lo cuento porque Ocaña atacó desde muy lejos, en una etapa que nadie esperaba, contra el más fuerte del mundo, y le salió. Lo cuento porque esta carretera ya lo ha visto una vez.
+Cuatro.
 
 ---
 
-Al salir del Grésivaudan el calor se puso pesado y blanco, y la carretera subió hacia el sur por el valle del Drac, entre paredes de roca y embalses de un verde lechoso, y después por la Matheysine, una meseta alta de pastos amarillos y lagos con pescadores que no levantaron la vista al paso del pelotón. Fuga de once. UAE delante, con cuatro, a ritmo de guardia.
+En el desayuno nadie dijo nada de eso. Hablaron del hotel, de los cruasanes, que estaban mejores que en cualquier otro sitio del Tour; de los vuelos de vuelta, de quién se iba a Girona y quién a casa. Kuss había pedido unos huevos revueltos y se los comía con la pierna estirada en una silla. Buitrago enseñaba fotos de su hija en el teléfono. Ganna leía la *Gazzetta* sin pasar las páginas.
 
-Arroyave cumplió lo que había dicho en Voiron. En el Col de Manse, a cuarenta de meta, se puso delante del grupo y tiró ocho kilómetros enteros, sin mirar atrás, con los codos abiertos y la boca abierta, hasta que el grupo, que había salido del valle con sesenta corredores, coronó con veintidós. Arriba se apartó, se dejó caer, y al pasar junto a Santi le dio un golpe con el puño en la cadera, sin decir nada, y se quedó.
+Duarte entró a las ocho y cuarto con una carpeta azul debajo del brazo. Fue directo hacia Ferretti. No llegó a abrirla.
 
-En la bajada hacia el Champsaur, la luz cambió. El valle era ancho y verde, con prados segados y casas de piedra con los tejados de chapa, y al fondo, cerrándolo todo, una pared de montañas grises con neveros en los huecos. Orcières estaba en algún sitio de esa pared.
+— Hoy no —dijo Ferretti, sin levantar la vista del café.
 
-— Treinta kilómetros —dijo Rusconi—. Bebe. Come algo. Lo último.
+— Solo es para que lo veas antes de...
 
-Santi se metió un gel en la boca y lo tragó sin saborearlo, y miró a Pogačar, tres puestos por delante. El amarillo le quedaba grande en los hombros después de tres semanas, flotaba un poco en los costados. Tenía la nuca roja y el pelo pegado bajo el casco. Iba con las manos arriba, en la parte plana del manillar, mirando la carretera, como siempre. Como siempre.
+— Hoy no, Duarte. —Ferretti levantó la vista—. Mañana. Pasado. En el avión, si quieres. Hoy no.
 
-Santi no supo ver nada distinto. Y sin embargo, algo.
+Duarte se quedó un segundo de pie junto a la mesa, con la carpeta contra el pecho. Después asintió y se fue. Santi lo siguió con los ojos hasta la puerta. La carpeta era la de los patrocinadores. La conocía. La había visto en enero, en Girona, encima de la mesa de la presentación, con todas las renovaciones firmadas y una cláusula en cada una que nadie había leído en voz alta.
 
----
+Rusconi, a su lado, untaba mantequilla en una tostada con una lentitud de cirujano.
 
-Kuss tiró los dos primeros kilómetros de la subida final.
+— Seis cambios de amarillo entre vosotros dos —dijo, sin mirarlo—. Nunca en la historia. Lo he buscado.
 
-Se le había abierto la herida de la cadera; por debajo del culotte, por la pierna, le bajaba un hilo oscuro que el sudor iba aclarando. No lo miró. Tiró con la cabeza baja, a un ritmo que no era el suyo, que era más alto que el suyo, y a los dos kilómetros se apartó a la derecha y se paró casi en seco, con la bici cruzada en la cuneta, y Santi no se giró a verlo.
+— ¿Y eso sirve de algo?
 
-Buitrago tiró un kilómetro más. Detrás quedaron cinco. Santi. Pogačar. Remco. Carapaz. Del Toro, delante de su jefe.
-
-Buitrago se apartó.
-
-Seis kilómetros.
-
-— Cuando quieras —dijo Rusconi.
-
-Santi esperó dos curvas. Era una carretera ancha, de estación de esquí, con lazadas largas y abiertas sobre un bosque de alerces, y en cada lazada la gente se apretaba como en un estadio. En la tercera curva, en el interior, donde la pendiente subía un poco, se levantó.
-
-Fue un ataque largo, no seco. Treinta segundos a fondo, de pie. Oyó detrás el ruido del grupo rompiéndose, a Carapaz gritarle algo a nadie, a del Toro quedarse. Miró por debajo del brazo.
-
-Pogačar venía. Solo. Pero venía de pie, y no venía como en Les Angles, pegado a la rueda en cuatro pedaladas. Venía en quince. En veinte. Con la boca abierta y los hombros moviéndose, cerrando metro a metro, como un hombre que sube una escalera con una maleta.
-
-Cerró.
-
-Santi se sentó. Pogačar se sentó detrás de él. Respiraba fuerte, con un silbido.
-
-— Le ha costado —dijo Rusconi, muy bajo, como si alguien pudiera oírlo—. Le ha costado mucho. Veinte segundos a seiscientos vatios. No lo había hecho en todo el Tour.
-
-Santi no contestó. Tres kilómetros a su rueda, sin mirar. Pogačar no pasó a relevar. No pasó nunca. Por detrás, Remco y Carapaz se habían juntado y venían a quince segundos, rechinando.
-
-A tres kilómetros, en una recta antes de una lazada a la izquierda, Santi pensó en Foix. *Antes que él.* Se levantó otra vez.
-
-Esta vez no miró atrás. No le hizo falta. Lo supo por el sonido: el sonido de la rueda de Pogačar, que había estado ahí detrás durante tres kilómetros, un zumbido pegado a la suya, se fue haciendo pequeño, más pequeño, como una radio que se aleja.
-
-— Cinco metros —dijo Rusconi—. Siete. No cierra. *Non chiude.* No cierra, Santi.
+— No. —Rusconi mordió la tostada—. Pero es verdad.
 
 ---
 
-Los tres últimos kilómetros los subió solo.
+En los primeros kilómetros, saliendo de Montlhéry entre urbanizaciones de casas bajas y rotondas con esculturas de bicicletas que algún alcalde había encargado para la ocasión, Pogačar se dejó caer hasta él con dos copas de plástico en una mano y una botella de champán en la otra, como se ha hecho siempre.
 
-Contaba. No sabía qué contaba, como en la crono. Pedaladas, curvas, banderas. La gente gritando su nombre con todas las erres mal puestas. Una bandera de Colombia atada a un bastón de esquí. Una niña con una camiseta de Pogačar que le gritó *allez* igual, porque era ciclismo y era julio y pasaba alguien sufriendo delante de ella.
+Llevaba el amarillo nuevo, sin una arruga. Las mangas le quedaban bien.
 
-— Nueve segundos —dijo Rusconi—. Diez. Mantén. Once.
+Sirvió las dos copas sin soltar el manillar, con una habilidad de camarero, y le pasó una. Se acercaron las motos de la televisión, tres, cuatro, y Remco, que venía detrás, se metió entre los dos con su propia copa y la levantó. Hicieron la foto que se hace siempre. Santi sonrió en la foto. Después, cuando se alejaron las motos, dejó de sonreír, y Pogačar también.
 
-Las piernas le dolían de una manera que conocía, limpia, la de los días buenos. La espalda no existía. El aire de los mil ochocientos metros era fino y frío dentro de los pulmones, y él lo tragaba a bocanadas como agua.
+— ¿Sabes cuál era el récord? —preguntó Pogačar.
 
-— Catorce. El último kilómetro es tuyo. Es tuyo, Santi.
+— Ocho.
 
-Bajo la pancarta del último kilómetro, la carretera entraba en la estación: edificios de apartamentos de los años setenta, de hormigón, con balcones de madera, telesillas parados con las sillas colgando sobre los prados, un aparcamiento lleno de autocaravanas. No era bonito. No le importó. Vio la línea. Vio, detrás de la línea, el arco hinchable y los fotógrafos tirados en el suelo.
+— LeMond. Fignon. Ochenta y nueve. —Pogačar bebió un trago—. Treinta y siete años. Ocho segundos. Y ahora es cuatro.
 
-Cruzó con un brazo arriba. Uno. El otro no le subió.
+— Ya sé.
 
-Se paró a diez metros de la línea, con los pies en los pedales, apoyado en el hombro de un auxiliar que no conocía, y se quedó mirando la pantalla gigante colgada de un andamio. En la pantalla, Pogačar subía la última recta solo, con la cabeza de lado y la boca torcida, y el reloj corría debajo, en una esquina.
+— Nos van a nombrar juntos treinta y siete años. Mínimo. —Pogačar miró la copa—. Cada vez que alguien gane un Tour por poco, van a decir: no tan poco como Pogačar y Reyes.
 
-Quince segundos.
+— A ti primero.
 
-Carapaz entró a un minuto doce. Remco, que había reventado en los últimos dos kilómetros, llegó con del Toro a dos minutos cuarenta.
+Pogačar no contestó enseguida.
 
----
+— A mí primero —dijo al fin—. Sí.
 
-Rusconi no esperó a los números oficiales. Lo encontró detrás de la meta, entre las vallas, con la tablet ya encendida, y la giró para que lo viera. Santi no la miró. Lo miró a él.
+Le cogió la copa vacía de la mano, la metió dentro de la suya y se las dio a un auxiliar de UAE que pasaba en moto. Después se quedó a su lado un rato más, sin decir nada, rodando, mientras las casas de las afueras se iban haciendo más altas y más grises y aparecían los primeros edificios de París.
 
-— Quince en la línea. Diez contra seis. —Rusconi lo dijo despacio, como un notario—. Diecinueve de vuelta.
+— Fignon perdió por ocho en la última crono —dijo Pogačar, de repente—. Cuando cruzó la meta se cayó al suelo. Se sentó en el asfalto y lloró. Lo he visto en vídeo cien veces.
 
-— ¿Cuántos quedan?
+— Yo no voy a llorar.
 
-— Dos.
-
-Santi cerró los ojos.
-
-Pogačar llegó caminando entre los masajistas, con la bici de la mano, todavía con el pecho subiendo y bajando. Se paró delante de él. Tenía la cara gris debajo del bronceado y una costra de sal en las cejas.
-
-— Dos —dijo Pogačar.
-
-— Dos.
-
-Pogačar miró al suelo un momento, y después levantó la vista, y Santi esperaba encontrar algo en ella, rabia, miedo, cualquier cosa, y encontró otra: una especie de alegría. Una alegría cansada y rara, como la de un niño que pierde un partido que no quería que terminara.
-
-— Mañana el Alpe —dijo Pogačar.
-
-— Mañana el Alpe.
-
-— Veintiuna curvas. —Pogačar se rió por la nariz—. No sé si me quedan veintiuna.
-
-— A mí tampoco.
-
-— Mentiroso. —Le dio una palmada en el pecho, suave, con el dorso de la mano—. Hoy me has mentido dos veces. En la tercera curva y en la de tres kilómetros.
-
-Se fue hacia el podio a ponerse el amarillo. Santi lo vio ponérselo de lejos, por la cabeza, tirando del bajo con dos dedos, igual que en el Markstein. Por dos segundos.
-
-Remco había perdido dos minutos y veinticinco con Pogačar. Iba tercero a cuatro minutos cuarenta y cinco. Pasó junto a Santi con la toalla en el cuello, sin pararse, y dijo, sin mirarlo:
-
-— Yo con esto ya estoy en el podio. —Y después, ya de espaldas—: Ustedes dos, mátense mañana. Yo miro.
+— Ya lo sé. —Pogačar se adelantó un metro—. Por eso lo digo. Él tuvo suerte.
 
 ---
 
-En Laureles, Hernando escribió en el cuaderno: *Etapa 18. Orcières. Gana. Dos ataques, el segundo a 3 km. Pogačar no cerró.* Debajo, más pequeño: *Ocaña, 1971.* Y debajo de eso, todavía más pequeño, con la letra temblona: *Queda a 2".*
+Los Campos Elíseos eran un río de adoquines que subía, recto, hasta el Arco del Triunfo, entre dos orillas de gente apretada detrás de las vallas, diez, veinte filas, con banderas de todos los países del mundo colgando de las farolas y de los árboles. Había colombianas. Muchas. Más que en ningún sitio desde los Pirineos. Las vio sin verlas, como se ve el paisaje desde un tren.
 
-Carmen le leyó el cuaderno por encima del hombro.
+En los adoquines la bici vibraba entera, los manillares, los dientes, la vista. Ocho vueltas. Subir al Arco, girar alrededor de la plaza, bajar hacia la Concordia, girar alrededor del obelisco, subir otra vez. La primera vuelta la dieron despacio, el equipo delante del pelotón, los ocho en fila, como es costumbre con los que suben al podio. Santi en el centro. Arnheim delante de él. Arroyave detrás.
 
-— ¿Quién es Ocaña?
+Después, el pelotón aceleró y Santi se dejó llevar hacia atrás, hacia el medio, hacia donde nadie lo miraba.
 
-— Un español. —Hernando cerró el cuaderno—. Ganó aquí una vez.
+Y entonces, en la segunda vuelta, sin buscarla, le vino la pregunta.
 
-— ¿Y ganó el Tour?
+*¿Dónde los perdí?*
 
-Hernando tardó.
+No era una pregunta nueva. Era de hacía nueve años. Se la había hecho a Ospina en la cima del Puerto de Boyacá, con cuatro segundos también, con el viento del altiplano secándole el sudor: *¿Perdí ahí?* Y Ospina le había contestado, después de mirar la montaña un rato: *Perdiste y ganaste.*
 
-— Ese año no.
+Ahora la pregunta volvía, y Santi, en los adoquines, con la bici vibrando, empezó a contestarla como si fuera un examen.
 
-Carmen no preguntó más.
+En el Markstein, tirando con él en la cresta para dejar atrás a Remco: doce.
 
-En San José de la Montaña, un niño movió la chinche roja hasta Orcières con tanta fuerza que la clavó en la pared hasta la cabeza, y Restrepo tuvo que sacarla con la uña. Esa noche, en el grupo de WhatsApp de Yarumal, alguien mandó una foto del bus de las cinco de la mañana para el sábado. Debajo había doscientos catorce mensajes. Cano los leyó todos en Girona, en la cama, con la luz apagada, y le mandó a Santi uno solo:
+En la crono, a los quince minutos y seis segundos: doce.
 
-*Cano: Ya no caben. Van a ver la etapa en la cancha de microfútbol de al lado, con el proyector contra la pared del colegio.*
+En Solaison, parándose a esperar a un hombre en el suelo: nada con Pogačar. Dos minutos con Remco. Pero nada con Pogačar.
 
-*Santi: ¿Y vos?*
+En el sprint de ayer, el medio tubular de Carapaz: dos.
 
-*Cano: Yo la veo aquí con los del equipo. Dicen que voy a gritar más que todo Yarumal junto.*
+En Les Angles. En Montjuïc. En la crono por equipos, en un relevo mal dado en el kilómetro nueve que Rusconi le había enseñado en la tablet aquella noche: un segundo, quizá. En cualquier curva. En cualquier bidón cogido tarde. En cualquier noche dormida mal.
 
-*Santi: ¿Y es verdad?*
+En ningún sitio. En todos.
 
-*Cano: Mañana lo vemos.*
+Tercera vuelta. Cuarta. El Arco. La Concordia. El obelisco, una aguja de piedra contra un cielo blanco.
+
+No encontró el sitio. No había sitio. Había tres semanas.
 
 ---
 
-El hotel de esa noche estaba en Gap, en una calle de casas de colores con persianas verdes, y desde la ventana de la habitación se veía la montaña de Charance poniéndose negra sobre la ciudad.
+Ganó Van der Poel, en la última recta, con los brazos abiertos, como en Ussel. Santi entró en el grupo, a la cola, sin disputar nada. Cruzó la línea. Cuatro.
 
-Mariana tenía la cámara encendida en el regazo, pasando fotos. No le enseñó ninguna de él. Se paró en una y se la pasó sin decir nada.
+En la zona de meta, detrás de las vallas, en un pasillo de lonas y furgonetas entre los jardines de los Campos Elíseos, Arroyave lo esperaba de pie, con la bici apoyada en la cadera.
 
-Era Pogačar. En los últimos cien metros, visto desde el suelo, desde abajo, con el cielo blanco detrás. Tenía los ojos cerrados. La boca abierta. Una gota de sudor, nítida, a punto de caerle de la nariz. El amarillo arrugado en los hombros. No parecía el mejor ciclista del mundo. Parecía un hombre de veintisiete años muy cansado al final de un día muy largo.
+No dijo nada. Le pasó un brazo por los hombros y caminaron juntos hacia el autobús, despacio, entre los masajistas y los fotógrafos, con las zapatillas haciendo clac en el empedrado.
 
-Santi la miró mucho rato.
+A medio camino, Arroyave habló.
 
-— Nunca lo había visto así.
+— En la Porvenir, cuando crucé, vos estabas sentado en la bici, sin bajarte. Mirando el cerro. Yo no me acerqué enseguida. Esperé un rato.
 
-— Yo tampoco. —Mariana le quitó la cámara—. Por eso la hice.
+— Ya me acuerdo.
 
-Se acostó. Mañana a las once salía la etapa de Gap. Ciento veintisiete kilómetros. Después, veintiuna curvas, cada una con un nombre en una placa. Dos segundos. No pensó en la montaña. Pensó, sin querer, en la cara de Pogačar en esa foto, en los ojos cerrados, en la gota en la nariz, y se dio cuenta de que la suya, en los últimos cien metros, debía de haber sido igual.
+— Esperé porque no sabía qué decirte. Yo había ganado por cuatro y no sabía qué decirte. —Arroyave se rió sin ganas—. Ahora sé lo que tendría que haberte dicho.
 
-Pensó que mañana, a las cinco de la tarde, en la curva que fuera, uno de los dos iba a poner esa cara antes que el otro.
+— ¿Qué?
 
-Se durmió antes de saber cuál.
+— Nada. —Arroyave le apretó el hombro—. No hay nada que decir. Eso es lo que hay que decir.
+
+---
+
+En el podio sonó primero la Marsellesa, por costumbre, y después el himno de Eslovenia. Santi estaba en el segundo escalón, a la derecha, con la gorra del equipo en la mano y la medalla al cuello, que pesaba más de lo que parecía. Remco en el tercero, a la izquierda. Pogačar en medio, más alto, con el amarillo.
+
+Durante el himno, Pogačar bajó la mano derecha y la puso en el hombro de Santi. No lo miró. Siguió mirando al frente, hacia la bandera eslovena que subía despacio por el mástil, con la mano en su hombro. La dejó ahí todo el himno. Tres estrofas. Santi no se movió.
+
+Cuando terminó, Pogačar quitó la mano y levantó el trofeo.
+
+Abajo, entre los fotógrafos, Mariana no hizo ninguna foto. Lo miraba.
+
+---
+
+En Laureles eran las diez de la mañana. Hernando había puesto la tele del salón sin volumen, como el día del Tourmalet, hacía dos años, y la había visto entera sin moverse del sofá. Carmen había estado a su lado todo el rato. Cuando terminó el himno, Hernando cogió el cuaderno.
+
+La última página que le quedaba en blanco.
+
+Escribió: *Etapa 21. París. Pogačar gana el Tour. Santiago 2º a 4". Nunca nadie tan cerca.*
+
+Se quedó mirándolo. Pensó en escribir algo más. Algo como lo que escribía antes, de joven, en las libretas del RCN, cuando creía que las cosas importantes había que apuntarlas con palabras importantes. No le salió nada. Cerró el cuaderno.
+
+— Se acabó el cuaderno —dijo.
+
+Carmen lo miró.
+
+— Le compro otro.
+
+— No. —Hernando lo dejó sobre la mesa—. Este se acabó aquí. Está bien que se acabe aquí.
+
+En Girona, Cano le mandó una foto. La última página de la libreta azul, la de Yarumal. Arriba, la fecha. Debajo, un solo número, escrito tan fuerte que el bolígrafo había roto el papel.
+
+*4*
+
+*Cano: No sé qué más poner.*
+
+*Santi: No pongás nada más.*
+
+*Cano: ¿Lo borro?*
+
+*Santi: Ni se te ocurra.*
+
+---
+
+Por la noche hubo una cena del equipo en un restaurante con espejos dorados y camareros de chaleco cerca de la Ópera, y hubo discursos cortos, y brindis, y Ganna se puso de pie en la silla y cantó algo en italiano que nadie entendió, y Kuss se rió por primera vez en una semana, y Ferretti dijo cuatro frases, una por cada segundo, que nadie apuntó y que todos se acordaban al día siguiente. Santi se rió. Brindó. Abrazó a todos.
+
+A la vuelta, al cruzar el vestíbulo del hotel, vio el bar a la derecha, casi vacío, con las luces bajas. En una mesa del fondo estaban Ferretti y Duarte. La carpeta azul estaba encima de la mesa, entre los dos, cerrada. Ninguno de los dos la tocaba. Ninguno de los dos hablaba. Tenían una copa delante cada uno y miraban la carpeta como se mira a un perro que duerme y que no se sabe si muerde.
+
+Santi no entró. Siguió hacia el ascensor.
+
+---
+
+Hernando llamó a medianoche, que eran las cinco de la tarde en Laureles. Santi estaba sentado en el borde de la cama, todavía con la camisa de la cena. Mariana estaba en la ducha.
+
+— ¿Ya cenaste?
+
+— Ya, pa.
+
+— ¿Y qué comieron?
+
+— Pato. —Santi se rió—. No sé. Algo con pato.
+
+Hernando se quedó callado. Se oía el patio, un pájaro, un televisor de un vecino.
+
+— Pa.
+
+— Aquí estoy.
+
+— ¿Dónde los perdí?
+
+Hernando tardó mucho en contestar.
+
+— Te acordás de lo que te dijo Ospina. En Boyacá. Esa noche me llamaste desde el hotel de Muzo y me lo contaste palabra por palabra.
+
+— Que el precio vale lo que uno aprenda de él.
+
+— Eso.
+
+— No sé qué aprendí, pa.
+
+— Todavía no. —La voz de Hernando era tranquila, la de los días importantes—. Tranquilo, mijo. Eso no se sabe en París. Eso no se sabe en agosto. Eso se sabe un día, en una carretera, sin avisar. Ya te va a llegar.
+
+Santi no contestó. Del otro lado, en Laureles, se oyó la voz de Carmen diciendo algo, y a Hernando contestarle *ya va, ya va*.
+
+— Tu mamá quiere saber si tenés frío. Dice que en París hace frío.
+
+— Dígale que no.
+
+— Ya le dije. No me cree.
+
+---
+
+Mariana salió de la ducha con el pelo envuelto en una toalla y lo encontró de rodillas en el suelo, delante de la maleta abierta, buscando una camiseta para dormir.
+
+Debajo de todo, en el fondo, estaba la camiseta enrollada con la percha torcida dentro. La tocó a través de la tela. Notó el alambre, el gancho mal doblado.
+
+No la sacó.
+
+Cogió otra camiseta, una cualquiera, y cerró la maleta.
+
+— ¿Estás bien? —preguntó Mariana.
+
+— No. —Santi se puso de pie—. Pero estoy.
+
+Mariana se acercó y le apoyó la frente en el pecho, sin abrazarlo. Se quedaron así un rato, de pie en mitad de la habitación, con la ventana abierta y el ruido de París subiendo desde la calle, motos, una sirena lejos, gente riéndose en una terraza.
+
+Se acostaron. Mariana se durmió enseguida. Santi se quedó mirando el techo, la mancha con forma de pájaro, que de noche no se veía pero él sabía que estaba ahí.
+
+Cuatro.
+
+No intentó echarlo. Lo dejó estar, como se deja estar a alguien que va a quedarse mucho tiempo en la casa, y al que hay que ir acostumbrándose a ver por las mañanas.
