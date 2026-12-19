@@ -538,7 +538,7 @@ Un mensaje.
 
 Una palabra.
 
-La misma del podio de Milán del primer Giro, del podio del segundo Giro.
+La misma del podio de Roma del primer Giro, del podio de Verona del segundo.
 
 Pero esta vez sin el contexto del hospital ni del médico ni de la habitación de la UCI.
 

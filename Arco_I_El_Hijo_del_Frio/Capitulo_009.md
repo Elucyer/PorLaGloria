@@ -6,7 +6,7 @@
 
 Julián Estrada tenía una teoría sobre Santi Reyes.
 
-La había desarrollado en los primeros meses de conocerlo —en el recreo del Salesiano, sentados en el borde del corredor del segundo piso con los termos de tinto frío que sus madres les mandaban porque en el colegio la tienda era cara— y era la siguiente: que Santi era de otra especie. No en el sentido de los extraterrestres ni de los superhéroes, sino en el sentido más literal y más desconcertante: que mientras el resto de los chicos de grado octavo vivía en el mundo de los catorce años —los partidos de fútbol en el recreo, las chicas del otro salón, el capítulo nuevo de la serie que todos veían— Santi vivía en otro mundo que tenía el mismo tamaño físico pero que funcionaba con reglas completamente distintas.
+La había empezado a armar en los primeros meses de conocerlo y la había ido puliendo desde entonces —en el recreo del Salesiano, sentados en el borde del corredor del segundo piso con los termos de tinto frío que sus madres les mandaban porque en el colegio la tienda era cara— y era la siguiente: que Santi era de otra especie. No en el sentido de los extraterrestres ni de los superhéroes, sino en el sentido más literal y más desconcertante: que mientras el resto de los chicos de décimo vivía en el mundo de los quince años —los partidos de fútbol en el recreo, las chicas del otro salón, el capítulo nuevo de la serie que todos veían— Santi vivía en otro mundo que tenía el mismo tamaño físico pero que funcionaba con reglas completamente distintas.
 
 —¿Qué pensás cuando estás subiendo? —le preguntó Julián una tarde.
 
@@ -38,7 +38,7 @@ Santi se rió. Era una de las pocas personas del colegio con las que se reía si
 
 ---
 
-El Colegio Salesiano tenía en grado octavo ciento cuarenta estudiantes, repartidos en cuatro grupos. En el grupo de Santi —el 8B— él era conocido por dos cosas: por ser callado y por las bicicletas. Lo de callado no era un juicio sino un hecho que el grupo había aceptado desde el principio, porque en el 8B había suficientes personas con ganas de hablar como para que el silencio de uno no fuera un problema. Lo de las bicicletas era más complicado.
+El Colegio Salesiano tenía en grado décimo ciento cuarenta estudiantes, repartidos en cuatro grupos. En el grupo de Santi —el 10B— él era conocido por dos cosas: por ser callado y por las bicicletas. Lo de callado no era un juicio sino un hecho que el grupo había aceptado desde el principio, porque en el 10B había suficientes personas con ganas de hablar como para que el silencio de uno no fuera un problema. Lo de las bicicletas era más complicado.
 
 El ciclismo, en el imaginario de un colegio de bachillerato, no tenía el estatus que tenía el fútbol.
 
@@ -48,7 +48,7 @@ El fútbol tenía jugadores reales, apuestas en el recreo, ídolos que todos nom
 
 —No sé —dijo Santi.
 
-—Porque si gana bien es un deporte. Si no, es un hobby caro —dijo Diego, con la lógica circular de los catorce años.
+—Porque si gana bien es un deporte. Si no, es un hobby caro —dijo Diego, con la lógica circular de los quince años.
 
 —Le pagan —dijo Julián desde el fondo—. Le pagan en euros. Y Santi también va a ganar euros.
 
@@ -88,7 +88,7 @@ En Colombia, el deporte de alto rendimiento no era una carrera: era un trayecto 
 
 La primera vez que el colegio se enteró de que Santi ganaba fue en junio de 2015, cuando la profe de Ciencias publicó en el tablero de noticias del pasillo el recorte de periódico: DEPORTIVO ANTIOQUIA, CICLISMO, con una foto borrosa de un chico con la camiseta azul del Rionegro en la cima de un puerto, y el titular que decía "Santi Reyes gana el Campeonato Departamental Sub-17".
 
-Para ese entonces Santi estaba en grado décimo. Tenía quince años. El artículo era pequeño —media columna en la sección de deportes regionales, el tipo de nota que los periódicos publican entre la publicidad de las farmacias y las esquelas— pero era real, era en papel, era su nombre.
+El artículo era pequeño —media columna en la sección de deportes regionales, el tipo de nota que los periódicos publican entre la publicidad de las farmacias y las esquelas— pero era real, era en papel, era su nombre.
 
 Julián fue el primero en llegar a él esa mañana con el recorte en la mano.
 
@@ -96,9 +96,9 @@ Julián fue el primero en llegar a él esa mañana con el recorte en la mano.
 
 —Era el departamental sub-17 —dijo Santi.
 
-—¡Eso es ganar! ¡Es campeón! —Julián levantó la voz en el pasillo con esa ausencia de autoconciencia que era su superpoder principal—. ¡El 8B produce campeones, señores!
+—¡Eso es ganar! ¡Es campeón! —Julián levantó la voz en el pasillo con esa ausencia de autoconciencia que era su superpoder principal—. ¡El 10B produce campeones, señores!
 
-Nadie del 8B estaba en el pasillo en ese momento —eran décimo— pero el efecto fue el mismo.
+A esa hora en el pasillo no había nadie más del 10B, pero el efecto fue el mismo.
 
 Ese día, en el recreo, tres chicos que nunca le habían hablado de ciclismo le preguntaron de ciclismo. Diego —el mismo que había preguntado cuánto ganaba Nairo— le preguntó cómo era el entrenamiento. La profe de Educación Física le preguntó si el club necesitaba algo del colegio, algún apoyo, alguna cosa. El rector la interrumpió desde el corredor con la pregunta que los rectores hacen cuando un estudiante gana algo: ¿podíamos poner la foto del periódico en el tablero de logros?
 
@@ -142,7 +142,7 @@ Julián procesó eso.
 
 Julián no dijo nada por un momento. Luego dijo:
 
-—Eso es lo más raro y lo más bonito que te he escuchado decir en dos años de amigos.
+—Eso es lo más raro y lo más bonito que te he escuchado decir en tres años de amigos.
 
 Santi se rió.
 

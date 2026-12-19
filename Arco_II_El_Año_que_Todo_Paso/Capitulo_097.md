@@ -22,11 +22,11 @@ Santi conocía a Peña — el exciclista colombiano que había corrido el Tour d
 
 — Gracias — dijo Santi.
 
-— El equipo completo: usted, Iván Sosa, Nairo, Bernal, Chaves, Dani Martínez, Darwin Atapuma y dos más. Nunca Colombia en un Mundial como esta la potencia que lleva. — Pausa con el peso de lo que Londoño estaba por decir. — Con su triunfo en el Giro de Italia y el triunfo de Bernal en el Tour de Francia, Colombia entra como la nación favorita. Las dos grandes vueltas del año, los dos colombianos. Nunca había pasado esto. Es la primera vez.
+— El equipo completo: usted, Iván Sosa, Nairo, Bernal, Chaves, Dani Martínez, Darwin Atapuma y Winner Anacona. Colombia nunca ha llevado a un Mundial la potencia que lleva a este. — Pausa con el peso de lo que Londoño estaba por decir. — Con su triunfo en el Giro de Italia y el triunfo de Bernal en el Tour de Francia, Colombia entra como la nación favorita. Las dos grandes vueltas del año, los dos colombianos. Nunca había pasado esto. Es la primera vez.
 
 Era, Santi lo comprendió en ese momento, la primera vez.
 
-No solo por el Giro. El Giro era suyo. Lo que hacía que esta vez fuera diferente era la suma — él y Bernal, el Giro y el Tour, dos colombianos de diecinueve y veintidós años que en la misma temporada habían ganado las dos carreras más grandes del mundo. Colombia había enviado corredores al Mundial durante décadas. Lucho Herrera, Fabio Parra, los escaladores de los años ochenta que en las carreteras europeas habían puesto el nombre del país en los periódicos deportivos. Nairo había estado en el podio en 2013. Pero en el ciclismo del ránking UCI, en la clasificación de naciones, en la lista mental que los directores técnicos de los equipos del pelotón hacían cuando pensaban en el Mundial, Colombia no había estado en la primera fila.
+No solo por el Giro. El Giro era suyo. Lo que hacía que esta vez fuera diferente era la suma — él y Bernal, el Giro y el Tour, dos colombianos de diecinueve y veintidós años que en la misma temporada habían ganado las dos carreras más grandes del mundo. Colombia había enviado corredores al Mundial durante décadas. Lucho Herrera, Fabio Parra, los escaladores de los años ochenta que en las carreteras europeas habían puesto el nombre del país en los periódicos deportivos. Nairo lo había intentado varias veces. Pero en el ciclismo del ránking UCI, en la clasificación de naciones, en la lista mental que los directores técnicos de los equipos del pelotón hacían cuando pensaban en el Mundial, Colombia no había estado en la primera fila.
 
 Hasta ahora. Y esta vez llegaba con dos cartas de primer nivel en la mano.
 
@@ -48,7 +48,7 @@ Hernando asintió. No dijo nada durante un momento. Miró el parque — los árb
 
 Hernando procesó.
 
-El Jenkin Road era la Côte de Jenkin Road — el ascenso corto y duro en los circuitos finales del Mundial de Yorkshire que en los análisis de las carreras europeas aparecía como el sector donde la carrera se partía. No era el Stelvio. No era el Agnello. Era el tipo de rampa de cinco minutos que en los circuitos de los Mundiales separaba a los escaladores puros de los corredores completos — la rampa que en el circuito final se subía cuatro o cinco veces y que acumulaba el daño de manera que en la última pasada los que no tenían las piernas de los Alpes no podían seguir.
+El Jenkin Road era la Côte de Jenkin Road — el ascenso corto y duro en los circuitos finales del Mundial de Yorkshire que en los análisis de las carreras europeas aparecía como el sector donde la carrera se partía. No era el Stelvio. No era el Agnello. Era el tipo de rampa de cinco minutos que en los circuitos de los Mundiales separaba a los escaladores puros de los corredores completos — la rampa que en el circuito final se subía una vuelta tras otra y que acumulaba el daño de manera que en la última pasada los que no tenían las piernas de los Alpes no podían seguir.
 
 — Es bueno para vos — dijo Hernando.
 
@@ -80,7 +80,7 @@ Ferretti ya sabía.
 
 Cuando Santi llamó al director deportivo italiano, Ferretti respondió antes del segundo timbre con el tono del hombre que ha estado esperando la llamada.
 
-— El FCI te convocó — dijo Ferretti.
+— La Federación te convocó — dijo Ferretti.
 
 — Sí.
 
@@ -88,7 +88,7 @@ Cuando Santi llamó al director deportivo italiano, Ferretti respondió antes de
 
 — Lo sé.
 
-— Lo que tenés a tu favor — continuó Ferretti — es que llegas al Mundial como el corredor que ganó el Giro. En el pelotón eso tiene peso. Los demás te van a marcar. Te van a usar como referencia. Eso es bueno y malo al mismo tiempo.
+— Lo que tenés a tu favor — continuó Ferretti — es que llegás al Mundial como el corredor que ganó el Giro. En el pelotón eso tiene peso. Los demás te van a marcar. Te van a usar como referencia. Eso es bueno y malo al mismo tiempo.
 
 — ¿Qué es lo malo?
 
@@ -104,23 +104,23 @@ Ferretti tardó un momento.
 
 ---
 
-El equipo nacional colombiano se concentró en Bogotá el dieciocho de septiembre — tres días de sesiones de análisis táctico en el Centro de Alto Rendimiento de la capital, con Víctor Hugo Peña presidiendo las reuniones y con los ocho corredores del equipo sentados alrededor de la mesa de la sala táctica con el perfil del circuito de Yorkshire en la pantalla.
+El equipo nacional colombiano se concentró en Bogotá el viernes veinte de septiembre — dos días de sesiones de análisis táctico en el Centro de Alto Rendimiento de la capital, con Víctor Hugo Peña presidiendo las reuniones y con los ocho corredores del equipo sentados alrededor de la mesa de la sala táctica con el perfil del circuito de Yorkshire en la pantalla.
 
 Santi llegó a Bogotá en el vuelo de las once de la mañana.
 
-El aeropuerto El Dorado — el mismo aeropuerto de los viajes a Europa de los últimos dos años, el mismo tráfico de los mediodías bogotanos, el mismo olor del Dorado que en Santi tenía la asociación específica de los viajes grandes: el vuelo de la Clásica de Flandes, el vuelo del primer Giro, el vuelo de regreso después de Verona.
+El aeropuerto El Dorado — el mismo aeropuerto de los viajes a Europa de los últimos dos años, el mismo tráfico de los mediodías bogotanos, el mismo olor del Dorado que en Santi tenía la asociación específica de los viajes grandes: el primer vuelo a Bélgica, el vuelo del primer Giro, el vuelo de regreso después de Verona.
 
 El coche del equipo lo esperaba en la salida de llegadas.
 
 En el asiento trasero: Egan Bernal.
 
-Bernal tenía veintidós años — dos más que Santi — y en la temporada 2019 había ganado el Tour de Francia, el Tour de Gran Bretaña y se había consolidado como el mejor corredor del mundo en el ránking UCI. Era moreno, menudo, con esa calidad de los corredores colombianos del Ineos que combinaban la potencia de los Andes con la estructura táctica del mejor equipo del mundo.
+Bernal tenía veintidós años — tres más que Santi — y en la temporada 2019 había ganado la París-Niza, la Vuelta a Suiza y el Tour de Francia, y se había consolidado como el mejor corredor del mundo en el ránking UCI. Era moreno, menudo, con esa calidad de los corredores colombianos del Ineos que combinaban la potencia de los Andes con la estructura táctica del mejor equipo del mundo.
 
 — Reyes — dijo Bernal, tendiéndole la mano.
 
 — Bernal.
 
-Los dos campeones de grandes vueltas en el asiento trasero del mismo coche en el tráfico de Bogotá — el escenario que en cualquier otro año habría sido impensable y que en septiembre de 2019 era simplemente lo que era: dos colombianos de veinte y veintidós años que ese domingo tenían que ganar el campeonato del mundo.
+Los dos campeones de grandes vueltas en el asiento trasero del mismo coche en el tráfico de Bogotá — el escenario que en cualquier otro año habría sido impensable y que en septiembre de 2019 era simplemente lo que era: dos colombianos de diecinueve y veintidós años que en nueve días tenían que ganar el campeonato del mundo.
 
 — Peña quiere que hables primero — dijo Bernal. — El director quiere que establezcas la jerarquía desde el principio.
 
@@ -138,13 +138,13 @@ No por la jerarquía. Por la claridad.
 
 ---
 
-La reunión táctica del primer día en el Centro de Alto Rendimiento fue la reunión más compleja en la que Santi había participado desde el briefing del Stelvio.
+La reunión táctica del primer día en el Centro de Alto Rendimiento fue la reunión más compleja en la que Santi había participado desde la charla previa al Stelvio.
 
-Ocho corredores. Ocho calendarios. Ocho directores deportivos de equipos de categoría WorldTour que tenían sus propios análisis de Yorkshire y sus propias ideas sobre cómo correr el Mundial y que en esta reunión estaban dejando esas ideas en pausa para escuchar a Víctor Hugo Peña.
+Ocho corredores. Ocho calendarios. Ocho directores deportivos, casi todos de equipos WorldTour, que tenían sus propios análisis de Yorkshire y sus propias ideas sobre cómo correr el Mundial y que en esta reunión estaban dejando esas ideas en pausa para escuchar a Víctor Hugo Peña.
 
 Peña era eficiente. No el estilo de Ferretti — la autoridad italiana de treinta años de oficio — sino la eficiencia del exciclista que ha ganado respeto en el pelotón por lo que hizo y que ahora dirige porque sabe lo que los corredores necesitan oír.
 
-— Colombia sale con una ventaja que no ha tenido antes — dijo Peña. — Santiago ganó el Giro. Egan ganó el Tour. Los dos mejores resultados del ciclismo colombiano en la historia están en el mismo equipo este domingo. El pelotón nos va a respetar. Y el pelotón que respeta tiene miedo.
+— Colombia sale con una ventaja que no ha tenido antes — dijo Peña. — Santiago ganó el Giro. Egan ganó el Tour. Los dos mejores resultados del ciclismo colombiano en la historia están en el mismo equipo por primera vez. El pelotón nos va a respetar. Y el pelotón que respeta tiene miedo.
 
 Pausa.
 
@@ -152,19 +152,19 @@ Pausa.
 
 ---
 
-*El veintinueve de septiembre de 2019, a las ocho y cuarenta y cinco de la mañana, en Medellín:*
+*El veintinueve de septiembre de 2019, a las cuatro y media de la mañana, en Medellín:*
 
 Hernando estaba en el sofá de Laureles.
 
-El televisor encendido. El canal de deportes que transmitía el Mundial de Yorkshire con la señal que llegaba a Colombia con un retraso de cuarenta y cinco minutos respecto a la carrera real — pero que en el sofá de Laureles a las ocho de la mañana era el Mundial tal cual, sin retraso percibido, con la imagen del helicóptero sobre los moors del Yorkshire y el comentarista colombiano que empezaba el análisis previo.
+Afuera era de noche todavía. En Yorkshire eran las diez y media y faltaba un cuarto de hora para la salida. El televisor encendido con el volumen en dos, para no despertar al edificio, y en la pantalla la imagen del helicóptero sobre los techos de Leeds y un comentarista colombiano que hablaba como si él tampoco hubiera dormido.
 
 El cuaderno en la rodilla.
 
-Carmen en la cocina, preparando el desayuno de los días que Hernando necesitaba el desayuno completo porque la tarde iba a ser larga.
+Carmen en la cocina, preparando a oscuras el desayuno completo, porque la mañana iba a ser larga.
 
-El cuaderno estaba abierto en la página donde Hernando había dibujado el perfil del circuito de Harrogate — el perfil que había sacado del sitio de la UCI la semana anterior y copiado a mano en el papel con el lápiz, con los kilómetros marcados y el Jenkin Road señalado con una flecha y la altura en números: *184 metros, 1,2 km, 14%.*
+El cuaderno estaba abierto en la página donde Hernando había dibujado el perfil del circuito de Harrogate — el perfil que había sacado del sitio de la UCI la semana anterior y copiado a mano en el papel con el lápiz, con los kilómetros marcados y el Jenkin Road señalado con una flecha y la altura en números: *168 metros, 1,2 km, 14%.*
 
-Ciento ochenta y cuatro metros en un kilómetro y doscientos metros al catorce por ciento.
+Ciento sesenta y ocho metros en un kilómetro y doscientos metros al catorce por ciento.
 
 Al final de doscientos ochenta y cinco kilómetros.
 

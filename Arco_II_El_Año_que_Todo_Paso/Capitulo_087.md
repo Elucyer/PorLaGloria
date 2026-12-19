@@ -95,7 +95,7 @@ El primer kilómetro fue al siete por ciento — la pendiente de asentamiento, l
 
 En el kilómetro dos, la pendiente se fue al catorce.
 
-Un gregario del Jumbo puso el ritmo — el tren de Roglič, que en el Mortirolo tenía dos hombres que tiraría n hasta el límite. El grupo de doce se convirtió en ocho en doscientos metros. Luego en seis.
+Un gregario del Jumbo puso el ritmo — el tren de Roglič, que en el Mortirolo tenía dos hombres que tirarían hasta el límite. El grupo de doce se convirtió en ocho en doscientos metros. Luego en seis.
 
 Nibali atacó en el kilómetro tres.
 
@@ -135,11 +135,11 @@ La bajada fue técnica y rápida.
 
 ---
 
-*En la sala de espera de la UCI del Pablo Tobón Uribe, a la una y veinte de la tarde:*
+*En la sala de espera de la UCI del Pablo Tobón Uribe, a las seis y veinte de la mañana:*
 
 Carmen tenía el teléfono encendido sobre las rodillas.
 
-Lo había sacado del bolso cuando la enfermera del turno de la mañana le había dicho que podía pasar a ver a Hernando a las tres. Faltaban hora y cuarenta minutos.
+Lo había sacado del bolso cuando la enfermera del turno de la noche le había dicho que podía volver a pasar a ver a Hernando a las ocho. Faltaban hora y cuarenta minutos.
 
 *— ¡Nibali ataca en el kilómetro tres del Mortirolo! ¡El siciliano se va en el puerto de Pantani, señoras y señores! ¡Cuarenta metros, cincuenta — y la Maglia Rosa Santi Reyes no responde! ¡El colombiano deja ir a Nibali — el director deportivo le dice que controle, que no gaste aquí lo que va a necesitar en el Stelvio!*
 
@@ -181,7 +181,7 @@ Lo que importaba en la Gavia era llegar.
 
 Llegar con el cuerpo suficientemente entero para empezar el Stelvio.
 
-La cima de la Gavia: dos mil seiscientos dieciocho metros. El punto más alto que Santi había alcanzado en la bicicleta en toda su carrera. El aire tan delgado que los dos primeros minutos después de la cima el cuerpo sentía el déficit de oxígeno no como dolor sino como ese estado de levedad ligeramente alterada que en altitudes más bajas se confunde con el esfuerzo pero que aquí, a más de dos mil seiscientos metros, era la altitud misma hablando.
+La cima de la Gavia: dos mil seiscientos dieciocho metros. Cuatro días antes había estado más arriba, en el Agnello, pero no después de un Mortirolo. El aire tan delgado que los dos primeros minutos después de la cima el cuerpo sentía el déficit de oxígeno no como dolor sino como ese estado de levedad ligeramente alterada que en altitudes más bajas se confunde con el esfuerzo pero que aquí, a más de dos mil seiscientos metros, era la altitud misma hablando.
 
 La bajada de la Gavia hacia Prato allo Stelvio fue técnica, fría y larga.
 
@@ -193,13 +193,13 @@ El kilómetro cero del Stelvio.
 
 ---
 
-*En la sala de espera de la UCI, a las tres menos cuarto:*
+*En la sala de espera de la UCI, a las ocho de la mañana:*
 
-La enfermera la llamó exactamente a las tres.
+La enfermera la llamó a la hora exacta.
 
-Carmen entró. Cinco minutos — el tiempo que el protocolo de la UCI permitía. Hernando estaba despierto. No le preguntó del Giro. Ella no le dijo. Hablaron de cosas pequeñas — la temperatura del cuarto, el té que Carmen había traído del bar de abajo, la ventana que daba al patio del hospital. Cinco minutos que duraron lo que duran las cosas que no alcanzan.
+Carmen entró. Cinco minutos — el tiempo que el protocolo de la UCI permitía. Hernando estaba despierto. No le preguntó del Giro. Ella no le dijo. Hablaron de cosas pequeñas — la temperatura del cuarto, el té que Carmen había traído de la cafetería de abajo, la ventana que daba al patio del hospital. Cinco minutos que duraron lo que duran las cosas que no alcanzan.
 
-Salió a las tres y seis.
+Salió a las ocho y seis.
 
 Se sentó de nuevo en la silla de plástico anaranjado de la sala de espera y encendió el teléfono.
 
@@ -213,11 +213,11 @@ Y esperó.
 
 **El Stelvio (desde Prato): 21,5 km al 7,4% de pendiente media. 48 curvas. 2.758 metros.**
 
-En el Valle del Vinschgau, al pie del Stelvio, la temperatura era de once grados.
+En el Val Venosta, al pie del Stelvio, la temperatura era de once grados.
 
 En la cima del Stelvio, según el parte meteorológico que Duchêne había revisado esa mañana, serían tres.
 
-Santi no pensó en los tres grados cuando entró al pie del Stelvio. Pensó en las veintiún kilómetros y medio que quedaban. Y luego dejó de pensar, porque en el Stelvio pensar en los veintiún kilómetros es el primer error — el Stelvio no se hace de veintiún kilómetros sino de curva en curva, de segmento en segmento, del cuerpo que aprende la montaña mientras la sube y que al llegar a la cima sabe cosas que no podría haber sabido antes de empezar.
+Santi no pensó en los tres grados cuando entró al pie del Stelvio. Pensó en los veintiún kilómetros y medio que quedaban. Y luego dejó de pensar, porque en el Stelvio pensar en los veintiún kilómetros es el primer error — el Stelvio no se hace de veintiún kilómetros sino de curva en curva, de segmento en segmento, del cuerpo que aprende la montaña mientras la sube y que al llegar a la cima sabe cosas que no podría haber sabido antes de empezar.
 
 Nibali puso el ritmo en los primeros tres kilómetros.
 
@@ -231,7 +231,7 @@ Mollema había cedido en los últimos kilómetros de la bajada de la Gavia — e
 
 Tres corredores.
 
-La Ciccone de la escapada llevaba ocho minutos de ventaja. El ruso y el austríaco de la fuga habían cedido ya. Solo Ciccone quedaba adelante, en la montaña, invisible desde el grupo de GC pero presente en los pinganillos cada treinta segundos: *Ciccone en la curva veinticuatro. Ciccone en la veintidós.*
+Ciccone, el de la escapada, llevaba cuatro minutos de ventaja. Los otros tres de la fuga habían cedido ya. Solo él quedaba adelante, en la montaña, invisible desde el grupo de GC pero presente en los pinganillos cada treinta segundos: *Ciccone en la curva cuarenta. Ciccone en la treinta y ocho.*
 
 Los kilómetros cuatro al nueve del Stelvio fueron los kilómetros del ritmo.
 
@@ -253,7 +253,7 @@ El cuerpo al noventa y dos en el kilómetro nueve del Stelvio.
 
 Ferretti, por el pinganillo:
 
-— Ciccone en la curva dieciséis. Ocho minutos y veintidós segundos. Mantené el ritmo.
+— Ciccone en la curva treinta. Tres minutos y veintidós segundos. Mantené el ritmo.
 
 Santi mantuvo el ritmo.
 
@@ -329,11 +329,11 @@ Santi solo en el kilómetro diecisiete del Stelvio.
 
 ---
 
-*En la sala de espera de la UCI del Pablo Tobón Uribe, a las cuatro y treinta de la tarde:*
+*En la sala de espera de la UCI del Pablo Tobón Uribe, a las nueve y cinco de la mañana:*
 
 Carmen tenía el teléfono horizontal sobre las rodillas.
 
-La pantalla pequeña del canal deportivo con el volumen casi al mínimo — lo justo para escuchar al comentarista sin que el sonido llegara a la puerta de la UCI ni a la enfermera que pasaba por el pasillo del cuarto piso con la bandeja de las cuatro.
+La pantalla pequeña del canal deportivo con el volumen casi al mínimo — lo justo para escuchar al comentarista sin que el sonido llegara a la puerta de la UCI ni a la enfermera que pasaba por el pasillo del cuarto piso con la bandeja de las nueve.
 
 La imagen del helicóptero mostraba la carretera del Stelvio desde arriba: las curvas numeradas en la ladera blanca, la nieve continua en los bordes, y dos corredores juntos todavía en la curva dieciséis — Nibali y Santi — con Roglič comenzando a ceder a tres metros.
 
@@ -383,7 +383,7 @@ El cuerpo al noventa y uno en el kilómetro diecisiete.
 
 Ferretti, por el pinganillo — por primera vez en los últimos cuatro kilómetros:
 
-— Ciccone tiene un minuto dieciséis. No lo alcanzás. Nibali a cuarenta y cinco segundos. Roglič a un minuto veinte. ¿Cómo estás?
+— Ciccone tiene un minuto dieciséis. No lo alcanzás. Nibali a quince segundos. Roglič a treinta y cinco. ¿Cómo estás?
 
 Santi no respondió.
 
@@ -439,7 +439,7 @@ Pero la carrera no era Ciccone.
 
 La carrera era Santi.
 
-Nibali cruzó la cima un minuto y cuarenta y dos segundos después. Roglič a dos minutos y quince. Carapaz a tres minutos y diez.
+Nibali cruzó la cima cuarenta y seis segundos después que Santi. Roglič a un minuto y diez. Carapaz a un minuto y cuarenta.
 
 GC tras la decimosexta etapa:
 
@@ -447,7 +447,7 @@ Santi primero.
 
 Nibali segundo, a un minuto y cuarenta y dos.
 
-Roglič tercero, a dos minutos y quince.
+Roglič tercero, a dos minutos y once.
 
 La Maglia Rosa de la montaña más alta de Europa.
 
@@ -455,11 +455,11 @@ La Maglia Rosa de la montaña más alta de Europa.
 
 La zona de llegada del Stelvio era un caos organizado con la urgencia del equipo médico que en los finales de montaña alta tiene el protocolo de la hipotermia — el corredor que llega a tres grados y que tiene el cuerpo en ese estado específico del calor interno que ha gastado todo en el esfuerzo y que en el momento de detenerse empieza a sentir el frío externo sin el escudo del movimiento.
 
-El mecánico de Santi llegó con el chaleco térmico antes de que Santi pudiera buscar dónde sentarse. El médico del equipo, Claes, le tomó el pulso en la muñeca. Broeckx llegó cuatro minutos después — lo abrazó sin palabras, que era el abrazo correcto en ese momento.
+El mecánico de Santi llegó con el chaleco térmico antes de que Santi pudiera buscar dónde sentarse. El médico del equipo, Claes, le tomó el pulso en la muñeca. Broeckx llegó veinte minutos después — lo abrazó sin palabras, que era el abrazo correcto en ese momento.
 
 Ferretti llegó.
 
-No dijo nada durante diez segundos. Miró a Santi con esa evaluación que había aprendido a hacer en veintisiete años de director deportivo — el estado real del corredor después de la etapa, lo que el cuerpo mostraba que la cara intentaba ocultar o revelar.
+No dijo nada durante diez segundos. Miró a Santi con esa evaluación que había aprendido a hacer en más de veinte años de director deportivo — el estado real del corredor después de la etapa, lo que el cuerpo mostraba que la cara intentaba ocultar o revelar.
 
 — ¿Las piernas?
 
@@ -493,37 +493,39 @@ No era una petición habitual. Ferretti no preguntó por qué. Marcó el número
 
 ---
 
-*La noche del veintiocho de mayo, en Medellín:*
+*El mismo martes, en Medellín:*
 
-Carmen estaba en la sala de espera de la UCI del Pablo Tobón Uribe cuando el teléfono de Ferretti llegó.
+Carmen estaba en la sala de espera de la UCI del Pablo Tobón Uribe cuando llegó la llamada de Ferretti.
 
-Tenía el teléfono en la mano desde las dos de la mañana, cuando había llegado al hospital, y lo había revisado cada diez minutos durante todo el día — el canal de noticias deportivas que seguía el Giro en tiempo real, las actualizaciones de la aplicación de ciclismo, la pantalla que a las cuatro y media de la tarde italiana había mostrado a Santi cruzando la cima del Stelvio.
+Tenía el teléfono en la mano desde las once de la noche, cuando había llegado al hospital, y lo había revisado cada diez minutos durante toda la madrugada — el canal de noticias deportivas que seguía el Giro en tiempo real, las actualizaciones de la aplicación de ciclismo, la pantalla que a las cuatro y media de la tarde italiana había mostrado a Santi cruzando la cima del Stelvio.
 
 Había visto la etapa.
 
-Había visto a Santi atacar en la curva doce y había visto la brecha crecer y había visto el número en la pantalla: un minuto y cuarenta y dos sobre Nibali, dos minutos y quince sobre Roglič.
+Había visto a Santi atacar en la curva doce y había visto la brecha crecer y había visto el número en la pantalla, la general nueva: un minuto y cuarenta y dos sobre Nibali, dos minutos y once sobre Roglič.
 
-Había llorado por segunda vez en dos días. Esta vez sin ir a la cocina.
+Había llorado por segunda vez en cuatro días. Esta vez sin cocina donde esconderse.
 
-La llamada de Ferretti llegó a las siete de la tarde, hora italiana — una de la tarde, hora colombiana.
+Eran las diez menos cuarto de la mañana.
 
 — Carmen. Soy Maurizio Ferretti. Santi está bien. Quería que lo supiera.
 
 — Gracias — dijo Carmen.
 
-La voz le salió más firme de lo que esperaba. Era lo que el hospital le había enseñado en las últimas dieciséis horas: que el tono de voz era una decisión, no una consecuencia.
+La voz le salió más firme de lo que esperaba. Era lo que el hospital le había enseñado en las últimas once horas: que el tono de voz era una decisión, no una consecuencia.
 
-— ¿Puedo hablar con él? — preguntó Ferretti.
+— ¿Y don Hernando? ¿Lo vio? — preguntó Ferretti.
 
-— Ahora no puede — dijo Carmen —. Llámeme mañana.
+— Está descansando — dijo Carmen —. Le agradezco que haya llamado.
 
-Ferretti no preguntó por qué. Fue el tipo de pausa que producen las respuestas que tienen algo más atrás que la pregunta no alcanzó a llegar.
+Al fondo de la línea se oían los altavoces de la meta y un idioma que Carmen no entendía. Al fondo de la de ella, un monitor, y una voz de mujer que pedía por el altoparlante a un doctor en la UCI del cuarto piso.
 
-— Está bien — dijo Ferretti —. Mañana lo llamo.
+Ferretti no preguntó por el altoparlante.
+
+— Está bien — dijo —. Lo dejo descansar.
 
 Colgaron.
 
-Carmen guardó el teléfono en el bolsillo del saco y volvió a mirar la puerta de la UCI — la puerta de metal y cristal esmerilado que durante dieciséis horas había sido el único límite entre ella y Hernando, que estaba adentro con el monitor cardíaco y el antibiótico en el suero y el pulso que los médicos revisaban cada dos horas y que cada vez que revisaban salían con la cara de *estable, señora Carmen, estable*.
+Carmen guardó el teléfono en el bolsillo del saco y volvió a mirar la puerta de la UCI — la puerta de metal y cristal esmerilado que durante once horas había sido el único límite entre ella y Hernando, que estaba adentro con el monitor cardíaco y el antibiótico en el suero y el pulso que los médicos revisaban cada dos horas y que cada vez que revisaban salían con la cara de *estable, señora Carmen, estable*.
 
 Estable.
 
@@ -533,20 +535,66 @@ En la pantalla del teléfono, la última imagen que había cargado la aplicació
 
 Carmen guardó la foto en el teléfono.
 
-La iría a ver mañana.
+Se la iba a mostrar a Hernando. Cuando Hernando pudiera verla.
 
-Cuando Hernando pudiera verla también.
+A las tres de la tarde el teléfono volvió a sonar. En Italia eran las diez de la noche.
+
+— ¿Señora Carmen?
+
+— Sí.
+
+Una pausa. La pausa de Ferretti.
+
+— Ferretti — dijo él, como si no hubieran hablado ya ese día —. Llamo para saber de don Hernando.
+
+Carmen tardó.
+
+— ¿Cómo supo?
+
+— No supe — dijo Ferretti, en su español con el acento del sur de Italia —. Supuse.
+
+Pausa.
+
+— ¿Cómo está?
+
+Carmen miró la pared del pasillo de la UCI. La pared blanca del hospital con el letrero de *Área Restringida* y la flecha hacia el puesto de enfermería.
+
+— Estable — dijo Carmen.
+
+— ¿Le digo a Santi?
+
+— No — dijo Carmen de inmediato.
+
+El silencio de Ferretti procesando.
+
+— El Giro termina el dos de junio — dijo Carmen.
+
+— ¿Hernando quiere que no le digan?
+
+— Sí.
+
+Otra pausa. Más larga que todas las de la mañana.
+
+— Bien — dijo Ferretti. Dicho con el peso del hombre que acaba de recibir una instrucción que entiende aunque no le gusta —. El dos de junio.
+
+— El dos de junio — confirmó Carmen.
+
+— Llámeme si necesita algo.
+
+— Gracias, señor Ferretti.
+
+En algún pasillo de un hotel de Commezzadura, un hombre guardó el teléfono y volvió a la mesa donde su equipo celebraba el Stelvio. En la silla de plástico anaranjado, Carmen Cardona de Reyes esperó a que la enfermera saliera y le dijera que podía pasar cinco minutos.
 
 ---
 
 *Giro de Italia 2019.*
 
-*Etapa 16 (Lovere → Stelvio → Ponte di Legno): Ciccone gana (Trek, desde escapada). Santi 2º +1:08.*
+*Etapa 16 (Lovere → Passo dello Stelvio): Ciccone gana (Trek, desde escapada). Santi 2º +1:08.*
 
 *GC tras E16:*
 *1º Santi (COL / FCV-Procycling) — Maglia Rosa*
 *2º Nibali (ITA / Bahrain-Merida) +1:42*
-*3º Roglič (SLO / Jumbo-Visma) +2:15*
+*3º Roglič (SLO / Jumbo-Visma) +2:11*
 *4º Carapaz (ECU / Movistar) +3:10*
 
 *Noche del 28 de mayo: Hernando Reyes, UCI, Hospital Pablo Tobón Uribe, Medellín. Estable.*

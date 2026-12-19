@@ -173,7 +173,7 @@ Carmen, a su lado, lo observó.
 
 Hernando no respondió de inmediato. Cuando lo hizo, su voz sonaba distinta —no la voz seca, lacónica, de siempre, sino algo más suave, casi sorprendido de sí mismo.
 
-— Casi tres minutos —dijo Hernando, sin apartar la vista de la tarima donde estaban montando el podio frente al Duomo—. En 2018, cuando ganó por primera vez, fue por segundos. Hace dos semanas, en esa montaña rara, llegó empatado con el otro muchacho. —Hernando negó con la cabeza, lentamente—. Y hoy, casi tres minutos.
+— Casi tres minutos —dijo Hernando, sin apartar la vista de la tarima donde estaban montando el podio frente al Duomo—. En 2019, cuando ganó por primera vez, fue por segundos. Hace dos semanas, en esa montaña rara, llegó empatado con el otro muchacho. —Hernando negó con la cabeza, lentamente—. Y hoy, casi tres minutos.
 
 — ¿Y eso qué significa? —preguntó Carmen.
 

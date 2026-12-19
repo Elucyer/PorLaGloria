@@ -16,10 +16,10 @@ Febrero era el mes del trabajo invisible.
 
 Ospina lo llamaba así porque febrero no producía resultados visibles — no había carrera, no había test, no había número que mostrar al final del día que justificara el esfuerzo de haberlo pasado. Era el mes de la base aeróbica profunda, el mes en que el sistema cardiovascular incorporaba las adaptaciones del bloque de Belmira y las convertía en capacidad sostenible.
 
-Seis salidas. Tres semanas y media.
+Seis salidas por semana. Cuatro semanas.
 
 Lunes, miércoles, viernes: cuatro horas al setenta por ciento.
-Martes, jueves: intervalos de umbral en el circuito de Oudenaard o en el Kluisberg si el viento lo permitía.
+Martes, jueves: intervalos de umbral en el circuito de Oudenaarde o en el Kluisberg si el viento lo permitía.
 Sábado: la salida larga. Cinco o seis horas. Sin tiempo objetivo.
 
 Era el trabajo que no se veía.
@@ -140,7 +140,7 @@ Pedalearon.
 
 El frío húmedo. El canal. Los campos de Flandes.
 
-— Decimio está bien — dijo Santi.
+— Décimo está bien — dijo Santi.
 
 — Décimo está bien — confirmó Clarke —. Cuando lo que querés es terminar y aprender. Cuando lo que querés es ganar, décimo es insuficiente.
 
@@ -166,5 +166,5 @@ Febrero.
 *Kluisberg miércoles 20: 16'31". Nuevo récord.*
 
 *París-Niza: 10 de marzo. GC objetivo.*
-*Tour de Romandia: 28 de abril.*
+*Tour de Romandia: 29 de abril.*
 *Giro: 11 de mayo.*

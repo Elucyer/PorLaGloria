@@ -3,13 +3,13 @@
 ### Capítulo 58 — Burgos II: La Sierra de la Demanda
 
 *Vuelta a Burgos 2018 — Etapa 3. Salas de los Infantes → Lagunas de Neila. 142 km.*
-*Repecho intermedio a 4 km de Neila: 4 km al 6%. Puerto final: 8 km — km1 al 4%, km2 al 8%, km3-5 al 11%, cima a 2.115 m.*
+*Repecho intermedio a 4 km de Neila: 4 km al 6%. Puerto final: 8 km — km1 al 4%, km2 al 8%, km3-5 al 11%, cima a 1.872 m.*
 
 ---
 
 La etapa tres salió de Salas de los Infantes a las doce del mediodía.
 
-Ciento cuarenta y dos kilómetros con el calor de agosto ya instalado en los valles de la Sierra de la Demanda — treinta y dos grados en la salida, veintidós proyectados en la cima de Lagunas de Neila a dos mil ciento quince metros de altitud. La diferencia de temperatura entre la salida y la meta era de diez grados, lo que en el cuerpo significaba: el calor de la primera hora y el frío del viento de la sierra en los últimos kilómetros, con la transición en el medio que era la parte más difícil de gestionar porque obligaba a hidratar más de lo que el frío sugería.
+Ciento cuarenta y dos kilómetros con el calor de agosto ya instalado en los valles de la Sierra de la Demanda — treinta y dos grados en la salida, veintidós proyectados en la cima de Lagunas de Neila a mil ochocientos setenta y dos metros de altitud. La diferencia de temperatura entre la salida y la meta era de diez grados, lo que en el cuerpo significaba: el calor de la primera hora y el frío del viento de la sierra en los últimos kilómetros, con la transición en el medio que era la parte más difícil de gestionar porque obligaba a hidratar más de lo que el frío sugería.
 
 Ferretti, en el briefing de la mañana, había dicho tres cosas:
 
@@ -55,7 +55,7 @@ Ferretti por el pinganillo: — *Santi. No ancora.* Todavía no.
 
 Santi estaba en la posición seis del pelotón. Veía la espalda de Armand. Veía la espalda del español del Movistar. Veía a Svendsen cuarenta metros adelante con la posición plana y las piernas que todavía tenían la frescura del corredor que acaba de atacar.
 
-— *Lo sé* — dijo.
+— *Lo so* — dijo.
 
 El repecho terminó. Svendsen tenía treinta segundos de ventaja. El pelotón entró al descenso al lago de Neila con veinticuatro corredores y Santi en la posición nueve.
 
@@ -83,7 +83,7 @@ En el kilómetro tres, quedaban dieciséis.
 
 En el kilómetro cuatro, once.
 
-En el kilómetro cinco, con el tramo al once por ciento y el viento frío de la sierra que ya se sentía desde los mil ochocientos metros, quedaban seis: Santi, el español del Movistar, el italiano del Astana, dos gregarios que estaban ahí por inercia y que en el siguiente kilómetro iban a pagar, y Svendsen que seguía adelante con la ventaja cayendo.
+En el kilómetro cinco, con el tramo al once por ciento y el viento frío de la sierra que ya se sentía desde los mil seiscientos metros, quedaban seis: Santi, el español del Movistar, el italiano del Astana, dos gregarios que estaban ahí por inercia y que en el siguiente kilómetro iban a pagar, y Svendsen que seguía adelante con la ventaja cayendo.
 
 Treinta y ocho segundos. Treinta y dos. Veintiséis.
 
@@ -115,7 +115,7 @@ En el kilómetro seis con quinientos metros, Santi estaba solo.
 
 ---
 
-**TELEVISIÓN COLOMBIA — RCN — 16:52 HORA COLOMBIANA**
+**TELEVISIÓN COLOMBIA — RCN — 8:52 HORA COLOMBIANA**
 
 *Narrador: "¡Santi Reyes ataca en Lagunas de Neila! ¡Santi Reyes solo en el puerto! ¡Ese muchacho de San José de la Montaña está atacando solo a dos kilómetros de la meta de la etapa más difícil de la Vuelta a Burgos! ¡Vean eso! ¡Vean esa cadencia! ¡Ese es el mismo ritmo del Zoncolan, ese es el mismo ritmo del Finestre!"*
 
@@ -151,7 +151,7 @@ Porque los corredores buenos reconocen cuando el otro tiene más.
 
 Santi pasó.
 
-En los últimos ochocientos metros — el nueve por ciento de la rampa final, el viento de la sierra en la cara, el lago visible ahora desde arriba con esa claridad de los dos mil metros donde el aire es más delgado y los colores más intensos — Santi no pensó en Waregem ni en el Giro ni en el contrato ni en los cuatrocientos cuarenta mil euros. Pensó en el altímetro del cuadro. Pensó en la cadencia. Pensó en los siguientes doscientos metros.
+En los últimos ochocientos metros — el nueve por ciento de la rampa final, el viento de la sierra en la cara, el lago visible ahora desde arriba con esa claridad de las alturas donde el aire es más delgado y los colores más intensos — Santi no pensó en Waregem ni en el Giro ni en el contrato ni en los cuatrocientos cuarenta mil euros. Pensó en el altímetro del cuadro. Pensó en la cadencia. Pensó en los siguientes doscientos metros.
 
 Cruzó la meta.
 
@@ -159,7 +159,7 @@ Levantó una mano — la derecha, la de siempre, el gesto mínimo.
 
 Se detuvo.
 
-La vista desde Lagunas de Neila a dos mil ciento quince metros: la sierra, los pinos, el lago abajo, y más allá los valles de Burgos que llegaban hasta la meseta. El cielo de agosto sin nubes.
+La vista desde Lagunas de Neila a mil ochocientos setenta y dos metros: la sierra, los pinos, el lago abajo, y más allá los valles de Burgos que llegaban hasta la meseta. El cielo de agosto sin nubes.
 
 Ferretti, por el pinganillo:
 
@@ -175,7 +175,7 @@ Ferretti, por el pinganillo:
 
 Y el CG.
 
-Santi tomó el bidon. Bebió.
+Santi tomó el bidón. Bebió.
 
 El CG de la Vuelta a Burgos después de tres etapas era suyo.
 
@@ -187,7 +187,7 @@ Ciento veinticinco kilómetros desde Belorado hasta Santo Domingo de la Calzada 
 
 Defender era diferente de atacar.
 
-Atacar tenía una mecánica conocida: el momento, la aceleración, el cálculo de lo que el cuerpo puede sostener. Defender era otra cosa. Defender era estar en el pelotón con el maillot de líder — el maillot amarillo de la carrera, en el Burgos era azul noche con el borde dorado — y saber que setenta y un corredores estaban calculando cómo quitártelo.
+Atacar tenía una mecánica conocida: el momento, la aceleración, el cálculo de lo que el cuerpo puede sostener. Defender era otra cosa. Defender era estar en el pelotón con el maillot de líder — que en el Burgos no era amarillo sino azul noche con el borde dorado — y saber que setenta y un corredores estaban calculando cómo quitártelo.
 
 Algunos lo intentarían en las subidas. Otros esperarían a que el viento organizara un abanico y el pelotón se partiera antes de que el equipo pudiera reaccionar. Otros esperarían la etapa final.
 

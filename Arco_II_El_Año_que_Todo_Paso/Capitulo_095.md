@@ -6,17 +6,17 @@
 
 Colombia supo que Santi había ganado el Giro antes de que Santi aterrizara en Rionegro.
 
-No porque los medios colombianos cubrieran el ciclismo europeo con la misma intensidad que los italianos o los franceses — lo cubrían, pero con el retraso de los que miran desde lejos. Lo supieron porque el domingo dos de junio de 2019, a las once y treinta y dos de la mañana hora colombiana, la imagen de un colombiano de diecinueve años cruzando la línea en el crono de Verona con la Maglia Rosa en los hombros y los brazos levantados se transmitió en vivo por cuatro canales de televisión simultáneos, entró a los grupos de WhatsApp de cinco millones de colombianos, fue el primer trending topic en Twitter Colombia durante dieciséis horas, y llegó a las mesas del almuerzo del domingo en Medellín, Bogotá, Cali, Barranquilla y en los municipios del eje cafetero con la velocidad de las cosas que en Colombia se sienten como propias porque son propias.
+No porque los medios colombianos cubrieran el ciclismo europeo con la misma intensidad que los italianos o los franceses — lo cubrían, pero con el retraso de los que miran desde lejos. Lo supieron porque el domingo dos de junio de 2019, a las once y treinta y dos de la mañana hora colombiana, la imagen de un colombiano de diecinueve años en el podio de Verona con la Maglia Rosa en los hombros y el trofeo en las manos se transmitió en vivo por cuatro canales de televisión simultáneos, entró a los grupos de WhatsApp de cinco millones de colombianos, fue el primer trending topic en Twitter Colombia durante dieciséis horas, y llegó a las mesas del almuerzo del domingo en Medellín, Bogotá, Cali, Barranquilla y en los municipios del eje cafetero con la velocidad de las cosas que en Colombia se sienten como propias porque son propias.
 
 Un colombiano había ganado el Giro de Italia.
 
-El segundo colombiano en la historia en ganar una gran vuelta. El más joven del mundo en ganarlo en cincuenta y dos años.
+El segundo colombiano en la historia en ganarlo. El más joven de cualquier país en ganarlo nunca.
 
-En San José de la Montaña — el municipio pequeño del norte de Antioquia donde Santi había nacido, donde sus tíos y sus primos y los vecinos que lo recordaban de niño subiendo el Alto de Minas en la bicicleta vieja de Hernando todavía vivían — el alcalde decretó feriado municipal ese mismo lunes.
+En San José de la Montaña — el municipio pequeño del norte de Antioquia donde Santi había nacido, donde sus tíos y sus primos y los vecinos que lo recordaban de niño subiendo las cuestas del pueblo en la bicicleta vieja de Hernando todavía vivían — el alcalde decretó día cívico para el martes, porque el lunes ya era festivo y le pareció que un festivo prestado no contaba.
 
 Santi no estaba ahí para verlo.
 
-Estaba en la UCI del Hospital Pablo Tobón Uribe de Medellín, sentado junto a la cama cuatro con la mano de su padre en la suya, sin haber dormido desde Verona.
+Estaba en el cuarto piso del Hospital Pablo Tobón Uribe de Medellín, sentado junto a una cama, con la mano de su padre en la suya y sin haber dormido desde Verona.
 
 ---
 
@@ -24,7 +24,7 @@ Las entrevistas empezaron antes de que Hernando saliera del hospital.
 
 No porque Santi las hubiera buscado. Porque Colombia es Colombia — la nación que cuando uno de los suyos hace algo grande en el mundo lo convierte en noticia durante semanas y que en el ciclismo tenía la sensibilidad específica de una cultura que desde Lucho Herrera y los años ochenta había aprendido que las montañas del mundo son el territorio de los hombres de las montañas colombianas.
 
-El primer pedido llegó de RCN el miércoles cuatro de junio, dos días después de Verona.
+El primer pedido llegó de RCN el martes cuatro de junio, dos días después de Verona.
 
 El primero, pero no el único. El teléfono de Santi — el número que estaba en poder de su representante, que era un abogado de Medellín llamado Diego Patiño que Ferretti le había recomendado el año anterior — recibió solicitudes de RCN y Caracol y El Tiempo y El Colombiano y Semana y W Radio y La Luciérnaga y el noticiero de Teleantioquia y tres canales regionales de Antioquia y una solicitud de CNN en Español y una de ESPN y dos de medios italianos que habían contactado a través del equipo FCV-Procycling.
 
@@ -32,7 +32,7 @@ Patiño llamó a Santi el miércoles.
 
 — Tenés catorce solicitudes de entrevista — dijo. — ¿Cuándo podés?
 
-— No sé — dijo Santi. Estaba en el pasillo de la UCI del Pablo Tobón, con el café de la máquina en la mano.
+— No sé — dijo Santi. Estaba en el pasillo del cuarto piso del Pablo Tobón, con el café de la máquina en la mano.
 
 — Hay que hacer algo — dijo Patiño. — El país te está buscando. Si no aparecés en un tiempo, la narrativa la construyen sin vos.
 
@@ -66,7 +66,7 @@ Marcela Saldarriaga lo miró. Era la periodista que en doce años había aprendi
 
 Escribió.
 
-La entrevista duró dos horas. Cuando Marcela Saldarriaga se fue, Santi volvió al balcón y se quedó mirando el parque de Laureles con los samanes de junio — los árboles que habían crecido de vuelta después de la poda municipal de mayo, con esa determinación tropical que no entiende de podas.
+La entrevista duró dos horas. Cuando Marcela Saldarriaga se fue, Santi volvió al balcón y se quedó mirando el parque de Laureles con los samanes de junio — los árboles que habían crecido de vuelta después de la poda municipal de comienzos de mes, con esa determinación tropical que no entiende de podas.
 
 La entrevista de *El Colombiano* salió al día siguiente en portada.
 
@@ -76,15 +76,15 @@ La entrevista de *El Colombiano* salió al día siguiente en portada.
 
 La entrevista de RCN fue en el estudio de televisión del barrio La Candelaria, en Medellín — el estudio con el ciclorama verde y las luces de plafón que en Colombia son los estudios de televisión nacionales y que en el corredor del maquillaje, antes de entrar al set, tienen ese olor específico de los estudios de televisión que es el olor de la base de maquillaje y el café de máquina y el plástico de los cables enrollados.
 
-Santi se sentó frente a Juan Carlos Restrepo — el presentador que en el noticiero nocturno de RCN llevaba quince años siendo la cara del deporte colombiano, el hombre que había entrevistado a Nairo después del Giro del trece, a Bernal después del Tour, y que en este miércoles de junio tenía en la cara la expresión del que sabe que está en el momento que en quince años de carrera va a recordar.
+Santi se sentó frente a Juan Carlos Restrepo — el presentador que en el noticiero nocturno de RCN llevaba quince años siendo la cara del deporte colombiano, el hombre que había entrevistado a Nairo después del Giro del catorce y a Rigoberto después de su podio en París, y que en este miércoles de junio tenía en la cara la expresión del que sabe que está en el momento que en quince años de carrera va a recordar.
 
-— Santi — dijo Restrepo — sos el campeón del Giro di Italia. A los diecinueve años. El segundo colombiano en la historia. ¿Cómo estás viviendo esto?
+— Santi — dijo Restrepo — sos el campeón del Giro de Italia. A los diecinueve años. El segundo colombiano en la historia. ¿Cómo estás viviendo esto?
 
 Santi miró la cámara. Luego miró a Restrepo.
 
 — Bien — dijo. — Un poco cansado todavía.
 
-Restrepo sonrió. Era la respuesta que en Colombia se leía como la respuesta de Hernando — la economía de las cuatro letras que contenían todo.
+Restrepo sonrió. Era la respuesta que en Colombia se leía como la respuesta de Hernando — la economía de una sola sílaba que contenían todo.
 
 La entrevista duró veinte minutos. Restrepo preguntó por la carrera, por Nibali, por el Stelvio, por Colombia. Santi respondió con la precisión del corredor que sabe que las palabras tienen ritmo propio, que hay que darlas en el momento correcto.
 
@@ -106,13 +106,13 @@ No en el tono — en la profundidad. La periodista de Semana, Andrea Botero, lle
 
 Se sentaron en la cafetería del hotel del Centro de Medellín donde Santi había acordado la reunión — no en el apartamento de Laureles, que era territorio de la familia, sino en el territorio neutro de la cafetería de hotel donde los políticos colombianos daban las entrevistas que no querían que tuvieran la informalidad del hogar.
 
-— Quiero hablar de algo que poca gente está cubriendo — dijo Andrea Botero. — Vos no solo ganaste el Giro. Ganaste el Giro siendo el campeón más joven del mundo en más de cincuenta años. ¿Qué se siente saber que sos mejor que cualquier corredor de tu generación a esta edad?
+— Quiero hablar de algo que poca gente está cubriendo — dijo Andrea Botero. — Vos no solo ganaste el Giro. Ganaste el Giro siendo el más joven que lo ha ganado jamás. Coppi tenía veinte. ¿Qué se siente saber que sos mejor que cualquier corredor de tu generación a esta edad?
 
 Era la pregunta diferente. La pregunta que no era *¿qué significa para Colombia?* sino *¿qué sos vos?*
 
 Santi pensó.
 
-— No sé si soy mejor que nadie — dijo. — Gané una carrera. Bernal ganó el Tour. Somos dos colombianos que ganamos las dos carreras más grandes del año. Eso dice algo de Colombia. De mí como individuo — es una carrera. La siguiente es la siguiente.
+— No sé si soy mejor que nadie — dijo. — Gané una carrera. Nairo ganó esa misma carrera hace cinco años, y en julio Egan va a ir al Tour a ganarlo. Eso dice algo de Colombia. De mí como individuo — es una carrera. La siguiente es la siguiente.
 
 — ¿La siguiente es el Tour?
 
@@ -160,7 +160,7 @@ Hubo un silencio.
 
 Patiño procesó eso.
 
-— ¿Qués decir la oferta?
+— ¿Qué te parece la oferta?
 
 — Que están interesados. ¿Cuánto ofrecen?
 
@@ -168,7 +168,7 @@ Patiño leyó los números del correo.
 
 Un millón ochocientos mil euros anuales. Contrato de tres años. Más bonos por grandes vueltas ganadas — trescientos mil euros por cada una — y por podios en clásicas monumentales. El total proyectado sobre tres años, con bonos conservadores, superaba los siete millones de euros.
 
-Eran los números del equipo más rico del ciclismo mundial — el equipo que en los últimos cuatro años había ganado cinco Tours y que sabía exactamente cuánto valía el corredor que había ganado el Giro a diecinueve años. Y eran números que en el contexto del salario que Santi recibía del FCV-Procycling — cuatrocientos cuarenta mil euros anuales, el contrato de joven prometedor firmado antes del Giro — representaban más de cuatro veces su salario actual.
+Eran los números del equipo más rico del ciclismo mundial — el equipo que en los últimos siete años había ganado seis Tours y que sabía exactamente cuánto valía el corredor que había ganado el Giro a diecinueve años. Y eran números que en el contexto del salario que Santi recibía del FCV-Procycling — cuatrocientos cuarenta mil euros anuales, el contrato de joven prometedor firmado antes del Giro — representaban más de cuatro veces su salario actual.
 
 Santi escuchó los números.
 
@@ -176,9 +176,9 @@ Santi escuchó los números.
 
 Había más.
 
-La segunda oleada, en julio: el Jumbo-Visma. El equipo de Roglič — el mismo esloveno que en los últimos cinco kilómetros del Stelvio había cedido, el mismo que en Anterselva y en el Rolle había intentado recuperar lo perdido. El Jumbo tenía a Roglič y quería a Santi — no para competir con Roglič sino para construir alrededor de los dos, para tener el corredor del crono y el corredor de la montaña en el mismo equipo, para que en el Tour del año siguiente el Jumbo tuviera las dos cartas más altas del naipe.
+La segunda oleada, en vísperas del Tour: el Jumbo-Visma. El equipo de Roglič — el mismo esloveno que en los últimos cinco kilómetros del Stelvio había cedido, el mismo que en Anterselva y en el Rolle había intentado no perder más. El Jumbo tenía a Roglič y quería a Santi — no para competir con Roglič sino para construir alrededor de los dos, para tener el corredor del crono y el corredor de la montaña en el mismo equipo, para que en el Tour del año siguiente el Jumbo tuviera las dos cartas más altas del naipe.
 
-La oferta del Jumbo llegó por vía de Wout van Aert, que era compañero de equipo de Roglič y que había perdido en el Jenkin Road por doce segundos. Van Aert llamó directamente al teléfono de Santi — no al de Patiño, al de Santi — un domingo de julio, mientras Santi estaba en el entrenamiento por la carretera de Las Palmas.
+La oferta del Jumbo llegó por vía de Wout van Aert, que era compañero de equipo de Roglič y que en cuatro días iba a salir en su primer Tour. Van Aert llamó directamente al teléfono de Santi — no al de Patiño, al de Santi — un martes por la mañana, mientras Santi estaba en el entrenamiento por la carretera de Las Palmas.
 
 — Hola — dijo Van Aert, en inglés con el acento de Flandes. — Soy Wout.
 
@@ -196,29 +196,29 @@ Hubo una pausa que en el teléfono tenía el ruido del viento de Las Palmas de f
 
 — Sí.
 
-— ¿Por qué no te fuiste en el descenso? En Yorkshire. Tenías doce segundos y te fuiste al noventa y dos.
+— ¿Por qué no apretaste? En Verona. En el kilómetro siete ibas doce segundos mejor de lo previsto. Yo habría ido a por la etapa.
 
-Era la pregunta táctica. La pregunta que Van Aert llevaba semanas mirando en el vídeo y que no entendía del todo.
+Era la pregunta de un especialista. La pregunta que Van Aert llevaba un mes mirando en los datos y que no entendía del todo.
 
-— Porque si me iba al cien en el descenso y caía — dijo Santi — la carrera se terminaba. Doce segundos de descenso no los cierra nadie en ochocientos metros llanos. No necesitaba arriesgar más que eso.
+— Porque si apretaba y me quedaba sin piernas en la recta — dijo Santi — la carrera se terminaba. Nibali necesitaba un minuto y ocho. En diecisiete kilómetros no había dónde quitármelo. No hacía falta arriesgar más que eso.
 
 Van Aert procesó eso.
 
 — Ferretti te enseñó eso.
 
-— No — dijo Santi. — Eso lo sé yo.
+— No — dijo Santi. — Eso me lo enseñó mi papá.
 
-Van Aert se rió. No la risa grande — la risa breve del corredor que reconoce la respuesta correcta.
+Van Aert se rio. No la risa grande — la risa breve del corredor que reconoce la respuesta correcta.
 
-— Bien — dijo Van Aert. — Pensalo.
+— Bien — dijo Van Aert. — Pensalo. Y si no, nos vemos en Yorkshire.
 
 Y colgó.
 
-La tercera oleada llegó a finales de julio: UAE Team Emirates, Movistar, un correo del equipo EF Education — el Jumbo ofreciendo un millón seiscientos mil euros anuales con los mismos bonos de estructura que Ineos, EF en un millón cuatrocientos mil con un proyecto de equipo más pequeño pero con más libertad táctica, Movistar en un millón cien mil pero con la propuesta de liderazgo absoluto sin competencia interna. Y UAE, cuyo correo llegó el veintinueve de julio con los términos más directos de todos: dos millones quinientos mil euros anuales, cuatro años, bonos ilimitados por victorias en grandes vueltas.
+La tercera oleada llegó a finales de julio: UAE Team Emirates, Movistar, un correo del equipo EF Education, y el Jumbo ya por escrito — el Jumbo ofreciendo un millón seiscientos mil euros anuales con los mismos bonos de estructura que Ineos, EF en un millón cuatrocientos mil con un proyecto de equipo más pequeño pero con más libertad táctica, Movistar en un millón cien mil pero con la propuesta de liderazgo absoluto sin competencia interna. Y UAE, cuyo correo llegó el veintinueve de julio con los términos más directos de todos: dos millones quinientos mil euros anuales, cuatro años, bonos ilimitados por victorias en grandes vueltas.
 
 Santi puso todas las ofertas en una carpeta en el correo de Patiño.
 
-Las miró un martes de agosto en el balcón de Laureles, con Hernando a su lado.
+Las miró la víspera del tercer ciclo, recién llegado de San Sebastián, en el balcón de Laureles, con Hernando a su lado.
 
 — ¿Cuántas? — dijo Hernando.
 
@@ -246,7 +246,7 @@ Hernando lo miró.
 
 Era también una pregunta directa. No *bien hecho* ni *te apoyo* — *¿por qué?* La pregunta del hombre que necesita entender la lógica antes de aprobar.
 
-— Porque Ferretti me hizo — dijo Santi. — Y porque el FCV puede ser más de lo que es ahora. Con el Giro, con el Mundial, con los resultados que tenemos — el equipo tiene la estructura para aplicar a la categoría WorldTour. — Pausa. — Quiero llevarlos ahí.
+— Porque Ferretti me hizo — dijo Santi. — Y porque el FCV puede ser más de lo que es ahora. Con el Giro, con los resultados que tenemos — el equipo tiene la estructura para aplicar a la categoría WorldTour. — Pausa. — Quiero llevarlos ahí.
 
 Hernando escuchó eso.
 
@@ -294,7 +294,7 @@ Era cierto y los dos lo sabían. Un corredor que rechazaba ofertas de cinco equi
 
 Dos semanas después, Ferretti llamó con los términos del nuevo contrato: el salario que Santi había pedido, el bono de resultados por grandes vueltas ganadas, y el compromiso formal de la dirección del equipo de presentar la solicitud de categoría WorldTour al UCI antes del final del año 2020.
 
-Santi firmó el veinte de agosto.
+Santi firmó el veintitrés de agosto.
 
 La noticia salió en los medios de ciclismo europeos esa misma tarde: *Reyes rechaza Ineos, UAE y Jumbo para renovar con FCV-Procycling. El equipo anuncia ambiciones WorldTour.*
 
@@ -316,7 +316,7 @@ El reencuentro con Ospina fue un jueves de julio.
 
 No fue una visita planeada como evento — fue Santi llamando a Ospina un miércoles a las ocho de la noche para decir *mañana subo a Floresta, ¿estás?* y Ospina diciendo *claro* con el tono del hombre al que no lo sorprenden estas llamadas porque las ha esperado.
 
-La carretera de Floresta — el barrio popular de la ladera occidental de Medellín donde el Club de Ciclismo Floresta tenía su sede en el local de la esquina de la calle 58 con carrera 105, el local con la fachada pintada con los colores del club y el aviso hecho a mano que Ospina había puesto en los años noventa y que nunca había reemplazado porque el aviso funcionaba. El local con las bicicletas colgadas en la pared y la mesa de herramientas al fondo y el olor del aceite de cadena que en el universo de Santi tenía la misma función madeleiniana que el café de la mañana en Laureles: el olor que activaba la memoria muscular, el olor que decía *acá empieza todo*.
+La carretera de Floresta — el barrio popular de la ladera occidental de Medellín donde el Club de Ciclismo Floresta tenía su sede en el local de la esquina de la calle 58 con carrera 105, el local con la fachada pintada con los colores del club y el aviso hecho a mano que Ospina había puesto en los años noventa y que nunca había reemplazado porque el aviso funcionaba. El local con las bicicletas colgadas en la pared y la mesa de herramientas al fondo y el olor del aceite de cadena que en el universo de Santi tenía la misma función que el café de la mañana en Laureles: el olor que activaba la memoria muscular, el olor que decía *acá empieza todo*.
 
 Ospina estaba en la entrada cuando Santi llegó.
 
@@ -354,7 +354,7 @@ En el local de la calle 58 de Floresta, los tres chicos tenían la misma cara qu
 
 — Los conozco — dijo Santi.
 
-— Los conocés — confirmó Ospina. — Iban a las carreras contigo cuando tenías trece.
+— Los conocés — confirmó Ospina. — Sebastián y Felipe iban a las carreras contigo cuando tenías trece. Juan Carlos era el pelado que iba en el bus a mirar.
 
 Santi recordó. Sí — en las carreras de categoría juvenil del norte antioqueño, los chicos de Floresta que subían y bajaban en el bus del club y que en los desayunos de antes de la carrera tenían la expresión de los que están en el lugar correcto pero todavía no lo saben completamente.
 
@@ -390,7 +390,7 @@ Era el silencio de los entrenadores que han pasado décadas viendo cómo el mund
 
 El evento de las bicicletas fue idea de Ospina y de Santi al mismo tiempo.
 
-Ospina mencionó que dos semanas antes había llegado la caja del equipo FCV-Procycling con la bicicleta de entrenamiento que usaron en la Clásica de San Sebastián — bicicletas profesionales reemplazadas por las del año siguiente, bicicletas que en el pelotón europeo se vendían a los aficionados con dinero y que en el universo de Floresta eran exactamente lo que el corredor de quince años necesitaba para entender qué se siente pedalear con el equipamiento del profesional.
+Ospina mencionó que dos semanas antes había llegado la caja del equipo FCV-Procycling con las bicicletas que usaron en la primera parte de la temporada — bicicletas profesionales reemplazadas por las del año siguiente, bicicletas que en el pelotón europeo se vendían a los aficionados con dinero y que en el universo de Floresta eran exactamente lo que el corredor de quince años necesitaba para entender qué se siente pedalear con el equipamiento del profesional.
 
 Santi dijo: *¿cuántas llegaron?*
 
@@ -424,53 +424,51 @@ Pero lo archivó.
 
 ---
 
-La casa nueva la encontró Carmen.
+La casa la encontró Carmen.
 
-No Santi — Carmen. Porque Carmen llevaba cuatro meses pasando por el barrio de Laureles con los ojos abiertos de la mujer que ha vivido en un apartamento de setenta metros cuadrados durante doce años y que en el segundo semestre de 2019 sabe que las cosas han cambiado de una manera que incluye el espacio donde vive la familia.
+No la estaba buscando. Lo dijo así tres veces, que es lo que dice la gente cuando sí estaba buscando. Había vuelto del hospital por otra calle, en julio, y había visto el aviso en una reja: *Se vende*. Dos pisos. Un patio atrás. Desde la acera se veía la copa de un mango.
 
-Era una casa en la calle 73 con carrera 75 — a seis cuadras del apartamento, en el mismo barrio, con la misma distancia al parque y los mismos árboles pero con dos pisos, patio trasero, garaje para dos carros, cuatro habitaciones y un cuarto adicional que en la descripción del inmobiliario era *para visitas o estudio*.
-
-Carmen la vio un martes de julio y llamó a Santi esa misma tarde.
+Lo contó en la mesa, sirviendo la sopa, como quien cuenta que subió el precio de la panela.
 
 — Hay una casa — dijo.
 
-— ¿Dónde?
+— ¿Dónde? — dijo Santi.
 
-— Acá, en Laureles. Cerca del parque.
+— Acá, en Laureles. A seis cuadras.
 
-— ¿Cuánto?
+Santi miró a su padre. Cuatro pisos de escaleras. Los había contado con él la semana anterior, al volver del control: en el segundo rellano Hernando se había detenido a mirar un contador de la luz durante un minuto entero, con mucho interés, para no tener que decir que se había detenido a respirar.
 
-Carmen le dio el precio. Era un precio que en el Medellín de 2019 correspondía a lo que correspondía — no la casa de los ricos de El Poblado sino la casa del barrio de clase media alta que había cambiado en los últimos años con el desarrollo de Laureles.
+— Vamos a verla — dijo Santi.
 
-— La miramos — dijo Santi.
+— No — dijo Hernando.
 
-La miraron el jueves.
+Siguió comiendo. Los otros dos esperaron.
 
-Hernando caminó por la casa con la lentitud del cuerpo en recuperación pero con los ojos del hombre que evalúa espacios con la misma metodología con que evaluaba puertos: lo que sirve, lo que no sirve, lo que se puede mejorar.
+— Yo entré a este tratamiento desde esta casa — dijo — y salgo del tratamiento en esta casa. Uno no cambia de bicicleta en la mitad del puerto.
 
-En el patio trasero, se detuvo.
+— Son cuatro pisos, Hernando — dijo Carmen.
 
-Era un patio con dos árboles de mango y un lavadero y el espacio suficiente para sentarse. La luz de la tarde de Medellín entrando por encima de la pared medianera con el ángulo específico del sol de las cuatro que en el Valle de Aburrá dura exactamente el tiempo que dura antes de que las nubes de la tarde lo cierren.
+— Están contados.
 
-— Bien — dijo Hernando.
+Ahí se acabó la conversación. Pero Carmen, al recoger los platos, se quedó un momento de más frente a la baranda del balcón, donde sus matas se apretaban unas contra otras en materas de plástico, y dijo, sin dirigirse a nadie:
 
-Era el *bien* de la evaluación completada. Era también el *bien* del hombre que en los últimos meses había redimensionado qué significaba el espacio y qué significaba tener dónde sentarse al sol de las cuatro de la tarde en Medellín.
+— Tenía tierra. El patio. Tierra de verdad.
 
-Firmaron el contrato el dieciséis de agosto.
+Santi lo oyó.
 
-Se mudaron el veintiocho.
+Esa noche, antes de dormir, lo escribió en el teléfono, en una nota que no tenía nada más. *Patio. Tierra. Cuando él termine.*
 
 ---
 
-Los carros llegaron primero.
+Los carros sí llegaron ese verano.
 
 Santi los había comprado en secreto — o en el secreto relativo de una operación que Patiño manejó y que en el barrio de Laureles era el secreto que circula entre los vecinos que ven llegar un camión de una concesionaria y que son demasiado educados para preguntar en voz alta lo que ya saben.
 
 El carro de los padres: un Toyota RAV4 del año — el SUV que en Medellín era el carro de la familia que necesita ir a San José de la Montaña y a otras carreteras de montaña con la comodidad de la altura y la tracción que las carreteras del norte antioqueño pedían en los meses de lluvia. Color blanco. Con los vidrios eléctricos y el sistema de audio y los asientos de cuero y el espacio de bodega en la parte trasera para las compras del mercado y para las maletas de los viajes.
 
-El Renault Logan plateado del dos mil once quedó en el garaje del edificio viejo.
+El Renault Logan plateado del dos mil once, que llevaba ocho años en el mismo puesto del garaje del edificio, pasó al puesto de visitantes.
 
-El Toyota quedó en el garaje de la casa nueva.
+El Toyota ocupó el suyo.
 
 Hernando lo vio cuando llegó el camión de la concesionaria.
 
@@ -512,7 +510,7 @@ Ospina lo llamó tres días después.
 
 La bicicleta fue lo último.
 
-Santi la había pedido al equipo en junio, antes de que saliera del hospital Hernando — la bicicleta de carrera con la que había ganado el Giro, la que en Courmayeur había subido los ocho kilómetros al nueve punto uno con la Maglia Rosa simbólica puesta y la que en el Stelvio había subido las cuarenta y ocho curvas de la versante de Prato.
+Santi la había pedido al equipo en junio, antes de que Hernando saliera del hospital — la bicicleta de carrera con la que había ganado el Giro, la que en Courmayeur había subido los ocho kilómetros al nueve punto uno con la Maglia Rosa simbólica puesta y la que en el Stelvio había subido las cuarenta y ocho curvas de la versante de Prato.
 
 El equipo la había mandado limpiada, revisada, con los componentes originales de la carrera y con una placa pequeña en el tubo superior — una placa de bronce que el mecánico jefe del FCV-Procycling había hecho hacer en una joyería de Niza y que decía:
 
@@ -520,13 +518,13 @@ El equipo la había mandado limpiada, revisada, con los componentes originales d
 
 *Santiago Reyes Cardona, col.*
 
-La caja llegó a la casa nueva de Laureles un sábado de agosto, tres días después de la mudanza.
+La caja llegó al apartamento de Laureles un sábado de agosto. La subieron entre Santi y el portero, porque en las escaleras no daba la vuelta.
 
-Santi la abrió en el patio trasero, con Hernando en la silla de jardín y Carmen en la puerta del patio con el café de las once.
+Santi la abrió en la sala, con Hernando en el sofá y Carmen en la puerta de la cocina con el café de las once.
 
 Sacó la bicicleta.
 
-Era la misma bicicleta de siempre — el cuadro de carbono del FCV-Procycling, el rosa del patrocinador, los componentes de Campagnolo, los cubiertos de goma Vittoria que en el Stelvio habían ido sobre el asfalto entre paredes de nieve. Era también la bicicleta que en el kilómetro dieciséis del Stelvio había sido el instrumento del ataque y que en el crono de Verona había rodado los diecisiete kilómetros que terminaban el Giro.
+Era la misma bicicleta de siempre — el cuadro de carbono del FCV-Procycling, el rosa del patrocinador, los componentes de Campagnolo, los tubulares Vittoria que en el Stelvio habían ido sobre el asfalto entre paredes de nieve. Era también la bicicleta que en el kilómetro dieciséis del Stelvio había sido el instrumento del ataque.
 
 Santi la puso frente a Hernando.
 
@@ -542,9 +540,9 @@ No la tocó de inmediato. La miró con la misma evaluación con que miraba todo 
 
 Silencio.
 
-Hernando alargó la mano. La puso sobre el manillar de la bicicleta — la mano del exgregario sobre el manillar de la bicicleta con la que su hijo había ganado el Giro di Italia.
+Hernando alargó la mano. La puso sobre el manillar de la bicicleta — la mano del exgregario sobre el manillar de la bicicleta con la que su hijo había ganado el Giro de Italia.
 
-Ahí, en el patio trasero de la casa nueva de Laureles, con los mangos encima y el sol de agosto y Carmen en la puerta, fue el primer momento en todo el año que Hernando Reyes no dijo *bien*.
+Ahí, en la sala del apartamento de Laureles, con el cartón de la caja en el suelo y el sol de agosto en la ventana y Carmen en la puerta, fue el primer momento en todo el año que Hernando Reyes no dijo *bien*.
 
 No dijo nada.
 
@@ -632,15 +630,15 @@ Bancolombia. Alto Performance. La suiza de los relojes. La aerolínea. El café 
 
 Santi no había firmado nada.
 
-No porque no quisiera. Porque necesitaba tiempo. Y porque cada reunión nueva que llegaba le dejaba más clara la misma cosa: que manejar todo esto solo, mientras entrenaba y corría y visitaba a su padre en el Pablo Tobón y pensaba en el Tour del año siguiente, era exactamente el tipo de trabajo para el que necesitaba a alguien que no fuera él.
+No porque no quisiera. Porque necesitaba tiempo. Y porque cada reunión nueva que llegaba le dejaba más clara la misma cosa: que manejar todo esto solo, mientras entrenaba y corría y acompañaba a su padre a los controles y pensaba en el Tour del año siguiente, era exactamente el tipo de trabajo para el que necesitaba a alguien que no fuera él.
 
 ---
 
 La conversación con Ospina y Hernando fue la semana después del evento de las bicicletas.
 
-No fue una reunión planificada — fue un sábado de tarde en el que Ospina pasó por la casa nueva de Laureles porque Santi lo había invitado a ver el partido de la Liga y porque en Colombia el fútbol es la excusa que permite que las conversaciones importantes sucedan sin que tengan que anunciarse como importantes.
+No fue una reunión planificada — fue un sábado de tarde en el que Ospina pasó por el apartamento de Laureles porque Santi lo había invitado a ver el partido de la Liga y porque en Colombia el fútbol es la excusa que permite que las conversaciones importantes sucedan sin que tengan que anunciarse como importantes.
 
-Hernando estaba en el patio con el café.
+Hernando estaba en el sofá con el café.
 
 Ospina saludó a Hernando con el respeto específico del entrenador que conoce al padre del corredor desde antes de que el corredor fuera el corredor — con la economía de los que llevan veinte años en el mismo mundo y que no necesitan ponerse al día porque nunca se desconectaron.
 
@@ -682,7 +680,7 @@ Hernando asintió.
 
 Era la respuesta correcta — el análisis con la precisión del corredor que sabe exactamente cuál es el problema real.
 
-Ospina puso el vaso de café sobre la mesa del patio.
+Ospina puso el vaso de café sobre la mesa de la sala.
 
 — Hay un exciclista — dijo Ospina. — Andrés Duarte. Corrió diez años en Europa, dos en el WorldTour. Se retiró en el quince. Ahora tiene una empresa de representación de deportistas en Bogotá. Lo conozco de las carreras de los años noventa.
 
@@ -740,7 +738,7 @@ Se dieron la mano.
 
 Duarte sonrió. Se sentaron.
 
-— Contame qué necesitás — dijo Duarte. Sin preámbulo, sin la presentación de la empresa, sin los slides que el director de marketing de Bancolombia había desplegado en el piso dieciséis de la Torre El Poblado. La pregunta directa del hombre que sabe que el tiempo del otro tiene precio.
+— Contame qué necesitás — dijo Duarte. Sin preámbulo, sin la presentación de la empresa, sin los slides que el director de marketing de Bancolombia había desplegado en el piso dieciséis de la Torre Bancolombia. La pregunta directa del hombre que sabe que el tiempo del otro tiene precio.
 
 Santi le contó. Las ofertas de los equipos, las marcas en conversación, la diferencia que veía entre lo que Patiño podía manejar y lo que no podía. Lo que necesitaba no era un abogado — tenía abogado. Lo que necesitaba era alguien que supiera exactamente qué significaba perder tres semanas de forma por una activación de marca mal puesta en el calendario, alguien que entendiera la diferencia entre una asociación que construye imagen y una que la desgasta, alguien que hubiera estado en el pelotón y que en la reunión con el director de marketing de una multinacional pudiera decir *eso no funciona así* sin tener que explicar por qué.
 
@@ -788,7 +786,7 @@ Era la primera reunión de negocios en todo el verano donde el otro lado había 
 
 — ¿Cómo trabajás? — dijo Santi.
 
-— Comisión sobre los contratos comerciales que cierro. Sin retainer fijo — cobrás cuando yo cierro, yo cobro cuando vos cobrás. Si no genero valor, no genero plata. — Pausa. — Y necesito acceso directo a vos para las decisiones. No siempre, pero cuando hay algo urgente no puedo estar esperando tres días porque Patiño tiene que consultarte y vos estás en un Giro.
+— Comisión sobre los contratos comerciales que cierro. Sin cuota fija — yo cobro cuando vos cobrás. Si no genero valor, no genero plata. — Pausa. — Y necesito acceso directo a vos para las decisiones. No siempre, pero cuando hay algo urgente no puedo estar esperando tres días porque Patiño tiene que consultarte y vos estás en un Giro.
 
 — Patiño y vos coordinan entre ellos.
 
@@ -814,13 +812,13 @@ No una presentación — un documento de cuatro páginas en PDF, sin gráficas, 
 
 Bancolombia: cerrar. Los términos eran razonables, la marca era sólida, el tiempo comprometido era manejable. Una modificación en la cláusula de exclusividad del sector financiero y estaba listo.
 
-La relojera suiza: negociar. Los números que habían mandado eran el primer número — nunca el número real. Duarte había hablado con un agente en Lausana que manejaba contratos similares y sabía exactamente cuánto movían en asociaciones con deportistas de esta categoría. Había espacio para duplicar la cifra inicial.
+La relojera suiza: negociar. Los números que habían mandado eran el primer número — nunca el número real. Duarte había hablado con un agente en Lausana que manejaba contratos similares y sabía exactamente cuánto movían en asociaciones con deportistas de esta categoría. Había espacio para subir bastante la cifra inicial.
 
 Alto Performance: cerrar, pero con una condición. Vélez quería el nombre de Santi en la colección — eso significaba derechos de imagen específicos que Patiño tenía que blindar antes de firmar. Si eso quedaba claro, adelante.
 
 La aerolínea: descartar. Los términos incluían una cláusula de exclusividad en viajes que en el calendario de Santi era imposible de cumplir. Más problema que beneficio.
 
-El café del eje: mantener en conversación, sin urgencia. Bajo costo de tiempo, buena narrativa, pero los números no justificaban prioridad ahora. En seis meses, cuando el Tour del año siguiente acercara, la marca iba a querer más y podría pagar más.
+El café del eje: mantener en conversación, sin urgencia. Bajo costo de tiempo, buena narrativa, pero los números no justificaban prioridad ahora. En seis meses, cuando el Tour del año siguiente se acercara, la marca iba a querer más y podría pagar más.
 
 La sexta marca — una empresa de equipamiento de ciclismo de aventura — descartar. No era el universo de Santi. La asociación era forzada y en el pelotón se notaba.
 
@@ -854,14 +852,14 @@ Y colgó.
 
 *Junio–agosto de 2019:*
 
-*Santiago Reyes Cardona — Campeón del Giro di Italia 2019.*
+*Santiago Reyes Cardona — Campeón del Giro de Italia 2019.*
 *Contrato renovado con FCV-Procycling. 1.320.000 €/año (triple del salario anterior de 440.000 €). Compromiso WorldTour 2020–2021.*
 *Clásica de San Sebastián: 5º (primera carrera post-Giro).*
 
 *Club de Ciclismo Floresta — tres ganadores en carreras juveniles de Antioquia. Inversión acumulada de Santi: 46 millones de pesos desde 2018.*
 
-*Familia Reyes — Casa nueva en Laureles. Toyota RAV4 (padres). Jeep Wrangler negra (Santi). Bicicleta del Giro: Hernando Reyes.*
+*Familia Reyes — Apartamento de Laureles. Toyota RAV4 (padres). Jeep Wrangler negra (Santi). Bicicleta del Giro: Hernando Reyes.*
 
-*Hernando Reyes — tercer ciclo de quimioterapia. Respuesta parcial significativa: -36% del tumor. Cuarto ciclo programado para agosto.*
+*Hernando Reyes — tercer ciclo de quimioterapia. Respuesta parcial significativa: -36% del tumor. Cuarto ciclo programado para septiembre.*
 
 ---

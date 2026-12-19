@@ -11,7 +11,7 @@
 
 ---
 
-*El Col du Portet no está en el panteón de los puertos legendarios del Tour — no tiene el nombre del Ventoux, no tiene la historia del Alpe d'Huez, no tiene la altitud brutal del Galibier. Es un puerto joven, en términos ciclistas: apareció en el Tour por primera vez en 2018, cuando Nairo Quintana lo escaló en solitario para ganar la etapa mientras Chris Froome construía su cuarto título desde atrás.*
+*El Col du Portet no está en el panteón de los puertos legendarios del Tour — no tiene el nombre del Ventoux, no tiene la historia del Alpe d'Huez, no tiene la altitud brutal del Galibier. Es un puerto joven, en términos ciclistas: apareció en el Tour por primera vez en 2018, cuando Nairo Quintana lo escaló en solitario para ganar la etapa mientras Chris Froome, que venía a buscar su quinto título, empezaba a perderlo.*
 
 *Pero el Portet tiene algo que los puertos más mediáticos no siempre tienen: una pendiente que no perdona. Dieciséis kilómetros desde Saint-Lary-Soulan — el pueblo pirenaico al pie de la subida — hasta los dos mil doscientos quince metros de la estación de esquí en la cima. Ocho coma siete por ciento de media. Con los últimos cuatro kilómetros casi constantemente por encima del diez por ciento, y algunos tramos al doce.*
 

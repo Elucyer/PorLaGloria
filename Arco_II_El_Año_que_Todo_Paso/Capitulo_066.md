@@ -6,11 +6,11 @@
 
 El jueves veintisiete de diciembre, a las diez de la mañana, en el consultorio del cirujano en la Clínica Las Américas.
 
-El mismo médico. El mismo consultorio. Las mismas sillas azules en la sala de espera con la pantalla que mostraba los nombres de los pacientes y sus estados. Esta vez el nombre de Hernando Reyes Cano apareció en la lista desde el principio — ya no era el de la urgencia, ya no era el estado EN QUIRÓFANO. Era una consulta de control. Una cita de seguimiento. El tipo de cita que los médicos dan cuando el paciente ya no es una urgencia sino una historia de éxito vigilada.
+El mismo médico. El mismo consultorio. Las mismas sillas azules en la sala de espera con la pantalla que mostraba los nombres de los pacientes y sus estados. Esta vez el nombre de Hernando Reyes Montoya apareció en la lista desde el principio — ya no era el de la urgencia, ya no era el estado EN QUIRÓFANO. Era una consulta de control. Una cita de seguimiento. El tipo de cita que los médicos dan cuando el paciente ya no es una urgencia sino una historia de éxito vigilada.
 
 Santi había llegado con ellos.
 
-El médico revisó la tomografía de tórax que Hernando se había hecho el lunes anterior. Revisó los marcadores tumorales. Revisó el examen físico.
+El médico revisó la tomografía de tórax que Hernando se había hecho el viernes anterior. Revisó los marcadores tumorales. Revisó el examen físico.
 
 Luego dijo: — Todo limpio.
 
@@ -44,7 +44,7 @@ El médico terminó. Les entregó el informe. Les explicó el protocolo de segui
 
 Salieron a la calle.
 
-El sol de diciembre en El Poblado — brillante, de mediodía, sin nubes.
+El sol de diciembre en el occidente de la ciudad — brillante, de mediodía, sin nubes.
 
 Hernando se detuvo en la acera.
 
@@ -80,7 +80,7 @@ Hernando la miró.
 
 Santi terminó el tinto.
 
-Pensó en el Giro. No en este momento — iba a pensar en el Giro después. En este momento pensó en que el control era limpio y que tenía cuatro días más en Colombia y que el sol de diciembre en El Poblado era el sol de diciembre en El Poblado y que eso era suficiente.
+Pensó en el Giro. No en este momento — iba a pensar en el Giro después. En este momento pensó en que el control era limpio y que le quedaba un mes en Colombia y que el sol de diciembre era el sol de diciembre y que eso era suficiente.
 
 — Otro — dijo Hernando, levantando la mano para pedir.
 
@@ -88,7 +88,7 @@ Pidieron otro tinto.
 
 ---
 
-*27 diciembre 2018. Clínica Las Américas, El Poblado.*
+*27 diciembre 2018. Clínica Las Américas.*
 
 *Control semestral: LIMPIO.*
 *Marcadores: normales. Sin actividad nueva. Tejido operado: correcto.*

@@ -220,7 +220,7 @@ Al terminar, una ducha. La cena. El cuaderno.
 
 Escribió la frase de Nairo: *el que decide primero tiene los segundos del que espera la decisión*.
 
-Debajo escribió: *Tour de France. Agosto (si ocurre). La crono. Los segundos de Nairo en el Ventoux son los mismos segundos que yo perdí en la crono del Lombardia 2019 — excepto que yo no tenía crono. Todavía.*
+Debajo escribió: *Tour de France. Agosto (si ocurre). La crono. Los segundos de Nairo en el Ventoux son los mismos segundos que yo perdí en San Marino y en Verona — excepto que yo todavía estoy a tiempo de aprender a no perderlos.*
 
 La catedral de Santa María marcó las diez, las campanadas llegando opacas a través de la ventana cerrada, y el sonido se quedó flotando un rato en el apartamento vacío antes de apagarse del todo.
 

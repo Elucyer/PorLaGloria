@@ -4,7 +4,7 @@
 
 ---
 
-El vuelo de Medellín a Londres — con escala en Madrid — tardó dieciséis horas.
+El vuelo de Bogotá a Londres — con escala en Madrid — tardó dieciséis horas.
 
 Santi llegó al Aeropuerto de Heathrow el lunes veintitrés de septiembre a las siete de la mañana, hora local. En la terminal de llegadas, entre el tráfico de los vuelos trasatlánticos de primera hora y el olor específico de los aeropuertos del norte de Europa que combinaba el plástico de los pasillos y el café inglés y la lluvia que entraba cada vez que se abrían las puertas automáticas, Santi buscó el letrero con su nombre entre los choferes.
 
@@ -36,9 +36,9 @@ Nairo Quintana — que había llegado el domingo desde Monaco — estaba de pie 
 
 — ¿Cuántas vueltas al circuito de Harrogate? — dijo Nairo.
 
-— Ocho — dijo Peña. — Cada vuelta: diecisiete kilómetros, con el Jenkin Road en el kilómetro doce de cada vuelta. El recuento total del Jenkin Road en la carrera: ocho ascensos.
+— Ocho — dijo Peña. — Cada vuelta: once kilómetros, con el Jenkin Road a partir del kilómetro ocho. El recuento total del Jenkin Road en la carrera: ocho ascensos.
 
-Ocho ascensos al Jenkin Road en los últimos ciento treinta y seis kilómetros de la carrera.
+Ocho ascensos al Jenkin Road en los últimos noventa kilómetros de la carrera.
 
 — ¿Estado del asfalto? — dijo Bernal, que había llegado esa mañana.
 
@@ -60,7 +60,7 @@ Y luego el Jenkin Road.
 
 ---
 
-**La Côte de Jenkin Road: 1,2 km al 14%. Desnivel: 84 m.**
+**La Côte de Jenkin Road: 1,2 km al 14%. Desnivel: 168 m.**
 
 La primera vez que Santi subió el Jenkin Road en el reconocimiento del martes, con las piernas frescas y el ritmo de exploración — no el ritmo de carrera sino el ritmo con el que se sube algo por primera vez para aprenderlo — supo dos cosas.
 
@@ -94,7 +94,7 @@ Peña, en el coche:
 
 — Bien.
 
-Era el *bien* del entrenador. Era también la evaluación del director técnico: el escalador más rápido en el Jenkin Road del equipo Colombia era Santiago Reyes, cuatro segundos sobre Bernal. Dos corredores que podían ganar — uno cuatro segundos más rápido en el puerto, pero los cuatro segundos no eran la carrera.
+Era el *bien* del entrenador. Era también la evaluación del director técnico: el escalador más rápido en el Jenkin Road del equipo Colombia era Santiago Reyes, seis segundos sobre Bernal. Dos corredores que podían ganar — uno seis segundos más rápido en el puerto, pero los seis segundos no eran la carrera.
 
 ---
 
@@ -118,11 +118,11 @@ Bernal puso el teléfono boca abajo sobre el escritorio.
 
 Era la pregunta táctica. Directa, sin preámbulo.
 
-— En el último kilómetro de la subida — dijo Santi. — En el punto donde la rampa máxima es continua. Doscientos metros antes de la cima.
+— A ochocientos metros de la cima — dijo Santi. — En el punto donde la rampa ya no afloja.
 
 — ¿Y si alguien sale antes?
 
-— Depende de quién. Alaphilippe lo dejo salir — lo bajo en el descenso. Valverde lo sigo de inmediato. Van Aert lo sigo de inmediato.
+— Depende de quién. A Alaphilippe lo dejo salir — en mojado no le va a durar. Valverde lo sigo de inmediato. Van Aert lo sigo de inmediato.
 
 Bernal asintió. Procesó.
 
@@ -134,7 +134,7 @@ Santi lo pensó.
 
 — Si vos salís y yo puedo seguirte — dijo — te sigo. Si no puedo seguirte, corres solo.
 
-— ¿Y si los dos estamos en el descenso con opciones?
+— ¿Y si los dos llegamos al descenso con opciones?
 
 — El que llegue primero a la calle de llegada gana para Colombia.
 
@@ -170,9 +170,9 @@ Santi se quedó en la silla del cuarto del hotel, en Harrogate, con el Yorkshire
 
 La semana previa al Mundial tuvo la textura de las esperas grandes.
 
-Los reconocimientos del miércoles y el jueves — el sector inicial de Leeds, las carreteras rurales del Yorkshire que conectaban la salida con los circuitos de Harrogate, los kilómetros donde el pelotón iba a rodar durante cuatro horas antes de que la carrera empezara de verdad. Santi los recorrió con la misma atención con que había recorrido el perfil del Giro en las semanas de Mallorca: no para emocionarse sino para aprender. La carretera del Yorkshire no tenía la belleza vertical de los Alpes — tenía la belleza horizontal del campo inglés, los campos divididos por muros de piedra, los pequeños bosques de hayas, los ríos que cruzaban la ruta bajo puentes de piedra, los pueblos con sus names imposibles para el corredor colombiano que los leía y los pronunciaba y los olvidaba.
+Los reconocimientos del miércoles y el jueves — el sector inicial de Leeds, las carreteras rurales del Yorkshire que conectaban la salida con los circuitos de Harrogate, los kilómetros donde el pelotón iba a rodar durante cuatro horas antes de que la carrera empezara de verdad. Santi los recorrió con la misma atención con que había recorrido el perfil del Giro en las semanas de Mallorca: no para emocionarse sino para aprender. La carretera del Yorkshire no tenía la belleza vertical de los Alpes — tenía la belleza horizontal del campo inglés, los campos divididos por muros de piedra, los pequeños bosques de hayas, los ríos que cruzaban la ruta bajo puentes de piedra, los pueblos con sus nombres imposibles para el corredor colombiano que los leía y los pronunciaba y los olvidaba.
 
-El viernes: descanso. Santi corrió noventa minutos solo, sin intensidad, por las calles de Harrogate.
+El viernes: descanso. Santi rodó noventa minutos solo, sin intensidad, por las calles de Harrogate.
 
 El sábado: una hora de activación en el hotel.
 
@@ -184,7 +184,7 @@ El sábado por la tarde, Ferretti llamó desde Italia.
 
 — ¿Cuándo atacás?
 
-— En la octava pasada. En el último kilómetro de la subida.
+— En la octava pasada. A ochocientos de la cima.
 
 — ¿No más temprano?
 
@@ -200,7 +200,7 @@ Ferretti procesó.
 
 — Valverde a doscientos ochenta kilómetros tiene el sprint pero no el ataque. Va a esperar.
 
-Ferretti silencio.
+Silencio de Ferretti.
 
 — Bien — dijo. Y luego: — ¿La lluvia?
 

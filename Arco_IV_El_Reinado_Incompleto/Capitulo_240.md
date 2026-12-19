@@ -88,7 +88,7 @@ Más atrás en el pelotón, en el tramo tranquilo donde los gregarios reponían 
 
 — ¿Te arrepentís? —preguntó Santi, sin dejar de pedalear, con un tono que no buscaba provocar, solo confirmar.
 
-— Para nada —dijo Arroyave—. Solo es raro. Catorce años pensando en vos como el que tenía que alcanzar, y ahora resulta que el trabajo es justo lo contrario: que no te falte nada en la subida.
+— Para nada —dijo Arroyave—. Solo es raro. Siete años pensando en vos como el que tenía que alcanzar, y ahora resulta que el trabajo es justo lo contrario: que no te falte nada en la subida.
 
 — A mí también me resulta raro, si te soy sincero —admitió Santi—. Pero de las cosas raras de este año, esta es la que menos me cuesta.
 

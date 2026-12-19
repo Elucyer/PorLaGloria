@@ -170,9 +170,9 @@ Santi tardó.
 
 — Bien — dijo—. Mejor.
 
-— Oí lo del Giro de 2019. — Rodrigo miró hacia la ventana—. Acá se habló mucho. Don Elías estuvo prendido de la radio toda la noche que Hernando estuvo en el Stelvio.
+— Oí lo del Giro de 2019. — Rodrigo miró hacia la ventana—. Acá se habló mucho. Don Elías estuvo prendido de la radio todos los días que Hernando estuvo en la UCI.
 
-— El Stelvio fue duro — dijo Santi.
+— Fue duro — dijo Santi.
 
 — Para vos también.
 

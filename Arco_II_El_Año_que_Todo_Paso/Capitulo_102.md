@@ -28,7 +28,7 @@ Sin apuro. Con el ritmo del cuerpo que después de siete horas de carrera todav�
 
 Seiscientos metros.
 
-Ferretti, en el pinganillo — la voz de Ferretti desde Italia, la voz del director deportivo que había seguido la carrera en la pantalla del ordenador y que en este momento miraba los números del power meter que llegaban en tiempo real al análisis del equipo:
+Peña, en el pinganillo — la voz de Peña rota de tanto gritar, la voz de un hombre que había corrido el Tour y que llevaba siete horas en un coche mirando la nuca de otro:
 
 — Santi. Llegás solo. Van Aert está a veinte segundos.
 
@@ -40,13 +40,13 @@ Y siguió pedaleando. Sin cambiar el ritmo. Sin levantarse del sillín. Sin el g
 
 Trescientos metros.
 
-La multitud del Promenade estaba de pie — los paraguas cerrados, las banderas quietas, los aficionados mirando al corredor colombiano que venía por la calle recta con el jersey del FCV-Procycling mojado por la lluvia y los ojos al frente y la cadencia del corredor que termina una carrera que ya ganó.
+La multitud del Promenade estaba de pie — los paraguas cerrados, las banderas quietas, los aficionados mirando al corredor colombiano que venía por la calle recta con el maillot de Colombia mojado por la lluvia y los ojos al frente y la cadencia del corredor que termina una carrera que ya ganó.
 
 Cien metros.
 
-Ferretti cerró el portátil.
+En Turín, Ferretti cerró el portátil.
 
-No para no ver — para levantarse. Para estar de pie cuando Santi cruzara la línea.
+No para no ver — para levantarse. Para estar de pie frente al televisor cuando Santi cruzara la línea.
 
 Cincuenta metros.
 
@@ -66,17 +66,17 @@ Con veintidós segundos de ventaja sobre el segundo.
 
 Van Aert llegó segundo.
 
-La cara de Van Aert al cruzar la línea era la cara del corredor que ha dado todo lo que tenía y que en ese todo no había sido suficiente — no porque él hubiera fallado sino porque el corredor que lo había precedido era algo que Van Aert, en diez años de pelotón profesional, no había visto así.
+La cara de Van Aert al cruzar la línea era la cara del corredor que ha dado todo lo que tenía y que en ese todo no había sido suficiente — no porque él hubiera fallado sino porque el corredor que lo había precedido era algo que Van Aert, en tantos años de barro y de adoquines, no había visto nunca.
 
 Van der Poel a veintiséis segundos. Valverde a treinta y uno. Bernal a cuarenta y tres — el quinto lugar del mejor resultado de un equipo colombiano en la historia de los Mundiales de ruta, el resultado del corredor que había quemado sus últimas reservas en el Harlow Hill de la octava vuelta y que había pagado ese precio con los segundos finales.
 
 ---
 
-Ferretti estaba en su apartamento de Turín.
+Ferretti seguía de pie en la sala de su apartamento de Turín.
 
-Solo — la pantalla del ordenador con los datos de la carrera, el power meter de Santi, el análisis en tiempo real que Rusconi mandaba desde el servidor del equipo. Cuando Santi cruzó la línea, Ferretti no habló. Miró los números.
+Solo. Cuando Santi cruzó la línea no habló. Después volvió a abrir el portátil y miró los números: el medidor de potencia de Santi, que Rusconi mandaba desde el servidor del equipo.
 
-El power meter registraba el ataque del kilómetro del Jenkin Road: cuatrocientos setenta y dos vatios sostenidos durante ochocientos metros. Cuatrocientos setenta y dos vatios al catorce por ciento, después de seis horas y cuarenta minutos de carrera.
+El medidor registraba el ataque del Jenkin Road: cuatrocientos setenta y dos vatios sostenidos durante ochocientos metros. Cuatrocientos setenta y dos vatios al catorce por ciento, después de seis horas y cuarenta minutos de carrera.
 
 Ferretti conocía esos números. Sabía lo que significaban. En treinta años de dirección deportiva había trabajado con corredores buenos, con corredores excepcionales, con uno o dos que habían ganado grandes vueltas y que en el retiro seguían siendo los puntos de referencia con los que medía todo lo que venía después.
 
@@ -86,9 +86,9 @@ Ninguno había subido el kilómetro decisivo del Campeonato del Mundo a cuatroci
 
 Ferretti llamó a Rusconi.
 
-El analista contestó al segundo timbre — estaba despierto, evidentemente también mirando los datos.
+El analista contestó antes de que terminara el primer timbre. También estaba mirando los datos.
 
-— ¿Viste el power del Jenkin Road? — dijo Ferretti.
+— ¿Viste la potencia del Jenkin Road? — dijo Ferretti.
 
 — Sí — dijo Rusconi.
 
@@ -148,13 +148,13 @@ Era la pregunta que no había esperado y que era la única pregunta que importab
 
 ---
 
-*En el apartamento de Laureles, a las siete y cuarenta y nueve de la tarde:*
+*En el apartamento de Laureles, a las doce y media del mediodía:*
 
 El comentarista del canal deportivo seguía hablando cuando Hernando apagó el televisor.
 
-Carmen lo miró.
+El podio había terminado. Carmen lo miró.
 
-Hernando estaba sentado en el sofá con el cuaderno cerrado sobre las rodillas y los ojos en la pantalla negra. No era la pantalla negra lo que miraba — era lo que había visto antes de que la pantalla se apagara: a su hijo cruzando la línea del Campeonato del Mundo con los brazos levantados y el jersey de los colores del arcoíris todavía en los hombros del técnico que lo estaba poniendo.
+Hernando estaba sentado en el sofá con el cuaderno cerrado sobre las rodillas y los ojos en la pantalla negra. No era la pantalla negra lo que miraba — era lo que había visto antes de que la pantalla se apagara: a su hijo cruzando la línea del Campeonato del Mundo con los brazos levantados y después el blanco y las cinco bandas sobre los hombros.
 
 Carmen no dijo nada.
 
@@ -162,7 +162,7 @@ Esperó.
 
 Hernando abrió el cuaderno en la última página de los circuitos de Harrogate.
 
-Debajo de todo lo que había anotado durante la tarde — los tiempos, las posiciones, los ataques, la caída de Alaphilippe, la cima del Jenkin Road — escribió una línea final.
+Debajo de todo lo que había anotado durante la mañana — los tiempos, las posiciones, los ataques, la caída de Alaphilippe, la cima del Jenkin Road — escribió una línea final.
 
 *7h:14:23. Primero.*
 
@@ -170,7 +170,7 @@ Dejó el cuaderno en la mesa.
 
 — Bien — dijo.
 
-Era el *bien* de siempre. Era el *bien* que en cuarenta y dos años de vida con este hombre Carmen había aprendido a traducir en todas sus variantes — el *bien* del aprendizaje, el *bien* de la corrección, el *bien* del puerto subido correctamente, el *bien* del gregario que cumplió su trabajo, el *bien* del Giro de mayo.
+Era el *bien* de siempre. Era el *bien* que en más de veinte años de vida con este hombre Carmen había aprendido a traducir en todas sus variantes — el *bien* del aprendizaje, el *bien* de la corrección, el *bien* del puerto subido correctamente, el *bien* del gregario que cumplió su trabajo, el *bien* del Giro de mayo.
 
 Este *bien* era diferente.
 
@@ -198,9 +198,7 @@ La lluvia sobre el Promenade.
 
 El jersey arcoíris sobre los hombros de Santi.
 
-El teléfono que empezó a vibrar en el bolsillo del pantalón del equipo en el momento en que el himno terminó.
-
-Santi lo sacó.
+El teléfono, que le había guardado el auxiliar, empezó a vibrar cuando Santi bajó de la tarima.
 
 Un número de Medellín.
 
@@ -216,7 +214,7 @@ Silencio.
 
 — El Jenkin Road estuvo bien — dijo Hernando.
 
-— El kilómetro exacto — dijo Santi.
+— El punto exacto — dijo Santi.
 
 — Sí.
 
@@ -230,7 +228,7 @@ Santi tardó un momento en entender la conexión.
 
 — ¿Y?
 
-— El abuelo construyó el tramo de Girardota a Barbosa en los años treinta — dijo Hernando. — Era obrero de la cuadrilla. No el director de obra. El que ponía los rieles.
+— Mi abuelo trabajó en el tramo de Girardota a Barbosa en los años treinta — dijo Hernando. — Era obrero de la cuadrilla. No el director de obra. El que ponía los rieles.
 
 — ¿Lo dice el libro?
 
@@ -255,6 +253,6 @@ Y colgaron.
 *5º Egan Bernal (Colombia) — +0:43*
 
 *Primera victoria colombiana en el Campeonato del Mundo de Ciclismo en Ruta.*
-*Santiago Reyes: 19 años, 7 meses, 15 días. El campeón del mundo más joven desde Eddy Merckx en 1967.*
+*Santiago Reyes: 19 años, 7 meses, 15 días. El campeón del mundo más joven de la historia.*
 
 ---

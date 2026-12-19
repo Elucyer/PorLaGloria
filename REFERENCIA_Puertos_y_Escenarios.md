@@ -49,9 +49,9 @@
 
 ### Puerto de Boyacá (Vuelta del Porvenir — desde Muzo)
 - **Acceso:** Desde el municipio de Muzo, Boyacá
-- **Distancia:** ~32 km de subida total
-- **Altitud cima:** ~2.800 m s.n.m.
-- **Pendiente media:** ~7%
+- **Distancia:** 32 km de subida total, desde los 980 m
+- **Altitud cima:** 3.280 m s.n.m.
+- **Pendiente media:** 7,2%
 - **Característica narrativa:** Etapa reina de la Vuelta del Porvenir 2017. Aquí Arroyave gana a Santi por 4 segundos en la última curva. Los kilómetros finales (km 27–32) son los decisivos.
 
 ### Páramo de Belmira (campo de altura)
@@ -66,7 +66,7 @@
 - **Altitud cima:** 1.443 m s.n.m.
 - **Pendiente media:** 6,1%
 - **Pendiente máxima:** 12%
-- **Característica narrativa:** Campo de concentración del equipo Élan Cycliste, marzo 2018 (Cap. 35). Aquí Santi y Clarke consolidan su amistad de compañeros.
+- **Característica narrativa:** Campo de concentración del equipo Élan Cycliste, marzo 2018 (Cap. 36). Aquí Santi y Clarke consolidan su amistad de compañeros.
 
 ---
 
@@ -114,9 +114,9 @@
 - **Distancia desde Bormio:** 24 km
 - **Pendiente media:** 7,1%
 - **Pendiente máxima:** 14%
-- **Fecha en la novela:** Etapa 14 del Giro 2018, 29 de mayo de 2018
+- **Fecha en la novela:** Etapa 16 del Giro 2019, 28 de mayo de 2019
 - **Etapa real:** Prato allo Stelvio → Santa Cristina Val Gardena
-- **Característica narrativa:** El Pico #1 de la novela. Santi ataca en el Stelvio mientras Hernando muere en la zona mixta. El más alto de los Alpes pavimentado.
+- **Característica narrativa:** El Pico #1 de la novela. Santi ataca en el Stelvio mientras Hernando está en la UCI en Medellín (sobrevive). El más alto de los Alpes pavimentado.
 
 ### Monte Zoncolan (Friuli — Arco IV, Giro 2023)
 - **Altitud cima:** 1,730 m s.n.m.

@@ -8,13 +8,13 @@ Ferretti lo sostuvo durante dos o tres segundos.
 
 Luego se separó — con la misma economía con que hacía todo, sin alargar lo que ya había ocurrido, sin convertir el gesto en algo que durara más de lo que necesitaba durar. Le dejó las manos en los hombros un momento más y luego las bajó.
 
-Clarke estaba detrás. Le pasó una botella sin decir nada. Santi bebió.
+Joris estaba detrás. Le pasó una botella sin decir nada. Santi bebió.
 
-Joris tenía la bicicleta.
+Joris se quedó con la bicicleta.
 
-Duchêne tenía un bloc y un bolígrafo y la expresión de quien está calculando números aunque todavía no sea el momento de calcular.
+Duchêne tenía un bloc y un bolígrafo y la expresión de quien está calculando números aunque todavía no sea el momento de calcular. Los guardó.
 
-—¿Cómo estás? —dijo Clarke.
+—¿Cómo estás? —dijo Duchêne.
 
 —Aquí —dijo Santi.
 
@@ -26,7 +26,7 @@ Caminaron hacia el área de los equipos. El público detrás de las vallas — l
 
 Santi no miró la bandera.
 
-En el área de los equipos, Joris le dio la manta térmica y el maillot de recambio y le señaló el coche médico del equipo a veinte metros. Santi fue. El médico —un belga de apellido impronunciable que llevaba dos semanas haciéndole los masajes de recuperación— lo revisó en el interior del coche durante cinco minutos: presión, temperatura, un vistazo rápido a los ojos. Dijo algo en francés. Joris tradujo: todo bien, baja el azúcar, toma el gel.
+En el área de los equipos, Joris le dio la manta térmica y el maillot de recambio y le señaló el coche médico del equipo a veinte metros. Santi fue. El médico —un belga de apellido impronunciable que llevaba tres semanas mirándole las pupilas antes del desayuno— lo revisó en el interior del coche durante cinco minutos: presión, temperatura, un vistazo rápido a los ojos. Dijo algo en francés. Joris tradujo: todo bien, baja el azúcar, toma el gel.
 
 Tomó el gel.
 
@@ -44,7 +44,7 @@ Santi asintió.
 
 Ferretti lo miró.
 
-—Mañana Cervinia. Es larga pero no es de montaña pura — hay trabajo de velocistas en el final. No tenés que hacer nada.
+—Mañana Cervinia. Es larga y termina arriba, pero es una subida de las que se hacen a rueda, y a nadie le quedan piernas para otra cosa. No tenés que hacer nada.
 
 —Lo sé.
 
@@ -62,7 +62,7 @@ Una pausa.
 
 Santi no dijo nada.
 
-—Noventa kilómetros siguiendo a Froome —continuó Ferretti—. Noventa kilómetros con lo que vos tenías en las piernas hoy. La rosa te la gana Froome. No se la perdés vos.
+—Setenta y cinco kilómetros siguiendo a Froome —continuó Ferretti—. Setenta y cinco con lo que vos tenías en las piernas hoy. La rosa te la gana Froome. No se la perdés vos.
 
 —Ferretti —dijo Santi.
 
@@ -92,9 +92,9 @@ Cuando entró a la zona mixta, el murmullo de los periodistas subió.
 
 No era el murmullo del Etna — donde la curiosidad era la de quien descubre algo. Era el murmullo de quien ya sabe lo que ocurrió y está esperando que el protagonista lo cuente.
 
-El primero en llegar fue el de la Gazzetta dello Sport. El mismo que había preguntado en el Zoncolan si Santi pensaba ganar el Giro. Esta vez no preguntó eso.
+El primero en llegar fue el de la Gazzetta dello Sport. El mismo que había preguntado en Sappada si Santi pensaba ganar el Giro. Esta vez no preguntó eso.
 
-—Santiago. Noventa kilómetros siguiendo a Froome. ¿Qué sintió en el kilómetro cinco del Jafferau?
+—Santiago. Setenta y cinco kilómetros siguiendo a Froome. ¿Qué sintió en el kilómetro cinco del Jafferau?
 
 Santi lo miró.
 
@@ -114,11 +114,11 @@ El periodista esperó — esa espera que Santi ya reconocía, la espera de los p
 
 El de la RAI llegó con la traductora de siempre.
 
-—Santiago, nel ciclismo moderno, un ragazzo di diciotto anni che insegue Froome per novanta chilometri—
+—Santiago, nel ciclismo moderno, un ragazzo di diciotto anni che insegue Froome per settantacinque chilometri—
 
 La traductora:
 
-—Santiago, en el ciclismo moderno, un chico de dieciocho años siguiendo a Froome durante noventa kilómetros—
+—Santiago, en el ciclismo moderno, un chico de dieciocho años siguiendo a Froome durante setenta y cinco kilómetros—
 
 —Lo sé —dijo Santi—. Pero no lo hice como chico de dieciocho años. Lo hice como alguien que estaba en una carrera y tenía que tomar una decisión y la tomó.
 
@@ -146,7 +146,7 @@ El moderador era italiano y habló en italiano durante tres minutos introduciend
 
 Luego empezaron las preguntas.
 
-Las primeras cuatro fueron para Froome — el ataque en el sterrato, la caída en el Sestriere, los noventa kilómetros en solitario, el jersey rosa. Froome respondió en inglés con frases medidas y sin emoción excesiva, el tipo de respuestas que dan los corredores que han ganado suficientes cosas para no necesitar demostrar nada con las palabras.
+Las primeras cuatro fueron para Froome — el ataque en el sterrato, la caída en el Sestriere, los últimos cuatro kilómetros solo, el jersey rosa. Froome respondió en inglés con frases medidas y sin emoción excesiva, el tipo de respuestas que dan los corredores que han ganado suficientes cosas para no necesitar demostrar nada con las palabras.
 
 La quinta pregunta fue para Santi. En español, de una periodista colombiana de RCN que Santi no conocía.
 
@@ -162,7 +162,7 @@ La quinta pregunta fue para Santi. En español, de una periodista colombiana de 
 
 Santi lo pensó.
 
-—Si hubiera calculado —dijo— probablemente no habría ido. Porque el cálculo habría dicho que el cuerpo estaba al cincuenta y ocho por ciento y que noventa kilómetros con Froome al cincuenta y ocho por ciento era una apuesta arriesgada.
+—Si hubiera calculado —dijo— probablemente no habría ido. Porque el cálculo habría dicho que el cuerpo estaba al cincuenta y ocho por ciento y que ochenta kilómetros con Froome al cincuenta y ocho por ciento era una apuesta arriesgada.
 
 —¿Y por qué no calculaste?
 
@@ -170,7 +170,7 @@ Santi lo pensó.
 
 La periodista asintió. Escribió.
 
-Froome, que estaba escuchando la traducción por el auricular, la miró a ella y luego miró a Santi. Dijo algo en inglés. Santi no lo entendió. Clarke, que estaba sentado detrás de Santi, se inclinó:
+Froome, que estaba escuchando la traducción por el auricular, la miró a ella y luego miró a Santi. Dijo algo en inglés, rápido, hacia el cuello de la camiseta. Santi no lo entendió. Clarke, que estaba sentado detrás de Santi, se inclinó:
 
 —Dijo: *The kid's got the right idea.*
 
@@ -194,7 +194,7 @@ El periodista esperó.
 
 —¿Por qué?
 
-—Porque Froome ganó esa diferencia hoy en la montaña —dijo Santi—. Si la quiero recuperar, tengo que ganarla en la montaña. Mañana no hay montaña. El domingo tampoco. —Pausa—. El podio en Roma y el sábado hacemos carrera limpia.
+—Porque Froome ganó esa diferencia hoy en la montaña —dijo Santi—. Para recuperarla hacen falta piernas, y las mías se quedaron allá arriba. —Pausa—. Mañana hacemos carrera limpia. El domingo, el podio.
 
 Froome miró a Santi.
 
@@ -208,21 +208,21 @@ Santi se sentó en su asiento habitual — tercero a la derecha, ventana — y d
 
 Santi miró por la ventana.
 
-El Piamonte al atardecer — los campos de arroz que habían cruzado esa mañana pero en dirección contraria, la luz de las siete de la tarde que era la luz más larga del año en latitud 44 norte, el sol todavía alto sobre el horizonte occidental, las cimas de los Alpes detrás anaranjadas por ese último sol.
+El Piamonte al atardecer — los campos que habían cruzado esa mañana, ahora en dirección contraria, la luz de las siete de la tarde que era la luz más larga del año en latitud 44 norte, el sol todavía alto sobre el horizonte occidental, las cimas de los Alpes detrás anaranjadas por ese último sol.
 
-El Jafferau en algún lugar al sur. El Finestre. El sterrato.
+El Jafferau en algún lugar atrás. El Finestre. El sterrato.
 
 El cuerpo al veinticinco por ciento — el número que había llegado a su mente en algún punto del trayecto entre la sala de prensa y el autobús, el número del fondo del pozo, el número desde el que mañana tendría que volver a subir.
 
 Sacó el teléfono.
 
-Tenía ciento cuarenta y tres notificaciones de Instagram desde la foto del jersey rosa en la silla la noche anterior. No las abrió. Abrió la cámara.
+Desde la foto del jersey rosa en la silla, la noche anterior, las notificaciones de Instagram habían llegado a un número que el teléfono ya no mostraba completo. No las abrió. Abrió la cámara.
 
 Miró por la ventana durante un momento — los campos, la luz, los Alpes detrás. Hizo la foto desde el cristal del autobús, con el reflejo del interior superpuesto sobre el paisaje exterior, de manera que en la imagen había al mismo tiempo el campo piamontés y el reflejo borroso del interior del autobús — los asientos, la luz artificial, la silueta de Clarke dormido.
 
 La miró.
 
-Era una foto rara. No era la foto de paisaje limpio que había publicado en el Finestre ni en Sappada. Era una foto de dos mundos al mismo tiempo — el de afuera y el de adentro — sin que ninguno de los dos dominara.
+Era una foto rara. No era la foto de paisaje limpio que había publicado en el Zoncolan y en Sappada. Era una foto de dos mundos al mismo tiempo — el de afuera y el de adentro — sin que ninguno de los dos dominara.
 
 La publicó.
 
@@ -240,7 +240,7 @@ Santi comió pasta, pollo, dos plátanos, pan. El cuerpo pedía carbohidratos co
 
 Ferretti se levantó al final de la cena.
 
-—Mañana Cervinia. Doscientos catorce kilómetros. El final no es de montaña pura — es una llegada parcialmente llana donde los especialistas pueden jugar. El trabajo de Santi es llegar. Punto. —Miró al equipo—. Lo que hicieron hoy no se puede pedir. Solo se puede agradecer.
+—Mañana Cervinia. Doscientos catorce kilómetros. El final es en alto, catorce kilómetros tendidos, de los que se suben a rueda. El trabajo de Santi es llegar con los de la general. Punto. —Miró al equipo—. Lo que hicieron hoy no se puede pedir. Solo se puede agradecer.
 
 Se sentó.
 
@@ -264,7 +264,7 @@ Un silencio. El tipo de silencio que en las llamadas de las últimas semanas San
 
 —Sí.
 
-—El sterrato. Los noventa kilómetros.
+—El sterrato. Los setenta y cinco kilómetros.
 
 —Sí.
 
@@ -296,11 +296,11 @@ Hernando no dijo nada durante un momento.
 
 Hernando respiró.
 
-—Con veintitantos seguiste cuatro kilómetros del Jafferau.
+—Con cuarenta y siete seguiste a Froome cinco kilómetros.
 
-—Dos —dijo Santi—. Los dos primeros bien. Los dos siguientes ya no.
+—Tres —dijo Santi—. Los otros dos ya no los siguieron las piernas.
 
-—Con veintitantos —repitió Hernando, en voz más baja, como si estuviera hablando para él mismo.
+—Ya no las piernas —repitió Hernando, en voz más baja, como si estuviera hablando para él mismo.
 
 —Sí.
 
@@ -318,7 +318,7 @@ Un silencio largo.
 
 —Santi. ¿La rosa?
 
-Santi miró el maillot del equipo colgado en la silla. La silla donde ayer había estado el jersey rosa y que hoy tenía el blanco y azul de siempre.
+Santi miró el maillot del equipo colgado en la silla. La silla donde ayer había estado el jersey rosa y que hoy tenía el blanco de los jóvenes.
 
 —Froome la ganó —dijo—. Hoy en el Finestre. Fue mejor que yo.
 
@@ -348,9 +348,9 @@ Abrió el cuaderno.
 
 *Etapa 19. Finestre–Jafferau. 2º. +2:13 de Froome. GC: 2º, +2:08. Froome 1º. Piernas: 58 inicio / 47 Jafferau / ~25 cuando cedí.*
 
-*Sterrato: km 2. Respuesta en 3 segundos. 90 km juntos.*
+*Sterrato: km 2. Respuesta en 3 segundos. 75 km juntos.*
 
-*Jafferau km 5: Froome aceleró. Respondí 2 km. Km 7: cedí.*
+*Jafferau km 3: Froome aceleró. Respondí 2 km. Km 5: cedí.*
 
 *Rosa: Froome.*
 

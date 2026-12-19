@@ -8,7 +8,7 @@
 
 ---
 
-Con Santi de amarillo —Pogačar segundo a tres segundos, Vingegaard tercero a un minuto treinta y siete, Remco cuarto a un minuto cuarenta y uno—, la decimocuarta etapa entraba de lleno en los Vosgos, terreno donde Pogačar ya había demostrado, en ediciones anteriores, una superioridad que ningún otro corredor del pelotón había logrado igualar.
+Con Santi de amarillo —Pogačar segundo a tres segundos, Vingegaard tercero a tres minutos treinta y seis, Remco cuarto a cuatro minutos seis—, la decimocuarta etapa entraba de lleno en los Vosgos, terreno donde Pogačar ya había demostrado, en ediciones anteriores, una superioridad que ningún otro corredor del pelotón había logrado igualar.
 
 La reunión matutina tuvo la intensidad táctica habitual de los días de montaña importante, con Rusconi repasando por última vez cada detalle del recorrido.
 
@@ -126,7 +126,7 @@ Santi, consultado sobre el margen cada vez más ajustado con Pogačar, ofreció 
 
 Un periodista italiano, dirigiéndose a Pogačar, le preguntó por su lectura del margen cada vez más reducido entre ambos corredores.
 
-— Nueve segundos después de catorce etapas —dijo Pogačar, casi con incredulidad genuina—. Nunca corrí un Tour tan parejo en toda mi carrera, ni siquiera contra Vingegaard en sus mejores años. Esto es distinto a todo lo que viví antes.
+— Nueve segundos después de catorce etapas —dijo Pogačar, casi con incredulidad genuina—. Nunca corrí un Tour tan parejo todos los días, ni siquiera el de 2021, y ese lo gané por dos. Esto es distinto a todo lo que viví antes.
 
 — ¿Eso te genera más presión, o menos? —insistió el periodista.
 

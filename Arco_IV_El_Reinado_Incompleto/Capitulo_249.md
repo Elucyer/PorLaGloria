@@ -133,6 +133,6 @@ Antes de colgar, Santi revisó un mensaje de Mariana, enviado un par de horas an
 
 *Santi: Yo también. Más de lo que te imaginás.*
 
-Guardó el teléfono y apagó la luz, pero el sueño tardó en llegar. Se quedó repitiendo, casi en voz baja, la frase de metros y no de días que Hernando le había enseñado treinta años atrás en una ladera de Antioquia, con la bicicleta vieja que todavía guardaban en el garaje de San José de la Montaña. Contó los cuatro días que faltaban para tener a su familia cerca de la cima del Tourmalet, viéndolo pasar en persona por primera vez en toda su carrera, y solo cuando terminó de ordenar esa cuenta en la cabeza se dejó finalmente vencer por el cansancio de la etapa.
+Guardó el teléfono y apagó la luz, pero el sueño tardó en llegar. Se quedó repitiendo, casi en voz baja, la frase de metros y no de días que Hernando le había enseñado quince años atrás en una ladera de Antioquia, con la bicicleta vieja que todavía guardaban en el garaje de San José de la Montaña. Contó los cuatro días que faltaban para tener a su familia cerca de la cima del Tourmalet, viéndolo pasar en persona por primera vez en toda su carrera, y solo cuando terminó de ordenar esa cuenta en la cabeza se dejó finalmente vencer por el cansancio de la etapa.
 
 ---

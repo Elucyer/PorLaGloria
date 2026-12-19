@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco II — El Año que Todo Pasó
-### Capítulo 75 — Tour de Romandia II: Thyon 2000 (Etapas 3–4, 1–2 de mayo de 2019)
+### Capítulo 75 — Tour de Romandia II: Thyon 2000 (Etapas 3–4, 2–3 de mayo de 2019)
 
 *Tour de Romandía 2019 — Etapas 3 y 4.*
 *Etapa 3 — Nyon → interior del cantón de Vaud. 122 km, Pays d'Enhaut.*
@@ -14,13 +14,13 @@ Ciento veintidós kilómetros de Nyon hacia el interior del cantón de Vaud — 
 
 Hubo una fuga de seis.
 
-Gaudu fue el primero en escapar — en el kilómetro dieciséis, con la decisión del corredor joven que sabe que en las etapas de transición la ventana de la fuga se abre durante diez kilómetros y que si no la usás en ese tiempo no la usás más. El Ineos dejó ir la fuga hasta once minutos y luego la trajo de vuelta metódicamente en los últimos cuarenta kilómetros, pero Gaudu fue el más difícil de recuperar — el francés que en el tramo de bajada hacia Aigle encontró la separación dentro de la fuga, y que en los últimos seis kilómetros llegó a la línea con cuarenta y dos segundos de ventaja sobre el grupo de GC.
+Gaudu fue el primero en escapar — en el kilómetro dieciséis, con la decisión del corredor joven que sabe que en las etapas de transición la ventana de la fuga se abre durante diez kilómetros y que si no la usás en ese tiempo no la usás más. El Ineos dejó ir la fuga hasta once minutos y luego la trajo de vuelta metódicamente en los últimos cuarenta kilómetros, pero Gaudu fue el más difícil de recuperar — el francés que en el tramo de bajada hacia Aigle encontró la separación dentro de la fuga, y que entró en el último kilómetro con el grupo de GC comiéndole la rueda y llegó a la línea con una bicicleta de ventaja. Una.
 
 Gaudu ganó la etapa.
 
 Santi llegó en el grupo de GC.
 
-GC sin cambios en los tiempos de los candidatos. Pero Gaudu había mostrado algo: que en las carreteras del Jura podía llegar antes que nadie cuando el pelotón lo dejaba.
+GC sin más cambios que los segundos de su bonificación. Pero Gaudu había mostrado algo: que en las carreteras del Jura podía llegar antes que nadie cuando el pelotón lo dejaba.
 
 Pero la etapa tres no era la etapa tres.
 
@@ -28,7 +28,7 @@ Era la etapa antes de Thyon.
 
 Y todo lo que pasaba en la etapa tres — las posiciones en el pelotón, los gestos de los directores deportivos en los coches, la manera en que Thomas rodaba en el último kilómetro con las manos en el manillar y la vista fija al frente sin mirar a los lados, la manera en que Gaudu había ganado la etapa con esa facilidad del corredor que no gasta lo que no tiene que gastar — era la preparación silenciosa de los corredores y los equipos para el día que llegaba al día siguiente.
 
-En el autobús de regreso al hotel de Sierre — donde los equipos se instalaban para las dos etapas de montaña —, Ferretti dijo una sola cosa:
+En el autobús de regreso al hotel de Sierre — donde los equipos se instalaban para la etapa de montaña —, Ferretti dijo una sola cosa:
 
 — Mañana es el día. El Romandia se gana mañana.
 
@@ -40,7 +40,7 @@ No hacía falta.
 
 La noche anterior a Thyon, Santi no durmió mal.
 
-Ese era el hecho que más le había sorprendido en los dos años desde que se había vuelto profesional: que las noches antes de las etapas importantes no eran las noches de insomnio que los aficionados suponían. Eran noches normales — el cuerpo que en la oscuridad hacía lo que el cuerpo sabe hacer, recuperar, regenerar, sin que la mente pudiera interferir de manera sostenida porque el cansancio de cuatro días de carrera era más fuerte que cualquier ansiedad.
+Ese era el hecho que más le había sorprendido en el año y medio desde que se había vuelto profesional: que las noches antes de las etapas importantes no eran las noches de insomnio que los aficionados suponían. Eran noches normales — el cuerpo que en la oscuridad hacía lo que el cuerpo sabe hacer, recuperar, regenerar, sin que la mente pudiera interferir de manera sostenida porque el cansancio de cuatro días de carrera era más fuerte que cualquier ansiedad.
 
 Lo que había antes de dormirse era diferente.
 
@@ -70,17 +70,17 @@ Ferretti lo miró durante un momento.
 
 — ¿De verdad?
 
-— Mañana me pregunta en el kilómetro doce de Thyon — dijo Santi.
+— Pregúnteme en el kilómetro doce — dijo Santi.
 
-Era la misma respuesta que había dado la noche antes del Turini. Ferretti lo sabía. No dijo nada.
+Era la respuesta de alguien que ya había ganado en el Turini. Ferretti lo sabía. No dijo nada.
 
-— El plan es este — dijo Duchêne —. Broeckx y Hoffmann tirán hasta el kilómetro seis. Después de seis, estás solo. El Ineos va a poner el ritmo hasta el nueve o el diez. No respondás a Thomas si ataca antes del doce. Dejá que gaste.
+— El plan es este — dijo Duchêne —. Broeckx y Hoffmann tiran hasta el kilómetro seis. Después de seis, estás solo. El Ineos va a poner el ritmo hasta el nueve o el diez. No respondás a Thomas si ataca antes del doce. Dejá que gaste.
 
 — ¿Y si Gaudu ataca antes? — dijo Santi.
 
 Duchêne miró a Ferretti.
 
-— El francés — dijo Ferretti — no tiene el fondo todavía para atacar antes del doce en este perfil. Lo intentará — ganó la etapa tres de este Romandia con eso, atacando antes de tiempo. Si lo intenta, lo seguís sin acelerar — lo alcanzás con tu ritmo, no con el sprint.
+— El francés — dijo Ferretti — no tiene el fondo todavía para atacar antes del doce en este perfil. Lo intentará — ayer ganó con eso, atacando antes de tiempo. Si lo intenta, lo seguís sin acelerar — lo alcanzás con tu ritmo, no con el sprint.
 
 Santi asintió.
 
@@ -126,11 +126,11 @@ El kilómetro siete: el primer gregario del Ineos cedió.
 
 Ocho corredores.
 
-El kilómetro ocho: la rampa del once por ciento.
+El kilómetro nueve: la rampa del once por ciento.
 
 El segundo gregario del Ineos subió el ritmo veinte vatios antes de la rampa — la aceleración previa al sector duro que en el Giro llamarían *la limpieza*, el esfuerzo que buscaba reducir el grupo de GC a sus candidatos reales antes de que la rampa empezara.
 
-Tres corredores se descolgaron.
+Tres corredores se descolgaron. Roglič entre ellos, sin una mueca, como quien apaga una luz que no necesita hasta mayo.
 
 Cinco quedaron: Thomas, Gaudu, el eslovaco del Bahrain que seguía apareciendo donde no debería aparecer, el segundo gregario del Ineos, y Santi.
 
@@ -140,7 +140,7 @@ Cuatro corredores.
 
 Thomas al frente. Gaudu. El eslovaco. Santi.
 
-El kilómetro nueve. El diez. El once.
+El kilómetro diez. El once.
 
 Silencio en el pinganillo.
 
@@ -148,7 +148,7 @@ Ferretti no hablaba en los kilómetros que no eran su kilómetro — esperaba el
 
 En el kilómetro once y trescientos metros, Gaudu atacó.
 
-No fue un ataque de sprint — fue una aceleración sostenida, el tipo de aceleración que un corredor de veinte años con las piernas de una generación que había crecido con los medidores de potencia hacía cuando el cuerpo le decía que podía y la cabeza decidía que era el momento.
+No fue un ataque de sprint — fue una aceleración sostenida, el tipo de aceleración que un corredor de veintidós años con las piernas de una generación que había crecido con los medidores de potencia hacía cuando el cuerpo le decía que podía y la cabeza decidía que era el momento.
 
 Thomas respondió inmediatamente.
 
@@ -186,11 +186,9 @@ Gaudu se descolgó.
 
 Thomas aguantó.
 
-El suizo al lado de Santi durante un kilómetro y medio — dos corredores subiendo al mismo vataje por la carretera de Thyon con el sonido de los dos respirando en el aire frío de los dos mil metros y los aficionados suizos con las banderas y los cuernos de los Alpes y los gritos en tres idiomas que en el Valais no son el francés de Ginebra ni el alemán de Zúrich sino el *patois* de los valles y el italiano de los corredores del sur y el inglés de los ciclistas de los países que no tienen montañas propias pero que aman las montañas de los demás.
+El galés al lado de Santi durante un kilómetro y medio — dos corredores subiendo al mismo vataje por la carretera de Thyon con el sonido de los dos respirando en el aire frío de los dos mil metros y los aficionados suizos con las banderas y los cuernos de los Alpes y los gritos en tres idiomas que en el Valais no son el francés de Ginebra ni el alemán de Zúrich sino el *patois* de los valles y el italiano de los corredores del sur y el inglés de los ciclistas de los países que no tienen montañas propias pero que aman las montañas de los demás.
 
-Thomas no era Quintana del París-Niza.
-
-Thomas era diferente de Quintana del París-Niza.
+Thomas no era Bernal en el París-Niza.
 
 Lo había mostrado en el Mollendruz, en la transición de la etapa tres, en el modo en que llevaba la carrera sin moverse de su posición y sin gastar lo que no tenía que gastar. Era el corredor que había ganado el Tour de France el año anterior — no con los ataques espectaculares de los escaladores colombianos sino con la consistencia del corredor que en tres semanas nunca comete el error que te cuesta la carrera. No era el campeón vigente del Romandia — eso era Roglič — pero era el hombre que había vivido en Mónaco durante años y que conocía estas montañas suizas no como las conocía un local pero sí como las conoce un profesional que ha entrenado aquí todos los inviernos.
 
@@ -200,7 +198,7 @@ Dos kilómetros para la cima.
 
 Santi subió el ritmo.
 
-No de golpe — con la misma progresión de los tres o cuatro vatios que había aprendido en el Turini. La progresión que en La Madone había sido suficiente para dejar a Quintana y que aquí, con el campeón del Tour de France al lado y la altitud de los dos mil metros, era también suficiente pero por un margen más estrecho.
+No de golpe — con la misma progresión de los tres o cuatro vatios que había aprendido en el Turini. La progresión que en La Madone había sido suficiente para dejar a Bernal y que aquí, con el campeón del Tour de France al lado y la altitud de los dos mil metros, era también suficiente pero por un margen más estrecho.
 
 Thomas aguantó.
 
@@ -212,7 +210,7 @@ Los doce metros se convirtieron en dieciocho.
 
 Luego en veinticinco.
 
-Luego el suizo desapareció del espejo lateral y Ferretti dijo por el pinganillo:
+Luego el galés desapareció del espejo lateral y Ferretti dijo por el pinganillo:
 
 — Solo. Un kilómetro.
 
@@ -220,13 +218,13 @@ Un kilómetro de Thyon a dos mil metros sobre el nivel del mar en los Alpes del 
 
 El cuerpo al noventa y tres.
 
-Exactamente lo que había dicho en el hotel de Sierre la noche anterior.
+Uno menos de lo que había dicho en el hotel de Sierre esa mañana.
 
 Cruzó la línea.
 
-El suizo llegó diecinueve segundos después.
+El galés llegó diecinueve segundos después.
 
-Gaudu, cuarenta y uno.
+Rui Costa, que había subido toda la tarde a su ritmo sin que nadie lo mirara, veintiséis. Gaudu, cincuenta y dos.
 
 ---
 

@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco II — El Año que Todo Pasó
-### Capítulo 81— Giro: Primer Descanso (20 de mayo de 2019)
+### Capítulo 81 — Giro: Primer Descanso (20 de mayo de 2019)
 
 ---
 
@@ -14,11 +14,11 @@ Los cuádriceps, que en el crono de San Marino habían dado el noventa y tres y 
 
 Santi estaba boca abajo en la camilla con la cara en el hueco del apoyo y los ojos cerrados.
 
-No dormía — estaba en el estado intermedio que el masaje de recuperación producía: el cuerpo consciente del trabajo que Gilles hacía pero la mente en el territorio propio del que no tiene ninguna obligación con el tiempo de los próximos dos horas.
+No dormía — estaba en el estado intermedio que el masaje de recuperación producía: el cuerpo consciente del trabajo que Gilles hacía pero la mente en el territorio propio del que no tiene ninguna obligación con el tiempo de las próximas dos horas.
 
 Pensó en su padre.
 
-No era la primera vez que pensaba en Hernando durante el Giro. Pero en los nueve días de carrera los pensamientos sobre su padre habían llegado y se ido con la rapidez de las cosas que el cerebro en modo de carrera no puede sostener — la atención del corredor que necesita estar en el puerto que sube o en el rival que ataca o en el split del kilómetro que Duchêne acaba de mandar por el auricular.
+No era la primera vez que pensaba en Hernando durante el Giro. Pero en los nueve días de carrera los pensamientos sobre su padre habían llegado y se habían ido con la rapidez de las cosas que el cerebro en modo de carrera no puede sostener — la atención del corredor que necesita estar en el puerto que sube o en el rival que ataca o en el split del kilómetro que Duchêne acaba de mandar por el auricular.
 
 El primer descanso era diferente.
 
@@ -68,9 +68,9 @@ Las etapas en el perfil de Duchêne: los picos azules del Izoard y el Agnello y 
 
 Broeckx miró a Santi. Santi no respondió al gesto.
 
-Pensó, sin decirlo, que la palabra *comodín* le quedaba corta al ecuatoriano. Un comodín era impredecible porque carecía de plan. Lo que Santi había visto en los cinco días entre Frascati y San Marino no era ausencia de plan sino un plan que no se anunciaba — que se ejecutaba un poco cada día, en dosis pequeñas, como quien va probando una cerradura sin prisa porque sabe que tiene las tres semanas completas para encontrar la combinación. Eso, para Santi, era más peligroso que el ataque explosivo de Nibali en el puerto largo. Lo anotaría esa noche en el cuaderno, debajo del nombre, con la letra apretada que reservaba para lo que de verdad le importaba: *No es comodín. Es paciencia.*
+Pensó, sin decirlo, que la palabra *comodín* le quedaba corta al ecuatoriano. Un comodín era impredecible porque carecía de plan. Lo que Santi había visto en los cuatro días entre Frascati y San Marino no era ausencia de plan sino un plan que no se anunciaba — que se ejecutaba un poco cada día, en dosis pequeñas, como quien va probando una cerradura sin prisa porque sabe que tiene las tres semanas completas para encontrar la combinación. Eso, para Santi, era más peligroso que el ataque explosivo de Nibali en el puerto largo. Lo anotaría esa noche en el cuaderno, debajo del nombre, con la letra apretada que reservaba para lo que de verdad le importaba: *No es comodín. Es paciencia.*
 
-— La catorce: Courmayeur — dijo Ferretti. — Aquí es donde podemos tomar la Maglia Rosa. La diferencia con Conti va a ser de tres y cuarenta. En ocho kilómetros y medio al nueve punto uno, si hacemos la subida correcta, recuperamos tres cuarenta y tomamos la maglia y ponemos a Roglič a doce segundos. — Una pausa. — Eso cambia el Giro. Eso convierte a Santi en el líder que Roglič tiene que cazar en lugar de al revés.
+— La catorce: Courmayeur — dijo Ferretti. — Aquí es donde podemos tomar la Maglia Rosa. Conti nos lleva hoy cinco minutos y ocho segundos. En la trece tiene que perder minuto y medio; si lo pierde, salimos a Courmayeur a tres cuarenta. Y en ocho kilómetros y medio al nueve punto uno, si hacemos la subida correcta, recuperamos tres cuarenta, tomamos la maglia y pasamos por delante de Roglič. — Una pausa. — Eso cambia el Giro. Eso convierte a Santi en el líder que Roglič tiene que cazar en lugar de al revés.
 
 El cambio de posición táctica que cambia la psicología de la carrera: no el perseguidor sino el perseguido. El líder que marca el ritmo en lugar del candidato que sigue el ritmo del líder.
 
@@ -96,9 +96,9 @@ Broeckx sugirió salir.
 
 El centro de Rávena estaba a veinte minutos caminando del hotel — la caminata por las calles del lunes de la ciudad que en la mañana del primer descanso del Giro de Italia tenía el silencio de los lunes que no son lunes de inicio sino lunes de continuación, los lunes de la ciudad que sigue siendo ciudad sin que el Giro tenga nada que ver con lo que la ciudad necesita hacer ese día.
 
-Caminaron Santi y Broeckx — los dos gregarios del equipo que no tenían jerarquía entre ellos porque Broeckx era el gregario del líder y Santi era el líder, pero que en la caminata del primer descanso eran simplemente dos personas que caminaban hacia el centro de Rávena a tomar un café.
+Caminaron Santi y Broeckx — en la carretera, el líder y su gregario; en la caminata del primer descanso, dos muchachos que iban al centro de Rávena a tomarse un café.
 
-La piazza del Popolo de Rávena — la piazza de los dos siglos dieciocho, con las dos columnas venecianas y la Torre del Comune y los bares con las mesas en la calle donde los raveñeses de lunes tomaban el café de la tarde con la tranquilidad de quien ha tomado el café en esta piazza toda la vida y no tiene ningún apuro por cambiar el lugar.
+La piazza del Popolo de Rávena — con las dos columnas venecianas y la torre inclinada asomando detrás de los tejados, y los bares con las mesas en la calle donde los raveñeses de lunes tomaban el café de la tarde con la tranquilidad de quien ha tomado el café en esta piazza toda la vida y no tiene ningún apuro por cambiar el lugar.
 
 Pidieron café.
 
@@ -116,7 +116,7 @@ Broeckx asintió. Era el número que esperaba.
 
 — El crono y la octava. La octava estuvo rápida.
 
-Santi lo recordaba. La octava etapa — los doscientos treinta y nueve kilómetros a Pesaro, el esprint donde Ewan había ganado su segunda victoria del Giro y donde el pelotón en los últimos diez kilómetros había ido a cuarenta y ocho por hora en el viento de proa del Adriático que los equipos de los velocistas no estaban dispuestos a reducir aunque los escaladores hubieran preferido otra cosa.
+Santi lo recordaba. La octava etapa — los doscientos treinta y nueve kilómetros a Pesaro, el esprint donde Ewan había conseguido su primera victoria del Giro y donde el pelotón en los últimos diez kilómetros había ido a cuarenta y ocho por hora en el viento de proa del Adriático que los equipos de los velocistas no estaban dispuestos a reducir aunque los escaladores hubieran preferido otra cosa.
 
 — En la trece vas a estar al noventa — dijo Santi.
 
@@ -124,9 +124,9 @@ Santi lo recordaba. La octava etapa — los doscientos treinta y nueve kilómetr
 
 — Y en la decimocuarta: el Joux.
 
-— El Joux me lo sé de memoria — dijo Broeckx. — Subí el Joux en el Tour del diecisiete. Al sexto kilómetro cedo y bajo solo.
+— El Joux me lo sé de memoria — dijo Broeckx. — Lo subí en el Giro del Valle de Aosta, de sub-23, tres años seguidos. Al sexto kilómetro cedo y bajo solo.
 
-Era el plan. El gregario de montaña que en el puerto del día anterior al de la llegada empujaba hasta donde podía y luego bajaba solo — el trabajo invisible del que nadie hace resumen en el análisis de la etapa porque el trabajo del gregario solo se ve cuando sale mal.
+Era el plan. El gregario de montaña que en el penúltimo puerto del día empujaba hasta donde podía y luego bajaba solo — el trabajo invisible del que nadie hace resumen en el análisis de la etapa porque el trabajo del gregario solo se ve cuando sale mal.
 
 Bebieron el café.
 
@@ -140,7 +140,7 @@ La pregunta del flamenco que en el equipo era el único que había preguntado di
 
 — ¿Y qué dice?
 
-Santi pensó en el mensaje de texto de la noche anterior. *Un treinta y ocho en treinta y cinco kilómetros con subida. La montaña compensa.*
+Santi pensó en el mensaje de texto de la noche anterior. *Un treinta y ocho en la general. La mejor subida fue la tuya. La montaña compensa.*
 
 — Dice que la montaña compensa — dijo Santi.
 
@@ -180,21 +180,21 @@ El sonido del teléfono pasando de mano — el roce del aparato, los pasos de Ca
 
 Santi escuchó.
 
-— El Agnello el jueves — dijo Hernando.
+— El Agnello el viernes — dijo Hernando.
 
-— El jueves.
+— El viernes.
 
 — ¿Las piernas para el Agnello?
 
-— Al noventa y cinco para el jueves.
+— Al noventa y cinco para el viernes.
 
 El silencio de Hernando procesando el número.
 
 — Bien — dijo Hernando.
 
-Luego: — El Agnello en mayo tiene nieve en los últimos quinientos metros. No te fríes en el descenso.
+Luego: — El Agnello en mayo tiene nieve en los últimos quinientos metros. No te enfriés en el descenso.
 
-Era la instrucción técnica del corredor que ha leído el perfil y que ha calculado que la cima del Colle dell'Agnello a casi tres mil metros en mayo tenía las condiciones del corredor que puede hipotermizar en el descenso si no tiene el gilet correcto.
+Era la instrucción técnica del corredor que ha leído el perfil y que ha calculado que la cima del Colle dell'Agnello a casi tres mil metros en mayo tenía las condiciones del corredor que puede terminar en hipotermia en el descenso si no lleva el gilet correcto.
 
 — Tengo el gilet — dijo Santi.
 
@@ -212,7 +212,7 @@ Santi no preguntó más.
 
 No tenía las palabras para la pregunta que habría que hacer, o si las tenía no encontró el momento correcto para hacerla. Y también — había algo en él que sabía que si preguntaba la respuesta podía ser algo que en el primer descanso del Giro no podía resolver, y que las cosas que no pueden resolverse en el primer descanso del Giro se guardan hasta que la carrera termina.
 
-— Bien — dijo Santi. — Llamó mañana.
+— Bien — dijo Santi. — Llamo mañana.
 
 — Bien — dijo Hernando.
 
@@ -232,7 +232,7 @@ Lo guardó.
 
 Hernando dejó el teléfono en la mesita de noche y no dijo nada durante un momento.
 
-Carmen estaba en el sillón del otro lado del cuarto — el sillón de lectura, el que llevaba en esa posición desde que llegaron al apartamento de Laureles y que en doce años de Laureles había recibido el peso de Carmen con la conformidad de los muebles que conocen a la persona que los usa.
+Carmen estaba en el sillón del otro lado del cuarto — el sillón de lectura, el que llevaba en esa posición desde que llegaron al apartamento de Laureles y que había viajado con ellos desde Floresta, y que durante doce años, en los dos barrios, había recibido el peso de Carmen con la conformidad de los muebles que conocen a la persona que los usa.
 
 — ¿Cómo está? — dijo Carmen.
 
@@ -246,7 +246,7 @@ Hernando la miró.
 
 — No.
 
-Era la decisión que habían tomado dos semanas atrás — la decisión del segundo ciclo de quimioterapia que el doctor Urquijo había iniciado el siete de mayo y que en el cuerpo de Hernando en los últimos días había estado presente con el peso de los tratamientos que pesaban. La decisión de Carmen de que Santi debía saber. La decisión de Hernando de que Santi no debía saber antes de que el Giro terminara.
+Era la discusión que tenían desde el siete de mayo, desde el segundo ciclo de quimioterapia con el doctor Urquijo, que en los últimos días había estado en el cuerpo de Hernando con el peso de los tratamientos que pesan. Santi sabía que había un tratamiento. No sabía para qué ni de qué tamaño. Carmen creía que debía saberlo ya. Hernando había decidido que no antes de que el Giro terminara.
 
 — El Giro termina el dos de junio — dijo Hernando.
 
@@ -272,7 +272,7 @@ Era la declaración de Hernando de lo que tenía que ser.
 *1º Roglič (SLO / Jumbo-Visma)*
 *2º Nibali (ITA / Bahrain-Merida) +1:05*
 *3º Santi (COL / FCV-Procycling) +1:38*
-*4º Carapaz (ECU / Movistar) +3:30*
+*4º Carapaz (ECU / Movistar) +2:05*
 *Maglia Rosa: Valerio Conti (UAE)*
 
 ---

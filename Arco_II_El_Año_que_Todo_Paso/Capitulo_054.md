@@ -8,13 +8,13 @@ Waregem en junio era diferente a Waregem en enero.
 
 En enero había sido frío y plano y gris, con el viento del Mar del Norte moviéndose por las calles de adoquín con esa indiferencia de los vientos de llanura que no encuentran ningún obstáculo digno de desviarlos. En junio el cielo seguía siendo grande — la llanura flamenca nunca renuncia a ese cielo enorme — pero era un cielo con luz, con el verde de los campos de raps ya cosechados y las praderas recortadas con esa prolijidad gris-verde del agro belga que en primavera tardía tenía algo parecido a la belleza.
 
-Santi llegó a Waregem el 31 de mayo, cuatro días después del podio de Roma, en el tren desde Bruselas. La bicicleta había viajado en el camión del equipo. El cuaderno de entrenamiento estaba en la mochila. El teléfono tenía cuarenta y siete mensajes sin responder.
+Santi llegó a Waregem el 31 de mayo, cuatro días después del podio de Roma, en el tren desde Bruselas, donde el equipo lo había tenido tres días entre médicos y patrocinadores. La bicicleta había viajado en el camión del equipo. El cuaderno de entrenamiento estaba en la mochila. El teléfono tenía cuarenta y siete mensajes sin responder.
 
-Los respondió todos en el tren.
+Los leyó todos en el tren.
 
 Ospina: *Llamame cuando puedas.*
 Julián Estrada: *Hermano. Dios mío. ¿Qué hiciste?*
-Rodrigo Torres: *Tercero en el Giro no terminaste, ganaste. Lo de Torres se resolvió bien, operado y recuperado. Cuídate.*
+Rodrigo Torres: *Segundo no es perder, hermano. En San José hicieron caravana. Mi papá vio todas las etapas, y el control le salió limpio otra vez. Cuídate.*
 El manager de Manzana Postobón: *Santi, somos familia. Llámame cuando tengas un momento.*
 Un número de Bogotá desconocido: *Buenas tardes, lo llamo de parte de la agencia de representación deportiva ATLAS. Nos gustaría hablar sobre su representación comercial y deportiva en Colombia y América Latina.*
 
@@ -32,7 +32,7 @@ Cuatro días después de Roma todo tenía todavía la textura de algo que no hab
 
 Cuarenta y dos mil.
 
-Dos meses antes del Giro, la foto del velódromo en Florencia — la primera que publicó desde Europa — había tenido ochocientos.
+Antes del Giro, una foto suya con suerte llegaba a ochocientos.
 
 El tren llegó a Waregem a las siete menos veinte.
 
@@ -70,7 +70,7 @@ Se sentaron. Moreau abrió la carpeta.
 
 Una pausa.
 
-—Lo que ocurrió en este Giro cambia el marco de referencia completamente. —Desmet miró la mesa durante un segundo—. Segundo en la clasificación general. Tres victorias de etapa. Maglia bianca. A dieciocho años. —Levantó los ojos—. No existe un precedente en los últimos treinta años de ciclismo.
+—Lo que ocurrió en este Giro cambia el marco de referencia completamente. —Desmet miró la mesa durante un segundo—. Segundo en la clasificación general. Tres victorias de etapa. Maglia bianca. A dieciocho años. —Levantó los ojos—. No existe un precedente.
 
 Santi no dijo nada.
 
@@ -88,7 +88,7 @@ Santi la leyó.
 
 No la leyó rápido. La leyó con la misma concentración con que leía los perfiles de las etapas o los informes de potencia que Ospina le mandaba por email — línea a línea, con el tiempo necesario para que cada número aterrizara en algún lugar que no fuera la primera impresión.
 
-**Duración:** Tres años. Del 1 de julio de 2018 al 31 de diciembre de 2021. (Los seis meses restantes del contrato actual —enero a junio de 2019— se incorporarían a las nuevas condiciones desde la firma.)
+**Duración:** Tres años y medio. Del 1 de julio de 2018 al 31 de diciembre de 2021. (Los doce meses restantes del contrato actual —julio de 2018 a junio de 2019— se incorporarían a las nuevas condiciones desde la firma.)
 
 **Salario base:** 380.000 euros anuales netos, pagaderos mensualmente.
 
@@ -185,7 +185,7 @@ Santi asintió.
 
 Santi tardó.
 
-—Treinta años en el mercado de transferencias de ciclistas —dijo Santi—, y la escala de referencia para un corredor de Grand Tour del top 5 en el WorldTour está entre cuatrocientos mil y ochocientos mil. Me ofrecen trescientos ochenta.
+—Pregunté antes de venir —dijo Santi—. La escala de referencia para un corredor de Grand Tour del top 5 en el WorldTour está entre cuatrocientos mil y ochocientos mil. Me ofrecen trescientos ochenta.
 
 —Sos un corredor con un Giro en las piernas —dijo Moreau—. Con potencial extraordinario, sí. Pero sin historial de temporada completa a este nivel.
 
@@ -229,7 +229,7 @@ Desmet y Santi se quedaron solos con Ferretti.
 
 Sacó una hoja diferente. No parte del contrato. Una lista.
 
-—Para el segundo semestre de este año: Critérium du Dauphiné no, ya pasó. —Tachó mentalmente—. Vuelta a Burgos en agosto. Vuelta a España en septiembre, si los pulmones están. Worlds en Innsbruck en septiembre. Lombardía en octubre. Fin de temporada.
+—Para el segundo semestre de este año: Critérium du Dauphiné no, ya pasó. —Tachó mentalmente—. Vuelta a Burgos en agosto. Vuelta a España desde finales de agosto, si las piernas están. Mundial en Innsbruck en septiembre. Lombardía en octubre. Fin de temporada.
 
 Santi miró la lista.
 
@@ -237,7 +237,7 @@ Santi miró la lista.
 
 —¿Sí?
 
-—Cuatro semanas después del Giro no es posible. El cuerpo no da.
+—Dos grandes vueltas en el primer año no es posible. El cuerpo no da.
 
 —Los grandes corredores hacen el Tour-Vuelta, el Giro-Tour...
 
@@ -247,7 +247,7 @@ Desmet lo miró.
 
 —¿Qué proponés?
 
-—Vuelta a Burgos en agosto. Vuelta al País Vasco si hay. Lombardía en octubre. El Giro del año que viene como objetivo principal. El cuerpo necesita construirse antes de quemarse.
+—Vuelta a Burgos en agosto. Septiembre para entrenar. Lombardía en octubre. El Giro del año que viene como objetivo principal. El cuerpo necesita construirse antes de quemarse.
 
 Ferretti intervino por primera vez.
 
@@ -289,7 +289,7 @@ Santi recogió su copia. La dobló con cuidado y la metió en la mochila, entre 
 
 Se levantaron.
 
-Desmet le estrechó la mano de nuevo — esta vez con más firmeza, con la firmeza de quien acaba de pagar cuatrocientos cuarenta mil euros anuales a un corredor de dieciocho años y está convencido de que es la mejor inversión que ha hecho en quince años de ciclismo.
+Desmet le estrechó la mano de nuevo — esta vez con más firmeza, con la firmeza de quien acaba de pagar cuatrocientos cuarenta mil euros anuales a un corredor de dieciocho años y está convencido de que es la mejor inversión que ha hecho en nueve años de ciclismo.
 
 Ferretti lo acompañó al pasillo.
 
@@ -311,7 +311,7 @@ Santi bajó las escaleras solo y salió al parking trasero del edificio donde lo
 
 ---
 
-Esa tarde, en el apartamento pequeño de la calle Sint-Remigusstraat que el equipo le pagaba desde enero, Santi llamó a Ospina.
+Esa tarde, en el apartamento pequeño de la Acaciastraat donde vivía solo desde la primavera, cuando el equipo repartió los pisos y a él le tocó el que no quería nadie, Santi llamó a Ospina.
 
 Respondió al tercer timbre.
 
@@ -373,7 +373,7 @@ Un silencio que tenía esa textura específica de los silencios de Ospina — lo
 
 —¿Va a ir al hospital el día de la operación?
 
-—Estoy ahí el miércoles cuando llegás. Y el nueve también.
+—Paso a verlos apenas llegués. Y el nueve también.
 
 —Bien.
 
@@ -391,7 +391,7 @@ Afuera, las calles de Waregem a las siete de la tarde de junio. El ruido tranqui
 
 Abrió el cuaderno.
 
-*2 junio 2018. Contrato firmado. 440.000 euros/año. 3 años.*
+*2 junio 2018. Contrato firmado. 440.000 euros/año. Hasta 2021.*
 
 *Derechos de imagen: 50-50 equipo / Colombia independiente.*
 
@@ -405,7 +405,7 @@ Abrió el cuaderno.
 
 Puso el cuaderno boca abajo.
 
-No pensó en el dinero esa noche. No porque no tuviera importancia — tenía la importancia que tiene el dinero cuando se viene de San José de la Montaña y el primer salario profesional fue el de Manzana Postobón, que alcanzaba para pagar la mitad de la cuota del apartamento de Floresta si los meses eran cortos. Tenía esa importancia.
+No pensó en el dinero esa noche. No porque no tuviera importancia — tenía la importancia que tiene el dinero cuando se viene de San José de la Montaña y el primer salario profesional fue el de Manzana Postobón, que alcanzaba para pagar la mitad del arriendo de Floresta si los meses eran cortos. Tenía esa importancia.
 
 Pero el nueve de junio la operación de Hernando. Y antes de eso, el vuelo. Y antes del vuelo, dormir.
 

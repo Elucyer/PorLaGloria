@@ -38,7 +38,7 @@ El perfil de altimetría del Puerto de Boyacá quedó suspendido en algún lugar
 
 —Tranquilo. Ya sabés cómo es mi papá. Como si le hubieran dicho que la cosecha va a ser difícil este año.
 
-Santi conocía al señor Londoño. Bajo, moreno, con las manos de hombre que ha trabajado la tierra toda la vida, una manera de caminar que daba la impresión de que el mundo lo molestaba un poco menos que a la mayoría. Rodrigo era igual en eso: la misma calma de río quieto que engañaba porque el río quieto también tiene corriente.
+Santi conocía al señor Torres. Bajo, moreno, con las manos de hombre que ha trabajado la tierra toda la vida, una manera de caminar que daba la impresión de que el mundo lo molestaba un poco menos que a la mayoría. Rodrigo era igual en eso: la misma calma de río quieto que engañaba porque el río quieto también tiene corriente.
 
 —¿Vos cómo estás? —dijo Santi.
 
@@ -72,17 +72,17 @@ Después de colgar, Santi se quedó sentado en la silla del escritorio durante u
 
 No pensando —o pensando sin dirección, que era diferente. El apartamento de Floresta tenía ese silencio de las nueve de la noche entre semana que era diferente al silencio de las cinco de la mañana antes del entrenamiento: más pesado, con la ciudad de fondo en lugar del silencio de la madrugada.
 
-Su padre no estaba —Hernando trabajaba algunos martes hasta las diez en la distribuidora cuando había inventario— y Santi estaba solo con el ruido de los pensamientos que no quería tener.
+Su padre no estaba —Hernando trabajaba algunos martes hasta las diez en la distribuidora cuando había inventario—, su madre había bajado donde la señora Patricia a entregar unos arreglos, y Santi estaba solo con el ruido de los pensamientos que no quería tener.
 
 Pensó en San José.
 
-En el kiosco de doña Petra y las mesas de plástico nuevas. En el señor Londoño que seguía igual que siempre, sin saber todavía lo que le crecía en el pulmón derecho mientras cargaba bultos o atendía el negocio o tomaba el tinto de las seis de la tarde en la puerta. En Rodrigo que se había quedado en San José mientras todo el mundo que podía irse se iba, y que lo hacía sin queja, con esa calma que a veces parecía resignación y a veces parecía exactamente lo contrario.
+En el kiosco de doña Petra y las mesas de plástico nuevas. En el señor Torres, que seguía igual que siempre, sin saber todavía lo que le crecía en el pulmón derecho mientras cargaba bultos en la cooperativa o tomaba el tinto de las seis de la tarde en la puerta. En Rodrigo que se había quedado en San José mientras todo el mundo que podía irse se iba, y que lo hacía sin queja, con esa calma que a veces parecía resignación y a veces parecía exactamente lo contrario.
 
 Pensó en la distancia.
 
-Medellín y San José eran dos horas. La distancia real era otra: era la distancia que se había abierto entre dos personas que crecieron en el mismo lugar y eligieron —o fueron elegidas por— dos carreteras distintas. Rodrigo en San José, con el negocio del padre y el pueblo y el peso de las cosas que no se pueden dejar. Santi en Medellín, con el Porvenir en agosto y el perfil del Puerto de Boyacá en el computador y los cuatro meses que le quedaban para convertirse en alguien que pudiera ganarle a Arroyave.
+Medellín y San José eran dos horas. La distancia real era otra: era la distancia que se había abierto entre dos personas que crecieron en el mismo lugar y eligieron —o fueron elegidas por— dos carreteras distintas. Rodrigo en San José, con la ferretería del tío y el pueblo y el peso de las cosas que no se pueden dejar. Santi en Medellín, con el Porvenir en agosto y el perfil del Puerto de Boyacá en el computador y los tres meses que le quedaban para convertirse en alguien que pudiera ganarle a Arroyave.
 
-Las dos cosas eran reales. Las dos importaban. Pero esa noche, sentado frente a la pantalla apagada del computador, Santi entendió que solo una de las dos podía esperar, y no era la del señor Londoño.
+Las dos cosas eran reales. Las dos importaban. Pero esa noche, sentado frente a la pantalla apagada del computador, Santi entendió que solo una de las dos podía esperar, y no era la del señor Torres.
 
 ---
 
@@ -132,11 +132,11 @@ Lo estudió durante veinte minutos.
 
 Luego lo cerró.
 
-Y en la libreta, en la página donde llevaba el registro de la preparación para el Porvenir, escribió debajo del último dato: *El señor Londoño: operable. Tres semanas.*
+Y en la libreta, en la página donde llevaba el registro de la preparación para el Porvenir, escribió debajo del último dato: *El señor Torres: operable. Tres semanas.*
 
 No porque fuera un dato de entrenamiento.
 
-Sino porque era parte del año. Y el año era todo eso junto: el Puerto de Boyacá y el señor Londoño y Rodrigo en San José y Arroyave entrenando en el Páramo de Belmira y su padre trabajando el inventario hasta las diez. Todo eso al mismo tiempo, sin que ninguna cosa cancelara la otra.
+Sino porque era parte del año. Y el año era todo eso junto: el Puerto de Boyacá y el señor Torres y Rodrigo en San José y Arroyave entrenando en el Páramo de Belmira y su padre trabajando el inventario hasta las diez. Todo eso al mismo tiempo, sin que ninguna cosa cancelara la otra.
 
-Cerró la libreta y apagó la luz del escritorio. Afuera, dos pisos abajo, un carro frenó despacio y arrancó de nuevo, y ese fue el último sonido que Santi escuchó antes de quedarse dormido con la ropa de entrenamiento todavía puesta.
+Cerró la libreta y apagó la luz del escritorio. Afuera, cuatro pisos abajo, un carro frenó despacio y arrancó de nuevo, y ese fue el último sonido que Santi escuchó antes de quedarse dormido con la ropa de entrenamiento todavía puesta.
 

@@ -8,7 +8,7 @@
 
 ---
 
-Con Pogačar de amarillo —Santi segundo a cuatro segundos, el margen final más pequeño de toda la carrera de ambos corredores—, la vigésima primera y última etapa del Tour de Francia 2026 amaneció con el ritual no escrito que definía, desde hacía décadas, la llegada a París: un recorrido tranquilo, casi festivo, donde el pelotón completo respetaba la tradición de no atacar al maillot amarillo, dejando que el sprint final entre los velocistas decidiera la única victoria de etapa todavía en disputa real.
+Con Pogačar de amarillo —Santi segundo a cuatro segundos—, la vigésima primera y última etapa del Tour de Francia 2026 amaneció con el ritual no escrito que definía, desde hacía décadas, la llegada a París: un recorrido tranquilo, casi festivo, donde el pelotón completo respetaba la tradición de no atacar al maillot amarillo, dejando que el sprint final entre los velocistas decidiera la única victoria de etapa todavía en disputa real.
 
 Santi se despertó esa mañana con una sensación mixta que no había experimentado en ninguna otra final de Tour de su carrera: la certeza tranquila de haber dado absolutamente todo lo que tenía, combinada con la aceptación serena de un resultado que, por cuatro segundos, no había sido el que había soñado desde octubre.
 
@@ -16,7 +16,7 @@ Santi se despertó esa mañana con una sensación mixta que no había experiment
 
 Rusconi, sentado a la misma mesa, aprovechó el desayuno tranquilo para compartir un resumen de los números completos del Tour, algo que llevaba días queriendo mostrarle a Santi con calma.
 
-— Siete cambios de maillot amarillo entre ustedes dos, en veintiún etapas —dijo Rusconi, revisando la tablet—. Nunca vi una volatilidad así en ningún Tour de los últimos veinte años. El margen nunca superó los veintinueve segundos, salvo la crono. Esto va a quedar de estudio obligatorio para cualquier preparador físico del futuro.
+— Siete cambios de maillot amarillo entre ustedes dos, en veintiún etapas —dijo Rusconi, revisando la tablet—. Nunca vi una volatilidad así en ningún Tour de los últimos veinte años. El margen nunca superó los once segundos, salvo después de la crono. Esto va a quedar de estudio obligatorio para cualquier preparador físico del futuro.
 
 — ¿Estás orgulloso del trabajo, más allá del resultado? —preguntó Santi.
 
@@ -30,9 +30,9 @@ Ganna, sumándose a la conversación, agregó su propia perspectiva desde su rol
 
 La tradición del champagne, en las primeras horas de la etapa, se cumplió como cada año, con Santi compartiendo el brindis con Pogačar y Remco, los tres juntos en una imagen que la prensa internacional reproduciría al día siguiente en cada portada deportiva del mundo.
 
-— Cuatro segundos —dijo Pogačar, levantando la copa—. El margen más pequeño de toda mi carrera. Nunca sentí un Tour tan parejo, ni siquiera cerca.
+— Cuatro segundos —dijo Pogačar, levantando la copa—. En 2021 fueron dos. Y aun así, nunca sentí un Tour tan parejo como este, todos los días, desde el primero.
 
-— Ni yo —dijo Santi—. Nueve meses de expectativa, y se decidió por lo mínimo posible. No sé si alguna vez voy a volver a correr algo tan ajustado.
+— Ni yo —dijo Santi—. Dos aquella vez, cuatro ahora. Seis segundos en dos Tours. No sé si alguna vez voy a volver a correr algo así.
 
 Remco, levantando su propia copa con una sonrisa que ya no ocultaba la admiración genuina, agregó su propia perspectiva.
 
@@ -54,7 +54,7 @@ Seixas, todavía con diecinueve años mientras el resto del pelotón lo escuchab
 
 Los ocho corredores de la escuadra completa, reunidos alrededor de Santi en ese tramo tranquilo previo a la disputa del sprint final, brindaron una última vez entre ellos, con Ferretti uniéndose desde el coche del equipo por radio.
 
-— Veintiún etapas, ningún corredor perdido en el camino, un subcampeonato de Tour de Francia después de catorce meses de reconstrucción —dijo Ferretti, por el altavoz del coche—. Pase lo que pase en el sprint de hoy, ya ganamos lo más importante hace mucho tiempo.
+— Veintiún etapas, ningún corredor perdido en el camino, un subcampeonato de Tour de Francia después de dos años de reconstrucción —dijo Ferretti, por el altavoz del coche—. Pase lo que pase en el sprint de hoy, ya ganamos lo más importante hace mucho tiempo.
 
 Arroyave, levantando su propia copa improvisada de agua hacia el resto del grupo, agregó algo que resumía bien el sentimiento colectivo del equipo.
 
@@ -66,7 +66,7 @@ El pelotón entró a París por la tarde, recorriendo el Sena antes de llegar a 
 
 Las ocho vueltas finales al circuito de los Campos Elíseos, con el Arco del Triunfo iluminado por el sol de la tarde de julio, transcurrieron con la velocidad creciente habitual de cualquier final de Tour, mientras los equipos de sprint organizaban sus trenes para la disputa final de la única victoria de etapa que todavía estaba en juego.
 
-Santi, rodando en un grupo protegido por sus compañeros de equipo, sintió, en cada vuelta, el peso simbólico del recorrido: la misma avenida donde había soñado, de niño en San José de la Montaña, ver algún día a algún colombiano levantando los brazos, sin imaginar entonces que terminaría corriendo esa avenida cargando el segundo puesto de un Tour de Francia decidido por cuatro segundos, después de haber estado, catorce meses atrás, tirado en un terraplén de los Pirineos sin saber si volvería a competir jamás.
+Santi, rodando en un grupo protegido por sus compañeros de equipo, sintió, en cada vuelta, el peso simbólico del recorrido: la misma avenida donde había soñado, de niño en San José de la Montaña, ver algún día a algún colombiano levantando los brazos, sin imaginar entonces que terminaría corriendo esa avenida cargando el segundo puesto de un Tour de Francia decidido por cuatro segundos, después de haber estado, dos años atrás, tirado en un terraplén de los Pirineos sin saber si volvería a competir jamás.
 
 ---
 
@@ -82,19 +82,19 @@ Van der Poel, celebrando su segunda victoria de etapa del Tour, dedicó unas pal
 
 La ceremonia de podio, organizada con la pompa tradicional del Tour de Francia, reunió a Pogačar, Santi y Remco en el escenario instalado frente al Arco del Triunfo, con la Marsellesa sonando de fondo antes de que el himno esloveno resonara para celebrar al campeón.
 
-— Tadej Pogačar —anunció el speaker oficial, en francés primero y después en inglés—. Eslovenia. Ganador del Tour de Francia 2026, por el margen más pequeño en la historia moderna de la carrera contra un rival de este nivel.
+— Tadej Pogačar —anunció el speaker oficial, en francés primero y después en inglés—. Eslovenia. Ganador del Tour de Francia 2026, por cuatro segundos.
 
 Pogačar subió al escalón más alto del podio con una emoción que no intentó disimular, levantando la copa de campeón hacia el cielo de París con una gratitud visible incluso desde las últimas filas del público congregado.
 
 — ¿Qué significa este Tour, comparado con los anteriores? —le preguntó un periodista, en la rueda de prensa posterior a la ceremonia.
 
-— Significa que encontré, finalmente, a alguien capaz de llevarme a mi límite absoluto, carrera tras carrera —dijo Pogačar—. Gané, pero por cuatro segundos. Eso vale más que cualquiera de mis victorias anteriores, más cómodas en el margen final.
+— Significa que encontré, finalmente, a alguien capaz de llevarme a mi límite absoluto, carrera tras carrera —dijo Pogačar—. Gané, pero por cuatro segundos. Eso vale más que cualquiera de las victorias cómodas.
 
 ---
 
-Santi, en el segundo escalón del podio, recibió su propia ovación, quizás más intensa incluso que la del campeón, con el público reconociendo la magnitud de la historia que representaba: catorce meses después de un accidente que había amenazado con terminar su carrera, Santi terminaba subcampeón del Tour de Francia, a cuatro segundos de la gloria completa.
+Santi, en el segundo escalón del podio, recibió su propia ovación, quizás más intensa incluso que la del campeón, con el público reconociendo la magnitud de la historia que representaba: dos años después de un accidente que había amenazado con terminar su carrera, Santi terminaba subcampeón del Tour de Francia, a cuatro segundos de la gloria completa.
 
-— Santiago Reyes Cardona —anunció el speaker—. Colombia. Segundo lugar, por el margen más pequeño posible.
+— Santiago Reyes Cardona —anunció el speaker—. Colombia. Segundo lugar, a cuatro segundos.
 
 El público coreó su nombre con una intensidad que sorprendió incluso a los organizadores del evento, en un reconocimiento que trascendía por completo el resultado numérico de la clasificación general.
 
@@ -102,17 +102,17 @@ El público coreó su nombre con una intensidad que sorprendió incluso a los or
 
 En la rueda de prensa posterior, un periodista colombiano, con la voz visiblemente afectada por la emoción del momento, hizo la pregunta que resumía el sentimiento de todo un país.
 
-— ¿Qué significa este segundo lugar, comparado con lo que representaba hace catorce meses simplemente volver a competir?
+— ¿Qué significa este segundo lugar, comparado con lo que representaba hace dos años simplemente volver a competir?
 
 Santi se tomó un momento largo antes de responder, con los ojos húmedos que no intentó esconder frente a las cámaras.
 
-— Hace catorce meses, no sabía si iba a volver a subir a una bicicleta —dijo, finalmente—. Hoy, subí al podio de los Campos Elíseos, después de haber corrido el Tour de Francia más parejo de la historia reciente, perdiendo por el margen más pequeño posible ante el mejor corredor del mundo. Si alguien me hubiera dicho esto hace un año y medio, no le hubiera creído ni una palabra.
+— Hace dos años, no sabía si iba a volver a subir a una bicicleta —dijo, finalmente—. Hoy, subí al podio de los Campos Elíseos, después de haber corrido el Tour de Francia más parejo de la historia reciente, perdiendo por cuatro segundos ante el mejor corredor del mundo. Si alguien me hubiera dicho esto hace un año y medio, no le hubiera creído ni una palabra.
 
 — ¿Hay lugar para la decepción, en un resultado así? —insistió el periodista.
 
 — Un poco, siempre hay un poco —admitió Santi, con honestidad—. Cuatro segundos duelen, no lo voy a negar. Pero la decepción convive, sin ningún conflicto, con el orgullo más grande que sentí en toda mi carrera. Las dos cosas son ciertas al mismo tiempo, y estoy en paz con eso.
 
-Un periodista esloveno, aprovechando la presencia de ambos corredores en la misma mesa, preguntó a Pogačar si consideraba que este Tour marcaba el inicio de una rivalidad que iba a definir el ciclismo de los próximos años.
+Un periodista esloveno, aprovechando la presencia de ambos corredores en la misma mesa, preguntó a Pogačar si creía que a esa rivalidad, que llevaba ya seis años definiendo el ciclismo, todavía le quedaban varios más.
 
 — Sinceramente, espero que sí —dijo Pogačar, sin dudarlo—. Corrí contra grandes campeones en mi carrera, pero nunca sentí una presión tan constante, etapa tras etapa, como la que sentí este año contra Santiago. Eso me hace mejor corredor. Ojalá se repita muchas veces más.
 
@@ -124,7 +124,7 @@ Un periodista esloveno, aprovechando la presencia de ambos corredores en la mism
 
 En la cabina de RTVE, instalada por última vez esa edición frente al Arco del Triunfo, los dos comentaristas cerraban la transmisión con el tono más solemne que habían usado en las tres semanas anteriores.
 
-*— Tres semanas, y todavía cuesta creer lo que presenciamos. Un Tour de Francia decidido por cuatro segundos, con un colombiano que catorce meses atrás estaba luchando por su vida en un hospital de Tarbes, terminando segundo, a centímetros de la gloria completa.*
+*— Tres semanas, y todavía cuesta creer lo que presenciamos. Un Tour de Francia decidido por cuatro segundos, con un colombiano que dos años atrás estaba luchando por su vida en un hospital de Tarbes, terminando segundo, a centímetros de la gloria completa.*
 
 *— Y hay que decirlo sin ninguna exageración: este fue, probablemente, el Tour de Francia más grande que este deporte presenció en generaciones. No por el resultado final, sino por todo lo que representó el camino hasta llegar ahí.*
 
@@ -142,7 +142,7 @@ Esa noche, en el hotel de París, con la plata del subcampeonato todavía sobre 
 
 Hernando, del otro lado de la pantalla, abrió el cuaderno de tapas gastadas que ya casi no tenía páginas en blanco, y escribió, con la letra más firme que había usado en mucho tiempo:
 
-*26 de julio de 2026. París. Tour de Francia terminado: segundo lugar, a cuatro segundos del primero, el margen más pequeño posible. Catorce meses atrás, no sabíamos si iba a volver a correr. Hoy, corrió el Tour más grande de su vida, y de la historia reciente de este deporte. No ganamos el amarillo. Ganamos algo mucho más grande: la certeza de que no hay techo para lo que este muchacho puede lograr, cuando decide no rendirse.*
+*26 de julio de 2026. París. Tour de Francia terminado: segundo lugar, a cuatro segundos del primero, los mismos cuatro con los que lo ganó en 2023. Dos años atrás, no sabíamos si iba a volver a correr. Hoy, corrió el Tour más grande de su vida, y de la historia reciente de este deporte. No ganamos el amarillo. Ganamos algo mucho más grande: la certeza de que no hay techo para lo que este muchacho puede lograr, cuando decide no rendirse.*
 
 ---
 
@@ -180,6 +180,6 @@ En algún lugar de Laureles, mucho después de que la celebración del gimnasio 
 
 — Segundo lugar —murmuró, en voz baja, para sí mismo, en la casa ya vacía—. Y el primer lugar en todo lo que de verdad importa.
 
-Cerró el cuaderno con cuidado, apagó la luz del living, y se fue a dormir con la misma certeza tranquila que había cargado durante los últimos catorce meses: que pasara lo que pasara de ahora en adelante, en cualquier carretera del mundo, su hijo ya había ganado, para siempre, la carrera más importante de todas.
+Cerró el cuaderno con cuidado, apagó la luz del living, y se fue a dormir con la misma certeza tranquila que había cargado durante los últimos dos años: que pasara lo que pasara de ahora en adelante, en cualquier carretera del mundo, su hijo ya había ganado, para siempre, la carrera más importante de todas.
 
 ---

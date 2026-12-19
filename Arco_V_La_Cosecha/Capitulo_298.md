@@ -190,7 +190,7 @@ Esa noche, en el hotel al pie de los Alpes, Santi encontró un momento de calma 
 
 Mariana le tomó la mano, sin decir nada más, mientras afuera, los Alpes esperaban en silencio, indiferentes a la magnitud de lo que estaba a punto de decidirse en sus laderas durante los días siguientes.
 
-— ¿Sabés qué pensé, mientras entrábamos a Chambéry esta tarde? —dijo Santi, rompiendo el silencio un momento después—. Que hace catorce meses no sabía si iba a volver a ver montañas así desde una bicicleta, en vez de desde una cama de hospital.
+— ¿Sabés qué pensé, mientras entrábamos a Chambéry esta tarde? —dijo Santi, rompiendo el silencio un momento después—. Que hace dos años no sabía si iba a volver a ver montañas así desde una bicicleta, en vez de desde una cama de hospital.
 
 — Y ahora estás acá, a punto de pelear un Tour de Francia en esas mismas montañas —dijo Mariana—. Es difícil de creer, incluso para mí, que estuve presente en cada paso del camino.
 

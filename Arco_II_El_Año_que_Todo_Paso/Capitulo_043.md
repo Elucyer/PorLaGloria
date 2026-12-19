@@ -3,7 +3,7 @@
 ### Capítulo 43 — El volcán (Caltanissetta–Etna, 10 de mayo de 2018)
 
 *Giro de Italia 2018 — Etapa 6. Caltanissetta → Etna.*
-*162 km. Ascenso final al Etna (Osservatorio Astrofisico): 16 km, último tramo de 300 m al 9%.*
+*164 km. Ascenso final al Etna (Osservatorio Astrofisico): 16 km, último tramo de 300 m al 9%.*
 
 ---
 
@@ -15,7 +15,7 @@ El techo del hotel era blanco. El ventilador giraba sin hacer ruido.
 
 Hoy era el Etna.
 
-No lo dijo en voz alta. No lo pensó con palabras — fue más parecido a un peso en el pecho, no desagradable, del tipo que indica que algo que lleva tiempo esperando está a punto de ocurrir. Llevaba dieciséis años en una bicicleta. Llevaba cuatro años subiendo los puertos antioqueños antes del amanecer. Llevaba un año y medio en equipos profesionales, con las clásicas y la Vuelta al País Vasco y el Critérium de Dauphiné y el nombre de cada puerto de cada gran vuelta que había estudiado en videos de YouTube en la habitación de La América mientras Ospina fumaba en el umbral de la puerta y decía, sin apartar los ojos de la pantalla: *ese día, que no se te olvide, ese día sí vas a saber para qué viniste al mundo*.
+No lo dijo en voz alta. No lo pensó con palabras — fue más parecido a un peso en el pecho, no desagradable, del tipo que indica que algo que lleva tiempo esperando está a punto de ocurrir. Llevaba una vida en una bicicleta. Llevaba cuatro años subiendo los puertos antioqueños antes del amanecer. Llevaba cuatro meses en un equipo europeo, con el frío de Flandes todavía en los huesos, y el nombre de cada puerto de cada gran vuelta que había estudiado en videos de YouTube en la habitación de La América mientras Ospina fumaba en el umbral de la puerta y decía, sin apartar los ojos de la pantalla: *ese día, que no se te olvide, ese día sí vas a saber para qué viniste al mundo*.
 
 Ese día era hoy.
 
@@ -27,7 +27,7 @@ Se levantó. Fue al baño. Se lavó la cara con agua fría.
 
 Hernando Reyes había puesto el despertador a medianoche.
 
-El apartamento del segundo piso en el barrio de Laureles tenía la ventana del comedor abierta — era mayo, que en Medellín era temporada de lluvias, y la lluvia de la tarde había dejado el aire limpio y fresco y oliendo a tierra mojada. Hernando se había acostado a las nueve sabiendo que no iba a dormir bien — no con la carrera, no con el día que era hoy — y a las doce menos diez ya estaba despierto, mirando el techo con la misma paciencia de hombre que ha aprendido a esperar cosas que importan.
+El apartamento del cuarto piso en el barrio de Laureles tenía la ventana del comedor abierta — era mayo, que en Medellín era temporada de lluvias, y la lluvia de la tarde había dejado el aire limpio y fresco y oliendo a tierra mojada. Hernando se había acostado a las nueve sabiendo que no iba a dormir bien — no con la carrera, no con el día que era hoy — y a las doce menos diez ya estaba despierto, mirando el techo con la misma paciencia de hombre que ha aprendido a esperar cosas que importan.
 
 Se levantó. Fue a la cocina. Puso agua a calentar.
 
@@ -61,7 +61,7 @@ Asintieron.
 
 —Clarke.
 
-El irlandés levantó los ojos del café.
+El australiano levantó los ojos del café.
 
 —Vos rodás a tu aire en la subida. Sin obligación de equipo. Si estás bien a los diez, subís.
 
@@ -109,7 +109,7 @@ En el kilómetro ciento treinta y cinco, la carretera giró hacia el norte y el 
 
 Santi lo había visto en fotos. No preparaba para la realidad.
 
-No era una montaña en el sentido habitual de la palabra — no era los Andes, que subían en pared desde los valles y te miraban desde arriba. Era un volcán: una silueta cónica que nacía desde el nivel del mar y llegaba a tres trescientos metros de altura con una simetría que la naturaleza raramente produce, con la cima truncada por la caldera y la columna de humo blanco que subía despacio en el aire quieto de la tarde siciliana. El volcán estaba vivo. Eso no era metáfora — el humo era vapor geotérmico real, la caldera era activa, y había algo en esa columna blanca sobre el azul del cielo mediterráneo que hacía que los vatios y los tiempos parciales y la clasificación general parecieran, por un momento, exactamente lo que eran: cosas muy pequeñas en un lugar muy antiguo.
+No era una montaña en el sentido habitual de la palabra — no era los Andes, que subían en pared desde los valles y te miraban desde arriba. Era un volcán: una silueta cónica que nacía desde el nivel del mar y llegaba a tres mil trescientos metros de altura con una simetría que la naturaleza raramente produce, con la cima truncada por la caldera y la columna de humo blanco que subía despacio en el aire quieto de la tarde siciliana. El volcán estaba vivo. Eso no era metáfora — el humo era vapor geotérmico real, la caldera era activa, y había algo en esa columna blanca sobre el azul del cielo mediterráneo que hacía que los vatios y los tiempos parciales y la clasificación general parecieran, por un momento, exactamente lo que eran: cosas muy pequeñas en un lugar muy antiguo.
 
 Santi lo miró.
 
@@ -149,7 +149,7 @@ Chaves fue con él. Inmediato, sin dudar — los dos corredores del Mitchelton q
 
 Pinot tardó cuatro segundos en reaccionar. Luego fue.
 
-Froome respondió. Landa, su gregario de montaña, lo llevó al frente.
+Froome respondió. Poels, su gregario de montaña, lo llevó al frente.
 
 Santi miró a Verstraeten.
 
@@ -157,7 +157,7 @@ Verstraeten pedaleaba. Cara concentrada, mandíbula apretada, ritmo constante. N
 
 —Ferretti — dijo Santi por el pinganillo —. Yates atacó. Froome lo sigue. Pieter está en el segundo grupo.
 
-—Visto desde la moto. ¿Pieter?
+—Visto. ¿Pieter?
 
 La pregunta era para Verstraeten.
 
@@ -171,13 +171,13 @@ Durante dos kilómetros.
 
 ---
 
-*Transmisión Eurosport, 7:48 a.m., etapa 6*
+*Transmisión Eurosport, 8:08 a.m., etapa 6*
 
 —¡Ataque de Yates! ¡Simon Yates ataca en el kilómetro ocho de la subida al Etna! Chaves se va con él, Froome responde, y el grupo de cabeza se está fracturando, señores — esto es lo que todos esperaban, la primera gran explosión del Giro 2018. Yates tiene quince metros, veinte metros ya sobre el segundo grupo—
 
 Hernando había dejado el café en la mesa. Estaba de pie delante del televisor sin haberse dado cuenta de cuándo se había levantado.
 
-—En el grupo que queda atrás podemos ver a Verstraeten, el líder del Élan Cycliste, que parece estar pasando un momento complicado — y a su lado, con el maillot blanco del joven más clasificado, está el colombiano Reyes, que lleva ocho kilómetros subiendo el Etna sin haber dado señales de sufrimiento—
+—En el grupo que queda atrás podemos ver a Verstraeten, el líder del Élan Cycliste, que parece estar pasando un momento complicado — y a su lado, con el maillot blanco y azul del equipo, está el colombiano Reyes, que lleva ocho kilómetros subiendo el Etna sin haber dado señales de sufrimiento—
 
 Hernando buscó en la pantalla el número de carrera de su hijo.
 
@@ -249,7 +249,7 @@ Empujó.
 
 ---
 
-*Canal Internacional — 8:09 a.m.*
+*Canal Internacional — 8:19 a.m.*
 
 —¡Esperen un momento! ¡Hay un corredor detrás del grupo de Yates que está remontando solo! Riccardo, ¿qué número es ese corredor?
 
@@ -273,11 +273,11 @@ Los vio.
 
 No en el tramo recto —los vio en el siguiente giro de la carretera, a doscientos metros, en el instante en que la curva se abría y el asfalto quedaba visible por tres segundos antes de curvarse de nuevo. Tres figuras. El verde de Mitchelton de Yates y Chaves. El negro del Sky de Froome. A doscientos metros.
 
-Santi calculó en el cuerpo, no en la cabeza: era una distancia real pero había seis kilómetros y el cuerpo le decía que podía.
+Santi calculó en el cuerpo, no en la cabeza: era una distancia real pero quedaban tres kilómetros y el cuerpo le decía que podía.
 
 El cuerpo también empezó a decir otra cosa.
 
-Siempre pasaba. Ospina lo había nombrado muchas veces: *el momento en que el cuerpo hace una propuesta*. La propuesta era razonable desde el punto de vista biológico: llevas catorce kilómetros de subida a altitud, llevas ciento sesenta y dos kilómetros de carrera, el ácido láctico está en el umbral, la glucosa en la sangre está cayendo, y la propuesta del cuerpo es simple: *hasta aquí. Aquí es suficiente. Ya hiciste suficiente.*
+Siempre pasaba. Ospina lo había nombrado muchas veces: *el momento en que el cuerpo hace una propuesta*. La propuesta era razonable desde el punto de vista biológico: llevas trece kilómetros de subida, llevas ciento sesenta y uno de carrera, el ácido láctico está en el umbral, la glucosa en la sangre está cayendo, y la propuesta del cuerpo es simple: *hasta aquí. Aquí es suficiente. Ya hiciste suficiente.*
 
 Santi conocía esa conversación desde los doce años en San José de la Montaña, desde las subidas al cerro detrás del colegio con la bicicleta oxidada de su padre, desde el Alto de Minas antes del amanecer con la niebla en la cara y nadie mirando. No era una conversación nueva. Y la respuesta tampoco.
 
@@ -289,13 +289,13 @@ Kilómetro catorce.
 
 —Santi — dijo Ferretti —. Yates a diez segundos. Chaves está flojando. Froome se mantiene.
 
-Diez segundos. En llano, diez segundos son una eternidad. En montaña, con estos porcentajes, con estas piernas, son cien metros.
+Diez segundos. En llano, diez segundos son una eternidad. En montaña, con estos porcentajes, con estas piernas, son cincuenta metros.
 
-Cien metros es lo que hay entre lo que pasó y lo que pasó.
+Cincuenta metros es lo que cabe entre lo que pudo pasar y lo que pasó.
 
 ---
 
-*Señal internacional — Eurosport España, 8:22 de la mañana (hora Colombia)*
+*Señal internacional — Eurosport España, 8:26 de la mañana (hora Colombia)*
 
 —¡Cinco segundos! ¡Riccardo, son cinco segundos los que separan a Reyes del grupo de Yates! ¡Y quedan dos kilómetros para la cima del Etna!
 
@@ -315,7 +315,7 @@ Los últimos cuatrocientos metros de la subida al Etna, antes del Osservatorio A
 
 Santi llegó a la rampa a cuatro segundos de Yates.
 
-En la rampa, los cuatro segundos se hicieron dos. En los dos segundos no estaba la victoria — estaban las piernas que todavía respondían cuando el cerebro mandaba la señal, estaba Ospina en La América con su café tibio, estaban cuatro años de subir el Alto de Minas en la oscuridad, estaba Hernando Reyes en el sofá de Laureles que no sabía que su hijo estaba a dos segundos de los mejores escaladores del mundo en el volcán más famoso de Italia.
+En la rampa, los cuatro segundos se hicieron dos. En los dos segundos no estaba la victoria — estaban las piernas que todavía respondían cuando el cerebro mandaba la señal, estaba Ospina en La América con su café tibio, estaban cuatro años de subir el Alto de Minas en la oscuridad, estaba Hernando Reyes de pie en la sala de Laureles, viendo con el retraso del satélite lo que las piernas de su hijo ya sabían.
 
 Dos segundos.
 
@@ -329,7 +329,7 @@ No había análisis. No había cálculo. Era el instinto puro del competidor que
 
 Los pasó.
 
-Los pasó por cinco metros — cinco metros que en el cronómetro iban a aparecer como cinco segundos, que en la historia del ciclismo iban a aparecer como la diferencia entre ganar y no ganar, que en el cuerpo de Santi en ese momento no eran ni cinco metros ni cinco segundos sino simplemente el otro lado de la línea roja pintada en el asfalto.
+Los pasó, y cuando Yates entendió que no y dejó de pedalear, lo que quedó entre los dos fueron treinta metros — treinta metros que en el cronómetro iban a aparecer como cinco segundos, que en la historia del ciclismo iban a aparecer como la diferencia entre ganar y no ganar, que en el cuerpo de Santi en ese momento no eran ni treinta metros ni cinco segundos sino simplemente el otro lado de la línea roja pintada en el asfalto.
 
 Cruzó.
 
@@ -375,7 +375,7 @@ Santi desmontó. Alguien le puso una botella. Otro le tiró la manta de aluminio
 
 Miró el paisaje por primera vez desde que había empezado la subida.
 
-Sicilia abajo. El Mediterráneo oriental al fondo — azul-verde en la luz de las cinco de la tarde, con la línea del horizonte perfectamente horizontal como si alguien la hubiera dibujado con regla. Las faldas del volcán bajando hacia los campos amarillos y los olivos y los muretes de piedra. Y arriba, detrás de donde estaba parado, el cráter que seguía humeando con la indiferencia de lo que existe hace cuatro mil años y va a seguir existiendo mucho después de que este deporte y estos números y estas clasificaciones sean historia arqueológica.
+Sicilia abajo. El Mediterráneo oriental al fondo — azul-verde en la luz blanca de la media tarde, con la línea del horizonte perfectamente horizontal como si alguien la hubiera dibujado con regla. Las faldas del volcán bajando hacia los campos amarillos y los olivos y los muretes de piedra. Y arriba, detrás de donde estaba parado, el cráter que seguía humeando con la indiferencia de lo que existe desde antes de que hubiera alguien para mirarlo y va a seguir existiendo mucho después de que este deporte y estos números y estas clasificaciones no le importen a nadie.
 
 Diez segundos mirando.
 
@@ -383,7 +383,7 @@ Luego llegó Yates. El inglés lo miró una vez — no con hostilidad, sino con 
 
 Luego llegó Froome.
 
-Froome no lo miró. Froome ya estaba hablando por el pinganillo con su equipo — la voz baja, profesional, repasando algo sobre los tiempos parciales del día siguiente, como si el podio de etapa que tenía detrás fuera un dato más en una hoja de cálculo y no un volcán siciliano que acababa de escupir a un debutante de dieciocho años directo a la portada de todos los periódicos de Europa. No era desdén. Era la economía de un hombre que llevaba quince años en el pelotón y que había aprendido, mucho antes de que Santi naciera, que la energía que se gasta mirando a los rivales es energía que no se recupera para la etapa siguiente. Froome desmontó, le entregó la bicicleta al mecánico sin mirarla, y caminó hacia el autobús del Sky con la misma cadencia exacta con la que subía un puerto: ni un paso más rápido de lo necesario.
+Froome no lo miró. Froome ya estaba hablando por el pinganillo con su equipo — la voz baja, profesional, repasando algo sobre los tiempos parciales del día siguiente, como si el podio de etapa que tenía detrás fuera un dato más en una hoja de cálculo y no un volcán siciliano que acababa de escupir a un debutante de dieciocho años directo a la portada de todos los periódicos de Europa. No era desdén. Era la economía de un hombre que llevaba quince años en el pelotón y que había aprendido, cuando Santi todavía iba al colegio en San José, que la energía que se gasta mirando a los rivales es energía que no se recupera para la etapa siguiente. Froome desmontó, le entregó la bicicleta al mecánico sin mirarla, y caminó hacia el autobús del Sky con la misma cadencia exacta con la que subía un puerto: ni un paso más rápido de lo necesario.
 
 Ferretti llegó en el coche cinco minutos después.
 
@@ -399,7 +399,7 @@ Una palabra italiana y una mano en el hombro. No hacía falta nada más.
 
 ---
 
-La zona mixta estaba montada al pie de la rampa de llegada, detrás de las vallas de publicidad, en una explanada de roca volcánica donde la organización había colocado micrófonos y cámaras en una hilera de tres metros que los corredores atravesaban en orden inverso a su clasificación. Santi llegó el primero.
+La zona mixta estaba montada al pie de la rampa de llegada, detrás de las vallas de publicidad, en una explanada de roca volcánica donde la organización había colocado micrófonos y cámaras en una hilera de tres metros que los corredores atravesaban en el orden en que habían llegado. Santi llegó el primero.
 
 No sabía muy bien cómo se manejaba eso.
 
@@ -493,9 +493,9 @@ Ospina respondió al segundo timbre.
 
 —Santi.
 
-—Lo vi — dijo Santi.
+—¿Lo vio?
 
-—Lo vi — repitió Ospina. La misma pausa de siempre antes de la pregunta técnica —. ¿Cómo estaban las piernas?
+—Lo vi —dijo Ospina. La misma pausa de siempre antes de la pregunta técnica—. ¿Cómo estaban las piernas?
 
 —Llegué al pie de la subida con las piernas del kilómetro uno.
 
@@ -535,7 +535,7 @@ Lo cerró. Apagó la luz.
 
 Afuera, invisible en la oscuridad pero presente como una respiración de fondo, el Etna seguía humeando.
 
-En Medellín, a las nueve y media de la mañana hora local, Hernando Reyes apagó el televisor y se fue a la cama.
+En Medellín, donde apenas era media tarde, Hernando Reyes llevaba horas con el televisor apagado y el teléfono encima de la mesa, al alcance de la mano. No había dormido.
 
 No llamó a su hijo.
 

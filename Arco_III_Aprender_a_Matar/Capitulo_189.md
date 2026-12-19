@@ -8,7 +8,7 @@
 
 ---
 
-Hernando llevaba el cuaderno desde el año del primer Giro de Santi — el Giro 2019, el año del Stelvio, el año que en el cuaderno de Hernando tenía una página entera y en todas las páginas siguientes había un espacio en blanco después de la fecha, como si las cosas que pasaban ese año necesitaran más espacio del que el cuaderno podía dar.
+Hernando llevaba el cuaderno desde el año del primer Giro que ganó Santi — el de 2019, el año del Stelvio, el año que en el cuaderno de Hernando tenía una página entera y en todas las páginas siguientes había un espacio en blanco después de la fecha, como si las cosas que pasaban ese año necesitaran más espacio del que el cuaderno podía dar.
 
 El cuaderno no era azul. Era verde — el color del cuaderno cuadriculado que en la librería del barrio costaba dos mil pesos y que Hernando usaba para todo: las cuentas de la casa, los turnos en la clínica donde hacía terapia física, las notas de los paseos en bicicleta. En algún momento, sin que hubiera una decisión consciente de separar las cosas, la mitad derecha del cuaderno se había convertido en el registro de la carrera de Santi y la mitad izquierda había seguido siendo todo lo demás.
 

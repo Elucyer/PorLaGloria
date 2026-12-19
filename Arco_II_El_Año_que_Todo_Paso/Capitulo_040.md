@@ -12,13 +12,13 @@
 
 El autobús salió del hotel a las siete y diez de la mañana.
 
-Eran once corredores y cuatro miembros del staff, más los dos mecánicos que fueron por separado en la furgoneta con las bicicletas. El trayecto desde el hotel Sheraton hasta el área de salida de la contrarreloj duraba doce minutos, pero Duchêne siempre llegaba treinta antes —costumbre de los directores que aprendieron a correr en una época en que las cosas fallaban con más regularidad y el tiempo de margen era la diferencia entre salir y no salir.
+Eran ocho corredores y cuatro miembros del staff, más los dos mecánicos que fueron por separado en la furgoneta con las bicicletas. El trayecto desde el hotel Sheraton hasta el área de salida de la contrarreloj duraba doce minutos, pero Duchêne siempre llegaba treinta antes —costumbre de los directores que aprendieron a correr en una época en que las cosas fallaban con más regularidad y el tiempo de margen era la diferencia entre salir y no salir.
 
 Santi ocupó el asiento de la segunda fila del lado izquierdo, el de siempre. Verstraeten delante. Clarke a su derecha, con los auriculares puestos pero sin música —tenía esa costumbre: los auriculares como señal de que no quería que nadie le hablara antes de una carrera, aunque en el fondo siempre escuchaba.
 
 El autobús olía a aceite de cadena y a café del termo que Marek había llenado en el desayuno.
 
-Santi miró por la ventanilla. Las calles de Jerusalén a las siete de la mañana eran distintas de como las había visto la tarde anterior —más vacías, más pálidas, con esa luz blanca del Mediterráneo en las piedras que hacía todo parecer hecho de la misma materia. Pasaron junto al Muro —el Kotel— a tres cuadras de distancia, y Santi pensó en el papel doblado que había dejado en una grieta dos días antes, con las tres palabras que no le había dicho a nadie.
+Santi miró por la ventanilla. Las calles de Jerusalén a las siete de la mañana eran distintas de como las había visto la tarde anterior —más vacías, más pálidas, con esa luz blanca del Mediterráneo en las piedras que hacía todo parecer hecho de la misma materia. Pasaron junto al Muro —el Kotel— a tres cuadras de distancia, y Santi pensó en el papel doblado que había dejado en una grieta la víspera, con las tres palabras que no le había dicho a nadie.
 
 El autobús se detuvo.
 
@@ -58,9 +58,9 @@ Con Santi hablaba en español.
 
 No era un español perfecto —tenía el acento italiano que convertía las erres en dobles y las eses en algo más abierto— pero era funcional y era el gesto que Santi había aprendido a reconocer: que Ferretti hablaba español con él porque quería que las cosas llegaran sin filtro.
 
-Se quedó de pie en el pasillo del autobús y miró a los once corredores uno por uno. No llevaba notas.
+Se quedó de pie en el pasillo del autobús y miró a los ocho corredores uno por uno. No llevaba notas.
 
-—Hoy —dijo— nadie corre el Giro. Hoy hacemos una contrarreloj de diez kilómetros en una ciudad que no conocemos, con adoquines en los primeros dos kilómetros y viento en el cinco y el seis, y lo que necesitamos de esta tarde es llegar a la furgoneta con las dos piernas buenas. Miró la primera fila. Pieter.
+—Hoy —dijo— nadie corre el Giro. Hoy hacemos una contrarreloj de diez kilómetros en una ciudad que no conocemos, con adoquines en los primeros dos kilómetros y viento en el cinco y el seis, y lo que necesitamos de esta tarde es llegar a la furgoneta con las dos piernas buenas. —Miró la primera fila—. Pieter.
 
 Verstraeten levantó la cabeza.
 
@@ -100,7 +100,7 @@ El autobús volvió a moverse.
 
 ---
 
-El área de calentamiento estaba en una plaza detrás del edificio de la Knesset, cerrada al tráfico desde las nueve de la mañana, con los rodillos de cada equipo alineados en orden y los mecánicos con los bidones y los ventiladores portátiles para el calor. Santi llegó a su rodillo a las once y cuarenta y cinco, se montó, y empezó el protocolo de calentamiento que Ospina le había diseñado cuando todavía estaba en el Rionegro: veinte minutos suave, diez minutos de acelerones cortos de treinta segundos, cinco minutos suave, pausa, cinco minutos de esfuerzo al noventa por ciento. Nada más. La contrarreloj hacía el resto.
+El área de calentamiento estaba en una plaza detrás del edificio de la Knesset, cerrada al tráfico desde las nueve de la mañana, con los rodillos de cada equipo alineados en orden y los mecánicos con los bidones y los ventiladores portátiles para el calor. Santi llegó a su rodillo a las once y cuarenta y cinco, se montó, y empezó el protocolo de calentamiento que Ospina le había diseñado cuando todavía corría en Antioquia: veinte minutos suave, diez minutos de acelerones cortos de treinta segundos, cinco minutos suave, pausa, cinco minutos de esfuerzo al noventa por ciento. Nada más. La contrarreloj hacía el resto.
 
 A las catorce y cincuenta, cuando faltaba veinte minutos para su salida, Ferretti llegó junto al rodillo.
 
@@ -164,7 +164,7 @@ Aceleró.
 
 El viento cruzado llegó en el kilómetro cinco, exactamente donde Duchêne había dicho. No fue violento —dieciséis kilómetros por hora de costado no son suficientes para desestabilizar una bicicleta de contrarreloj en manos de alguien que sabe cómo inclinarse— pero eran suficientes para ralentizar, y Santi sintió en las piernas la diferencia de vatios necesarios para mantener la velocidad contra el viento lateral.
 
-—Kilómetro seis —dijo Ferretti en el pinganillo—. Siete minutos y ocho. Bien. Tres kilómetros. No te muevas del asiento.
+—Kilómetro seis —dijo Ferretti en el pinganillo—. Ocho minutos y ocho. Bien. Tres kilómetros. No te muevas del asiento.
 
 Tres kilómetros. En una contrarreloj de diez kilómetros, tres kilómetros son eternos o son nada, dependiendo de si el ácido láctico ya llegó o todavía no. En Santi no había llegado todavía —sentía las piernas llenas, no vacías, que era el estado que Ospina llamaba "el borde correcto": el punto donde se puede dar más sin que el cuerpo lo pague antes de la meta.
 
@@ -180,9 +180,9 @@ El cronómetro dijo: **12'51"**
 
 ---
 
-Dumoulin llegó cuarenta minutos después.
+Dumoulin salió el último, dos horas después.
 
-Santi lo vio en la pantalla del autobús: el holandés en la rampa, la salida perfecta, el pelotón de Sunweb alrededor aplaudiendo. Y luego el tiempo final, en el letrero digital de la llegada:
+Santi lo vio en la pantalla del autobús: el holandés en la rampa, la salida perfecta, la gente de Sunweb alrededor aplaudiendo. Y luego el tiempo final, en el letrero digital de la llegada:
 
 **11'28"**
 
@@ -198,7 +198,7 @@ Y debajo, en una línea separada:
 
 ---
 
-Esa noche llamó a su padre a las nueve y media hora local. Las dos y media en Medellín.
+Esa noche llamó a su padre a las nueve y media hora local. La una y media de la tarde en Medellín.
 
 Hernando respondió al primer timbre, lo que significaba que había estado esperando.
 
@@ -232,7 +232,7 @@ Hernando hizo los números.
 
 —Cuarenta grados.
 
-Hernando Reyes consideró esto desde Medellín, donde en ese momento debía estar treinta grados.
+Hernando Reyes consideró esto desde Medellín, donde a esa hora debía hacer veintiocho grados.
 
 —Tomá mucho líquido.
 

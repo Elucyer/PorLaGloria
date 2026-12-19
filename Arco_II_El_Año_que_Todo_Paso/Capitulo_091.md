@@ -56,11 +56,11 @@ La pasta del desayuno. El café. La fruta. El silencio eficiente de los desayuno
 
 Ferretti habló a las siete y cuarenta.
 
-— Hoy — dijo — es el crono. Diecisiete kilómetros. El recorrido es técnico — sale de la Arena, cruza el Adige por el puente Pietra, el antiguo, el que han reconstruido cuatro veces en dos mil años, y vuelve por el corso Porta Nuova hasta el final delante de la Arena. — Pausa. — La salida de Santi es a las cuatro y dos. Roglič sale a las cuatro y once. Nibali a las cuatro y dieciséis. El tiempo de referencia para los especialistas del crono en este recorrido: veintiún minutos. El tiempo de referencia para Santi: veintitrés, veinticuatro.
+— Hoy — dijo — es el crono. Diecisiete kilómetros. El recorrido es técnico — sale de la Arena, cruza el Adige por el puente Pietra, el antiguo, el que han reconstruido cuatro veces en dos mil años, y vuelve por el corso Porta Nuova hasta el final delante de la Arena. — Pausa. — Roglič sale a las cuatro y diez. Nibali a las cuatro y trece. Santi cierra: cuatro y dieciséis. El último del Giro en salir. El tiempo de los especialistas en este recorrido: veintidós minutos. El nuestro: veintitrés y medio, si todo va bien.
 
 Santi escuchó.
 
-— Con un minuto y ocho sobre Nibali — continuó Ferretti — podemos perder hasta cuarenta segundos. Con dos y diez sobre Roglič, podemos perder hasta un minuto. Ambos márgenes. Si hacemos el crono normal — el crono que sabemos hacer — no hay ningún problema.
+— Con un minuto y ocho sobre Nibali — continuó Ferretti — podemos perder cuarenta segundos. Con dos y diez sobre Roglič, podemos perder más de un minuto. Vamos a saber lo que hicieron los dos antes de que crucemos la línea. Si hacemos el crono normal — el crono que sabemos hacer — no hay ningún problema.
 
 Ningún problema era la formulación más conservadora posible de lo que Ferretti quería decir, que era: *ganás el Giro*.
 
@@ -86,7 +86,7 @@ El anfiteatro romano de dos mil años que en el siglo segundo era el lugar donde
 
 Santi lo miró desde el coche.
 
-No era la primera vez que veía la Arena — había estado en Verona dos veces, una de turista con el equipo juvenil y otra en el Giro del año anterior cuando había llegado aquí en la posición que no era la primera. Pero verla esta mañana, con el sol de las ocho sobre la piedra romana y el recorrido del crono marcado con las flechas y las vallas sin montar todavía, tenía un peso diferente.
+No era la primera vez que veía la Arena — había pasado por Verona una vez, en marzo, en un reconocimiento de dos horas con lluvia. Pero verla esta mañana, con el sol de las ocho sobre la piedra romana y el recorrido del crono marcado con las flechas y las vallas sin montar todavía, tenía un peso diferente.
 
 *Aquí termina*, pensó Santi.
 
@@ -102,7 +102,7 @@ Era el último reconocimiento. El último de los veinte reconocimientos de las v
 
 El tiempo antes del crono.
 
-Los corredores de GC tenían la tarde libre hasta las dos, cuando empezaba el calentamiento. Era la paradoja del crono final: la carrera que más nervios producía era también la que más tiempo libre tenía antes de empezar.
+Los corredores de GC tenían el día libre hasta las dos y media, cuando empezaba el calentamiento. Era la paradoja del crono final: la carrera que más nervios producía era también la que más tiempo libre tenía antes de empezar.
 
 Santi pasó la mañana en la habitación.
 
@@ -114,7 +114,7 @@ Llevaba el libro desde Bolonia — el que había metido en la mochila la última
 
 No importaba de qué era el libro. Importaba que durante esas treinta páginas el cerebro hizo algo que no había podido hacer en veinte días: pensar en algo que no era la carrera.
 
-A las diez llamó a casa.
+A la una llamó a casa. Las seis de la mañana en Medellín: la hora en que su padre ya estaba en el balcón con el café.
 
 Nadie respondió.
 
@@ -138,29 +138,29 @@ El mensaje se envió. El doble check azul que indicaba recibido no llegó — el
 
 Santi dejó el teléfono en la mesa de noche.
 
-Pensó un momento en Ferretti — en la distracción de Ferretti en los últimos días, en el gesto del director mirando el teléfono con la expresión que no correspondía a los resultados de la carrera. Pensó en la pausa de Carmen en las llamadas de los últimos días. Pensó en la voz de Carmen anoche, más baja de lo normal, *mañana es Verona, mañana vamos a estar viendo*.
+*Mañana, cuando termines, te lo cuento todo.*
 
-No lo resolvió.
+Pensó en el pitido detrás de la voz de su madre. Pensó en la distracción de Ferretti de los últimos días, en el gesto del director mirando el teléfono con una expresión que no correspondía a los resultados de la carrera. Puso las dos cosas una al lado de la otra y no las juntó.
 
-No podía resolverlo desde aquí.
+Podía juntarlas. Ese era el problema.
 
-Lo cerró. Lo guardó en el mismo cajón donde había guardado las otras cosas que no podía resolver durante el Giro. El cajón estaba casi lleno. Después de Verona podía abrirlo.
+Las guardó en el mismo cajón donde había guardado lo demás durante el Giro. El cajón estaba casi lleno. Faltaban cuatro horas para poder abrirlo.
 
 Volvió al libro.
 
 ---
 
-El calentamiento en los rodillos empezó a las dos de la tarde en el espacio que el Giro había habilitado detrás de la zona de salida — el espacio de los camiones de los equipos con las tiendas de campaña y los rodillos y los mecánicos y los fisicoterapeuta y toda la logística específica de la mañana de un crono individual de tres semanas.
+El calentamiento en los rodillos empezó a las dos y media de la tarde en el espacio que el Giro había habilitado detrás de la zona de salida — el espacio de los camiones de los equipos con las tiendas de campaña y los rodillos y los mecánicos y los fisioterapeutas y toda la logística específica de la mañana de un crono individual de tres semanas.
 
-Santi se subió al rodillo a las dos y cinco.
+Santi se subió al rodillo a las tres menos veinte.
 
-Gilles ajustó el saddle. El mecánico Pieter verificó la bicicleta de crono — el cuadro aerodinámico, los apoyabrazos, el casco de punta, las ruedas con perfil de disco en la trasera y perfil profundo en la delantera. Era la bicicleta de los kilómetros contra el reloj, el instrumento diseñado para reducir la resistencia al viento al mínimo posible, la máquina donde el ser humano encima de ella era la única variable que el diseño no podía optimizar.
+Gilles ajustó el sillín. El mecánico Pieter verificó la bicicleta de crono — el cuadro aerodinámico, los apoyabrazos, el casco de punta, las ruedas con perfil de disco en la trasera y perfil profundo en la delantera. Era la bicicleta de los kilómetros contra el reloj, el instrumento diseñado para reducir la resistencia al viento al mínimo posible, la máquina donde el ser humano encima de ella era la única variable que el diseño no podía optimizar.
 
 Cuarenta minutos de calentamiento.
 
 Progresivos — del sesenta por ciento al ochenta, del ochenta al noventa, tres intervalos cortos al noventa y cinco para activar el sistema sin quemarlo antes de la salida. Duchêne al lado con el ordenador de análisis. Ferretti al lado de Duchêne mirando los números y sin decir nada porque los números estaban donde tenían que estar.
 
-A las tres y veinte, Santi bajó del rodillo.
+A las tres y veinticinco, Santi bajó del rodillo.
 
 — ¿Las piernas? — dijo Ferretti.
 
@@ -170,7 +170,7 @@ Era la respuesta de siempre. Pero Ferretti lo miró de una manera diferente a la
 
 — Bien — dijo Ferretti.
 
-Santi fue al vestuario del camión. Se puso el maillot de crono — el maillot aerodinámico de FCV-Procycling sin mangas, ajustado, con el nombre en la parte trasera y el número del dorsaL 1 que desde la etapa catorce llevaba como líder de la clasificación general. Se puso el casco. Verificó los guantes.
+Santi fue al vestuario del camión. Se puso la Maglia Rosa de crono — la versión de una sola pieza, ajustada como una segunda piel, con el dorsal pegado a la espalda. Se puso el casco. Verificó los guantes.
 
 En el espejo del vestuario del camión, la imagen del corredor de veintiún días de Giro que estaba a veinte minutos de subirse a la bicicleta por última vez.
 
@@ -196,13 +196,13 @@ Los arcos de la Arena de dos mil años.
 
 El pavimento de Verona ante él.
 
-Cuatro y dos de la tarde.
+Cuatro y dieciséis de la tarde.
 
 La señal.
 
 ---
 
-Los primeros cuatro kilómetros los hizo Santi en el tiempo que Duchêne había proyectado: cuatro minutos y cuarenta y ocho segundos. Ritmo de los especialistas del crono en el tramo técnico del centro histórico — las adoquinadas del puente Pietra donde las ruedas vibraban sobre la piedra romana y donde el paso de los siglos había dejado un pavimento perfectamente irregular que en la bicicleta de crono de veintiocho milímetros de ancho se sentía como una advertencia constante.
+Los primeros cuatro kilómetros los hizo Santi en el tiempo que Duchêne había proyectado: cinco minutos y veintiocho segundos. Buen ritmo para el tramo técnico del centro histórico — las adoquinadas del puente Pietra donde las ruedas vibraban sobre la piedra romana y donde el paso de los siglos había dejado un pavimento perfectamente irregular que en los tubulares de veinticinco milímetros se sentía como una advertencia constante.
 
 El puente Pietra sobre el Adige.
 
@@ -210,53 +210,53 @@ El río de Verona a ocho metros abajo — el agua del Adige en junio, verde oscu
 
 Duchêne, por el pinganillo:
 
-— Al tiempo de referencia. Sector uno: cuatro cuarenta y ocho.
+— Al tiempo de referencia. Sector uno: cinco veintiocho.
 
 Santi no respondió. Pedaleó.
 
 El kilómetro cinco, seis, siete — el tramo largo del Lungadige por la ribera norte del Adige, la carretera que seguía el río con la curva lenta del meandro y que en la bicicleta de crono, con el viento del noroeste favorable que Duchêne había calculado para esta tarde, producía la velocidad de los tramos aerodinámicos donde el corredor podía sentarse en los apoyabrazos y dejar que la máquina y el viento hicieran una parte del trabajo.
 
-La velocidad: sesenta y un kilómetros por hora.
+La velocidad: cincuenta y dos kilómetros por hora.
 
 El cuerpo al noventa y dos de los primeros siete kilómetros — el porcentaje real del crono donde el corredor guarda para el final, donde el noventa y dos en los primeros siete se convierte en noventa y seis en los últimos cinco.
 
 Duchêne:
 
-— Kilómetro siete: doce minutos y tres. Treinta y dos segundos adelante del tiempo de referencia.
+— Kilómetro siete: nueve minutos y seis. Doce segundos adelante del tiempo de referencia.
 
-Treinta y dos segundos adelante era treinta y dos segundos mejor de lo proyectado.
+Doce segundos mejor de lo proyectado.
 
-No era el tiempo de los especialistas del crono — Roglič y Haga iban a hacer este recorrido en veintiún minutos, dos o tres minutos menos que Santi. Pero era el tiempo de Santi, el tiempo del escalador en el crono plano de final de Giro, el tiempo que en la GC era suficiente.
+No era el tiempo de los especialistas del crono — el americano Haga había hecho este recorrido a primera hora de la tarde en veintidós minutos y siete segundos, y eso no lo iba a tocar nadie. Pero era el tiempo de Santi, el tiempo del escalador en el crono plano de final de Giro, el tiempo que en la GC era suficiente.
 
 El kilómetro nueve, diez, once — el tramo del piazzale Corrubio y la vuelta al centro, la curva de ciento ochenta grados que en la bicicleta de crono requería levantar los codos de los apoyabrazos y conducir con el manillar de base, la parte técnica de la vuelta donde los segundos se podían ganar o perder en la precisión de la línea.
 
 Santi tomó la curva en la línea perfecta.
 
-Pieter, el mecánico, había pasado la tarde anterior analizando la curva con Duchêne. La línea que minimizaba la pérdida de velocidad. Santi la había memorizado en el reconocimiento de la mañana. En la curva del kilómetro once, a las cuatro y trece de la tarde de un domingo de junio, el cuerpo ejecutó lo que la mente había guardado con la exactitud que el cuerpo tiene para las cosas que ha practicado suficientes veces.
+Pieter, el mecánico, había pasado la tarde anterior analizando la curva con Duchêne. La línea que minimizaba la pérdida de velocidad. Santi la había memorizado en el reconocimiento de la mañana. En la curva del kilómetro once, a las cuatro y media de la tarde de un domingo de junio, el cuerpo ejecutó lo que la mente había guardado con la exactitud que el cuerpo tiene para las cosas que ha practicado suficientes veces.
 
 El corso Porta Nuova.
 
-Cuatro carriles de asfalto moderno — el tramo donde la velocidad volvía, donde el pelotón en las etapas llanas pasaba a cuarenta y cinco y donde en el crono individual con el viento del noroeste se podía llegar a sesenta y cuatro, sesenta y cinco. El tramo donde los especialistas del crono abrían la diferencia con los escaladores — los vatios sostenidos del motor poderoso contra los vatios irregulares del motor de montaña.
+Cuatro carriles de asfalto moderno — el tramo donde la velocidad volvía, donde el pelotón en las etapas llanas pasaba a cuarenta y cinco y donde en el crono individual con el viento del noroeste se podía llegar a sesenta. El tramo donde los especialistas del crono abrían la diferencia con los escaladores — los vatios sostenidos del motor poderoso contra los vatios irregulares del motor de montaña.
 
-Santi lo hizo a sesenta y dos.
+Santi lo hizo a cincuenta y cinco.
 
-No era sesenta y cinco. Era suficiente.
+No era sesenta. Era suficiente.
 
 Duchêne:
 
-— Kilómetro catorce: veintitrés minutos y doce segundos. Bien.
+— Kilómetro catorce: diecinueve minutos y seis segundos. Bien.
 
 *Bien* en la voz de Duchêne tenía la precisión del técnico que ha visto el número y ha calculado que el número es el número correcto. No entusiasmo. Confirmación.
 
 Tres kilómetros.
 
-El cuerpo a noventa y seis — el noventa y seis del corredor que ha guardado para el final y que en los últimos tres kilómetros pone lo que guardó. Los cuádriceps y los glúteos y los pulmones trabajando al límite de lo que el noventa y seis del vigésimo primer día de un Giro permite. El sonido de la respiración en el casco — el sonido interno del corredor que está en el lugar donde el exterior desaparece y solo quedan el ritmo y el esfuerzo.
+El cuerpo a noventa y seis — el noventa y seis del corredor que ha guardado para el final y que en los últimos tres kilómetros pone lo que guardó. Los cuádriceps y los glúteos y los pulmones trabajando al límite de lo que el noventa y seis del vigésimo primer día de un Giro permite. En el sector quince, donde la calle dobla antes de la recta, la bicicleta se le abrió un metro de más. Santi no lo notó. El sonido de la respiración en el casco — el sonido interno del corredor que está en el lugar donde el exterior desaparece y solo quedan el ritmo y el esfuerzo.
 
 La Arena adelante.
 
 Los arcos de dos mil años.
 
-El sonido de los espectadores que en las últimas trescientas curvas habían llenado los bordes de la carretera — los cientos y luego los miles que en el centro de Verona el domingo del final del Giro se habían instalado con las banderas y los carteles y la energía específica de las llegadas de las grandes vueltas que no tiene equivalente en ningún otro deporte.
+El sonido de los espectadores que en las últimas calles habían llenado los bordes de la carretera — los cientos y luego los miles que en el centro de Verona el domingo del final del Giro se habían instalado con las banderas y los carteles y la energía específica de las llegadas de las grandes vueltas que no tiene equivalente en ningún otro deporte.
 
 Las banderas colombianas.
 
@@ -264,67 +264,41 @@ En el último kilómetro de Verona, Santi las vio — no como imagen individual 
 
 Lo cambió de otra manera.
 
-No tácticamente. En algo más interno — el reconocimiento que en el último kilómetro del crono del Giro más importante de su vida, entre los arcos romanos de Verona y las banderas italianas y el sonido de veintidós mil personas, había algo amarillo y azul y rojo que era de donde él venía.
+No tácticamente. En algo más interno — el reconocimiento que en el último kilómetro del crono del Giro más importante de su vida, entre los arcos romanos de Verona y las banderas italianas y el sonido de miles de personas, había algo amarillo y azul y rojo que era de donde él venía.
 
 La línea de llegada.
 
 El arco.
 
-Santi cruzó a las cuatro y veintisiete de la tarde con veinticinco minutos y tres segundos en el contador.
+Santi cruzó a las cuatro y treinta y nueve de la tarde con veintitrés minutos y catorce segundos en el contador.
 
-Los números del sector en el ordenador de Duchêne: veinticinco cero tres. El tiempo de Santi en el crono de Verona.
+No supo si era suficiente.
 
-Ahora había que esperar los tiempos de Nibali y Roglič.
+Sabía el número que tenía que saber — Duchêne se lo había dicho a falta de un kilómetro, con la voz del que lee un termómetro: *Nibali, veintitrés cero dos. Roglič, veintidós cincuenta y nueve* —, pero el cuerpo que acaba de terminar un crono no resta. El cuerpo que acaba de terminar un crono busca aire. Frenó veinte metros después de los arcos, con las manos de Gilles en la espalda y alguien sosteniéndole el manillar, y durante tres o cuatro segundos no hubo Giro, no hubo Verona, no hubo nada que no fuera el pecho subiendo y bajando.
 
----
+Duchêne llegó corriendo. Duchêne, que no corría nunca.
 
-Esperó.
-
-No en el podio provisional — en el área de equipo, montado todavía en la bicicleta sobre los rodillos de enfriamiento, con Duchêne al lado mirando la pantalla del ordenador donde los splits de los rivales iban llegando en tiempo real desde los sensores del crono.
-
-Nibali salió a las cuatro y dieciséis.
-
-El siciliano era un especialista del crono — mejor que Santi en esta disciplina, peor en la montaña. Dos minutos y diez de ventaja en la GC antes del crono. Para ganar el Giro, Nibali necesitaba hacer el crono en menos de veintitrés minutos — más de dos minutos menos que Santi.
-
-Duchêne miraba los splits de Nibali.
-
-Kilómetro siete: once minutos y cuarenta y tres. Veinte segundos más rápido que Santi en el primer sector. Extrapolando: Nibali terminaría en veintitrés, veintitrés y medio. Recuperaría entre noventa segundos y dos minutos sobre Santi.
-
-No era suficiente para dos minutos y diez de diferencia.
-
-Duchêne levantó la vista del ordenador y miró a Santi.
-
-No dijo nada.
-
-No hacía falta.
-
-Nibali cruzó la línea cuatro minutos después.
-
-El tiempo del siciliano: veintitrés minutos y dos segundos. Un minuto y sesenta y un segundos más rápido que Santi. Diferencia final con Santi: cincuenta y seis segundos.
-
-*Santi ganaba el Giro por cincuenta y seis segundos sobre Nibali.*
-
-Duchêne tecleó algo en el ordenador. Lo giró para que Santi lo viera:
-
-**GC PROVISIONAL — SANTI 1º. NIBALI 2º +0:56**
-
-Roglič salió a las cuatro y once — más rápido que Nibali en la especialidad, más de dos minutos atrás en la GC. Necesitaría recortar más de dos minutos y diez. No era posible.
-
-Roglič llegó en veintidós minutos y cuarenta y ocho segundos. Dos minutos y quince segundos más rápido que Santi. Diferencia final: un minuto y cincuenta y cinco.
+Llevaba el ordenador abierto contra el pecho, como quien lleva un plato que se puede regar. Lo giró.
 
 **GC FINAL — SANTI 1º. NIBALI 2º +0:56. ROGLIČ 3º +1:55**
 
-Ferretti estaba de pie a dos metros de Santi cuando llegaron los números de Roglič.
+El siciliano le había quitado doce segundos. El esloveno, quince. Dos especialistas habían salido delante de él a quemar Verona y entre los dos no habían juntado medio minuto.
 
-El director deportivo no dijo nada durante un momento. Miró el ordenador de Duchêne. Luego miró a Santi.
+Duchêne no dijo nada. Le temblaba un poco la pantalla.
+
+*Cincuenta y seis segundos.* Tres semanas, tres mil quinientos kilómetros, y todo cabía en el tiempo que tarda un semáforo.
+
+Ferretti estaba de pie a dos metros.
+
+El director deportivo miró el ordenador de Duchêne. Luego miró a Santi.
 
 Y asintió.
 
-Era el asentimiento de Ferretti — el único asentimiento que importaba, el gesto del hombre que en treinta años de carrera había visto lo que era posible en el ciclismo y que con ese asentimiento estaba diciendo que esto era real, que había pasado, que el número en la pantalla de Duchêne era el número final.
+Era el gesto del hombre que en treinta años de carrera había visto lo que era posible en el ciclismo y que con ese asentimiento estaba diciendo que esto era real, que había pasado, que el número en la pantalla era el número final.
 
 Santi bajó de la bicicleta.
 
-Las piernas temblaron un momento al tocar el suelo — no por debilidad, sino por el fin del esfuerzo, el instante donde el cuerpo que ha estado haciendo algo durante veintisiete días llega al momento donde ya no tiene que hacerlo y no sabe todavía cómo ser en reposo.
+Las piernas le temblaron al tocar el suelo — no por debilidad, sino por el fin del esfuerzo, el instante en que un cuerpo que lleva veintitrés días haciendo una sola cosa descubre que ya no tiene que hacerla y no sabe todavía cómo estarse quieto.
 
 Ferretti se acercó.
 
@@ -370,7 +344,7 @@ El sonido de ocho mil personas en el interior de la Arena di Verona no tiene equ
 
 Santi subió al escalón más alto.
 
-Dos mil ciento diecinueve metros de escalada. Veintisiete etapas. Tres semanas de mayo y junio en las carreteras del norte de Italia. El Mortirolo y la Gavia y el Stelvio y el Colle dell'Agnello y el Mont Blanc y todos los kilómetros entre ellos.
+Veintiuna etapas. Veintitrés días de mayo y junio en las carreteras de Italia. El Colle dell'Agnello y el Mont Blanc y la Gavia y el Stelvio y todos los kilómetros entre ellos.
 
 Aquí estaba el final.
 
@@ -380,7 +354,7 @@ Le pusieron la Maglia Rosa sobre los hombros. Le pusieron la Maglia Bianca — e
 
 El himno de Colombia.
 
-Santi no cantó. No era cantor. Pero se quedó quieto en el escalón más alto del podio de la Arena di Verona con los ojos abiertos y el himno sonando en el interior del anfiteatro y el color rosa sobre los hombros y el pensamiento de que había una persona en Laureles — en el sofá de Laureles, con el televisor — que estaba viendo esto.
+Santi no cantó. No era cantor. Pero se quedó quieto en el escalón más alto del podio de la Arena di Verona con los ojos abiertos y el himno sonando en el interior del anfiteatro y el color rosa sobre los hombros y el pensamiento de que había una persona en Medellín que estaba viendo esto. En el sofá de Laureles, con el televisor. Ahí la puso Santi, porque necesitaba ponerla en alguna parte.
 
 Buscó la cámara. La encontró — la cámara principal de la transmisión, el ojo que llevaba la imagen a los millones de televisores de quince países donde el Giro se transmitía en vivo. La buscó porque era lo que hacen los corredores cuando quieren que alguien en otro continente sepa que están pensando en ellos.
 
@@ -396,7 +370,7 @@ La ceremonia terminó.
 
 Las fotos. Las entrevistas — el italiano de Santi que en tres semanas había mejorado lo suficiente como para entender las preguntas y responderlas con la economía del corredor que dice exactamente lo que quiere decir y no más. *È stato un grande Giro. Il mio team ha lavorato bene. Sono molto felice.* El reportero de RCN Colombia que había llegado desde Bogotá para el final y que le hizo la primera pregunta en español — la pregunta en español que en el interior de la Arena di Verona sonó de una manera diferente al italiano de todo lo demás, más familiar, más cerca.
 
-— ¿Qué significa para usted ser el primer colombiano campeón del Giro a diecinueve años?
+— ¿Qué significa para usted ganar el Giro con diecinueve años, cinco después del de Nairo?
 
 Santi pensó un momento.
 
@@ -404,7 +378,7 @@ Santi pensó un momento.
 
 El reportero esperó más. Santi no tenía más.
 
-Las entrevistas terminaron a las seis menos cuarto.
+Las entrevistas terminaron a las siete y diez.
 
 Santi tomó el teléfono.
 
@@ -422,7 +396,7 @@ Santi colgó.
 
 Llamó al número de su padre.
 
-El número de Hernando Reyes que llevaba diez años siendo el mismo número y que al primer timbre normalmente respondía con el silencio de un segundo antes del *aló* mínimo de Hernando.
+El número de Hernando Reyes que llevaba diez años siendo el mismo número y que normalmente respondía al primer timbre, con el silencio de un segundo antes del *aló* mínimo de Hernando.
 
 Cuatro timbres.
 
@@ -452,11 +426,13 @@ Santi lo miró. Ferretti tenía el teléfono en la mano — el mismo gesto de lo
 
 — ¿Llamaste a mi mamá? — dijo Santi.
 
-— Ayer — dijo Ferretti. — Me dijo que te llamaría mañana.
+— Ayer — dijo Ferretti. — Me dijo que hoy te llamaba ella.
 
 El silencio entre los dos.
 
-No era el silencio de la ignorancia — era el silencio de las dos personas que tienen una información incompleta y que en ese silencio comparten la forma del vacío, aunque no su contenido.
+No era el silencio de la ignorancia. Era el silencio de un hombre que sabe y de otro que acaba de entender que el primero sabe. Santi pudo haberle preguntado ahí mismo, entre los cables de la televisión y los restos de confeti rosado. Ferretti se lo habría dicho. Los dos esperaron a ver si preguntaba.
+
+No preguntó. Si era lo que era, quería oírlo en la voz de ella.
 
 Ferretti puso la mano en el hombro de Santi.
 
@@ -464,7 +440,7 @@ Ferretti puso la mano en el hombro de Santi.
 
 ---
 
-La cena del equipo fue en un restaurante del centro de Verona que el equipo había reservado para el final desde enero — el mismo restaurant donde Ferretti había cenado en el Giro del 2003 con el equipo que ese año llegó segundo y que en la memoria del director era el año que más cerca había estado de ganar y que no había ganado, y que en la mesa de este año en cambio sí.
+La cena del equipo fue en un restaurante del centro de Verona que el equipo había reservado para el final desde enero — el mismo restaurante donde Ferretti había cenado en el Giro del 2003 con el equipo que ese año llegó segundo y que en la memoria del director era el año que más cerca había estado de ganar y que no había ganado, y que en la mesa de este año en cambio sí.
 
 Ocho corredores. Gilles. Duchêne. Los mecánicos. Ferretti.
 
@@ -510,131 +486,89 @@ El teléfono vibró en el bolsillo.
 
 Número colombiano. Su madre.
 
-Respondió.
-
-— Santi. — La voz de Carmen. Más entera que anoche, pero con el cansancio de seis días que no dormía bien.
+Dejó que vibrara una vez más. Después contestó.
 
 — Mamá.
 
-— Lo vi. Ganaste.
+— Santi. — La voz de Carmen. Entera, pero con un cansancio que ya no se tomaba el trabajo de esconder. — Ganaste.
+
+— Ya terminé — dijo Santi. — Ya me podés decir.
+
+El autobús frenó en un semáforo. La luz roja entró por la ventanilla y se quedó sobre el respaldo del asiento de adelante.
+
+— Tu papá está en el hospital — dijo Carmen. — En el Pablo Tobón. Desde la noche antes del Stelvio.
 
 Santi no dijo nada.
 
-— Tu papá también lo vio — dijo Carmen. Una pausa. — Lloraste en la cámara.
+Ella siguió, porque si paraba no iba a poder arrancar otra vez. Lo dijo en orden, como se dicen las cosas que se han ensayado en un pasillo: que el cáncer había vuelto en abril. Que le estaban poniendo quimioterapia. Que el segundo ciclo le había dejado las defensas en el piso y se le había metido una infección en el pulmón. Que el lunes por la tarde no podía respirar, y ella lo había montado en el carro, y había manejado. Que estaba en la UCI. Cama cuatro.
 
-— Sí.
+— Está estable — dijo. — Desde el miércoles. Los antibióticos le están funcionando. El doctor Urquijo dice que en dos o tres días lo pasan a planta.
 
-— Él no lo vio. Estaba durmiendo para ese momento. Pero yo le conté.
+La luz cambió a verde. El autobús arrancó.
 
-El autobús siguió por las calles de Verona. Broeckx, a su lado, miraba el teléfono propio.
+El lunes. Santi buscó el lunes. El hotel de Lovere, el lago Iseo afuera, las dos de la mañana y él mirando el techo, con aquella inquietud sin forma a la que no había podido ponerle nombre. Había pensado que era el Stelvio.
 
-Nadie en el autobús vio la cara de Santi. O si la vieron, no dijeron nada.
+Después buscó el martes. El kilómetro dieciséis. Todo lo que el cuerpo tenía, puesto en la carretera, los brazos cruzados contra el pecho en la cima por el frío. Y al otro lado del mundo, a la misma hora, su padre con el oxígeno puesto y los ojos cerrados.
 
-— ¿Cómo está hoy? — dijo Santi.
+Y hoy. La cámara. La había buscado entre todas las cámaras del podio y la había mirado de frente para un hombre sentado en un sofá de Laureles.
 
-— Mejor que ayer. Esta tarde estuvo despierto dos horas. — La voz de Carmen con esa fragilidad específica de quien ha estado siendo fuerte durante seis días y que en este momento, con el Giro terminado y su hijo campeón al otro lado del teléfono, ya no necesita ser tan fuerte. — Dijo que sabía que ibas a ganar.
+No había nadie en el sofá de Laureles.
 
-El autobús giró hacia el Due Torri.
+— El miércoles me dijiste que habían tomado café en el balcón — dijo.
 
-Santi pensó en la noche del lunes veintisiete de mayo. En la habitación de Lovere con el lago Iseo afuera y las dos de la mañana y la inquietud sin forma que no había podido nombrar. En lo que estaba pasando en ese mismo momento en Medellín — Carmen manejando sola al Pablo Tobón, la sala de espera, las sillas anaranjadas — mientras él miraba el techo de la habitación de hotel pensando en el kilómetro dieciséis.
+— Sí — dijo Carmen. — Eso te dije.
 
-El Stelvio.
+No pidió perdón. Santi se dio cuenta de que no se lo iba a pedir, y de que tenía razón.
 
-El cuerpo atacando en la curva doce, los cinco kilómetros y medio hasta la cima, todo lo que el cuerpo tenía disponible — mientras en la cama cuatro de la UCI del Pablo Tobón Uribe, Hernando Reyes tenía el gotero y el oxígeno y los ojos cerrados.
+— Fue idea de él — dijo Santi.
 
-El podio de la Arena.
+No era una pregunta.
 
-La Maglia Rosa.
+— Fue idea de él — dijo Carmen. — *Déjalo terminar*, me dijo. Como si yo no lo conociera. Como si no los conociera a los dos.
 
-El himno.
-
-La cámara que había buscado y mirado porque quería que el hombre en Laureles supiera que estaba pensando en él. El hombre no estaba en Laureles.
-
-— Mamá — dijo Santi.
-
-— Sí.
-
-— *Fue idea de él.*
-
-No era una pregunta. Era el reconocimiento de algo que la noche anterior, en la primera impresión del golpe de la verdad, no había podido asentarse del todo. La idea de Hernando — la decisión del padre de no llamar a su hijo, de no interrumpir la carrera, de decir *déjalo terminar* desde una cama de UCI — era exactamente la misma economía de siempre. La misma que había sido toda la vida: lo que no se muestra no porque no exista sino porque mostrarlo le costaría al otro más de lo que le costaría callarlo.
-
-— Sí — dijo Carmen. — Fue idea de él.
-
-Santi cerró los ojos.
-
-Lo abrió.
-
-Llamó al número de su madre.
-
-Respondió al primer timbre.
-
-La voz de Carmen — diferente, más cansada, más baja. La voz de la persona que ha pasado seis días en los pasillos de un hospital.
-
-— Santi.
-
-— Mamá.
-
-Y entonces algo pasó que no había pasado en la carrera entera, que no había pasado en los tres años desde que Santi se había subido en la bicicleta de verdad, que no había pasado desde que Hernando le había enseñado a subir el Alto de Santa Elena con la economía del que no muestra — algo se rompió en el interior del autobús del equipo FCV-Procycling que atravesaba las calles de Verona a las diez de la noche del segundo día de junio de 2019 y que Santi no pudo contener porque ya no había carrera que contener y porque la cosa que se había roto era lo que había aguantado veintisiete días y cuatro horas más y que ya no tenía nada que aguantar.
+Y entonces pasó algo que no había pasado en la carrera entera. Algo se rompió en el último asiento del autobús del equipo FCV-Procycling, a las diez y diez de la noche, en alguna calle de Verona; algo que había aguantado Anterselva y el Rolle y el Monte Avena y los diecisiete kilómetros de esa tarde, y que de pronto ya no tenía nada que aguantar.
 
 No hizo ruido.
 
-Solo fue la voz que salió rota cuando dijo:
+Broeckx, a su lado, se puso los auriculares y volvió la cara hacia la ventanilla, con la expresión del que ha entendido que lo que corresponde es no estar.
 
-— ¿Cómo está?
+Carmen esperó. Se oía el pasillo detrás de ella. Se oía, más lejos, el pitido.
 
-— Estable — dijo Carmen. La voz de Carmen sólida, la voz de la madre que sabe que en este momento tiene que ser sólida. — El doctor Urquijo dice que está respondiendo. Que en dos o tres días lo trasladan a planta.
+— ¿Me vio? — dijo Santi. La voz le salió rota.
 
-— ¿Puedo hablar con él?
+— Te vio. — Y por primera vez en toda la llamada a ella también se le quebró algo. — Le pusieron un televisor en el cuarto. Estuvo despierto todo el podio, Santi. No se movió. Cuando miraste a la cámara dijo *bien*.
 
-— Duerme.
+Santi apoyó la frente en el respaldo de adelante.
 
-El silencio.
+*Bien.* La palabra que cabía en una sílaba y en la que Hernando Reyes metía todo lo que no sabía decir de otra manera.
 
-— Lo vi ganar — dijo Carmen, después de un momento. — En la televisión del cuarto. La puse sin volumen para no despertarlo. — Pausa. — Lo vio también. Antes de dormirse. Pidió que pusieran la televisión.
+— Después se durmió — dijo Carmen. — Está dormido ahora. Pero te tengo un recado. Me lo dejó ayer y no te lo pude dar, porque no tenía cómo explicarte desde dónde te lo mandaba.
 
-Santi no dijo nada.
+— ¿Qué recado?
 
-— Dijo *bien* — dijo Carmen. — Como siempre.
+— Que no te atrevieras a volver sin haberlo ganado.
 
-La voz de Hernando. El *bien* de Hernando. El *bien* que cabía en una sola sílaba y que en esa sílaba tenía todo lo que Hernando Reyes sabía decir sobre las cosas que importaban.
+Santi soltó el aire. No era una risa. Tampoco era lo otro. Era el sitio exacto donde las dos cosas se tocan.
 
-— Voy mañana — dijo Santi.
-
-— Sí — dijo Carmen.
-
-— ¿Hay vuelo?
-
-— Duchêne te consigue el vuelo.
-
-Santi miró a Duchêne, que estaba en el asiento de adelante del autobús y que al sentir la mirada giró la cabeza. Santi no dijo nada — hizo el gesto mínimo de alguien que necesita algo y Duchêne, que en veintisiete días había aprendido a leer los gestos mínimos de su corredor, asintió sin preguntar de qué.
-
-— Mamá.
+— Dile que ya puedo volver — dijo.
 
 — Sí.
 
-— ¿Él sabía que íbamos a ganar?
+— Voy mañana.
 
-Una pausa.
+— ¿Habrá vuelo?
 
-— Sí — dijo Carmen.
+Santi levantó la cabeza. Duchêne, en el asiento de adelante, se había girado hacía rato. Tenía los ojos rojos y el ordenador abierto en la página de una aerolínea.
 
-— ¿Desde cuándo?
+— Hay vuelo — dijo Santi.
 
-— Desde el primer día del Giro.
-
-No era la seguridad de los datos. Era la seguridad de Hernando Reyes — la declaración de lo que tenía que ser no porque la realidad fuera a obedecer sino porque alguien había decidido que así iba a ser.
-
-— Descansá — dijo Carmen. — Mañana venís.
-
-— Sí.
-
-— Te quiero, Santi.
+— Te quiero, hijo.
 
 — Yo también.
 
 Colgaron.
 
-Broeckx, a su lado, no había dicho nada. Tenía los auriculares puestos y la vista al frente y la expresión del que ha entendido que algo está pasando y que lo que corresponde es no estar.
+Broeckx no se quitó los auriculares. Solo movió la mano, sin mirarlo, y se la dejó un momento en el hombro.
 
 El autobús llegó al Due Torri.
 
@@ -652,11 +586,11 @@ Entró.
 
 ---
 
-*La tarde del dos de junio, en el Hospital Pablo Tobón Uribe, Medellín:*
+*La mañana del dos de junio, en el Hospital Pablo Tobón Uribe, Medellín:*
 
 Carmen había encendido el televisor del cuarto a las once y veinte de la mañana.
 
-El televisor pequeño de la pared que tres días atrás había pedido que pusieran — la solicitud que había pasado por la enfermera jefe, por el médico de turno, que había dicho que sí con la condición de que el volumen fuera bajo y que si el paciente necesitaba descansar la televisión se apagaba. La solicitud que Carmen había hecho sabiendo que el Giro iba a terminar mientras Hernando estuviera en esta cama y que Hernando iba a verlo desde aquí o no iba a verlo.
+El televisor pequeño de la pared que Carmen había pedido que pusieran el viernes — la solicitud que había pasado por la enfermera jefe, por el médico de turno, que había dicho que sí con la condición de que el volumen fuera bajo y que si el paciente necesitaba descansar la televisión se apagaba. La solicitud que Carmen había hecho sabiendo que el Giro iba a terminar mientras Hernando estuviera en esta cama y que Hernando iba a verlo desde aquí o no iba a verlo.
 
 Hernando estaba despierto.
 
@@ -700,7 +634,7 @@ Carmen apagó el volumen del televisor. Dejó la imagen.
 
 ---
 
-*La noche del dos de junio, en el Hospital Pablo Tobón Uribe, Medellín:*
+*Las tres y media de la tarde del dos de junio, en el Hospital Pablo Tobón Uribe, Medellín:*
 
 Carmen apagó el teléfono después de hablar con Santi y lo puso en el bolsillo del abrigo.
 
@@ -710,7 +644,7 @@ Entró al cuarto.
 
 Hernando dormía.
 
-En el televisor pequeño de la pared la imagen del podio de la Arena di Verona seguía congelada — el canal deportivo la había repetido cuatro veces desde las seis de la tarde italiana, y a cada repetición la imagen siempre terminaba en lo mismo: Santi en el escalón más alto, la Maglia Rosa, el himno.
+En el televisor pequeño de la pared la imagen del podio de la Arena di Verona seguía congelada — el canal deportivo la había repetido cuatro veces desde el mediodía, y a cada repetición la imagen siempre terminaba en lo mismo: Santi en el escalón más alto, la Maglia Rosa, el himno.
 
 La imagen que Hernando había visto a las once y media de la mañana con los ojos abiertos y la concentración de siempre.
 
@@ -730,7 +664,7 @@ Afuera, en algún lugar del centro histórico de Verona, el campeón del Giro di
 
 *Giro di Italia 2019.*
 
-*Etapa 21 (CRI Verona, 17 km): Roglič gana la etapa. Santi llega en el tiempo de su clase.*
+*Etapa 21 (CRI Verona, 17 km): Haga gana la etapa, 22:07. Roglič 22:59. Nibali 23:02. Santi 23:14.*
 
 *GC FINAL:*
 *1º — Santiago Reyes (COL / FCV-Procycling)*
@@ -738,8 +672,8 @@ Afuera, en algún lugar del centro histórico de Verona, el campeón del Giro di
 *3º — Primož Roglič (SLO / Jumbo-Visma) +1:55*
 *4º — Richard Carapaz (ECU / Movistar) +3:00*
 
-*Maglia Rosa: Santiago Reyes. Maglia Bianca: Santiago Reyes. Etapas ganadas: E13, E14, E16.*
+*Maglia Rosa: Santiago Reyes. Maglia Bianca: Santiago Reyes. Etapa ganada: E14, Courmayeur.*
 
-*Campeón del Giro d'Italia de 2019: Santiago Reyes Cardona. Medellín, Colombia. Diecinueve años.*
+*Campeón del Giro d'Italia de 2019: Santiago Reyes Cardona. San José de la Montaña, Antioquia. Diecinueve años.*
 
 ---

@@ -291,7 +291,7 @@ Once segundos en el llano flamenco al viento del noroeste — la diferencia que 
 
 Santi pedaleó.
 
-El aero — la posición que Rusconi había ajustado en el túnel de viento de enero para reducir el coeficiente de resistencia en el llano, la que en la crono de La Planche había costado cuarenta y siete segundos con Roglič en treinta kilómetros pero que en el llano del Flandes era la diferencia entre aguantar y no aguantar.
+El aero — la posición que Rusconi había ajustado en el túnel de viento de enero para reducir el coeficiente de resistencia en el llano, la que en la crono de La Planche había costado cuarenta y siete segundos con Roglič en treinta y seis kilómetros pero que en el llano del Flandes era la diferencia entre aguantar y no aguantar.
 
 El viento de frente. El asfalto plano. Los campos a los lados. La carretera recta que en los primeros seis kilómetros después del Paterberg no tenía curvas significativas — la carretera del hombre solo que tiene que calcular cuánto puede ir sin explotar antes de que la llegada en Oudenaarde ponga el punto final.
 
@@ -345,7 +345,7 @@ Rusconi: — Ventaja: 15 segundos. Vas a llegar, Santi. Seguí.
 
 Quince segundos con dos kilómetros.
 
-En el ciclismo, quince segundos con dos kilómetros en llano eran el margen con el que la victoria era casi matemática — casi, porque en el ciclismo la matemática del casi tiene excepciones que la historia registra con nombres: LeMond sobre Fignon en 1989, ocho segundos en veinticuatro kilómetros. La remontada de Pogačar sobre Roglič en La Planche, cincuenta y siete segundos en treinta y seis.
+En el ciclismo, quince segundos con dos kilómetros en llano eran el margen con el que la victoria era casi matemática — casi, porque en el ciclismo la matemática del casi tiene excepciones que la historia registra con nombres: LeMond sobre Fignon en 1989, ocho segundos en veinticuatro kilómetros. Y la que Santi conocía por dentro: los cuarenta y siete segundos que Roglič le había recortado en La Planche en treinta y seis, a catorce de quitarle el Tour.
 
 La matemática del casi era posible.
 

@@ -20,7 +20,7 @@ Se sentó.
 
 Ferretti se quedó de pie.
 
-—Para los que trabajan hoy —dijo, y con eso indicó a los gregarios, que eran todos menos Verstraeten—, el viento en el sector tres puede hacer abanicos. Si el viento hace abanicos, la regla es simple: Pieter en el primer grupo, siempre. Si hay que saltar para llegar al primero, saltamos. —Miró a Santi—. Santi, vos sos el que está más cerca de Pieter hoy. Si hay movimiento de abanico, me avisás por radio antes de que yo lo vea en la moto.
+—Para los que trabajan hoy —dijo, y con eso indicó a los gregarios, que eran todos menos Verstraeten—, el viento en el sector tres puede hacer abanicos. Si el viento hace abanicos, la regla es simple: Pieter en el primer grupo, siempre. Si hay que saltar para llegar al primero, saltamos. —Miró a Santi—. Santi, vos sos el que está más cerca de Pieter hoy. Si hay movimiento de abanico, me avisás por radio antes de que yo lo vea desde el coche.
 
 —Entendido.
 
@@ -86,13 +86,13 @@ Clarke procesó eso.
 
 —Después del Finestre vas a cambiar de opinión —dijo.
 
-—¿Qué es el Finestre?
+—Lo tengo estudiado. Dieciocho kilómetros y medio al nueve por ciento. Los últimos ocho, de tierra.
 
-Clarke lo miró con la expresión del hombre al que acaban de hacer una pregunta que no esperaba.
+Clarke lo miró con la expresión del hombre al que alguien acaba de describirle el mar a partir de un mapa.
 
-—Ya vas a saber —dijo.
+—Eso es lo que mide —dijo—. Ya vas a saber lo que es.
 
-Y se fue a la rueda de delante antes de que Santi pudiera preguntar más.
+Y se fue a la rueda de delante antes de que Santi pudiera contestar.
 
 ---
 
@@ -100,11 +100,11 @@ Viviani ganó el sprint.
 
 Santi lo vio desde doscientos metros atrás, en el pelotón, sin poder hacer nada ni necesitar hacerlo: el italiano de Quick-Step abriéndose en la recta final con esa aceleración de los velocistas puros que no parece real desde afuera —como si alguien le bajara la resistencia al aire y le subiera la potencia al mismo tiempo. Ciento veinte metros al final, noventa, sesenta. El brazo levantado en los últimos quince metros, antes de cruzar la línea, el gesto que los grandes sprinters se permiten porque saben antes de cruzar que ya ganaron.
 
-Verstraeten llegó en el pelotón principal, con el mismo tiempo que los primeros doscientos corredores.
+Verstraeten llegó en el pelotón principal, con el mismo tiempo que los primeros ciento cincuenta corredores.
 
 Ferretti por el pinganillo:
 
-—Bien. Todo en orden. Mañana a las ocho en el autobús.
+—Bien. Todo en orden. Mañana a las siete en el autobús.
 
 ---
 
@@ -214,7 +214,7 @@ En el área de llegada, mientras los mecánicos recogían las bicicletas, Ferret
 
 —No hice nada.
 
-—Hiciste exactamente lo que había que hacer. —Pausa—. Mañana el avión a Catania. Sicilia.
+—Hiciste exactamente lo que había que hacer. —Pausa—. Esta noche, avión a Catania. Sicilia.
 
 Santi asintió.
 
@@ -228,7 +228,7 @@ Ferretti lo miró un momento.
 
 Y en esos tres días cabía todo lo que Santi había estado esperando desde el primer kilómetro del primer día: la montaña. El lugar donde el Giro dejaba de ser logística y calor y kilómetros planos y se convertía en lo único que había venido a hacer.
 
-Esa noche, en el hotel de Eilat con el golfo de Aqaba oscuro detrás del vidrio, llamó a su padre.
+Esa noche, en la sala de embarque del aeropuerto de Eilat, con el golfo de Aqaba oscuro detrás del vidrio, llamó a su padre.
 
 Hernando respondió al segundo timbre.
 
@@ -242,13 +242,13 @@ Santi no respondió. No había mucho que agregar.
 
 Una pausa.
 
-—Tu mamá y yo nos mudamos la semana que viene.
+—Tu mamá y yo nos mudamos mañana.
 
 Santi tardó un segundo.
 
 —¿Para dónde?
 
-—Laureles. Un segundo piso. Tiene balcón.
+—Laureles. Un cuarto piso. Sin ascensor. Tiene balcón.
 
 —Bien —dijo Santi.
 
@@ -272,5 +272,5 @@ Y debajo:
 
 Lo cerró.
 
-Durmió.
+Durmió en el avión.
 

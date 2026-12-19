@@ -9,7 +9,7 @@
 
 ---
 
-Esa noche, en el apartamento de Laureles, Carmen Cardona lavó las dos tazas del café que habían tomado durante la etapa y las puso a escurrir sobre el fregadero de la cocina, y luego se quedó de pie frente al fregadero mirando el patio interior del edificio —el patio oscuro, sin nadie, con la luz del pasillo del segundo piso encendida aunque nadie viviera en el segundo piso desde hacía meses— durante un tiempo que no supo medir.
+A las diez de esa mañana, en el apartamento de Laureles, Carmen Cardona lavó las dos tazas del café que habían tomado durante la etapa y las puso a escurrir sobre el fregadero de la cocina, y luego se quedó de pie frente al fregadero mirando el patio interior del edificio —el patio en sombra, sin nadie, con la luz del pasillo del tercer piso encendida aunque fuera de día y aunque nadie viviera en el tercer piso desde hacía meses— durante un tiempo que no supo medir.
 
 En el salón, Hernando todavía tenía el televisor encendido.
 
@@ -31,7 +31,7 @@ Hernando no se movió.
 
 —Un momento —dijo él.
 
-En la pantalla, el resumen mostraba las imágenes del sterrato del Finestre por tercera vez: la grava blanca, el polvo levantándose bajo las ruedas de Froome, el cielo azul oscuro de los dos mil metros, y detrás — cuatro segundos después, cinco, ganando terreno — el maillot blanco con el número ochenta y dos pintado en la espalda.
+En la pantalla, el resumen mostraba las imágenes del sterrato del Finestre por tercera vez: la grava blanca, el polvo levantándose bajo las ruedas de Froome, el cielo azul oscuro de los dos mil metros, y detrás — cuatro segundos después, cinco, ganando terreno — el maillot rosa con el número ochenta y dos en la espalda.
 
 El número de Santiago Reyes.
 
@@ -39,9 +39,9 @@ Hernando observó esas imágenes durante un momento más.
 
 Luego apagó el televisor.
 
-Para entender lo que pasó en ese sterrato — para entender los dos minutos y trece segundos y los ochenta kilómetros y las lágrimas en la meta y la frase que un chico de dieciocho años dijo a las personas que lo esperaban al otro lado de la línea — hay que volver a la mañana.
+Para entender lo que pasó en ese sterrato — para entender los dos minutos y trece segundos y los ochenta kilómetros y las lágrimas en la meta y la frase que un chico de dieciocho años dijo a las personas que lo esperaban al otro lado de la línea — hay que volver siete horas atrás, y al otro lado del mar.
 
-Hay que volver al hotel de Mondovì, a las cinco cincuenta y seis del 25 de mayo de 2018, cuando todavía era de noche en el Piamonte y la maglia rosa colgaba en el respaldo de una silla junto a la cama de Santiago Reyes Cardona.
+Hay que volver al hotel de Mondovì, a las cinco cincuenta y seis del 25 de mayo de 2018, cuando la primera luz apenas tocaba el Piamonte y la maglia rosa colgaba en el respaldo de una silla junto a la cama de Santiago Reyes Cardona.
 
 ---
 
@@ -49,7 +49,7 @@ Se despertó sin alarma, como siempre.
 
 Pero esta vez el cuerpo no dijo *seguimos*. El cuerpo dijo: *estamos aquí todavía, pero el número es el que es.*
 
-Santi hizo el inventario en la oscuridad de la habitación. Los cuádriceps: cincuenta y ocho por ciento. Los isquiotibiales: sesenta. Los gemelos: bien. La tensión en la inserción derecha que llevaba días: ahí, sin empeorar, sin mejorar. El sistema cardiovascular: normal. La espalda: bien.
+Santi hizo el inventario en la penumbra de la habitación. Los cuádriceps: cincuenta y ocho por ciento. Los isquiotibiales: sesenta. Los gemelos: bien. La tensión en la inserción derecha que llevaba días: ahí, sin empeorar, sin mejorar. El sistema cardiovascular: normal. La espalda: bien.
 
 Cincuenta y ocho por ciento.
 
@@ -87,7 +87,7 @@ Santi no respondió. Tomó el último sorbo de café.
 
 —En entrenamientos. En las pistas de tierra de San José de la Montaña.
 
-—El sterrato del Finestre es diferente —dijo Clarke—. Es piedra suelta y polvo. La bicicleta vibra distinto. Las manos cansadas no sujetan igual. Hay que bajar el sillín dos centímetros y llevar más presión en la trasera. Joris ya lo sabe.
+—El sterrato del Finestre es diferente —dijo Clarke—. Es piedra suelta y polvo. La bicicleta vibra distinto. Las manos cansadas no sujetan igual. Hay que bajar el sillín medio centímetro y llevar más presión en la trasera. Joris ya lo sabe.
 
 —Lo sé.
 
@@ -129,13 +129,13 @@ Dejó que ese perfil existiera en el silencio del autobús durante tres segundos
 
 Se sentó.
 
-Ferretti no se levantó inmediatamente. Miró a Santi desde donde estaba —sentado en el segundo asiento, con el maillot del equipo encima del maillot rosa que Joris le había ajustado esa mañana — durante un segundo que tenía la calidad de los momentos en que se está midiendo algo que no se puede medir con palabras.
+Ferretti no se levantó inmediatamente. Miró a Santi desde donde estaba —sentado en el segundo asiento, con la chaqueta del equipo encima del maillot rosa que Joris le había ajustado esa mañana — durante un segundo que tenía la calidad de los momentos en que se está midiendo algo que no se puede medir con palabras.
 
 Luego se levantó.
 
 —Froome va a atacar en el Finestre —dijo. Sin preámbulo—. No sé en qué kilómetro. Puede ser en el pie o en el sterrato o en la cima. Pero va a atacar porque hoy es el último día de montaña y lleva diecinueve días esperando este día.
 
-Ferretti miró la carretera.
+Ferretti miró un momento por el parabrisas.
 
 —Cuando ataque, Santi — cuando Froome ataque — tenés tres segundos para decidir si podés seguirle.
 
@@ -147,7 +147,7 @@ Silencio en el autobús.
 
 Ferretti lo miró.
 
-—Entonces llegás segundo en la general y le damos la vuelta en Roma.
+—Entonces subís a lo tuyo, perdés lo menos que puedas y llegás a Roma en el podio.
 
 Lo dijo sin drama. Era información, no consuelo.
 
@@ -163,9 +163,9 @@ El autobús arrancó hacia Venaria Reale.
 
 ---
 
-*Eurosport España — 8:53 a.m., hora Colombia*
+*Eurosport España — 3:50 a.m., hora Colombia*
 
-Carmen Cardona había llegado al apartamento de Laureles a las ocho menos cuarto con dos bolsas de la panadería: pan de bono, arepas de choclo y dos envueltos de mazorca que Hernando no había pedido pero que ella sabía que iban a necesitar porque el día que ella tenía por delante era un día largo.
+Carmen Cardona se había levantado a las tres y había encendido el horno: pan de bono, arepas de choclo y dos envueltos de mazorca que Hernando no había pedido pero que ella sabía que iban a necesitar, porque el día que tenían por delante empezaba de noche y era largo.
 
 Hernando ya tenía el televisor encendido.
 
@@ -173,7 +173,7 @@ Hernando ya tenía el televisor encendido.
 
 —A las once de allá. Las cuatro de aquí.
 
-—Son las nueve.
+—Faltan diez minutos.
 
 —Ya sé. —Hernando tenía el teléfono en la mano izquierda. La pantalla mostraba la clasificación general con el nombre de su hijo en el primer lugar—. Mientras llega la hora.
 
@@ -181,7 +181,7 @@ Carmen puso el pan de bono sobre la mesita. Se sentó.
 
 Hernando había dormido poco — ella lo sabía aunque no se lo hubiera dicho porque lo conocía de suficientes años para leer el cansancio en la manera en que sostenía el teléfono, con menos firmeza de la habitual, con ese gesto de la mano que en él significaba que la noche había sido más larga que las horas.
 
-Habían hablado con Santi a las once de la noche — una llamada breve, diez minutos, la más corta de las últimas dos semanas porque Santi necesitaba dormir y Hernando lo sabía y había cortado cuando todavía quedaban cosas por decir.
+Habían hablado con Santi la tarde anterior, cuando allá eran las once de la noche — una llamada breve, diez minutos, la más corta de las últimas dos semanas porque Santi necesitaba dormir y Hernando lo sabía y había cortado cuando todavía quedaban cosas por decir.
 
 —¿Dormiste? —dijo Carmen.
 
@@ -193,7 +193,7 @@ En la pantalla, la señal de Eurosport mostraba el punto de partida de Venaria R
 
 El pelotón neutralizado salió de Venaria Reale a las once menos cinco.
 
-Santi rodó en el grupo de favoritos con la maglia rosa puesta encima del maillot del equipo, visible desde cien metros de distancia — ese rosa Gazzetta que en la masa del pelotón funcionaba como un faro, como un punto de referencia alrededor del cual se organizaba la geografía táctica de la carrera.
+Santi rodó en el grupo de favoritos con la maglia rosa puesta, visible desde cien metros de distancia — ese rosa Gazzetta que en la masa del pelotón funcionaba como un faro, como un punto de referencia alrededor del cual se organizaba la geografía táctica de la carrera.
 
 Los otros equipos lo miraban de otra manera.
 
@@ -205,7 +205,7 @@ Los primeros treinta kilómetros de llano pasaron sin incidentes. El pelotón ro
 
 El Sestriere.
 
-Dieciséis kilómetros al siete por ciento — el primer puerto de la etapa, el prólogo antes del acto principal. Los equipos de Sky y Mitchelton pusieron el tren al frente desde el kilómetro dos. El grupo de favoritos se redujo a dieciocho en el kilómetro seis, a doce en el kilómetro diez, a nueve en el kilómetro catorce.
+Dieciséis kilómetros al siete por ciento — el primer puerto de la etapa, el prólogo antes del acto principal. Los equipos de Sky y Mitchelton pusieron el tren al frente desde el kilómetro dos. Yates perdió contacto en el kilómetro tres, sin que nadie se girara a mirar. El grupo de favoritos se redujo a dieciocho en el kilómetro seis, a doce en el kilómetro diez, a nueve en el kilómetro catorce.
 
 Santi subió en posición cuatro. A tres ruedas de Froome.
 
@@ -227,7 +227,7 @@ Santi frenó de instinto — no porque la caída estuviera frente a él, sino po
 
 Froome estaba de pie, en la cuneta, a cuarenta metros delante. La bicicleta estaba en la carretera. Froome había caído en una curva — los restos de la trayectoria eran visibles en el asfalto — y en el momento en que Santi lo vio, el británico estaba levantando la bicicleta del suelo con los brazos, revisando la rueda delantera, montando de nuevo.
 
-Ochenta metros de gravilla. Eso era lo que Froome había corrido a pie, según dijeron después. Ochenta metros sosteniendo la bicicleta sobre la cabeza en el descenso del Sestriere, con el pelotón pasando a su lado.
+Ochenta metros de gravilla. Eso era lo que Froome había corrido a pie, según dijeron después. Ochenta metros con la bicicleta al hombro, como en el Ventoux dos años antes, hasta encontrar asfalto limpio donde montar, con el pelotón pasando a su lado.
 
 El coche del Sky llegó veinte segundos después.
 
@@ -255,7 +255,7 @@ El pelotón llegó al pie del Colle delle Finestre con ocho corredores: Froome �
 
 Ocho corredores.
 
-El Finestre empezaba allí — en la carretera estrecha de Fenestrelle, donde los coches de la organización apenas cabían y los aficionados que habían ocupado los márgenes de la carretera desde el día anterior llenaban cualquier espacio disponible con banderas y cornetas y los nombres pintados en el asfalto que en esta subida eran particularmente densos porque el Finestre era, entre los aficionados del ciclismo de montaña, una de esas subidas míticas que uno sube para poder decir que la subió.
+El Finestre empezaba allí — en la carretera estrecha que sale de Meana di Susa, donde los coches de la organización apenas cabían y los aficionados que habían ocupado los márgenes de la carretera desde el día anterior llenaban cualquier espacio disponible con banderas y cornetas y los nombres pintados en el asfalto que en esta subida eran particularmente densos porque el Finestre era, entre los aficionados del ciclismo de montaña, una de esas subidas míticas que uno sube para poder decir que la subió.
 
 Los primeros diez kilómetros del Finestre son asfalto.
 
@@ -281,11 +281,11 @@ Y luego empezó el sterrato.
 
 ---
 
-*Señal internacional — Eurosport España, 2:47 de la tarde (hora Colombia)*
+*Señal internacional — Eurosport España, 6:58 de la mañana (hora Colombia)*
 
 —¡El pelotón de favoritos llega al comienzo del sterrato! ¡Ocho kilómetros de grava y polvo a más de dos mil metros! ¡Froome, Reyes, Pinot y Pozzovivo son los cuatro que llegan juntos! Riccardo, ¿quién ataca primero en el sterrato?
 
-—Fernando, la pregunta no es si Froome ataca — es cuándo. Froome en el sterrato tiene un historial... recuerden el Mortirolo, recuerden el Galibier. Este hombre en la grava es otro animal.
+—Fernando, la pregunta no es si Froome ataca — es cuándo. Este hombre no ataca cuando puede. Ataca cuando a los demás les duele. Y en la grava le duele a todo el mundo.
 
 En el sofá de Laureles, Hernando inclinó el cuerpo ligeramente hacia adelante.
 
@@ -311,7 +311,7 @@ Santi lo había subido en videos — los videos de los últimos años del Giro q
 
 La grava del Finestre en vivo no era ninguna de esas cosas.
 
-Era blanca — un blanco sucio, casi amarillo, el color de la roca caliza molida por siglos de pisadas y lluvia y heladas. Era irregular: no era la grava uniforme de un camino preparado sino la grava natural de una pista de alta montaña que los organizadores del Giro asfaltaban parcialmente cada año y que la montaña recuperaba parcialmente cada invierno. Había tramos de piedra fina y polvorienta que bajo las ruedas hacía un sonido de playa — ese sonido inesperado, casi cómico, de la grava fina bajo la presión de una rueda a veinte kilómetros por hora. Y había tramos de piedra más gruesa, de cantos rodados del tamaño de un puño, donde la bicicleta vibraba con una frecuencia que subía por los brazos hasta los hombros y que hacía que los brazos cansados sujetaran el manillar con dos o tres veces más fuerza de la habitual.
+Era blanca — un blanco sucio, casi amarillo, el color de la roca caliza molida por siglos de pisadas y lluvia y heladas. Era irregular: no era la grava uniforme de un camino preparado sino la grava natural de una pista de alta montaña que los organizadores del Giro alisaban a medias para la carrera y que la montaña recuperaba parcialmente cada invierno. Había tramos de piedra fina y polvorienta que bajo las ruedas hacía un sonido de playa — ese sonido inesperado, casi cómico, de la grava fina bajo la presión de una rueda a veinte kilómetros por hora. Y había tramos de piedra más gruesa, de cantos rodados del tamaño de un puño, donde la bicicleta vibraba con una frecuencia que subía por los brazos hasta los hombros y que hacía que los brazos cansados sujetaran el manillar con dos o tres veces más fuerza de la habitual.
 
 Y polvo.
 
@@ -355,11 +355,11 @@ Los dos solos en el sterrato del Finestre.
 
 ---
 
-*Canal Internacional — 2:54 p.m.*
+*Canal Internacional — 7:05 a.m., hora Colombia*
 
 —¡¡REYES RESPONDE!! ¡¡El colombiano de dieciocho años responde al ataque de Froome en el sterrato del Finestre!! ¡¡Son dos, señores!! ¡¡Froome y Reyes solos en la grava del Finestre a dos mil metros sobre el mar!! Riccardo—
 
-—Fernando, lo que acaba de ocurrir es extraordinario. Este chico —que lleva diecinueve días de Grand Tour, que ha ganado tres etapas de montaña, que ayer mismo llegó al sesenta por ciento de sus capacidades— acaba de responder al ataque de Chris Froome en el sterrato. Y no solo responderlo — está en su rueda. Está en su rueda a doscientos metros por hora en la grava del Finestre.
+—Fernando, lo que acaba de ocurrir es extraordinario. Este chico —que lleva diecinueve días de Grand Tour, que ha ganado tres etapas de montaña, que ayer mismo llegó vacío a la meta— acaba de responder al ataque de Chris Froome en el sterrato. Y no solo responderlo — está en su rueda. Está en su rueda en la grava del Finestre.
 
 Carmen Cardona se levantó del sofá.
 
@@ -419,7 +419,7 @@ Cinco Grandes Vueltas y cero.
 
 ---
 
-*Transmisión Eurosport, 3:41 p.m., etapa 19*
+*Transmisión Eurosport, 8:05 a.m., hora Colombia*
 
 —Llevan ya cuarenta kilómetros juntos, Riccardo. Cuarenta kilómetros desde el ataque en el sterrato. Y Reyes sigue ahí. Sigue en la rueda de Froome.
 
@@ -433,7 +433,7 @@ Hernando Reyes estaba de pie ahora.
 
 Carmen estaba a su lado.
 
-Los dos de pie frente al televisor, en el apartamento de Laureles, con el café de las tres de la tarde enfriándose sobre la mesita y el sol de Medellín entrando por la persiana abierta a la izquierda, y en la pantalla su hijo y Chris Froome solos en los Alpes a cuarenta kilómetros del final.
+Los dos de pie frente al televisor, en el apartamento de Laureles, con el café de las siete enfriándose sobre la mesita y el sol de Medellín entrando por la persiana abierta a la izquierda, y en la pantalla su hijo y Chris Froome solos en los Alpes a cuarenta kilómetros del final.
 
 —Está muy cansado —dijo Carmen en voz baja.
 
@@ -449,7 +449,7 @@ Hernando tardó.
 
 Llegaron al pie del Jafferau a las cuatro menos diez hora italiana.
 
-Noventa kilómetros llevaban juntos — desde el kilómetro dos del sterrato hasta este asfalto de Bardonecchia donde la carretera giraba hacia el norte y empezaba a subir hacia la estación de esquí de Jafferau con esa inclinación del nueve por ciento que en el mapa era un número y que en ese momento, para el cuerpo de Santi Reyes, era otra cosa completamente.
+Setenta kilómetros llevaban juntos — desde el kilómetro dos del sterrato hasta este asfalto de Bardonecchia donde la carretera giraba hacia el norte y empezaba a subir hacia la estación de esquí de Jafferau con esa inclinación del nueve por ciento que en el mapa era un número y que en ese momento, para el cuerpo de Santi Reyes, era otra cosa completamente.
 
 Santi hizo el inventario rápido.
 
@@ -509,11 +509,11 @@ Siguió pedaleando.
 
 Ferretti no dijo nada.
 
-Había nada que decir.
+No había nada que decir.
 
 ---
 
-*Eurosport España — 4:19 p.m., hora Colombia*
+*Eurosport España — 9:08 a.m., hora Colombia*
 
 —Froome abre brecha. Froome abre brecha en el kilómetro cinco del Jafferau. Reyes... Reyes no puede seguir. El colombiano cede. Riccardo—
 
@@ -573,7 +573,7 @@ Se detuvo.
 
 Y entonces vio a Ferretti.
 
-Ferretti estaba al otro lado de la valla de llegada, de pie junto a Duchêne y a Clarke y a Joris el mecánico. Los cuatro estaban allí. Los cuatro lo miraban.
+Ferretti estaba al otro lado de la valla de llegada, de pie junto a Duchêne y a Joris el mecánico. Los tres estaban allí. Los tres lo miraban.
 
 Santi desmontó.
 

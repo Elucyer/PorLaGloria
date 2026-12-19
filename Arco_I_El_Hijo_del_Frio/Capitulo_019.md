@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco I — El Hijo del Frío
-### Capítulo 19 — El descanso de enero (Medellín–San José, diciembre de 2016)
+### Capítulo 19 — El descanso (Medellín–San José, diciembre de 2016)
 
 ---
 
@@ -10,13 +10,13 @@ No porque Ospina lo hubiera medido con esa precisión —aunque probablemente lo
 
 En Medellín no paró del todo.
 
-Nadie que había subido Santa Elena y el Boquerón y el Alto de Minas tres veces por semana durante once meses podía parar del todo en veintiún días. Lo que hizo fue cambiar el tipo de movimiento: caminó, subió a pie algunos repechos del barrio, rodó tres veces por semana en llano sin objetivo de tiempo. Mejía lo había llamado antes del cierre para decirle que el cuerpo necesitaba vaciarse antes de llenarse de nuevo, que el error más común de los corredores jóvenes era no saber descansar. Santi lo anotó sin discutirlo. Lo que no anotó, porque no tenía palabras todavía, fue lo que pasó en la segunda semana: una mañana se sentó al borde de la cama y notó que los hombros le bajaban solos, como si algo que llevaba meses apretado por dentro hubiera encontrado, por fin, dónde soltarse.
+Nadie que hubiera subido Santa Elena y el Boquerón y el Alto de Minas semana tras semana durante once meses podía parar del todo en veintiún días. Lo que hizo fue cambiar el tipo de movimiento: caminó, subió a pie algunos repechos del barrio, rodó tres veces por semana en llano sin objetivo de tiempo. Mejía lo había llamado antes del cierre para decirle que el cuerpo necesitaba vaciarse antes de llenarse de nuevo, que el error más común de los corredores jóvenes era no saber descansar. Santi lo anotó sin discutirlo. Lo que no anotó, porque no tenía palabras todavía, fue lo que pasó en la segunda semana: una mañana se sentó al borde de la cama y notó que los hombros le bajaban solos, como si algo que llevaba meses apretado por dentro hubiera encontrado, por fin, dónde soltarse.
 
 ---
 
 San José estaba igual que siempre.
 
-Igual que siempre era una manera de decir que no había cambiado en las cosas que no cambian nunca: el parque central, la iglesia, la carretera que bajaba hacia el norte con sus curvas conocidas, el frío de la madrugada que era diferente al frío de Medellín porque acá venía de la tierra, no de la altura. Lo que sí había cambiado era lo que cambia despacio y uno solo nota en los regresos: el negocio del padre de Rodrigo tenía un letrero nuevo, la cartelera de la iglesia seguía ahí pero con otros nombres, el kiosco de doña Petra había puesto mesas de plástico en la acera.
+Igual que siempre era una manera de decir que no había cambiado en las cosas que no cambian nunca: el parque central, la iglesia, la carretera que bajaba hacia el norte con sus curvas conocidas, el frío de la madrugada que era diferente al frío de Medellín porque acá venía de la tierra, no de la altura. Lo que sí había cambiado era lo que cambia despacio y uno solo nota en los regresos: en la esquina del parque el tío de Rodrigo pintaba a mano el letrero de la ferretería que iba a abrir en enero, la cartelera de la iglesia seguía ahí pero con otros nombres, el kiosco de doña Petra había puesto mesas de plástico en la acera.
 
 Rodrigo estaba igual.
 
@@ -38,13 +38,13 @@ Rodrigo asintió. Pidió dos tintos.
 
 —¿Quién dijo eso?
 
-—Don Rodrigo. El de la ferretería. El que pone las cosas en la cartelera de la iglesia.
+—Don Elkin, el de la tienda. El que ahora pone las cosas en la cartelera de la iglesia.
 
 Santi no respondió de inmediato.
 
-—Doña Carmen sigue poniendo los resultados en la cartelera?
+—¿Y doña Lucía?
 
-—Doña Carmen y don Rodrigo ahora. Lo turnaron. —Rodrigo tomó el tinto—. El pueblo te sigue, Santi. Eso no es nada malo.
+—Doña Lucía también. Se turnan. —Rodrigo tomó el tinto—. El pueblo te sigue, Santi. Eso no es nada malo.
 
 —No es malo. Es que no esperaba que cuarto en la Juventud fuera una decepción para alguien.
 
@@ -58,7 +58,7 @@ Un grupo de niños en las bancas, los mismos niños de siempre o distintos pero 
 
 —Ya me dijiste.
 
-—Arroyave tiene veinte años. Es su último año en sub-23. Si no lo gano este año, no lo gano más en esa categoría.
+—Arroyave se va para Europa al otro año. Si no le gano en esta, no le gano nunca acá.
 
 —¿Y si no lo ganás este año?
 
@@ -86,13 +86,13 @@ No agregó nada más. Afuera, alguien gritó un seis doble y los otros se rieron
 
 La noche antes de volver a Medellín, Santi salió a caminar solo.
 
-Era tarde —las diez, las diez y media— y el pueblo a esa hora tenía ese silencio de pueblo que Medellín nunca tenía, ese silencio donde se escuchaba el viento en los árboles y nada más. Caminó por el parque central, por la calle que bajaba hacia la salida del pueblo, por la carretera que en los primeros doscientos metros era pavimento y luego se convertía en la trocha que iba hacia los cafetales.
+Era tarde —las diez, las diez y media— y el pueblo a esa hora tenía ese silencio de pueblo que Medellín nunca tenía, ese silencio donde se escuchaba el viento en los árboles y nada más. Caminó por el parque central, por la calle que bajaba hacia la salida del pueblo, por la carretera que en los primeros doscientos metros era pavimento y luego se convertía en la trocha que iba hacia los potreros altos.
 
 Se detuvo en el punto donde el pavimento terminaba.
 
 Desde ahí, San José era un conjunto de luces pequeñas en el fondo del valle. La iglesia con su campanario iluminado. El parque. Las casas que él conocía y las que no conocía y las que existían pero no recordaba. Su pueblo.
 
-Pensó en su padre corriendo el Clásico RCN tres veces sin ganarlo. En Ospina que había sido gregario toda su carrera y nunca campeón. En Rodrigo estudiando por internet en el negocio de su padre. En Julián preparándose para Bogotá y comunicación social y el periodismo deportivo que todavía no existía pero que en su cabeza ya tenía forma.
+Pensó en su padre corriendo el Clásico RCN tres veces sin ganarlo. En Ospina que había sido gregario toda su carrera y nunca campeón. En Rodrigo estudiando por internet detrás de un mostrador que todavía olía a pintura. En Julián preparándose para Bogotá y comunicación social y el periodismo deportivo que todavía no existía pero que en su cabeza ya tenía forma.
 
 Pensó en los cuarenta y tres segundos que lo separaban de Arroyave en el Alto de la Línea, en cómo esos segundos no pesaban nada y pesaban todo al mismo tiempo, dependiendo de la hora del día en que los recordara.
 
@@ -100,9 +100,9 @@ Pensó en los cuarenta y tres segundos que lo separaban de Arroyave en el Alto d
 
 ---
 
-Volvió a Medellín el veintisiete de diciembre.
+Volvió a Medellín el veintisiete de diciembre. Sus padres habían subido el veinticuatro a pasar la Navidad en el pueblo y habían bajado al día siguiente, porque los dos trabajaban el lunes.
 
-Su padre lo fue a buscar a la terminal —no era un viaje largo, dos horas desde San José, pero Hernando siempre iba a buscarlos, era uno de los gestos fijos que tenía y que Santi había aprendido a leer como afecto porque su padre expresaba el afecto en gestos fijos, no en palabras—. Su madre no había ido porque tenía guardia esa tarde, pero cuando llegaron al apartamento ella ya estaba, con la mesa puesta y esa eficiencia suya de quien organiza el espacio antes de que los demás lleguen a desorganizarlo. En el carro, de vuelta al apartamento, estuvieron callados un rato antes de que Hernando dijera:
+Su padre lo fue a buscar a la terminal —no era un viaje largo, dos horas y media desde San José, pero Hernando siempre iba, era uno de los gestos fijos que tenía y que Santi había aprendido a leer como afecto porque su padre expresaba el afecto en gestos fijos, no en palabras—. Su madre no había ido porque tenía turno esa tarde, pero cuando llegaron al apartamento ella ya estaba, con la mesa puesta y esa eficiencia suya de quien organiza el espacio antes de que los demás lleguen a desorganizarlo. En el carro, de vuelta al apartamento, estuvieron callados un rato antes de que Hernando dijera:
 
 —Arenas me llamó.
 

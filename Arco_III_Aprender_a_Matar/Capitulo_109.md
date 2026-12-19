@@ -174,7 +174,7 @@ Esa noche, en el cuaderno: *Cuarenta y ocho en reposo, miércoles. Bajé el bloq
 
 El campo de Sierra Nevada terminó el veintiocho de enero.
 
-Ferretti en la evaluación del último día: — Las métricas están bien. El VO2 máximo: noventa y uno coma cuatro. La potencia normalizada en el Veleta de la última semana: cuatro coma siete vatios por kilogramo. — Pausa. — Es el nivel más alto que hemos registrado en un campo de enero.
+Ferretti en la evaluación del último día: — Las métricas están bien. El VO2 máximo: noventa y cuatro coma uno. La potencia normalizada en el Veleta de la última semana: cuatro coma siete vatios por kilogramo. — Pausa. — Es el nivel más alto que hemos registrado en un campo de enero.
 
 Santi anotó.
 

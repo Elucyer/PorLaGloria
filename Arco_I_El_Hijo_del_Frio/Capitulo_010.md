@@ -30,7 +30,7 @@ Esa era la manera de Ospina: nunca te explicaba una cosa sin explicarte el porqu
 
 ---
 
-Hernando Reyes conoció a Ospina en marzo.
+Hernando Reyes y Ospina se dieron la mano por primera vez en marzo.
 
 Fue un sábado, después de un entrenamiento en el que Santi había subido Santa Elena en cincuenta y un minutos —tiempo que Ospina anotó en la libreta con una línea debajo, señal de que era un tiempo que importaba. Hernando llegó al taller de La América en su ropa de diario, con las manos limpias de la semana de trabajo, y estrechó la mano de Ospina con esa firmeza de los hombres que se miden en el apretón.
 
@@ -58,7 +58,7 @@ Santi, de pie junto a su bicicleta, no dijo nada. Olía a grasa de cadena y a as
 
 Lo que Ospina sabía del ciclismo colombiano era enciclopédico y particular al mismo tiempo.
 
-Sabía los nombres de los que habían llegado y los que no, pero también sabía —y esto era lo que a Santi le parecía más valioso— por qué los que no llegaron no llegaron. Tenía teorías sobre cada uno. Sobre Lucho Herrera: que su problema nunca fue el físico sino la crono, y que si hubiera nacido diez años después con el entrenamiento especializado que existe hoy, habría ganado el Tour. Sobre Nairo: que era el más completo que Colombia había producido pero que le faltó el equipo correcto en el momento correcto, y que ese tipo de injusticia —la del talento extraordinario que no encuentra la estructura que merece— era la más dolorosa en el deporte porque no tenía responsable claro. Sobre Urán: que el segundo puesto en el Tour de 2014 lo persiguió más que cualquier victoria, y que esa clase de cercanía —llegar hasta ahí y no un centímetro más— pesaba distinto a perder de lejos.
+Sabía los nombres de los que habían llegado y los que no, pero también sabía —y esto era lo que a Santi le parecía más valioso— por qué los que no llegaron no llegaron. Tenía teorías sobre cada uno. Sobre Lucho Herrera: que su problema nunca fue el físico sino la crono, y que si hubiera nacido diez años después con el entrenamiento especializado que existe hoy, habría ganado el Tour. Sobre Nairo: que era el más completo que Colombia había producido pero que le faltó el equipo correcto en el momento correcto, y que ese tipo de injusticia —la del talento extraordinario que no encuentra la estructura que merece— era la más dolorosa en el deporte porque no tenía responsable claro. Sobre Urán: que los dos segundos puestos en el Giro, uno detrás del otro, lo iban a perseguir más que cualquier victoria, y que esa clase de cercanía —llegar hasta ahí y no un centímetro más— pesaba distinto a perder de lejos.
 
 —¿Y yo? —le preguntó Santi una tarde, con la directa que tenía cuando quería saber algo.
 
@@ -74,7 +74,7 @@ Ospina lo miró desde la silla.
 
 Ospina tomó el tinto. Lo movió en el pocillo.
 
-—Tienes las piernas de Nairo y la cabeza de Egan. Si aprendes a tener la cabeza también en las piernas, vas a ser un problema para mucha gente.
+—Tienes las piernas de Nairo y la cabeza de un tipo de treinta y cinco años. Si aprendes a tener la cabeza también en las piernas, vas a ser un problema para mucha gente.
 
 —¿Qué significa eso, tener la cabeza en las piernas?
 

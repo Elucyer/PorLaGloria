@@ -28,7 +28,7 @@ A los sesenta kilómetros pararon en un café de carretera.
 
 Era una cosa pequeña con cortinas de encaje en la ventana y una estufa de leña en la esquina que calentaba el local con esa agresividad agradable de las cosas calientes cuando el cuerpo lleva horas bajo el frío. Cinco mesas de madera, un mostrador con tres taburetes, y detrás del mostrador un hombre de unos sesenta años que levantó la vista cuando entraron y no dijo nada durante dos segundos —el tiempo que necesitó para identificar la ropa del equipo, las piernas, el tipo de hombres que entran en un café de carretera en Flandes en febrero.
 
-Luego dijo algo en flamenco que Clarke respondió con el holandés irregular que había aprendido en cuatro temporadas en equipos belgas.
+Luego dijo algo en flamenco que Clarke respondió con el holandés irregular que había aprendido en ocho temporadas en Bélgica.
 
 —¿Hablás holandés? —preguntó Santi mientras se quitaban los guantes.
 
@@ -46,7 +46,7 @@ Santi comió tres galletas. Eran dulces y grasosas y tenían ese sabor específi
 
 El hombre volvió con agua y preguntó algo más en flamenco.
 
-—Dice que si somos del Élan —tradujo Clarke—. Les vende café a los ciclistas del Élan desde hace diez años.
+—Dice que si somos del Élan —tradujo Clarke—. Les vende café a los ciclistas del Élan desde hace ocho años.
 
 —¿Conoce a los corredores?
 
@@ -62,7 +62,7 @@ Clarke lo miró.
 
 —Ya lo sé. Pero para él todos los ciclistas del Élan son los mismos ciclistas del Élan. —Tomó el último sorbo de café—. No te lo tomes a mal. Significa que la ropa es reconocible.
 
-Santi miró al hombre detrás del mostrador, que en ese momento estaba secando vasos con un paño de cocina sin mirarlos. Sesenta años, café de carretera en Flandes, diez años vendiendo café a ciclistas de paso que no siempre recordaban cómo se llamaba el lugar.
+Santi miró al hombre detrás del mostrador, que en ese momento estaba secando vasos con un paño de cocina sin mirarlos. Sesenta años, café de carretera en Flandes, ocho años vendiendo café a ciclistas de paso que no siempre recordaban cómo se llamaba el lugar.
 
 —¿Cómo se llama el café? —preguntó.
 
@@ -118,7 +118,7 @@ En un punto de la carretera el viento cambió de dirección y vino del oeste, de
 
 —¿A mí me va a pasar eso?
 
-—Probablemente. —Clarke lo dijo sin crueldad—. Pero al vos ya tenés algo que yo no tenía a tu edad.
+—Probablemente. —Clarke lo dijo sin crueldad—. Pero vos ya tenés algo que yo no tenía a tu edad.
 
 —¿Qué?
 
@@ -140,7 +140,7 @@ Clarke asintió, como si eso explicara algo que había estado procesando.
 
 Los últimos cuarenta kilómetros los hicieron en silencio.
 
-No por falta de qué decir sino porque habían llegado a ese punto del entrenamiento largo donde el cuerpo consume la energía que queda y el hablar se convierte en un gasto que no tiene sentido. A las cuatro horas de pedaleo el organismo empieza a agotarse el glucógeno almacenado en los músculos —el combustible rápido, el que el cuerpo usa en los esfuerzos de alta intensidad y que se reconstituye lentamente con la alimentación. Santi había comido dos barritas energéticas en la primera pausa y un gel en el kilómetro ciento diez, pero a las cuatro horas el sistema nervioso empezaba a reportar lo que los músculos habían consumido: una fatiga que no era dolorosa sino *pesada*, de volumen, como si las piernas contuvieran algo que no estaba ahí al principio y que ahora formaba parte de cada pedalada.
+No por falta de qué decir sino porque habían llegado a ese punto del entrenamiento largo donde el cuerpo consume la energía que queda y el hablar se convierte en un gasto que no tiene sentido. A las cuatro horas de pedaleo el organismo empieza a agotar el glucógeno almacenado en los músculos —el combustible rápido, el que el cuerpo usa en los esfuerzos de alta intensidad y que se reconstituye lentamente con la alimentación. Santi había comido dos barritas energéticas en la primera pausa y un gel en el kilómetro ciento diez, pero a las cuatro horas el sistema nervioso empezaba a reportar lo que los músculos habían consumido: una fatiga que no era dolorosa sino *pesada*, de volumen, como si las piernas contuvieran algo que no estaba ahí al principio y que ahora formaba parte de cada pedalada.
 
 Clarke pedaleaba al mismo ritmo de la primera hora. Doscientos treinta vatios. Sin variación, sin concesión, sin la caída de potencia que Santi había visto en los corredores jóvenes cuando pasaban las cuatro horas —esa desintegración progresiva donde los vatios caen diez, luego veinte, y el corredor sigue pensando que va bien porque el ritmo de la cadencia se mantiene aunque la fuerza aplicada en cada pedalada se haya reducido a la mitad.
 
@@ -164,7 +164,17 @@ Clarke desmontó, apoyó la bicicleta en la pared, se quitó el casco.
 
 Santi lo miró.
 
-—En el Giro, cuando llegues al Stelvio —en la tercera semana, cuando ya no queda nada fácil—, acordate de esto. —Señaló la carretera que habían dejado atrás, la llanura gris de Flandes, los campos vacíos—. Acordate que subiste esto en febrero. Que el frío y la lluvia y los adoquines y todo lo que fue incómodo ya lo tenés en las piernas. El Stelvio es solo una subida. Larga, alta, difícil. Pero solo una subida.
+—En el Giro, cuando llegues al Finestre —en la tercera semana, cuando ya no queda nada fácil—, acordate de esto. —Señaló la carretera que habían dejado atrás, la llanura gris de Flandes, los campos vacíos—. Acordate de que hiciste esto en febrero. Que el frío y la lluvia y los adoquines y todo lo que fue incómodo ya lo tenés en las piernas. El Finestre es solo una subida. Larga, alta, con tierra al final. Pero solo una subida.
+
+—¿Y el Stelvio?
+
+Clarke lo miró con algo que casi era una sonrisa.
+
+—El Stelvio no está este año.
+
+—Ya sé.
+
+—El Stelvio también es solo una subida —dijo Clarke—. Pero a ese no se lo digas en la cara.
 
 Santi miró la carretera, la línea gris perdiéndose entre los campos vacíos, y por un momento no dijo nada.
 
@@ -176,13 +186,13 @@ Clarke levantó una mano, sin darse la vuelta del todo, y entró al cuartel deja
 
 Esa noche Clarke propuso cenar fuera.
 
-No como plan elaborado —como la cosa práctica que hace un hombre de treinta y dos años que lleva diez temporadas en equipos belgas y sabe que después de cinco horas en carretera el comedor del cuartel es lo correcto para el cuerpo pero no siempre para la cabeza.
+No como plan elaborado —como la cosa práctica que hace un hombre de treinta y dos años que lleva ocho inviernos en Flandes y sabe que después de cinco horas en carretera el comedor del cuartel es lo correcto para el cuerpo pero no siempre para la cabeza.
 
 —Hay un restaurante en Waregem —dijo en el vestuario, mientras se cambiaba—. Waterzooi y birra. ¿Sabés qué es el waterzooi?
 
 —No.
 
-—Guiso belga. Pollo o pescado en caldo cremoso con verduras. No es lo más liviano del mundo pero después de doscientos kilómetros el cuerpo agradece algo con grasa real. —Se ató los zapatos—. ¿Venís?
+—Guiso belga. Pollo o pescado en caldo cremoso con verduras. No es lo más liviano del mundo pero después de ciento setenta kilómetros el cuerpo agradece algo con grasa real. —Se ató los zapatos—. ¿Venís?
 
 Tom, que había escuchado desde el otro extremo del vestuario, levantó la mano.
 
@@ -238,18 +248,18 @@ Santi pensó.
 
 Clarke no dijo cuándo lo había decidido él. Tomó un sorbo de cerveza y miró un punto de la pared y no dijo nada, que era la forma en que Clarke respondía las preguntas que no tenían respuesta de una sola frase.
 
-Volvieron al cuartel a las diez. Llovía de nuevo —lluvia de verdad ahora, no la neblina de antes. Las piernas de Santi, en el camino de vuelta, pesaban de una manera distinta a la del kilómetro doscientos: no el peso del esfuerzo sino el peso del descanso que empezaba, del cuerpo empezando a repararse.
+Volvieron al cuartel a las diez. Llovía de nuevo —lluvia de verdad ahora, no la neblina de antes. Las piernas de Santi, en el camino de vuelta, pesaban de una manera distinta a la del último kilómetro: no el peso del esfuerzo sino el peso del descanso que empezaba, del cuerpo empezando a repararse.
 
 En el apartamento, Tom se durmió en el sofá a los cinco minutos de sentarse. Marek fue directo a su habitación. Santi se quedó en la cocina, calentó agua, se hizo un tinto —café negro, sin azúcar, lo más parecido que encontraba a lo de casa— y se sentó a la mesa con la libreta.
 
-Escribió: *200 km. Frío. Clarke tiene razón sobre el Stelvio. El Stelvio es solo una subida.*
+Escribió: *170 km. Frío. Clarke: el Finestre es solo una subida.*
 
 Tomó el café. El sabor no era el de Medellín —era café belga, más ácido, menos redondo— pero era café, y en ese momento era suficiente.
 
-Cerró la libreta y apagó la luz de la cocina. Por la ventana, las ventanas del bloque de enfrente se iban apagando una a una, como si todo Waregem se durmiera al mismo tiempo que él.
+Por la ventana, las luces del bloque de enfrente se iban apagando una a una, como si todo Waregem se durmiera al mismo tiempo que él.
 
-El Stelvio.
+El Finestre. Dieciocho kilómetros y medio, los últimos ocho sin asfalto. Lo tenía marcado en el calendario como lo que era: el día en que su primera Grand Tour le iba a preguntar quién era.
 
-Dos mil setecientos cincuenta y ocho metros. Veinticuatro kilómetros de subida desde Bormio. Lo tenía marcado en el calendario como lo que era: la etapa que definiría su primera Grand Tour.
+Y más abajo, en la misma hoja, sin fecha, el otro nombre. Dos mil setecientos cincuenta y ocho metros. Veinticuatro kilómetros y pico desde Prato. Llevaba tantos años viéndolo pegado en paredes que a veces le parecía haberlo subido ya.
 
-Afuera, la lluvia de Flandes seguía cayendo sobre una bicicleta que ya sabía leer los adoquines. Santi apagó la luz sin saber todavía todo lo que el Stelvio le iba a pedir.
+Afuera, la lluvia de Flandes seguía cayendo sobre los adoquines. Santi apagó la luz sin saber todavía todo lo que el Stelvio le iba a pedir.

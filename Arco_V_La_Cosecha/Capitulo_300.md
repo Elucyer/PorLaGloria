@@ -156,7 +156,7 @@ Se abrazaron en medio de la carretera, con el público completo del Alpe d'Huez 
 
 ---
 
-Los tiempos oficiales, con la bonificación de la victoria sumada al resultado del esprint, confirmaron el cambio en la clasificación general: Santi tomaba el maillot amarillo por primera vez en el Tour, con seis segundos de ventaja sobre Pogačar, en el cambio de manos más dramático que el ciclismo mundial había presenciado en años.
+Los tiempos oficiales, con la bonificación de la victoria sumada al resultado del esprint, confirmaron el cambio en la clasificación general: Santi recuperaba el maillot amarillo, con seis segundos de ventaja sobre Pogačar, en el cambio de manos más dramático que el ciclismo mundial había presenciado en años.
 
 *Cabina de RTVE, análisis post-etapa.*
 
@@ -166,7 +166,7 @@ Los tiempos oficiales, con la bonificación de la victoria sumada al resultado d
 
 ---
 
-En la rueda de prensa oficial, con Santi vestido de amarillo por primera vez desde Foix, un periodista francés hizo la pregunta que resumía el sentimiento de toda Europa.
+En la rueda de prensa oficial, con Santi vestido de amarillo por primera vez desde Belfort, un periodista francés hizo la pregunta que resumía el sentimiento de toda Europa.
 
 — ¿Cómo se procesa haber ganado la etapa más importante de tu carrera por centímetros, después de cuarenta segundos sin saber el resultado?
 
@@ -176,7 +176,7 @@ Santi se tomó un momento largo antes de responder, todavía visiblemente afecta
 
 — ¿Qué significa este amarillo, comparado con cualquier otro de tu carrera? —preguntó otro periodista.
 
-— Significa que catorce meses después de estar tirado en un terraplén de los Pirineos, sin saber si iba a volver a competir, estoy acá, con el maillot amarillo del Tour de Francia, después de la etapa más dura que corrí en mi vida —dijo Santi, con la voz quebrada por una emoción que no intentó esconder—. No sé si hay palabras suficientes para explicar lo que esto significa.
+— Significa que dos años después de estar tirado en un terraplén de los Pirineos, sin saber si iba a volver a competir, estoy acá, con el maillot amarillo del Tour de Francia, después de la etapa más dura que corrí en mi vida —dijo Santi, con la voz quebrada por una emoción que no intentó esconder—. No sé si hay palabras suficientes para explicar lo que esto significa.
 
 Pogačar, sentado junto a él, agregó algo antes de que la conferencia terminara.
 

@@ -76,7 +76,7 @@ Lo que el público no ve del ciclismo profesional es lo que pasa entre las cuatr
 
 La carrera termina. El corredor cruza la línea, frena, busca al mecánico, entrega la bicicleta. Alguien le pone una botella de recuperación en la mano. Otro le tira una manta de papel de aluminio sobre los hombros aunque no haga frío —costumbre del staff, protocolo de recuperación térmica, una de las docenas de rutinas que existen no porque siempre sean necesarias sino porque cuando sí lo son y no las haces el cuerpo lo paga tres días después. El corredor bebe. Estira brevemente. Sube al autobús.
 
-En el autobús hay sándwiches de jamón de York con pan de molde, que son lo que el chef del equipo puede producir en cantidad suficiente para once personas en quince minutos, y hay termos de caldo y hay los batidos de recuperación que el médico ha mezclado con proteína y carbohidratos en la proporción correcta y que saben a chocolate artificial pero que el cuerpo absorbe antes de que el cerebro los haya procesado del todo. Los corredores comen sin hablar mucho. No porque estén agotados, aunque algunos sí lo están, sino porque después de una etapa existe un período de transición —de veintiún horas de carrera a las siete de recuperación y vuelta a empezar— que el cuerpo negocia en silencio.
+En el autobús hay sándwiches de jamón de York con pan de molde, que son lo que el chef del equipo puede producir en cantidad suficiente para once personas en quince minutos, y hay termos de caldo y hay los batidos de recuperación que el médico ha mezclado con proteína y carbohidratos en la proporción correcta y que saben a chocolate artificial pero que el cuerpo absorbe antes de que el cerebro los haya procesado del todo. Los corredores comen sin hablar mucho. No porque estén agotados, aunque algunos sí lo están, sino porque después de una etapa existe un período de transición —cinco horas de carrera, diecinueve de recuperación y vuelta a empezar— que el cuerpo negocia en silencio.
 
 El autobús llega al hotel.
 
@@ -104,11 +104,11 @@ Se sentó enfrente de Santi.
 
 ---
 
-La Etapa 5 había terminado hacía dos horas. Ciento cincuenta y tres kilómetros de Agrigento a Santa Ninfa, media montaña, viento lateral en los últimos cuarenta. Una fuga había llegado — Battaglin del LottoNL, que llevaba semanas esperando el momento correcto — y el pelotón de favoritos había rodado sin urgencia, guardando energía para lo que venía. Verstraeten había llegado bien, Santi había trabajado en el sector de viento, nada destacable.
+La Etapa 5 había terminado hacía tres horas. Ciento cincuenta y tres kilómetros de Agrigento a Santa Ninfa, media montaña, viento lateral en los últimos cuarenta. Una fuga había llegado — Battaglin del LottoNL, que llevaba semanas esperando el momento correcto — y el pelotón de favoritos había rodado sin urgencia, guardando energía para lo que venía. Verstraeten había llegado bien, Santi había trabajado en el sector de viento, nada destacable.
 
-Mañana era el día de descanso.
+Mañana era el Etna.
 
-Y pasado era el Etna.
+No había día de descanso en medio. Había una noche.
 
 Clarke comió en silencio durante diez minutos. Luego sacó el teléfono, lo puso sobre la mesa, y empezó a revisar algo con la misma atención que Santi le dedicaba al cuaderno de entrenamiento.
 
@@ -152,7 +152,7 @@ Clarke no levantó la vista del teléfono.
 
 Fue Devroey quien insistió, con la energía de los veintitrés años y la convicción de que la ausencia de redes sociales en un corredor profesional era una anomalía que había que corregir, no una elección que había que respetar.
 
-—Escuchame —dijo—. Después del Etna, si ganás algo, si hacés algo bueno, vas a querer que la gente lo vea. Y si no tenés cuenta, no existe.
+—Escuchame —dijo—. Mañana en el Etna, o el día que sea, si ganás algo, si hacés algo bueno, vas a querer que la gente lo vea. Y si no tenés cuenta, no existe.
 
 —Existe igual —dijo Santi.
 
@@ -178,7 +178,7 @@ La risa que salió en la mesa fue breve y genuina.
 
 ---
 
-A las nueve y cuarenta de la noche, en la habitación del hotel con las botas de compresión puestas y el libro cerrado sobre la mesita, Santi abrió el teléfono.
+A las ocho y media de la noche, en la habitación del hotel con las botas de compresión puestas y el libro cerrado sobre la mesita, Santi abrió el teléfono.
 
 Fue al App Store.
 
@@ -198,7 +198,7 @@ Santi abrió la cámara.
 
 Pensó un momento. Luego se levantó, fue a la ventana, y la abrió.
 
-Desde el hotel de Santa Ninfa —un municipio de cuatro mil personas en el interior de Sicilia, a treinta kilómetros del mar— se veía la campiña occidental de la isla: olivos, viñas, un camino de tierra que bajaba hacia el valle, y en el fondo, muy al fondo, la línea oscura del Mediterráneo entre dos colinas. Eran las nueve y cincuenta de la noche y el cielo todavía guardaba algo de luz en el horizonte —ese azul marino profundo del crepúsculo mediterráneo que dura más de lo que uno espera.
+Desde el hotel de Santa Ninfa —un municipio de cuatro mil personas en el interior de Sicilia, a treinta kilómetros del mar— se veía la campiña occidental de la isla: olivos, viñas, un camino de tierra que bajaba hacia el valle, y en el fondo, muy al fondo, la línea oscura del Mediterráneo entre dos colinas. Eran las nueve menos cuarto de la noche y el cielo todavía guardaba algo de luz en el horizonte —ese azul marino profundo del crepúsculo mediterráneo que dura más de lo que uno espera.
 
 Hizo la foto desde la ventana, apoyando el teléfono en el marco: el paisaje, el cielo, el valle. Sin él. Sin la bicicleta. Sin ningún texto sobre carreras ni kilómetros ni etapas.
 
@@ -214,7 +214,7 @@ Le dio al botón.
 
 Cerró la aplicación.
 
-Se puso las auriculares, apagó la luz, y escuchó el silencio de Sicilia por la ventana abierta — el grillo que no se calla, el perro que ladra una vez y para, el viento entre los olivos que a Santi le recordó a algo que tardó un momento en identificar: el sonido del viento entre los eucaliptos de San José de la Montaña, en el fondo de la noche, cuando era niño y no dormía bien y se quedaba escuchando la montaña como si la montaña fuera a decirle algo.
+Se puso los auriculares, apagó la luz, y escuchó el silencio de Sicilia por la ventana abierta — el grillo que no se calla, el perro que ladra una vez y para, el viento entre los olivos que a Santi le recordó a algo que tardó un momento en identificar: el sonido del viento entre los eucaliptos de San José de la Montaña, en el fondo de la noche, cuando era niño y no dormía bien y se quedaba escuchando la montaña como si la montaña fuera a decirle algo.
 
 No le dijo nada esa noche tampoco.
 
@@ -228,13 +228,13 @@ Doce eran de compañeros de equipo y del staff del Élan Cycliste, que seguían 
 
 Uno era de la cuenta oficial del Giro de Italia, que tenía un algoritmo para detectar y seguir a los corredores participantes.
 
-Y uno era de una cuenta con ochocientos veintisiete seguidores, nombre de usuario *mariana.lopez.foto*, que por alguna razón que ningún algoritmo hubiera podido explicar había visto la foto de un paisaje de Sicilia publicada a las diez de la noche por un corredor de dieciocho años sin foto de perfil y había decidido, antes de seguirla, darle like.
+Y uno era de una cuenta con ochocientos veintisiete seguidores, sin nombre propio y sin una sola bicicleta en ella —ventanas, azoteas, esquinas con lluvia—, que por alguna razón que ningún algoritmo hubiera podido explicar había visto la foto de un paisaje de Sicilia publicada a las nueve de la noche por un corredor de dieciocho años sin foto de perfil y le había dado like sin seguirlo.
 
 Santi no lo vio hasta el día siguiente.
 
 Y cuando lo vio, no supo quién era, y no lo buscó.
 
-Mañana era el día de descanso.
+Al día siguiente tenía otra cosa que mirar.
 
-Y pasado era el Etna.
+Al día siguiente era el Etna.
 

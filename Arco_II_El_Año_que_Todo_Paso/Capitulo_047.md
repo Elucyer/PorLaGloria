@@ -9,11 +9,11 @@
 
 Treinta y cuatro kilómetros y doscientos metros contra el reloj.
 
-Santi salía el antepenúltimo del orden de salida —los líderes de la general siempre salen al final, los mejores tiempos al último— y tenía dos horas para esperar en el hotel de calentamiento mientras los corredores salían uno por uno desde la rampa de Trento hacia Rovereto.
+Santi salía el penúltimo —en las contrarreloj de una gran vuelta se sale en el orden inverso de la general, y detrás de él solo quedaba la maglia rosa— y tenía dos horas para esperar en el hotel de calentamiento mientras los corredores salían uno por uno desde la rampa de Trento hacia Rovereto.
 
 Utilizó las dos horas de la manera en que Ospina le había enseñado a utilizarlas: una hora de rodillo a intensidad moderada para activar el sistema sin vaciarlo, luego veinte minutos de estiramientos, luego quince minutos quieto, con el teléfono apagado y el maillot de la CRI puesto y los brazos sobre los muslos.
 
-El maillot de la CRI era diferente al de la carrera: más ajustado, manga larga, con el casco aerodinámico que hacía que todos los corredores parecieran insectos del futuro. Santi lo había probado la semana anterior en uno de los días de tránsito y la diferencia en el manillar —las extensiones de CRI eran más largas y estrechas que el manillar de carretera— le había costado dos kilómetros acostumbrarse.
+El maillot de la CRI era diferente al de la carrera: más ajustado, manga larga, con el casco aerodinámico que hacía que todos los corredores parecieran insectos del futuro. Santi lo había llevado en Jerusalén, diecisiete días antes, y a la diferencia en el manillar —las extensiones de CRI eran más largas y estrechas que el manillar de carretera— le había costado dos kilómetros acostumbrarse.
 
 Hoy no iba a tener dos kilómetros para acostumbrarse.
 
@@ -69,7 +69,7 @@ Una pausa.
 
 —¿Y?
 
-Santi miró por la ventana del autobús. Trento pasando afuera, el Adigio abajo, los muros medievales de la ciudad que había visto ganar tantas etapas a tanto ciclista en tantas décadas.
+Santi miró por la ventana del autobús. Trento pasando afuera, el Adigio abajo, los muros medievales de la ciudad que habían visto pasar a tantos ciclistas en tantas décadas.
 
 —El Finestre —dijo Santi.
 
@@ -79,7 +79,7 @@ Eso era suficiente.
 
 ---
 
-Esa noche el resultado de la CRI circuló por los medios italianos y colombianos con una velocidad que Santi no había anticipado. No porque su undécimo puesto fuera noticia —no lo era— sino porque el análisis de los expertos en los programas nocturnos había llegado todos a la misma conclusión: que un chico de dieciocho años que en sus primeros dos años de profesional había ganado tres etapas del Giro y estaba segundo en la general a cinco segundos de Froome era, en términos estrictos del deporte, un fenómeno que no tenía precedente reciente.
+Esa noche el resultado de la CRI circuló por los medios italianos y colombianos con una velocidad que Santi no había anticipado. No porque su undécimo puesto fuera noticia —no lo era— sino porque el análisis de los expertos en los programas nocturnos había llegado a la misma conclusión: que un chico de dieciocho años que en su primer año en Europa había ganado tres etapas del Giro y estaba segundo en la general, con Froome detrás, era, en términos estrictos del deporte, un fenómeno que no tenía precedente reciente.
 
 Santi lo supo porque Ospina se lo dijo.
 
@@ -99,7 +99,7 @@ Santi lo supo porque Ospina se lo dijo.
 
 —Diga.
 
-—Dormí bien esta noche. Los próximos tres días van a ser los tres días más importantes de tu vida hasta ahora.
+—Dormí bien esta noche. Mañana es de los velocistas. Los tres días que vienen después van a ser los más importantes de tu vida hasta ahora.
 
 Colgó.
 

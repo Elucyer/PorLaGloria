@@ -6,13 +6,13 @@
 
 Santi volvió a Medellín el primero de octubre.
 
-No porque fuera la opción más eficiente para el calendario de la temporada — octubre tenía la Clásica de Lombardía el doce, y el vuelo de Harrogate a Milán era directo, sin el rodeo del Atlántico. Volvió porque había prometido volver y porque la promesa tenía el peso de las promesas que se hacen frente a un balcón de Laureles con el café de la mañana y el parque con los árboles podados.
+No porque fuera la opción más eficiente para el calendario de la temporada — octubre tenía la Clásica de Lombardía el doce, y de Mánchester a Milán había vuelo directo, sin el rodeo del Atlántico. Volvió porque había prometido volver y porque la promesa tenía el peso de las promesas que se hacen frente a un balcón de Laureles con el café de la mañana y el parque con los árboles podados.
 
-El vuelo de Manchester a Medellín fue largo.
+El vuelo de Mánchester a Medellín fue largo.
 
-Doce horas con escala en Madrid. Santi durmió siete de las doce — el sueño del corredor después del esfuerzo grande que ya no era el sueño inmediato de la noche del veintinueve sino el sueño del viaje de vuelta, el sueño donde el cuerpo procesa lo que ocurrió mientras el avión cruzaba el Atlántico.
+Dieciséis horas con escala en Madrid. Santi durmió siete — el sueño del corredor después del esfuerzo grande que ya no era el sueño inmediato de la noche del veintinueve sino el sueño del viaje de vuelta, el sueño donde el cuerpo procesa lo que ocurrió mientras el avión cruzaba el Atlántico.
 
-Cuando aterrizó en el José María Córdova, el teléfono empezó a vibrar con los mensajes acumulados de doce horas de vuelo.
+Cuando aterrizó en el José María Córdova, el teléfono empezó a vibrar con los mensajes acumulados del día entero.
 
 Ferretti. Duchêne. Rusconi. El equipo. Los periodistas. Los patrocinadores. La Federación Colombiana. Amigos de Medellín que Santi no sabía que tenía.
 
@@ -20,13 +20,13 @@ Los leyó todos sin responder ninguno.
 
 Guardó el teléfono.
 
-El coche del aeropuerto hacia Medellín por la autopista del Oriente.
+El coche del aeropuerto hacia Medellín por el túnel nuevo, el que habían abierto en agosto: ocho kilómetros bajo la montaña que él siempre había tenido que subir.
 
 ---
 
 Hernando estaba en el balcón cuando Santi llegó.
 
-No lo había estado esperando — estaba ahí porque a las tres de la tarde de los miércoles de octubre estaba en el balcón con el café y el libro, que era el ritmo que el cuarto ciclo había establecido para el cuerpo en recuperación. El cuerpo de Hernando en octubre tenía el ritmo del corredor en la tercera semana del Giro: más lento que en las primeras dos, presente, funcionando con lo que había.
+No lo había estado esperando — estaba ahí porque a las tres de la tarde estaba siempre en el balcón con el café y el libro, que era el ritmo que el cuarto ciclo había establecido para el cuerpo en recuperación. El cuerpo de Hernando en octubre tenía el ritmo del corredor en la tercera semana del Giro: más lento que en las primeras dos, presente, funcionando con lo que había.
 
 La diferencia era que el Giro terminaba y la recuperación de Hernando no había terminado.
 
@@ -44,13 +44,13 @@ Hernando asintió.
 
 — En el avión.
 
-Hernando miró el parque. Los árboles de Laureles — los que habían vuelto a crecer después de la poda municipal de junio con la determinación tropical de los árboles que no entienden que la tijera del municipio sea una instrucción permanente. Estaban casi completos otra vez. Tres meses de crecimiento.
+Hernando miró el parque. Los árboles de Laureles — los que habían vuelto a crecer después de la poda municipal de junio con la determinación tropical de los árboles que no entienden que la tijera del municipio sea una instrucción permanente. Estaban casi completos otra vez. Cuatro meses de crecimiento.
 
 — El Jenkin Road — dijo Hernando.
 
 Era el inicio del análisis que Hernando siempre hacía después de las carreras grandes. No "felicitaciones" ni "bien hecho" — el análisis. La vuelta a lo que había pasado para aprender de lo que había pasado.
 
-— ¿Cuándo decidiste el kilómetro?
+— ¿Cuándo decidiste el punto?
 
 — En el reconocimiento del martes — dijo Santi.
 
@@ -82,13 +82,13 @@ El parque abajo, con la arboleda de la tarde de octubre que en Medellín empezab
 
 ---
 
-Los cuatro días en Medellín fueron los cuatro días del corredor entre carreras.
+Los días en Medellín fueron los días del corredor entre carreras.
 
-No entrenamiento intensivo — salidas largas por los puertos de Antioquia, el Boquerón, Las Palmas, el ritmo de mantenimiento del corredor que tiene la Clásica de Lombardía en ocho días y que no puede llegar al monumento más hermoso del ciclismo con el cuerpo vacío pero que tampoco puede llegar con el cuerpo quemado del entrenamiento excesivo.
+No entrenamiento intensivo — salidas largas por los puertos de Antioquia, el Boquerón, Las Palmas, el ritmo de mantenimiento del corredor que tiene la Clásica de Lombardía en diez días y que no puede llegar al monumento más hermoso del ciclismo con el cuerpo vacío pero que tampoco puede llegar con el cuerpo quemado del entrenamiento excesivo.
 
 El miércoles: el control de seguimiento del cuarto ciclo.
 
-El doctor Gustavo en el consultorio del Pablo Tobón, las imágenes en el monitor, los valores hematológicos. La reducción tumoral acumulada — el número que en agosto había sido el cuarenta y uno por ciento — era ahora el cuarenta y seis por ciento.
+El doctor Gustavo en el consultorio del Pablo Tobón, las imágenes en el monitor, los valores hematológicos. La reducción tumoral acumulada — el número que en agosto había sido el treinta y seis por ciento — era ahora el cuarenta y seis por ciento.
 
 — Cuarenta y seis — dijo el doctor Gustavo. — El cuarto ciclo fue el más efectivo hasta ahora. — Pausa. — Si el quinto ciclo da resultados similares, podemos empezar a hablar de radioterapia localizada como fase final del tratamiento.
 
@@ -126,13 +126,13 @@ Era la evaluación del médico. Era también la verdad.
 
 El viernes cuatro de octubre, Ferretti llamó desde Bérgamo.
 
-No para el análisis del Mundial — ese análisis lo habían hecho en Harrogate, la noche del veintinueve, con los datos de Yorkshire todavía frescos. Ferretti llamó para el año que venía.
+No para el análisis del Mundial — ese análisis lo habían hecho por teléfono la noche del veintinueve, Ferretti en Turín y Santi en Harrogate, con los datos de Yorkshire todavía frescos. Ferretti llamó para el año que venía.
 
 — El Tour — dijo Ferretti. Sin preámbulo. La palabra que desde enero había estado en el fondo de todas las conversaciones entre los dos y que ahora, con el Giro y el Mundial en el historial del año, era la palabra que no necesitaba preámbulo.
 
 — El Tour — confirmó Santi.
 
-— El Tour tiene una crono que el Giro no tenía. Dos contrarrelojes: veintisiete kilómetros en la primera semana, treinta y siete en la última. Sesenta y cuatro kilómetros en total. El Giro tenía treinta y cuatro. — Ferretti hizo la pausa de los números que se dejan reposar. — Treinta kilómetros de diferencia. Treinta kilómetros donde Roglič va a intentar lo que no pudo en el Giro.
+— El Tour se va a decidir en una crono. No han presentado el recorrido, pero me lo contaron: treinta y seis kilómetros, el penúltimo día, con final en alto. — Ferretti hizo la pausa de los números que se dejan reposar. — En Verona fueron diecisiete y llegaste con un minuto y ocho. Esto es más del doble. Ahí Roglič va a intentar lo que no pudo en el Giro.
 
 — Rusconi.
 
@@ -152,9 +152,9 @@ Ocho días en Medellín y después el vuelo de vuelta.
 
 ---
 
-Los días siguientes en Medellín tuvieron el ritmo de los días del corredor entre carreras: el entrenamiento de mantenimiento en las mañanas, la visita al Pablo Tobón el miércoles con Hernando, las tardes en el balcón de Laureles.
+Los días siguientes tuvieron el ritmo de los que saben que se acaban: el entrenamiento de mantenimiento en las mañanas, las tardes en el balcón de Laureles.
 
-El apartamento de Laureles al que se habían mudado hacía dos años y medio — cuando el primer contrato serio del FCV-Procycling había traído el dinero suficiente para dejar el apartamento de Floresta donde habían vivido desde que llegaron de San José en el año doce. El cuarto piso con la vista sobre las copas anchas del parque, verdes todavía en octubre con la indiferencia tropical de los árboles que no tienen otoño.
+El apartamento de Laureles al que se habían mudado hacía año y medio — cuando el primer contrato serio del FCV-Procycling había traído el dinero suficiente para dejar el apartamento de Floresta donde habían vivido desde que llegaron de San José en el año doce. El cuarto piso con la vista sobre las copas anchas del parque, verdes todavía en octubre con la indiferencia tropical de los árboles que no tienen otoño.
 
 Hernando en el balcón las tardes.
 
@@ -168,19 +168,19 @@ Hernando tampoco.
 
 Era un dato que los dos tenían y que existía entre ellos sin necesitar ser dicho, como existen los datos que son demasiado reales para ser declarados en voz alta.
 
-El miércoles: el control de seguimiento del cuarto ciclo con el doctor Gustavo. La reducción tumoral acumulada al cuarenta y seis por ciento. El médico hablando del quinto ciclo y de la radioterapia y del primer semestre del año que venía. Hernando escuchando con la atención del corredor que ha aprendido a leer las frases médicas con la misma precisión con que Santi leía las diferencias de vatios en el Ghisallo.
+Se lo habían dicho ya el miércoles, en el coche de vuelta del control, sin decírselo. Carmen atrás, con los ojos húmedos. Santi al volante. Hernando mirando por la ventana el Valle de Aburrá con sus laderas llenas de casas y sus buses y su ruido — la ciudad que en los siete años desde que habían llegado seguía siendo, para los tres, un poco la ciudad de los demás. El lugar donde Santi había aprendido a ganar, pero que nunca había sido del todo suyo de la manera en que San José era suyo: por la niebla, por el frío, por los doce años de la infancia que se quedan en el cuerpo antes de que el cuerpo tenga el lenguaje para nombrarlos.
 
-En el coche de vuelta a Laureles, Carmen tenía los ojos húmedos.
+— Noviembre — había dicho Hernando, sin apartar la vista del vidrio.
 
-Santi condujo.
-
-Hernando miró por la ventana.
-
-El Valle de Aburrá con sus laderas llenas de casas y sus buses y su ruido — la ciudad que en los doce años desde que habían llegado seguía siendo la ciudad de los demás, el lugar donde Santi había aprendido a ganar pero que nunca había sido del todo suyo de la manera en que San José era suyo: por la niebla, por el frío, por los seis años de la infancia que se quedan en el cuerpo antes de que el cuerpo tenga el lenguaje para nombrarlos.
+Nadie le contestó. Tampoco lo esperaba.
 
 ---
 
-El vuelo a Medellín fue el veintiocho de octubre.
+La Lombardía se corrió el doce. Esa carrera hay que contarla aparte, porque con ella empezó otra cosa. Lo que cabe aquí es lo que vino después, cuando el año se quedó sin carreras.
+
+---
+
+El vuelo de vuelta a Medellín fue el veintiocho de octubre.
 
 La tarde anterior — el domingo veintisiete — Santi hizo la última salida de la temporada europea: dos horas en la carretera que salía de Alassio hacia los puertos de la Liguria, los mismos puertos donde en diciembre habría nieve pero en octubre todavía tenían el verde mediterráneo del otoño que en el sur de Europa duraba hasta noviembre.
 
@@ -188,7 +188,7 @@ Rodó solo.
 
 Sin auriculares. Sin el pinganillo de Ferretti. Sin los splits de Duchêne ni el análisis de Rusconi. Solo la bicicleta y la carretera y el mar de la Liguria a la izquierda — el Mediterráneo de octubre con la luz oblicua de las tardes de otoño que en el cuerpo del corredor producía algo que no tenía un nombre técnico pero que en el vocabulario de Santi existía como *el ruido que se apaga*.
 
-El ruido de la temporada — los splits, las posiciones, los vatios, los VO2 máximos, los jerseys, los podios, las conferencias de prensa — se apagaba en los dos horas de la carretera de Alassio sin auriculares.
+El ruido de la temporada — los splits, las posiciones, los vatios, los VO2 máximos, los jerseys, los podios, las conferencias de prensa — se apagaba en las dos horas de la carretera de Alassio sin auriculares.
 
 Solo quedaba el cuerpo pedaleando.
 
@@ -232,7 +232,7 @@ Santi lo miró.
 
 — No — dijo Hernando. — El doctor Gustavo no dijo nada. Lo sé yo.
 
-La certeza de Hernando. La misma certeza con que había dicho *mañana las piernas van a estar al noventa y cinco* en el Giro del año anterior. La certeza del hombre que ha hecho el inventario y que sabe lo que el inventario da.
+La certeza de Hernando. La misma certeza con que había dicho *mañana las piernas van a estar al noventa y cinco* alguna noche del Giro. La certeza del hombre que ha hecho el inventario y que sabe lo que el inventario da.
 
 — Bien — dijo Santi.
 
@@ -253,7 +253,7 @@ El parque de Laureles abajo, igual que siempre.
 *2019: Segundo Giro de Italia. Maglia Rosa. Campeón.*
 
 *2019: Campeonato del Mundo de Ciclismo en Ruta. Yorkshire. Primero.*
-*El campeón del mundo más joven en cincuenta y dos años.*
+*El campeón del mundo más joven de la historia.*
 
 *Hernando Reyes: en tratamiento. Dirección correcta.*
 

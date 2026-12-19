@@ -10,15 +10,19 @@ Ospina llegó primero, como siempre llegaba a todas partes: diez minutos antes, 
 
 —Santi Reyes —dijo, como si el nombre fuera suficiente explicación de por qué estaban ahí.
 
-—Gustavo Arenas —dijo Santi.
+—Mucho gusto —dijo Santi.
 
 Se dieron la mano. Arenas la sostuvo un segundo más de lo necesario, en el gesto de alguien que evalúa la firmeza de un apretón y encuentra lo que esperaba.
 
-—He visto los datos —dijo Arenas—. Y vi la carrera de diciembre en Guarne. La última etapa.
+—He visto los datos —dijo Arenas—. Y vi la carrera de Guarne, hace un año. Entera.
 
-—¿Cuál carrera? —dijo Santi, aunque sabía cuál.
+Sacó de la carpeta una libreta vieja, la abrió por una hoja doblada y la giró sobre la mesa. Había un solo renglón: *22. Cuarenta y siete segundos.*
 
-—La que ganaste en Yolombal y llegaste segundo en la general por nueve segundos. —Arenas hablaba con las manos, dibujando en el aire el trazado de la carretera como si todavía pudiera verlo—. No me interesa que ganaste la etapa. Me interesa que cuando atacaste en Yolombal, atacaste en el momento exacto. Eso no se le enseña a un corredor. O lo entienden solos o no lo entienden.
+Santi tardó en entenderlo. Luego volvió a ver el arcén, la llanta desinflada, el hombre quieto al otro lado de la vía.
+
+—Era usted.
+
+—Era yo. Cambiaste esa rueda sin mirar una sola vez hacia el pelotón que se te iba. Y dos días después ganaste en Yolombal y perdiste la general por nueve segundos. —Arenas hablaba con las manos, dibujando en el aire el trazado de la carretera como si todavía pudiera verlo—. No me interesa que ganaste la etapa. Me interesa que cuando atacaste en Yolombal, atacaste en el momento exacto. Eso no se le enseña a un corredor. O lo entienden solos o no lo entienden.
 
 Santi no respondió. A su lado, Hernando miraba la mesa.
 
@@ -26,7 +30,7 @@ Ospina tomó un sorbo del café.
 
 ---
 
-La oferta era concreta: un contrato de desarrollo con la filial sub-23 del equipo Manzana Postobón, empezando en mayo de 2016 cuando Santi cumpliera dieciséis años —la edad mínima para competir en la categoría sub-23 en Colombia en ciertas condiciones. No era un salario completo: era una beca de entrenamiento con gastos cubiertos, integración al programa de formación del equipo, participación en carreras seleccionadas, y una cláusula de revisión al cabo de seis meses para decidir si el vínculo se formalizaba en un contrato profesional.
+La oferta era concreta: un contrato de desarrollo con la filial sub-23 del equipo Manzana Postobón, empezando en febrero de 2016, cuando Santi cumpliera dieciséis años —la edad mínima para competir en la categoría sub-23 en Colombia en ciertas condiciones. No era un salario completo: era una beca de entrenamiento con gastos cubiertos, integración al programa de formación del equipo, participación en carreras seleccionadas, y una cláusula de revisión al cabo de seis meses para decidir si el vínculo se formalizaba en un contrato profesional.
 
 —¿Qué carreras? —preguntó Ospina.
 

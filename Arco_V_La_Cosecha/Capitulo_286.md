@@ -106,7 +106,7 @@ En la zona de meta, con la etapa ya resuelta y todos los focos de atención empe
 
 Santi lo pensó un momento, con una honestidad que reservaba solo para conversaciones así, lejos de las cámaras y los micrófonos oficiales.
 
-— Nervioso, un poco —admitió—. No corrí ese descenso en catorce meses. Lo entrené en simulador, lo entrené en Girona con curvas parecidas, pero nunca en el Tourmalet real, con el pelotón entero alrededor.
+— Nervioso, un poco —admitió—. Hace dos años que no corro ese descenso. Lo entrené en simulador, lo entrené en Girona con curvas parecidas, pero nunca en el Tourmalet real, con el pelotón entero alrededor.
 
 — Vas a estar bien —dijo Arroyave, con una convicción genuina—. Te vimos entrenar todo el invierno para esto. El cuerpo se va a acordar de lo que hay que hacer, aunque la cabeza todavía dude un poco.
 
@@ -164,7 +164,7 @@ Cano, después de guardar el teléfono, se quedó pensando en la conversación u
 
 *Santi: Ese es el progreso más raro de todos, el que no se mide en vatios ni en segundos. Guardalo también en la libreta.*
 
-En Laureles, Hernando cerró la llamada nocturna con su hijo más temprano que de costumbre, sintiendo que ambos necesitaban descansar antes del día que los dos, de maneras distintas, llevaban catorce meses esperando enfrentar.
+En Laureles, Hernando cerró la llamada nocturna con su hijo más temprano que de costumbre, sintiendo que ambos necesitaban descansar antes del día que los dos, de maneras distintas, llevaban dos años esperando enfrentar.
 
 — Mañana no voy a decir mucho antes de la etapa —le dijo Hernando—. Solo quiero que sepas que voy a estar en el sofá, con el cuaderno abierto, como siempre. Pase lo que pase en esa bajada.
 

@@ -52,7 +52,7 @@ Ospina lo llamó al día siguiente.
 
 —No sé.
 
-—Tres. Empezó a los catorce. Vos tenés dieciséis y es la segunda temporada en que tomas la cronometrada en serio.
+—Tres. Empezó a los catorce. Vos tenés dieciséis y es el primer año en que te tomás la cronometrada en serio.
 
 —Quince segundos son quince segundos.
 
@@ -60,9 +60,9 @@ Ospina lo llamó al día siguiente.
 
 Santi no respondió de inmediato.
 
-—No corrí contrarreloj hace un año.
+—Hace un año no corría contrarreloj.
 
-—Exacto —dijo Ospina—. Cuando empezaste a cronometrar en serio, ibas a treinta y cuatro segundos de Ríos. Ahora vas a quince. La dirección está bien. La velocidad del cambio también.
+—Exacto —dijo Ospina—. Y esta tenía una subida en el medio, que te tapó la mitad del problema. No te engañés con el quince. Lo que vale es que ya sabés dónde mirar.
 
 Santi anotó eso en la libreta. No el resultado. La lógica.
 
@@ -154,7 +154,7 @@ Santi ya lo sabía.
 
 La ceremonia de grado fue el doce de diciembre.
 
-El auditorio del Salesiano tenía capacidad para cuatrocientas personas y ese martes estaba lleno. Las familias en las sillas del centro, los profesores en la tarima, los graduados en las filas delanteras con la toga azul y el birrete que el rector había insistido en que usaran aunque la mitad de los chicos lo llevara torcido porque nadie sabía ponérselo bien.
+El auditorio del Salesiano tenía capacidad para cuatrocientas personas y ese lunes estaba lleno. Las familias en las sillas del centro, los profesores en la tarima, los graduados en las filas delanteras con la toga azul y el birrete que el rector había insistido en que usaran aunque la mitad de los chicos lo llevara torcido porque nadie sabía ponérselo bien.
 
 Julián llevaba el suyo perfectamente centrado.
 
@@ -164,11 +164,11 @@ El discurso del rector fue sobre el futuro, que era la palabra que usaban todos 
 
 Cuando llegó el turno de Santi, el rector le pasó el micrófono con esa sonrisa de quien ha esperado esto durante semanas.
 
-Santi miró el auditorio. Su padre en la fila doce, con la camisa de los eventos importantes, derecho en la silla con esa postura de quien está en un lugar que no es el suyo pero no lo va a dejar ver. Julián en la fila de los graduados, asintiendo levemente como diciendo *acordate: veinticinco palabras*.
+Santi miró el auditorio. Su padre en la fila doce, con la camisa de los eventos importantes, derecho en la silla con esa postura de quien está en un lugar que no es el suyo pero no lo va a dejar ver. Su madre al lado, con unos zapatos que Santi no le conocía: nuevos, negros, sin una gota de pegante en la suela. Julián en la fila de los graduados, asintiendo levemente como diciendo *acordate: veinticinco palabras*.
 
 —El ciclismo —dijo Santi— enseña a sufrir con propósito. Gracias.
 
-Diecisiete palabras.
+Ocho palabras. Le sobraron diecisiete.
 
 Julián hizo el gesto de quien aplaude en silencio.
 
@@ -176,7 +176,7 @@ Julián hizo el gesto de quien aplaude en silencio.
 
 Esa noche, después de la cena familiar, Santi llamó a Rodrigo.
 
-Eran las diez y media. Rodrigo estaba en San José, en la casa de los Londoño donde seguía viviendo porque la vida en San José no tenía muchos lugares a donde moverse y los que tenía los conocía de memoria.
+Eran las diez y media. Rodrigo estaba en San José, en la casa de los Torres, donde seguía viviendo porque la vida en San José no tenía muchos lugares a donde moverse y los que tenía los conocía de memoria.
 
 —Entonces terminaste el colegio —dijo Rodrigo.
 
@@ -194,17 +194,17 @@ Hubo un silencio de los buenos, de los que no necesitan llenarse.
 
 —¿Y vos? —dijo Santi—. ¿Qué vas a hacer el año que viene?
 
-—Acá. —La voz de Rodrigo tenía esa calma de quien lleva mucho tiempo sabiendo la respuesta—. El negocio de mi papá necesita manos. Y San José no está en los planes de nadie más, así que alguien tiene que estar.
+—Acá. —La voz de Rodrigo tenía esa calma de quien lleva mucho tiempo sabiendo la respuesta—. Mi tío Octavio va a montar una ferretería en el parque y necesita manos. Y San José no está en los planes de nadie más, así que alguien tiene que estar.
 
 —¿No vas a estudiar?
 
 —Estoy estudiando. Administración, por internet. Primero y segundo semestre. Va bien.
 
-Santi pensó en eso: Rodrigo estudiando en San José, con el negocio del padre, con el pueblo que seguía siendo el pueblo de siempre. Y él en Medellín, con el contrato en la mesa y el nombre de Arroyave en la libreta y la Vuelta del Porvenir como el objetivo que le iba a consumir los próximos ocho meses.
+Santi pensó en eso: Rodrigo estudiando en San José, con la ferretería del tío, con el pueblo que seguía siendo el pueblo de siempre. Y él en Medellín, con el contrato en la mesa y el nombre de Arroyave en la libreta y la Vuelta del Porvenir como el objetivo que le iba a consumir los próximos ocho meses.
 
 Eran la misma edad. Tenían el mismo punto de partida.
 
-Y el lugar en el que habían llegado era completamente distinto.
+Y el lugar al que habían llegado no podía ser más distinto.
 
 Santi no dijo nada de esto en voz alta. Se quedó con el teléfono pegado a la oreja, mirando el cerro oscuro, dejando que el silencio hiciera la cuenta por los dos.
 
@@ -216,7 +216,7 @@ Santi no dijo nada de esto en voz alta. Se quedó con el teléfono pegado a la o
 
 —¿Y Arroyave corre?
 
-—Arroyave siempre corre la Porvenir. Es el último año que puede correrla en sub-23.
+—Arroyave siempre corre la Porvenir. Y dicen que es la última. Que al otro año se va para Europa.
 
 —Entonces tenés que ganarle ahora o no podés ganarle nunca.
 

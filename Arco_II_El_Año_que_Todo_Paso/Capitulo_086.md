@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco II — El Año que Todo Pasó
-### Capítulo 86— La Noche de Lovere (27 de mayo de 2019)
+### Capítulo 86 — La Noche de Lovere (27 de mayo de 2019)
 
 ---
 
@@ -10,7 +10,7 @@ El pueblo del lago Iseo — el lago que en el mapa de la Lombardía aparece como
 
 Lovere al atardecer era rojo y naranja sobre el agua.
 
-Santi lo vio desde la ventana de la habitación del hotel Termesine — el hotel de los equipos del segundo descanso, con la vista al lago Iseo que a las siete de la tarde del domingo veintisiete de mayo tenía esa luz específica de los atardeceres alpinos que llegan a los lagos del norte de Italia después de que el sol pasa detrás de los montes y que convierte el agua en algo entre el espejo y el óleo.
+Santi lo vio desde la ventana de la habitación del hotel Termesine — el hotel de los equipos del segundo descanso, con la vista al lago Iseo que a las siete de la tarde del lunes veintisiete de mayo tenía esa luz específica de los atardeceres alpinos que llegan a los lagos del norte de Italia después de que el sol pasa detrás de los montes y que convierte el agua en algo entre el espejo y el óleo.
 
 El lago Iseo en la luz del atardecer.
 
@@ -28,11 +28,11 @@ No la incomodidad concreta de la preocupación que tiene objeto — sino la inco
 
 El masaje de Gilles en la mañana. Las piernas: noventa y cuatro. El cuerpo donde tenía que estar.
 
-La reunión táctica de las once donde Ferretti había proyectado el Mortirolo y la Gavia y el Stelvio con la voz del director que sabe que lo que viene mañana es lo más grande de la carrera y que no necesita dramatizarlo porque los números lo dramatizan solos.
+La charla de las once, de pie, junto a los rodillos, donde Ferretti había nombrado el Mortirolo y la Gavia y el Stelvio con la voz del director que sabe que lo que viene mañana es lo más grande de la carrera y que no necesita dramatizarlo porque los números lo dramatizan solos.
 
-El almuerzo del equipo — el último almuerzo antes del Stelvio, la pasta que Lefebvre había diseñado específicamente para esta noche: las calorías de la recuperación y las calorías de la preparación mezcladas en la proporción exacta que el cuerpo del corredor necesitaba para el día siguiente.
+El almuerzo del equipo — el último almuerzo antes del Stelvio, la pasta que Lefebvre había diseñado específicamente para este día: las calorías de la recuperación y las calorías de la preparación mezcladas en la proporción exacta que el cuerpo del corredor necesitaba para el día siguiente.
 
-La tarde libre: Santi y Broeckx habían caminado por el puerto de Lovere — el pequeño puerto lacustre con los botes amarrados y los pescadores de domingo y la luz de la tarde que desde el lago llegaba al pueblo con la dirección del agua.
+La tarde libre: Santi y Broeckx habían caminado por el puerto de Lovere — el pequeño puerto lacustre con los botes amarrados y los pescadores que arreglaban redes un lunes y la luz de la tarde que desde el lago llegaba al pueblo con la dirección del agua.
 
 Pero todo el día Santi había tenido en algún lugar del fondo el pensamiento que no podía nombrar.
 
@@ -46,7 +46,7 @@ A las dos de la tarde, en el banco del puerto de Lovere con el lago delante, hab
 
 Había llamado.
 
-Carmen había respondido al segundo timbre — el segundo timbre, no el primero. Era la primera vez en quince días de Giro que Carmen no respondía al primer timbre.
+Carmen había respondido al segundo timbre — el segundo timbre, no el primero. Era la primera vez en diecisiete días de Giro que Carmen no respondía al primer timbre.
 
 — Hola, Santi. — La voz normal. El tono normal. Pero algo en el ritmo de la respiración, algo en la manera en que el *hola* llegó justo un segundo después de lo que habría tardado si no hubiera habido nada —
 
@@ -56,7 +56,7 @@ Carmen había respondido al segundo timbre — el segundo timbre, no el primero.
 
 — ¿Papá?
 
-— Descansando. Le costó el día.
+— Descansando. Le costó la noche.
 
 — ¿Puedo hablar con él?
 
@@ -82,7 +82,7 @@ La reunión táctica de la noche fue a las nueve en la sala pequeña del hotel.
 
 Ferretti proyectó el perfil del martes — los tres puertos, las altitudes, los kilómetros, los tiempos estimados. Los ocho corredores del equipo alrededor de la mesa. El silencio del equipo que está a doce horas de la etapa más grande de su temporada.
 
-— El Mortirolo — dijo Ferretti — sale desde Mazzo. Doce kilómetros y seiscientos metros al diez punto nueve. El más duro por pendiente de todo el Giro. Sectores al dieciocho por ciento. — Pausa. — Aquí Nibali va a atacar. Es su puerto. Aquí ganó en el noventa y cuatro. Aquí sabe que puede hacer diferencias.
+— El Mortirolo — dijo Ferretti — sale desde Mazzo. Doce kilómetros y seiscientos metros al diez punto nueve. El más duro por pendiente de todo el Giro. Sectores al dieciocho por ciento. — Pausa. — Aquí Nibali va a atacar. Es el puerto de Pantani y Nibali lo sube como si se lo hubieran dejado en herencia. Aquí sabe que puede hacer diferencias.
 
 — ¿Cuánto podemos perder con Nibali en el Mortirolo? — dijo Clarke.
 
@@ -118,13 +118,13 @@ No el pensamiento análitico — el pensamiento de las noches de insomnio del Gi
 
 A las dos de la mañana, Santi estaba despierto.
 
-El lago Iseo afuera — el sonido del agua contra la ribera, el silencio de las dos de la mañana de un pueblo del norte de Italia que no tiene razón para estar despierto a las dos de la mañana de un lunes de mayo.
+El lago Iseo afuera — el sonido del agua contra la ribera, el silencio de las dos de la mañana de un pueblo del norte de Italia que no tiene razón para estar despierto a las dos de la mañana de un martes de mayo.
 
 Tomó el teléfono.
 
 Pensó en llamar.
 
-En Colombia eran las nueve de la noche — no era tarde, Carmen seguiría despierta. Podía llamar y preguntar directamente, sin el rodeo de los *bien*, sin la pausa, con la pregunta que en dos semanas no había encontrado el momento de hacer: *¿Qué está pasando? ¿Qué no me estás diciendo?*
+En Colombia eran las siete de la noche — no era tarde, Carmen estaría sirviendo la comida. Podía llamar y preguntar directamente, sin el rodeo de los *bien*, sin la pausa, con la pregunta que en dos semanas no había encontrado el momento de hacer: *¿Qué está pasando? ¿Qué no me estás diciendo?*
 
 Lo pensó durante diez minutos.
 
@@ -146,7 +146,7 @@ A las dos y cincuenta y tres, durmió.
 
 *La misma noche, en el Hospital Pablo Tobón Uribe:*
 
-A las ocho de la tarde, Hernando había empezado con escalofríos.
+A las ocho de la noche, hora de Medellín, Hernando había empezado con escalofríos.
 
 No de golpe — con la progresión de las cosas del cuerpo que se anuncian antes de llegar: primero el frío en las manos que Carmen notó cuando le pasó el té de las ocho, luego el temblor en los hombros que Hernando intentó ignorar con la economía del hombre que no considera el malestar propio información relevante para compartir. Carmen lo vio todo.
 
@@ -164,7 +164,7 @@ Hernando no discutió. Era la señal de que el cuerpo estaba en un estado que He
 
 Llegaron a urgencias a las once menos cuarto.
 
-Hernando puso la mano en el brazo de Carmen en la entrada y dijo *esperame afuera* con el tono que no admitía discusión. Carmen lo dejó entrar solo y se sentó en las sillas de plástico anaranjado de la sala de espera — las sillas del hospital colombiano, el plástico sin temperatura propia a las once de la noche de un domingo.
+Hernando puso la mano en el brazo de Carmen en la entrada y dijo *esperame afuera* con el tono que no admitía discusión. Carmen lo dejó entrar solo y se sentó en las sillas de plástico anaranjado de la sala de espera — las sillas del hospital colombiano, el plástico sin temperatura propia a las once de la noche de un lunes.
 
 Esperó.
 
@@ -202,7 +202,7 @@ La doctora volvió al área de urgencias. Carmen se quedó de pie en el rincón.
 
 Pensó en llamar a Santi.
 
-Pensó en Santi en Lovere. En el Stelvio mañana. En lo que Hernando había dicho dos semanas atrás cuando la metástasis se confirmó y la decisión de cuándo decirle a Santi se había vuelto urgente: *el dos de junio. Después del Giro. No antes.*
+Pensó en Santi en Lovere. En el Stelvio mañana. En lo que Hernando había dicho tres semanas atrás, la noche del segundo ciclo, cuando la decisión de cuándo decirle a Santi se había vuelto urgente: *el dos de junio. Después del Giro. No antes.*
 
 No antes.
 
@@ -212,23 +212,23 @@ Se sentó de nuevo en la silla anaranjada de plástico. Puso el bolso sobre las 
 
 Las once y cuarenta y siete de la noche.
 
-En Italia eran las seis y cuarenta y siete de la madrugada del lunes.
+En Italia eran las seis y cuarenta y siete de la mañana del martes.
 
 En menos de cuatro horas salía el equipo para el Stelvio.
 
 ---
 
-A las dos y dieciséis de la mañana hora colombiana — las nueve y dieciséis de la mañana del lunes en Lovere — el médico de urgencias del Pablo Tobón le dijo a Carmen que la tomografía de emergencia mostraba progresión tumoral con derrame pleural bilateral.
+A las dos y dieciséis de la mañana hora colombiana — las nueve y dieciséis de la mañana del martes en Lovere — el médico de turno de la UCI salió a decirle a Carmen que la tomografía mostraba una neumonía con derrame pleural en el pulmón derecho. El pulmón operado.
 
 — ¿Qué significa? — dijo Carmen.
 
-— Que el tumor ha crecido en ambos pulmones — dijo el médico. — El líquido que se acumula entre el pulmón y la pared torácica está comprimiendo la respiración. Vamos a drenar. El procedimiento es invasivo pero necesario.
+— Que se está acumulando líquido entre el pulmón y la pared del tórax — dijo el médico —. No lo deja respirar. Vamos a drenar. El procedimiento es invasivo pero necesario.
 
-— ¿Va a estar bien?
+— ¿Es el tumor?
 
 El médico no respondió de inmediato.
 
-— Estamos haciendo lo que hay que hacer — dijo finalmente. — Lo vamos a trasladar a la UCI en cuanto el drenaje esté completo.
+— Esta noche el problema no es el tumor, señora — dijo finalmente —. Esta noche es la infección. Estamos haciendo lo que hay que hacer.
 
 Carmen asintió.
 
@@ -238,19 +238,19 @@ No preguntó más. Las preguntas adicionales no cambiaban lo que el médico iba 
 
 — Cuando salga del procedimiento.
 
-Fue a la sala de espera.
+Volvió a la sala de espera.
 
-La sala de espera de urgencias del Pablo Tobón a las dos de la mañana — las sillas de plástico anaranjado que en las horas de la madrugada tenían a los familiares con las caras del insomnio urgente, los familiares que habían llegado desde diferentes partes de la ciudad con la misma cara de Carmen: el abrigo mal puesto y las llaves en la mano y la rapidez del que fue sin pensar si quería ir.
+La sala de espera del Pablo Tobón a las dos de la mañana — las sillas de plástico anaranjado que en las horas de la madrugada tenían a los familiares con las caras del insomnio urgente, los familiares que habían llegado desde diferentes partes de la ciudad con la misma cara de Carmen: el abrigo mal puesto y las llaves en la mano y la rapidez del que fue sin pensar si quería ir.
 
 Carmen se sentó.
 
 Pensó en Santi.
 
-En Lovere, a nueve horas de aquí en avión, dormía. O no dormía. La noche antes del Stelvio — la noche que en el calendario del Giro era la noche donde el corredor necesitaba estar en el sueño y en la recuperación y en nada más que le robara el recurso de lo que venía mañana.
+En Lovere eran más de las nueve de la mañana. Estaría desayunado. Estaría sentado en el autobús con los audífonos puestos y el cuaderno en la rodilla, mirando una montaña dibujada. La mañana del Stelvio — la mañana en que un corredor no necesita nada más que no saber nada.
 
 El dos de junio, había dicho Hernando.
 
-El dos de junio todavía estaba a seis días.
+El dos de junio todavía estaba a cinco días.
 
 Carmen sacó el teléfono.
 
@@ -262,7 +262,7 @@ Esperó.
 
 ---
 
-A las cuatro y veinte de la mañana colombiana — las once y veinte de la mañana del lunes en Lovere — el médico de turno de la UCI del Pablo Tobón le dijo a Carmen que Hernando Reyes estaba estable.
+A las cuatro y veinte de la mañana colombiana — las once y veinte de la mañana del martes en Italia — el médico de turno de la UCI del Pablo Tobón le dijo a Carmen que Hernando Reyes estaba estable.
 
 — El drenaje salió bien — dijo el médico. — Los pulmones están respondiendo. La próxima hora es crítica pero los signos son positivos.
 
@@ -284,93 +284,18 @@ Salió al pasillo.
 
 Fue a la máquina de café del cuarto piso.
 
-Ochocientos pesos. El café del hospital — el café sin sabor específico que a las cuatro de la mañana tenía el sabor de lo que es: líquido caliente en el cuerpo de una persona que lleva cuatro horas sin dormir en una silla de plástico anaranjado.
+Ochocientos pesos. El café del hospital — el café sin sabor específico que a las cuatro de la mañana tenía el sabor de lo que es: líquido caliente en el cuerpo de una persona que lleva toda la noche sin dormir en una silla de plástico anaranjado.
 
 Lo tomó de pie en el pasillo.
 
 Pensó en Santi.
 
-En Lovere dormía. O no dormía. La habitación del hotel con la vista al lago Iseo y la ventana entreabierta y el aire fresco de los Prealpes.
-
-Mañana era el Stelvio.
+La carrera había salido de Lovere hacía cincuenta minutos. A esa hora Santi ya iba en el pelotón, con la camiseta rosa puesta, camino del Mortirolo, y creía que su padre estaba durmiendo en Laureles.
 
 Carmen no llamó.
 
----
-
-*Stelvio + 1 hora:*
-
-Ferretti llamó a Carmen desde Ponte di Legno, cuatro horas después de la llegada de la etapa.
-
-El teléfono sonó. Carmen, en la sala de espera de la UCI, respondió.
-
-— ¿Señora Carmen?
-
-— Sí.
-
-Una pausa. La pausa de Ferretti.
-
-— Ferretti — dijo él. — Llamo para saber de don Hernando.
-
-Carmen tardó.
-
-— ¿Cómo supo?
-
-— No supe — dijo Ferretti, en su español con el acento del sur de Italia. — Supuse.
-
-Pausa.
-
-— ¿Cómo está? — dijo Ferretti.
-
-Carmen miró la pared del pasillo de la UCI. La pared blanca del hospital con el letrero de *Área Restringida* y la flecha hacia el puesto de enfermería.
-
-— Estable — dijo Carmen.
-
-— ¿Le digo a Santi?
-
-— No — dijo Carmen de inmediato.
-
-El silencio de Ferretti procesando.
-
-— El Giro termina el dos de junio — dijo Carmen.
-
-Ferretti no respondió durante un momento.
-
-— ¿Hernando quiere que no le digan?
-
-— Sí.
-
-Otra pausa.
-
-
-— Bien — dijo Ferretti. Dicho con el peso del hombre que acaba de recibir una instrucción que entiende aunque no le gusta. — El dos de junio.
-
-— El dos de junio — confirmó Carmen.
-
-— Llámeme si necesita algo.
-
-— Gracias, señor Ferretti.
-
-Colgaron.
-
-Carmen guardó el teléfono.
-
-En el pasillo de la UCI del Hospital Pablo Tobón Uribe de Medellín, a las tres de la tarde del martes veintiocho de mayo, el equipo FCV-Procycling estaba celebrando la etapa del Stelvio en algún lugar de Ponte di Legno.
-
-El campeón del Giro provisional estaba en el autobús del equipo camino al hotel del siguiente día.
-
-Y Carmen Cardona de Reyes estaba en la silla de plástico anaranjado de la sala de espera de la UCI esperando que la enfermera saliera y le dijera que podía pasar cinco minutos.
+Por la ventana del pasillo, al fondo del valle, las luces de Medellín seguían encendidas. Faltaba una hora y media para que amaneciera.
 
 El dos de junio.
 
-Quedaban seis días.
-
----
-
-*GC en el segundo descanso (tras E15):*
-*1º Santi (COL / FCV-Procycling) — Maglia Rosa*
-*2º Roglič (SLO / Jumbo-Visma) +1:01*
-*3º Nibali (ITA / Bahrain-Merida) +1:50*
-*4º Carapaz (ECU / Movistar) +2:59*
-
----
+Quedaban cinco días.

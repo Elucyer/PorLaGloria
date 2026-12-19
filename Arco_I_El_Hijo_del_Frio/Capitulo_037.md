@@ -6,11 +6,11 @@
 
 La llamada llegó un jueves por la noche, el doce de abril.
 
-Santi estaba en el apartamento de Waregem, tres semanas antes del inicio del Giro, terminando de revisar el perfil de altimetría de la décima etapa —la primera con montaña real, que cruzaba por los Dolomitas del noreste italiano— con la lámpara del escritorio como única luz del cuarto y el resto del apartamento ya en silencio, cuando el teléfono vibró en la mesa con el nombre de su madre en la pantalla.
+Santi estaba en el apartamento de Waregem, tres semanas antes del inicio del Giro, terminando de revisar el perfil de altimetría de la decimoquinta etapa —la de Sappada, la que cruzaba los Dolomitas de lado a lado— con la lámpara del escritorio como única luz del cuarto y el resto del apartamento ya en silencio, cuando el teléfono vibró en la mesa con el nombre de su madre en la pantalla.
 
 Su madre no llamaba los jueves.
 
-Los jueves era la noche de telenovela —un ritual que Doña Carmen Cardona mantenía con una disciplina que Santi siempre había encontrado incongruente con el resto de su carácter práctico— y si llamaba era los lunes, cuando la semana empezaba y quería saber cómo estaba antes de que los días se la tragaran. Los jueves no llamaba.
+Llamaba los lunes, cuando la semana empezaba y quería saber cómo estaba antes de que los días se la tragaran. Eran las once de la noche. Las cuatro de la tarde en Medellín. A esa hora Carmen Cardona estaba trabajando, y Carmen Cardona no salía del trabajo a hacer una llamada si podía hacerla después.
 
 Respondió.
 
@@ -34,7 +34,7 @@ Santi procesó esto. Tos. Radiografía. Análisis.
 
 —Dice que no es nada. Dice que siempre ha tosido en el cambio de clima.
 
-—¿Y tú qué crees?
+—¿Y vos qué creés?
 
 Un silencio más corto.
 
@@ -42,7 +42,7 @@ Un silencio más corto.
 
 Eso no era lo que creía. Santi lo sabía, y su madre sabía que él lo sabía, y ninguno de los dos dijo la palabra que estaba en el espacio entre ellos.
 
-—Mami. Dime qué piensa el médico.
+—Mami. Decime qué piensa el médico.
 
 —El médico no dijo nada definitivo.
 
@@ -54,15 +54,15 @@ Eso no era lo que creía. Santi lo sabía, y su madre sabía que él lo sabía, 
 
 —El próximo miércoles o jueves.
 
-—Llámame en cuanto los tengan. A cualquier hora.
+—Llamame en cuanto los tengan. A cualquier hora.
 
 —Sí.
 
 —¿Papá está ahí?
 
-—Está durmiendo. Ya son las nueve.
+—Está en la distribuidora. No quiso pedir la tarde.
 
-—Dile mañana que lo llamo.
+—Decile que mañana lo llamo.
 
 —Bien.
 
@@ -76,9 +76,9 @@ Una pausa.
 
 —Se ve bien —dijo Carmen—. Un poco cansado. Pero se ve bien.
 
-Santi colgó. Se quedó mirando el teléfono durante dos minutos, la pantalla negra y su propio reflejo apenas visible en el cristal. Luego abrió el WhatsApp y le escribió a su padre: *Papá. Mañana te llamo. Cuídate.*
+Santi colgó. Se quedó mirando el teléfono durante dos minutos, la pantalla negra y su propio reflejo apenas visible en el cristal. Luego abrió el WhatsApp y le escribió a su padre: *Papá. Mañana te llamo. Cuidate.*
 
-Hernando respondió veinte minutos después, lo que significaba que no estaba durmiendo: *Estoy bien hijo. Tú cuídate que el Giro está cerca.*
+Hernando respondió en menos de un minuto, en horario de trabajo, lo que en él era casi una confesión: *Estoy bien hijo. Cuidate vos que el Giro está cerca.*
 
 Santi cerró el teléfono.
 
@@ -86,17 +86,17 @@ Se levantó. Fue a la ventana. Waregem afuera, oscuro y quieto, los adoquines de
 
 Tres semanas para el Giro.
 
-Llamó a Ospina. Era la una de la mañana en Medellín.
+Llamó a Ospina. En Medellín eran casi las cinco de la tarde, la hora en que el taller se llenaba de muchachos.
 
 Ospina respondió al tercer timbre.
 
-—¿Qué pasó? —fue lo primero que dijo. No *buenas noches*, no *¿quién es*. Solo *¿qué pasó*, porque a la una de la mañana nadie llama para decir que todo está bien.
+—¿Qué pasó? —fue lo primero que dijo. No *buenas tardes*, no *cómo va Bélgica*. Solo *qué pasó*, porque sabía hacer la cuenta de las horas, y a las doce de la noche un corredor a tres semanas del Giro no llama para decir que todo está bien.
 
 Santi le contó. La tos. El médico. Los exámenes.
 
 Ospina escuchó sin interrumpir.
 
-—¿Tienes que ir? —preguntó cuando Santi terminó.
+—¿Tenés que venir? —preguntó cuando Santi terminó.
 
 —No lo sé todavía. No hay resultados.
 
@@ -112,25 +112,25 @@ Santi pensó.
 
 —Mentiroso.
 
-—Estoy bien para el Giro. Lo otro lo processo cuando haya algo que procesar.
+—Estoy bien para el Giro. Lo otro lo miro cuando haya algo que mirar.
 
 Ospina guardó silencio un momento.
 
-—Tu padre sabe que te vas a correr el Giro pase lo que pase —dijo.
+—Tu papá sabe que vas a correr el Giro pase lo que pase —dijo.
 
 —Lo sé.
 
-—Y tú sabes que eso no significa que no importa. Solo significa que los dos tienen claro qué es lo correcto.
+—Y vos sabés que eso no significa que no importa. Solo significa que los dos tienen claro qué es lo correcto.
 
 —Lo sé —dijo Santi de nuevo.
 
-—Llámame cuando tengas los resultados.
+—Llamame cuando tengas los resultados.
 
 —Sí.
 
 Colgaron.
 
-Santi se volvió a sentar en el escritorio. El perfil de altimetría de la décima etapa seguía en la pantalla —los Dolomitas con sus perfiles dentados, el Passo San Pellegríno, el Passo Valles, los números de kilómetros y altitudes que tres horas antes habían sido el centro de su atención y que ahora eran simplemente líneas en una pantalla.
+Santi se volvió a sentar en el escritorio. El perfil de la etapa de Sappada seguía en la pantalla —los Dolomitas con sus perfiles dentados, el Passo Tre Croci, el Passo di Sant'Antonio, los números de kilómetros y altitudes que una hora antes habían sido el centro de su atención y que ahora eran simplemente líneas en una pantalla.
 
 Las miró un rato largo, sin que los ojos terminaran de enfocar ninguna cifra. Afuera, en algún apartamento del bloque de enfrente, alguien cerró una ventana de golpe.
 
@@ -140,7 +140,7 @@ Luego cerró el portátil.
 
 Los resultados llegaron el miércoles siguiente, a las cuatro de la tarde hora de Bélgica.
 
-Su madre llamó con el mismo tono controlado de la vez anterior, y Santi, que había estado todo el día midiendo el teléfono en silencio —en los entrenamientos, en las comidas, en la reunión técnica de Duchêne que había seguido sin escuchar del todo, con el teléfono boca arriba sobre la mesa por si vibraba— respondió antes de que sonara el primer timbre.
+Su madre llamó con el mismo tono controlado de la vez anterior, y Santi, que había estado todo el día midiendo el teléfono en silencio —en los entrenamientos, en las comidas, en la reunión técnica de Duchêne que había seguido sin escuchar del todo, con el teléfono boca arriba sobre la mesa por si vibraba— respondió antes de que terminara el primer timbre.
 
 —¿Qué dice?
 
@@ -162,11 +162,11 @@ Santi cerró los ojos.
 
 —La próxima semana. Antes de que te vayas al Giro, si hacemos los trámites rápido.
 
-Santi procesó la cronología. El Giro empezaba el cuatro de mayo en Jerusalén. Era el dieciocho de abril. Dos semanas y media.
+Santi procesó la cronología. El Giro empezaba el cinco de mayo en Jerusalén. Era el dieciocho de abril. Dos semanas y media.
 
 —¿Habló papá con el médico?
 
-—Fueron juntos.
+—Fuimos juntos.
 
 —¿Y él qué dice?
 
@@ -190,7 +190,7 @@ Santi no respondió de inmediato.
 
 Afuera de la ventana del cuarto del apartamento de Waregem, un chico de quince años en bicicleta subía la calle con esa energía despreocupada de los quince años, pedaleando sin casco, con el viento doblándole la ropa, sin saber que alguien lo miraba desde el tercer piso con el teléfono todavía caliente contra la oreja.
 
-—Dile que voy —dijo Santi—. Y que en cada puerto.
+—Decile que voy —dijo Santi—. Y que en cada puerto.
 
 ---
 
@@ -206,9 +206,9 @@ Hernando respondió al segundo timbre, con voz normal —no la voz de quien acab
 
 —Ese. Estaba igual.
 
-—¿Y cómo te sientes?
+—¿Y cómo te sentís?
 
-—Bien, Santi. La tos está mejor, de hecho. El frío de esta semana la pone peor pero en realidad está mejor.
+—Bien, Santi. La tos está mejor, de hecho. Con las lluvias de esta semana se pone peor, pero en realidad está mejor.
 
 —Papá.
 
@@ -226,9 +226,9 @@ Silencio breve.
 
 —Papá.
 
-—Santi. Escúchame.
+—Santi. Escuchame.
 
-—Lo escucho.
+—Te escucho.
 
 —En tres semanas empieza el Giro de Italia. Mi hijo va a correr el Giro de Italia. Eso es lo que importa ahora. Lo otro —y aquí la voz de Hernando tuvo un tono que Santi no le había escuchado antes, no exactamente miedo sino la decisión consciente de no dejar que el miedo hable, de aplazarlo, de darle al miedo un lugar pero no el primer lugar— lo otro lo miramos cuando haya que mirarlo.
 
@@ -238,7 +238,7 @@ Silencio breve.
 
 Santi se mordió el labio.
 
-—¿Me prometes que me llamas si pasa algo?
+—¿Me prometés que me llamás si pasa algo?
 
 —Te prometo.
 
@@ -250,7 +250,7 @@ Santi se mordió el labio.
 
 —¿Cómo están las piernas?
 
-Y ahí, con esa pregunta que era la forma en que Hernando Reyes preguntaba *¿estás bien* sin decir *¿estás bien*, Santi entendió que la conversación había terminado en el único punto en que su padre permitía que terminara: en la bicicleta. En las piernas. En el trabajo que quedaba por hacer.
+Y ahí, con esa pregunta que era la forma en que Hernando Reyes preguntaba *¿estás bien?* sin decir *¿estás bien?*, Santi entendió que la conversación había terminado en el único punto en que su padre permitía que terminara: en la bicicleta. En las piernas. En el trabajo que quedaba por hacer.
 
 —Bien —dijo Santi—. Las piernas están bien.
 
@@ -258,7 +258,7 @@ Y ahí, con esa pregunta que era la forma en que Hernando Reyes preguntaba *¿es
 
 Y colgaron.
 
-Y Santi se quedó con el teléfono en la mano, en el apartamento de Waregem, con el frío de abril en Flandes filtrándose por la ventana mal sellada y la pantalla ya apagada reflejando apenas su propia cara. Entendió que algunas cosas —las cosas más importantes, las que definen quién eres y de dónde vienes y hasta dónde eres capaz de llegar— no se resuelven en una conversación ni en un diagnóstico ni en ninguna palabra.
+Y Santi se quedó con el teléfono en la mano, en el apartamento de Waregem, con el frío de abril en Flandes filtrándose por la ventana mal sellada y la pantalla ya apagada reflejando apenas su propia cara. Entendió que algunas cosas —las cosas más importantes, las que definen quién es uno y de dónde viene y hasta dónde es capaz de llegar— no se resuelven en una conversación ni en un diagnóstico ni en ninguna palabra.
 
 Se resuelven en la carretera. En los puertos. En el cuerpo que sube cuando el corazón querría bajar.
 

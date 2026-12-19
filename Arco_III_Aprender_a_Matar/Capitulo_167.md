@@ -6,7 +6,7 @@
 
 Esta es la tercera vez que Santiago Reyes Cardona llega a un Giro de Italia.
 
-La primera vez nadie lo conocía. Llegó como el colombiano del FCV que en la lista de favoritos aparecía en la letra pequeña, dos líneas debajo de los nombres que el público venía a ver, y se fue de Roma con la maglia rosa puesta y un país entero aprendiendo a pronunciar su apellido. La segunda vez todo Italia ya sabía quién era — y esa segunda vez terminó en el Stelvio, bajo la nieve, con una victoria que nadie en la sala de prensa supo cómo celebrar porque al mismo tiempo, a setecientos kilómetros de distancia, en una habitación de hospital en Medellín, Hernando Reyes agonizaba con la carrera encendida en la televisión.
+La primera vez nadie lo conocía. Llegó como el colombiano del FCV que en la lista de favoritos aparecía en la letra pequeña, dos líneas debajo de los nombres que el público venía a ver, y se fue de Roma con la maglia blanca, el segundo puesto y un país entero aprendiendo a pronunciar su apellido. La segunda vez todo Italia ya sabía quién era — y esa segunda vez se decidió en el Stelvio, entre paredes de nieve, y terminó en Verona con una victoria que nadie en la sala de prensa supo después cómo contar, porque al mismo tiempo, a nueve mil kilómetros de distancia, en una habitación de hospital en Medellín, Hernando Reyes peleaba por respirar con la carrera encendida en la televisión.
 
 La tercera vez es distinta a las dos anteriores de una manera que no tiene que ver con el cuerpo ni con el resultado.
 

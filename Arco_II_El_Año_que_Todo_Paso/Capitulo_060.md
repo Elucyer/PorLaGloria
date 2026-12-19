@@ -4,21 +4,21 @@
 
 ---
 
-De vuelta en Waregem el ocho de agosto, el apartamento tenía la misma temperatura que la sierra de Burgos pero sin el viento — el calor quieto de Bélgica en verano, húmedo, que se instalaba en los cuartos con las persianas bajas y que olía a madera calentada por el sol.
+De vuelta en Waregem el seis de agosto, el apartamento tenía la misma temperatura que la sierra de Burgos pero sin el viento — el calor quieto de Bélgica en verano, húmedo, que se instalaba en los cuartos con las persianas bajas y que olía a madera calentada por el sol.
 
 Santi dejó la maleta.
 
 Fue a abrir la ventana.
 
-El jardín del vecino. El canal. La rue du Canal con el ciclista que siempre pasaba a las seis de la tarde en la bicicleta de ciudad. La normalidad de Waregem en agosto.
+El jardín del vecino. El canal. La Kanaalstraat con el ciclista que siempre pasaba a las seis de la tarde en la bicicleta de ciudad. La normalidad de Waregem en agosto.
 
 Había algo diferente esta vez.
 
-No en Waregem — en la manera en que Waregem lo recibía. El mensaje de Koen Desmet, el patrón del equipo, llegó antes de que abriera la maleta: *Felicitaciones, Santiago. Eso es lo que esperábamos de vos.* Cuatro frases de Desmet eran más de lo que le había mandado en todo el año anterior. El mensaje de Sylvain Moreau, el director deportivo administrativo, llegó diez minutos después con una lista de solicitudes de medios: tres cadenas colombianas, Eurosport, Cycling Weekly, un periodista de El Tiempo que había pedido el contacto a través del equipo.
+No en Waregem — en la manera en que Waregem lo recibía. El mensaje de Koen Desmet, el patrón del equipo, llegó antes de que abriera la maleta: *Felicitaciones, Santiago. Eso es lo que esperábamos de vos.* Dos frases de Desmet eran más de lo que le había mandado desde enero. El mensaje de Sylvain Moreau, el director deportivo administrativo, llegó diez minutos después con una lista de solicitudes de medios: tres cadenas colombianas, Eurosport, Cycling Weekly, un periodista de El Tiempo que había pedido el contacto a través del equipo.
 
 Santi no respondió ninguno.
 
-Le mandó los tres a Torres, el agente, con un mensaje de dos palabras: *Manejá vos.*
+Se lo reenvió todo a Patiño con un mensaje de dos palabras: *Manejá vos.*
 
 ---
 
@@ -36,7 +36,7 @@ Era el tipo de entrenamiento que en los primeros años le había costado hacer �
 
 ---
 
-Clarke llegó el miércoles por la tarde con el informe de sus propias carreras del verano — había corrido el BinckBank Tour en agosto y un criterium en Alost — y se asomó al apartamento de Santi con la cara del que trae información.
+Clarke llegó el miércoles por la tarde con el informe de sus propias carreras del verano — había corrido la clásica de Londres y el critérium de Alost a finales de julio — y se asomó al apartamento de Santi con la cara del que trae información.
 
 — Vi el resumen del Burgos — dijo Clarke.
 
@@ -60,7 +60,7 @@ Clarke consideró eso.
 
 — Nueve meses — dijo.
 
-— Ocho y medio.
+— Nueve y tres días.
 
 — Con invierno en Colombia.
 
@@ -82,11 +82,11 @@ Era una de las cosas que Santi valoraba de Clarke — que sabía cuándo el sile
 
 — Primera vez.
 
-— Segunda. La primera fue el año pasado con Postobón — un Clásico RCN que tiene el mismo formato.
+— Primera vez. La he visto todos los años. Con mi papá, a las siete de la mañana.
 
 — Eso no es lo mismo.
 
-— No — admitió Santi—. Eso no es lo mismo.
+— No — admitió Santi —. Eso no es lo mismo.
 
 Clarke miró el canal.
 
@@ -100,11 +100,11 @@ Santi lo miró.
 
 — ¿Y la segunda?
 
-— Esperé al cinco para atacar. Llegué tercero.
+— Esperé al cinco para atacar. Llegué vigésimo.
 
 — ¿Y la tercera?
 
-— Gané. — Clarke bebió la cerveza — . El Civiglio se aprende corriendo el Civiglio.
+— La tercera me caí antes de llegar. — Clarke bebió la cerveza —. Y la cuarta llegué decimotercero y supe, doblándola, en qué curva me había tenido que ir. Ya no tenía con qué. El Civiglio se aprende corriendo el Civiglio.
 
 Santi asintió.
 
@@ -120,21 +120,21 @@ Ferretti lo llamó el jueves.
 
 No para hablar de Burgos. Para hablar de octubre y noviembre y de la estructura de la pretemporada de enero.
 
-— Tengo tres cosas — dijo Ferretti por teléfono. — El Lombardia el trece de octubre. Dos semanas de descanso activo en noviembre. Y en diciembre, antes de las vacaciones, quiero que hagas el reconocimiento del recorrido del Giro 2019.
+— Tengo tres cosas — dijo Ferretti por teléfono. — El Lombardia el trece de octubre. Dos semanas de descanso activo después. Y para diciembre, antes de que te vayas a tu casa, quiero que te sepas el recorrido del Giro 2019 de memoria. Perfiles, videos, todo.
 
-— ¿Ya tienen el recorrido?
+— ¿Cambió algo desde junio?
 
-— La presentación oficial es en octubre pero tenemos la información interna. El Giro 2019 pasa dos veces por los Dolomitas. El Stelvio está en la tercera semana.
+— Nada. La presentación oficial es en octubre, pero la información interna es la misma. Dos veces por los Dolomitas. El Stelvio en la tercera semana.
 
 Santi no respondió de inmediato.
 
 El Stelvio. El puerto más alto de los Grandes Giros de Europa — dos mil setecientos cincuenta y ocho metros, quarantotto tornanti, el ascenso que en la narrativa del Giro tenía el mismo peso que el Alpe d'Huez en el Tour o el Angliru en la Vuelta.
 
-— ¿En qué etapa? — dijo Santi.
+— ¿La dieciséis sigue siendo la dieciséis? — dijo Santi.
 
-— La veinte. Penúltima.
+— La dieciséis. Después del descanso.
 
-La penúltima etapa. El mismo esquema del Finestre en el Giro 2018 — la carrera decidida no en la primera montaña sino en la última posible, cuando el cuerpo estaba al límite y la diferencia entre los que podían seguir y los que no era la diferencia entre ganar y no ganar.
+La primera etapa de la última semana. El mismo esquema del Finestre en el Giro 2018 — la carrera decidida no en la primera montaña sino tarde, cuando el cuerpo estaba al límite y la diferencia entre los que podían seguir y los que no era la diferencia entre ganar y no ganar.
 
 — Bien — dijo Santi.
 
@@ -146,6 +146,6 @@ La penúltima etapa. El mismo esquema del Finestre en el Giro 2018 — la carrer
 
 *Semana de recuperación: completa.*
 *Piernas al 88% del umbral — normal post-carrera.*
-*Lombard ia: 13 octubre.*
-*Giro 2019: Stelvio en etapa 20.*
+*Lombardia: 13 octubre.*
+*Giro 2019: Stelvio en etapa 16.*
 *Objetivo: claro.*

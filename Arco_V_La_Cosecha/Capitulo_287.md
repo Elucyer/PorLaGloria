@@ -246,7 +246,7 @@ Santi guardó silencio un momento largo, con los ojos húmedos que esta vez no i
 
 ---
 
-Esa noche, en el hotel de Gavarnie-Gèdre, con las piernas pesadas pero el corazón más liviano de lo que había estado en catorce meses, Santi se sentó en la cama junto a Mariana, revisando en silencio las fotos que ella había tomado desde el coche durante el descenso.
+Esa noche, en el hotel de Gavarnie-Gèdre, con las piernas pesadas pero el corazón más liviano de lo que había estado en dos años, Santi se sentó en la cama junto a Mariana, revisando en silencio las fotos que ella había tomado desde el coche durante el descenso.
 
 — Mirá esta —dijo Mariana, mostrándole una imagen de la curva exacta donde había sentido, dos años atrás, la rueda trasera perder agarre—. La tomé sin pensarlo, por instinto. No sabía que era esa curva hasta que la vi bien, después.
 

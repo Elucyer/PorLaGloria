@@ -273,7 +273,7 @@ El pelotón desde el Hipódromo de la Zarzuela hasta la Plaza de Cibeles — el 
 
 Roglič de rojo.
 
-La tercera Vuelta a España del esloveno — el corredor que en la crono y en la montaña había dominado la carrera con excepción de Formigal y la Covatilla, los dos momentos donde Santi había dicho algo. En el podio final, Roglič levantó el trofeo sin el grito que otros campeones reservaban para Madrid — el brazo alzado dos segundos, la foto de rigor, y después la mirada hacia el suelo, hacia las flores que alguien le había puesto en las manos. La economía de siempre. Ganar la Vuelta tres veces consecutivas no le había cambiado la cara — seguía siendo el mismo hombre que en el Tour de France hablaba poco y que ahora, en la victoria, hablaba todavía menos.
+La segunda Vuelta a España del esloveno — el corredor que en la crono y en la montaña había dominado la carrera con excepción de Formigal y la Covatilla, los dos momentos donde Santi había dicho algo. En el podio final, Roglič levantó el trofeo sin el grito que otros campeones reservaban para Madrid — el brazo alzado dos segundos, la foto de rigor, y después la mirada hacia el suelo, hacia las flores que alguien le había puesto en las manos. La economía de siempre. Ganar la Vuelta dos veces consecutivas no le había cambiado la cara — seguía siendo el mismo hombre que en el Tour de France hablaba poco y que ahora, en la victoria, hablaba todavía menos.
 
 Carapaz de blanco — el segundo de la clasificación general.
 
@@ -285,7 +285,7 @@ Santi en el maillot del FCV-WorldTour — el quinto de la clasificación general
 
 El narrador:
 
-— *¡El pelotón de la Vuelta a España 2020 entra a la Plaza de Cibeles! Veintiún etapas, tres mil trescientos kilómetros. Primož Roglič campeón por tercera vez. Carapaz segundo. Mas tercero. Y aquí, en el pelotón, Santiago Reyes Cardona. Quinto de la clasificación general. El corredor que en el kilómetro noventa y cuatro del Artziniega cayó al asfalto, se levantó y pedaleó sesenta y cinco kilómetros hasta la llegada. El corredor que en el Moncalvillo perdió el podio en la segunda rampa al doce por ciento cuando el hombro no respondió. El corredor que en el Angliru aguantó treinta y cinco segundos sobre el ganador con el hombro a siete sobre diez. El corredor que en la Covatilla — la última montaña de la Vuelta — ganó la etapa. Santi Reyes en Cibeles. Quinto. El Tour de France, el Tour de Flandes y el quinto de la Vuelta a España. Eso es el año 2020 de Santiago Reyes Cardona.*
+— *¡El pelotón de la Vuelta a España 2020 entra a la Plaza de Cibeles! Veintiún etapas, tres mil trescientos kilómetros. Primož Roglič campeón por segunda vez. Carapaz segundo. Mas tercero. Y aquí, en el pelotón, Santiago Reyes Cardona. Quinto de la clasificación general. El corredor que en el kilómetro noventa y cuatro del Artziniega cayó al asfalto, se levantó y pedaleó sesenta y cinco kilómetros hasta la llegada. El corredor que en el Moncalvillo perdió el podio en la segunda rampa al doce por ciento cuando el hombro no respondió. El corredor que en el Angliru aguantó treinta y cinco segundos sobre el ganador con el hombro a siete sobre diez. El corredor que en la Covatilla — la última montaña de la Vuelta — ganó la etapa. Santi Reyes en Cibeles. Quinto. El Tour de France, el Tour de Flandes y el quinto de la Vuelta a España. Eso es el año 2020 de Santiago Reyes Cardona.*
 
 ---
 
@@ -293,7 +293,7 @@ En Cibeles, después del protocolo del podio.
 
 Carapaz encontró a Santi en la zona de los equipos.
 
-El ecuatoriano. El hombre que en el Giro 2019 había ganado la misma carrera donde el padre de Santi había muerto en el Stelvio.
+El ecuatoriano. El hombre que en el Giro 2019 había visto irse a Santi en el Stelvio y había sabido después, como todos, dónde estaba el padre de Santi ese día.
 
 — Si no caés en el Artziniega — dijo Carapaz — la GC era diferente.
 

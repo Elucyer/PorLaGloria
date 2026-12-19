@@ -3,7 +3,7 @@
 ### Capítulo 73 — París-Niza III: El Turini y la Madone (Etapas 7–8, 16–17 de marzo de 2019)
 
 *París-Niza 2019 — Etapas 7 y 8 (finales).*
-*Etapa 7 — Niza → Col de Turini. 120 km. Pie del puerto en el km 97; 19 km de ascenso, muro final de 2 km al 9%.*
+*Etapa 7 — Niza → Col de Turini. 120 km. Pie del puerto en el km 99; 21 km de ascenso, muro final de 2 km al 9% desde el km 19.*
 *Etapa 8 — Niza → Niza (circuito) → La Madone de Gorbio. 143 km. Col de Castillon (2.ª cat., km 94 de etapa) + La Madone: 17 km al 8,5%.*
 
 ---
@@ -30,27 +30,27 @@ El banderín cayó.
 
 Los primeros ochenta kilómetros de la etapa siete fueron los ochenta kilómetros que nadie recordaría.
 
-El pelotón rodó compacto a través de las colinas del interior nicense — los acantilados sobre el Mediterráneo, las curvas de la carretera de la corniche, los túneles breves donde el sonido del pelotón se amplificaba contra las paredes de piedra y luego se abría de nuevo al exterior. Fuga de tres hombres. Nueve minutos de ventaja. La Movistar controlando sin urgencia porque sabían, igual que todos, que la fuga iba a terminar en el pie del Turini y que lo único que importaba ese día empezaba en el kilómetro noventa y siete.
+El pelotón rodó compacto a través de las colinas del interior nicense — los acantilados sobre el Mediterráneo, las curvas de la carretera de la corniche, los túneles breves donde el sonido del pelotón se amplificaba contra las paredes de piedra y luego se abría de nuevo al exterior. Fuga de tres hombres. Nueve minutos de ventaja. La Movistar controlando sin urgencia porque sabían, igual que todos, que la fuga iba a terminar en el pie del Turini y que lo único que importaba ese día empezaba en el kilómetro noventa y nueve.
 
 En el coche, Duchêne analizando las referencias de tiempo con Ferretti.
 
 En el pelotón, el silencio que precede a las etapas que importan.
 
-Broeckx a la rueda de Santi. Hoffmann en quinta posición. Clarke en el coche — el París-Niza no era la carrera de Clarke, que usaba estos días como preparación para las Clásicas de Flandes, y que en las etapas de montaña del París-Niza seguía la carrera desde el coche con la misma atención que dedicaba a sus propias carreras porque eso era lo que hacía un buen gregario: saber todo sobre la carrera de su líder aunque él no fuera a estar en los kilómetros que decidían.
+Broeckx a la rueda de Santi. Hoffmann en quinta posición. Clarke ya había hecho lo suyo: sesenta kilómetros en la cabeza del pelotón, con la cara al viento de la corniche, y ahora rodaba atrás, a la espera de que la carretera se levantara y lo dejara solo. Iba a oír el resto por el pinganillo, con la misma atención que dedicaba a sus propias carreras, porque eso era lo que hacía un buen gregario: saber todo sobre la carrera de su líder aunque él no fuera a estar en los kilómetros que decidían.
 
 En el kilómetro setenta y ocho, el pelotón empezó a nerviosear.
 
 No el pánico — ese estado que produce errores. Sino el nerviosismo del pelotón que sabe que la carrera está a veinte kilómetros y que empieza a organizar las posiciones con la anticipación de los corredores que han estado aquí antes.
 
-El Ineos fue el primero en subir al frente.
+El Sky fue el primero en subir al frente.
 
 Luego la Movistar con tres hombres.
 
 Luego el equipo de Santi — Broeckx primero, Hoffmann a su rueda, Santi en la posición tres.
 
-El pie del Turini llegó en el kilómetro noventa y siete.
+El pie del Turini llegó en el kilómetro noventa y nueve.
 
-La fuga fue absorbida exactamente ahí, en los últimos doscientos metros antes de que la carretera girara a la izquierda y la pendiente comenzara. Los tres hombres de la fuga llegaron al pie con cuarenta y dos segundos de ventaja y los perdieron en el kilómetro cero de la subida cuando el Ineos puso el tren.
+La fuga fue absorbida exactamente ahí, en los últimos doscientos metros antes de que la carretera girara a la izquierda y la pendiente comenzara. Los tres hombres de la fuga llegaron al pie con cuarenta y dos segundos de ventaja y los perdieron en el kilómetro cero de la subida cuando el Sky puso el tren.
 
 La carrera empezó.
 
@@ -58,17 +58,17 @@ La carrera empezó.
 
 Los kilómetros uno al doce del Turini eran los kilómetros del orden.
 
-El orden en el que los equipos presentaban sus líderes. El orden en el que el pelotón se convertía en un grupo de treinta y luego de veinte y luego de catorce a medida que el tren del Ineos rodaba a un vataje que era exactamente el vataje que necesitaba para descolgarse a todos los que no tenían piernas ese día.
+El orden en el que los equipos presentaban sus líderes. El orden en el que el pelotón se convertía en un grupo de treinta y luego de veinte y luego de catorce a medida que el tren del Sky rodaba a un vataje que era exactamente el vataje que necesitaba para descolgar a todos los que no tenían piernas ese día.
 
 Santi estaba en posición cuatro cuando llegó al kilómetro doce.
 
-Delante: los dos gregarios del Ineos que todavía tiraban. El corredor del AG2R — que había demostrado durante seis etapas que tenía piernas suficientes para llegar al kilómetro doce de cualquier puerto pero que en el trece empezaba a mostrar el límite de lo que un equipo sin un escalador real podía sostener. Bernal en posición dos. Quintana a su rueda.
+Delante: los dos gregarios del Sky que todavía tiraban. El corredor del AG2R — que había demostrado durante seis etapas que tenía piernas suficientes para llegar al kilómetro doce de cualquier puerto pero que en el trece empezaba a mostrar el límite de lo que un equipo sin un escalador real podía sostener. Bernal en posición dos. Quintana a su rueda.
 
-Los dos colombianos del pelotón juntos — el del Ineos y el de la Movistar, que en la selección colombiana habían subido los mismos páramos y que aquí, en el Col de Turini a doce kilómetros de la cima, eran rivales con la misma lógica de toda la vida: el que llegaba primero ganaba.
+Los dos colombianos del pelotón juntos — el del Sky y el de la Movistar, que en la selección colombiana habían subido los mismos páramos y que aquí, en el Col de Turini a nueve kilómetros de la cima, eran rivales con la misma lógica de toda la vida: el que llegaba primero ganaba.
 
 Catorce corredores en total.
 
-El último gregario del Ineos se descolgó en el kilómetro doce y medio.
+El último gregario del Sky se descolgó en el kilómetro doce y medio.
 
 Y entonces el grupo quedó sin tren.
 
@@ -76,7 +76,7 @@ Doce corredores.
 
 Y en el kilómetro trece — la primera rampa de las grandes, el punto donde según el análisis previo la carrera siempre se había fragmentado —, Egan Bernal atacó.
 
-No fue un ataque espectacular. No fue el tipo de ataque que te quita el aliento por la violencia — fue el tipo de ataque que te quita el aliento porque es exactamente el ataque correcto en el momento exacto: el colombiano del Ineos pasando de la posición dos a la posición uno con una aceleración de diez segundos que en la rampa de las grandes equivalía a subir el vataje treinta unidades por encima del grupo.
+No fue un ataque espectacular. No fue el tipo de ataque que te quita el aliento por la violencia — fue el tipo de ataque que te quita el aliento porque es exactamente el ataque correcto en el momento exacto: el colombiano del Sky pasando de la posición dos a la posición uno con una aceleración de diez segundos que en la rampa de las grandes equivalía a subir el vataje treinta unidades por encima del grupo.
 
 Nueve corredores respondieron.
 
@@ -98,11 +98,11 @@ Kilómetro catorce.
 
 Diez metros entre Bernal y el grupo de persecución — Santi, Quintana, el esloveno.
 
-El colombiano del Ineos no aceleró más. Mantuvo.
+El colombiano del Sky no aceleró más. Mantuvo.
 
 Era la táctica de Bernal: el ataque no era para distanciarse en un kilómetro sino para establecer el ritmo y ver quién podía seguirlo. Si nadie podía, ganaba y con eso le bastaba para la GC. Si Santi podía, tenía que decidir si apostar al contra-ataque o esperar al kilómetro diecinueve.
 
-En el kilómetro catorce y trescientos metros: Quintana llegó al límite. El colombiano de la Movistar que había arrancado el Tour dos veces en segundo lugar se quedó a tres metros del grupo de los tres y esos tres metros se convirtieron en seis y luego en diez y luego el pinganillo:
+En el kilómetro catorce y trescientos metros: Quintana llegó al límite. El colombiano de la Movistar que había terminado dos Tours en segundo lugar se quedó a tres metros del grupo de los tres y esos tres metros se convirtieron en seis y luego en diez y luego el pinganillo:
 
 — Quintana se descuelga.
 
@@ -112,7 +112,7 @@ Santi tomó la decisión.
 
 Se separó del esloveno.
 
-No con un sprint — con la progresión de tres vatios que había aprendido en el Roquefort y en la Madone de entrenamiento y que en el Turini real significaba subir de ciento seis a ciento ocho revoluciones por minuto y dejar que la fisiología hiciera el resto.
+No con un sprint — con la progresión de tres vatios que había aprendido en el Kluisberg y en Belmira y que en el Turini real significaba subir de ciento seis a ciento ocho revoluciones por minuto y dejar que la fisiología hiciera el resto.
 
 El gap con Bernal se redujo en cuarenta y cinco segundos.
 
@@ -140,7 +140,7 @@ Tres kilómetros para el kilómetro diecinueve — el muro final, dos kilómetro
 
 Santi calculó.
 
-Veintiocho segundos de desventaja sobre Bernal en GC. Si llegaba a la cima con Bernal, nada cambiaba — Bernal seguía ganando la carrera. Si llegaba con diez segundos de ventaja sobre Bernal, reducía el gap a dieciocho. Si llegaba con treinta, tomaba la GC por dos segundos. Y si ganaba la etapa con más de veintiocho segundos de ventaja sobre Bernal, Santi lideraba la GC con un día por delante.
+Veintiocho segundos de desventaja sobre Bernal en GC. Si llegaba a la cima con Bernal, nada cambiaba — Bernal seguía ganando la carrera. Si llegaba con diez segundos de ventaja sobre Bernal, reducía el gap a dieciocho. Si llegaba con treinta, tomaba la GC por dos segundos, con un día por delante.
 
 Era posible.
 
@@ -162,7 +162,7 @@ Llegó.
 
 Y atacó.
 
-No fue el tipo de ataque que se puede describir en vatios — fue el tipo de ataque que ocurre cuando el cuerpo y la mente y los dieciséis meses de entrenamiento específico y las cuatro horas de lunes en Flandes y el frío húmedo de los miércoles con Clarke y el Boquerón de Belmira en enero y el Kluisberg en febrero y la reunión de Ferretti donde dijo *el pelotón decide qué sos* — todo eso se concentra en el kilómetro diecinueve del Turini al nueve por ciento con el cielo azul de la Côte d'Azur arriba y el Mediterráneo abajo y el colombiano del Ineos a dos metros a punto de tomar la peor decisión táctica del día: responder.
+No fue el tipo de ataque que se puede describir en vatios — fue el tipo de ataque que ocurre cuando el cuerpo y la mente y los catorce meses de entrenamiento específico y las cuatro horas de lunes en Flandes y el frío húmedo de los miércoles con Clarke y el Boquerón de Belmira en enero y el Kluisberg en febrero y la reunión de Ferretti donde dijo *el pelotón decide qué sos* — todo eso se concentra en el kilómetro diecinueve del Turini al nueve por ciento con el cielo azul de la Côte d'Azur arriba y el Mediterráneo abajo y el colombiano del Sky a dos metros a punto de tomar la peor decisión táctica del día: responder.
 
 Bernal respondió.
 
@@ -192,7 +192,7 @@ Treinta y seis segundos después llegó Bernal.
 
 Quintana, cincuenta y uno más tarde. El esloveno, cincuenta y siete.
 
-GC provisional tras la etapa siete: Santi primero — los treinta y seis segundos sobre Bernal en la etapa eran ocho segundos más de los que necesitaba para superar los veintiocho de desventaja en GC. Bernal segundo a ocho segundos. Quintana tercero a cuarenta y seis.
+GC provisional tras la etapa siete: Santi primero — los treinta y seis segundos sobre Bernal en la etapa eran ocho segundos más de los que necesitaba para superar los veintiocho de desventaja en GC. Bernal segundo a ocho segundos. Quintana tercero a un minuto y dieciocho.
 
 Simon Yates y el del AG2R habían perdido más de cuatro minutos.
 
@@ -264,7 +264,7 @@ Y Carmen al fondo, que dijo *descansá bien, hijo* con la voz que tenía cuando 
 
 ---
 
-La etapa ocho fue ciento cuarenta y tres kilómetros de Niza a Niza — el circuito local que rodeaba la ciudad por las colinas del interior antes de subir a La Madone de Gorbio desde el noroeste.
+La etapa ocho fue ciento cuarenta y tres kilómetros con salida en Niza — un circuito que rodeaba la ciudad por las colinas del interior antes de subir a La Madone de Gorbio desde el noroeste, con la meta arriba.
 
 La Madone: diecisiete kilómetros al ocho y medio. El puerto con el que los ciclistas que vivían en Niza en los años noventa y dos mil medían su condición. El puerto de los *ciclistas de Mónaco* — los que en los años de la era Armstrong tenían casas en la Principauté y subían La Madone como los corredores de Bogotá subían la Calera. El puerto con el que Lance Armstrong había marcado su recuperación del cáncer y que más tarde había resultado ser el puerto con el que había verificado si sus niveles hormonales le permitían atacar al ritmo que necesitaba.
 
@@ -280,7 +280,7 @@ La etapa ocho fue diferente a la siete.
 
 No porque Santi lo supiera antes de que empezara — sino porque Bernal cambió la táctica.
 
-El colombiano del Ineos no esperó al pie de La Madone. Atacó en el kilómetro noventa y cuatro de la etapa — en la subida previa al último col antes de La Madone, el Col de Castillon, un puerto de segunda categoría que en el contexto de la etapa era la trampa: si Santi respondía al kilómetro noventa y cuatro, llegaba al pie de La Madone con el cuerpo más gastado. Si no respondía, Bernal ganaba tiempo antes de la subida final y con ocho segundos de desventaja en GC cualquier pequeña ventaja en Castillon podía ser suficiente.
+El colombiano del Sky no esperó al pie de La Madone. Atacó en el kilómetro noventa y cuatro de la etapa — en la subida previa al último col antes de La Madone, el Col de Castillon, un puerto de segunda categoría que en el contexto de la etapa era la trampa: si Santi respondía al kilómetro noventa y cuatro, llegaba al pie de La Madone con el cuerpo más gastado. Si no respondía, Bernal ganaba tiempo antes de la subida final y con ocho segundos de desventaja en GC cualquier pequeña ventaja en Castillon podía ser suficiente.
 
 Santi respondió.
 
@@ -360,7 +360,7 @@ Santi los cerró en cuarenta.
 
 Kilómetro trece.
 
-El colombiano del Ineos al frente. Santi a un metro.
+El colombiano del Sky al frente. Santi a un metro.
 
 Kilómetro catorce.
 
@@ -370,7 +370,7 @@ Y entonces — en el kilómetro catorce y trescientos metros, sin cartel, sin an
 
 No atacó. Pasó.
 
-Pasó la rueda delantera de Bernal con el mismo movimiento con el que en Belmira había pasado la rueda de Ospina en el último testeo: sin drama, sin mirar al costado, sin hacer nada que no fuera seguir yendo al ritmo que llevaba pero adelante en vez de detrás.
+Pasó la rueda delantera de Bernal con el mismo movimiento con el que los miércoles de febrero pasaba la rueda de Clarke en la recta de Kruishoutem: sin drama, sin mirar al costado, sin hacer nada que no fuera seguir yendo al ritmo que llevaba pero adelante en vez de detrás.
 
 El colombiano aguantó cuarenta metros.
 
@@ -394,21 +394,21 @@ Bernal llegó veintinueve segundos después.
 
 Quintana, cincuenta y ocho más tarde.
 
-GC final del París-Niza 2019: Santi primero. Bernal segundo a treinta y siete segundos. Quintana tercero a un minuto y cincuenta y dos.
+GC final del París-Niza 2019: Santi primero. Bernal segundo a treinta y siete segundos. Quintana tercero a dos minutos y dieciséis.
 
 ---
 
-La etapa ocho tuvo su sprint al final — la llegada a la Promenade des Anglais que la organización había reservado para el último día, el velocista vasco del Astana que llevaba toda la semana esperando su momento. Ion Izagirre ganó con la autoridad del corredor que en el llano final de Niza no tiene rival cuando el pelotón se lo permite.
+El podio no estaba en La Madone. La organización lo había montado en la Promenade des Anglais, frente al mar, así que los corredores bajaron los veinte kilómetros hasta Niza por su cuenta, con el chaleco puesto y la carrera terminada, en grupos de a dos y de a tres que se iban juntando en los semáforos.
 
-Santi rodó en posición, no gastó, no arriesgó.
+Santi bajó sin prisa, con las manos arriba del manillar y las piernas vacías.
 
-Bernal rodó a su lado durante veinte kilómetros — el colombiano del Ineos que en los dos días de montaña había demostrado lo que todo el mundo ya sabía pero que Santi había necesitado verificar en la carretera y no en el análisis: que Bernal era real. No el rival de hoy — también el rival del Giro. Del Tour. De los diez años que venían.
+Bernal bajó detrás de él casi todo el camino — el colombiano del Sky que en los dos días de montaña había demostrado lo que todo el mundo ya sabía pero que Santi había necesitado verificar en la carretera y no en el análisis: que Bernal era real. No el rival de hoy — también el rival del Giro. Del Tour. De los diez años que venían.
 
-En el kilómetro ochenta, Bernal se puso al lado de Santi.
+En las primeras calles de Niza se le puso al lado.
 
-No para atacar. Solo para estar ahí.
+No para decir nada, al principio. Solo para estar ahí.
 
-— Bien jugado — dijo Bernal, en español. Con el acento del Valle del Cauca, el mismo que Santi reconocía aunque el suyo era de Antioquia.
+— Bien jugado — dijo Bernal, en español. Con el acento de Zipaquirá, que no se parecía en nada al de Santi y que en esa ciudad sonaba a lo mismo.
 
 — Vos también — dijo Santi.
 
@@ -438,7 +438,7 @@ Santi respondió en los tres idiomas.
 
 La última pregunta fue del periodista de *Ciclismo a fondo* — el español que lo había seguido desde el año anterior:
 
-— El año pasado acabaste tercero en el Giro. ¿Esto es una declaración de intenciones?
+— El año pasado acabaste segundo en el Giro. ¿Esto es una declaración de intenciones?
 
 Santi lo miró.
 
@@ -448,8 +448,8 @@ Santi lo miró.
 
 Esa noche, en el hotel de Niza con el Mediterráneo desde la ventana y el sonido de la Promenade y el tráfico de una ciudad costera en domingo de marzo, Santi abrió el cuaderno.
 
-*París-Niza E7: Col de Turini. Etapa ganada. GC: 1º, +0:08 sobre Bernal (INE).*
-*París-Niza E8: La Madone–Niza. Etapa ganada. Izagirre gana sprint. GC: 1º, +0:37 sobre Bernal (INE). +1:52 sobre Quintana (MOV).*
+*París-Niza E7: Col de Turini. Etapa ganada. GC: 1º, +0:08 sobre Bernal (SKY).*
+*París-Niza E8: La Madone. Etapa ganada. GC: 1º, +0:37 sobre Bernal (SKY). +2:16 sobre Quintana (MOV).*
 
 *GC FINAL París-NIZA 2019: 1º.*
 
@@ -457,7 +457,7 @@ Debajo, después de un momento:
 
 *Dos etapas ganadas. Bernal es el rival. Quintana también. El esloveno también.*
 
-*Romandia: 28 de abril. Giro: 11 de mayo.*
+*Romandia: 29 de abril. Giro: 11 de mayo.*
 
 El cuaderno quedó abierto sobre la silla.
 

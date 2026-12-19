@@ -48,7 +48,7 @@ Los tres Corredores llegaron en el pelotón.
 
 Roglič a la derecha de Santi — el esloveno del Jumbo que en la crono de La Planche había hecho lo que los especialistas del cronómetro hacen cuando el Tour se juega en los treinta kilómetros del llano, y que a pesar de eso no había sido suficiente. Catorce segundos. El margen más pequeño de los que Santi había tenido en ninguna carrera. En la línea de salida de los Campos Elíseos, antes del kilómetro cero protocolario, Roglič le había dado la mano y dicho solo: — Buen Tour. — Dos palabras. Ni felicitación más larga ni excusa por los catorce segundos. El número ya estaba dicho y repetirlo con más palabras no lo iba a cambiar.
 
-Pogačar a la izquierda — el corredor de veintiún años que en La Planche había subido a 7,3 vatios por kilogramo y que en los últimos cincuenta metros había cerrado la diferencia con Santi a cincuenta segundos. El corredor que en la zona mixta de La Planche, cuando el periodista le preguntó cómo procesaba el resultado, se había tomado un segundo —los labios apretados, buscando en inglés la frase que en esloveno ya tenía completa— antes de decir: *"Santi Reyes ganó el Tour que se podía ganar. Yo gané la crono. El Tour fue suyo."* Lo dijo sin la sonrisa de siempre. Esa frase no la sonrió.
+Pogačar a la izquierda — el corredor de veintiún años que en La Planche había subido a 7,3 vatios por kilogramo y que en los últimos cincuenta metros había cerrado la diferencia con Santi a cincuenta segundos. El corredor que en la zona mixta de La Planche, cuando el periodista le preguntó cómo procesaba el resultado, se había tomado un segundo —los labios apretados, buscando en inglés la frase que en esloveno ya tenía completa— antes de decir: *"Santi Reyes ganó el Tour que se podía ganar. Roglič ganó la crono. A mí me quedan cincuenta segundos para pensar todo el invierno."* Lo dijo sin la sonrisa de siempre. Esa frase no la sonrió.
 
 ---
 
@@ -168,7 +168,7 @@ Escribió:
 
 *Ganó: E9 (Marie-Blanque), E15 (Grand Colombier), E17 (Col de la Loze).*
 
-*La crono: pierdo 47" con Roglič. Gano 21" sobre Pogačar en La Planche. Balance: -26" netos. Margen final sobre Roglič: 14".*
+*La crono: pierdo 47" con Roglič y 26" con Pogačar. Margen final: 14" sobre Roglič, 50" sobre Pogačar.*
 
 *14" es el margen. El invierno: que no sea 14". Que sea más.*
 

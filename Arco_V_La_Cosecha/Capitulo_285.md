@@ -88,7 +88,7 @@ Pogačar reaccionó de inmediato, cerrando parte del hueco en los primeros dosci
 
 Los últimos ochocientos metros, con la pendiente todavía castigando a los dos corredores, vieron a Santi mantener una ventaja de apenas cinco metros sobre Pogačar, sin que ninguno de los dos lograra alterar la diferencia hasta la línea de meta.
 
-Cruzó la línea con los brazos abiertos, la primera victoria de etapa de Tour desde 2023, con Pogačar entrando apenas un segundo detrás, todavía sorprendido por la iniciativa que Santi había tomado en un terreno donde tradicionalmente era el esloveno quien marcaba los tiempos.
+Cruzó la línea con los brazos abiertos, su primera victoria de etapa en el Tour desde la crono de Gruyère, en 2024, con Pogačar entrando apenas un segundo detrás, todavía sorprendido por la iniciativa que Santi había tomado en un terreno donde tradicionalmente era el esloveno quien marcaba los tiempos.
 
 Los tiempos oficiales, sumados a la bonificación de la victoria, devolvieron el maillot amarillo a Santi: cuatro segundos de ventaja sobre Pogačar, con Vingegaard todavía tercero, a una distancia que empezaba a crecer más de lo que su equipo hubiera querido admitir públicamente.
 

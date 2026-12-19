@@ -28,7 +28,7 @@ Santi no respondió de inmediato. Llevaba semanas pensando la respuesta —en lo
 
 Rusconi asintió, como si esa parte ya la hubiera dado por resuelta antes de preguntar, y giró la pantalla de su computador para mostrar una tabla con columnas de números que Santi todavía no alcanzaba a leer bien desde la distancia.
 
-— Entonces hablemos de la crono —dijo—. Porque si el plan es un Grand Tour y nada más, lo que define si ganás o perdés en julio no es la montaña. En montaña ya estás al nivel de Pogačar y Vingegaard, los tres iguales hasta el segundo, año tras año. Lo que decidió 2021 fueron catorce segundos en una crono de treinta y tres kilómetros. Si querés ganar el Tour entero, no podés volver a perderlo ahí.
+— Entonces hablemos de la crono —dijo—. Porque si el plan es un Grand Tour y nada más, lo que define si ganás o perdés en julio no es la montaña. En montaña ya estás al nivel de Pogačar y Vingegaard, los tres iguales hasta el segundo, año tras año. Lo que decidió 2021 fueron catorce segundos en una crono de treinta kilómetros. Si querés ganar el Tour entero, no podés volver a perderlo ahí.
 
 ---
 

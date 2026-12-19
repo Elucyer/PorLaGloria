@@ -15,13 +15,13 @@ Se quedó en la cama.
 
 Había dormido bien. Era el tipo de sorpresa que en la vigésima noche de un Giro todavía podía serlo — porque el sueño en las tres semanas de una carrera grande no era predecible, no seguía la lógica del esfuerzo donde más cansancio debería significar más sueño. El sueño de las grandes vueltas seguía su propia lógica: las noches después de las etapas reinas eran a veces las peores, el sistema nervioso todavía encendido con lo que el cuerpo había hecho, incapaz de apagarse aunque el cuerpo lo necesitara. Y las noches después de las etapas llanas eran a veces las mejores — el cuerpo en reposo relativo, la mente sin el material urgente del día de montaña, el sueño profundo del corredor que por un día no tuvo que dar todo.
 
-La etapa dieciocho había sido el día llano.
+La etapa de ayer no había sido llana. Había sido el Rolle.
 
-El sueño de la noche del treinta de mayo había sido el mejor de las tres semanas.
+Y aun así había dormido siete horas sin moverse, el mejor sueño de las tres semanas, con el teléfono boca abajo en la mesa de noche.
 
 Hizo el inventario.
 
-Las piernas estaban a noventa y cuatro. No el noventa y cuatro forzado de los días después del Stelvio sino el noventa y cuatro recuperado — el noventa y cuatro del cuerpo que en los últimos dos días había recibido lo que necesitaba y que en el sábado primero de junio tenía algo parecido al fondo real disponible. Feretti lo había dicho la noche anterior en la reunión táctica: *los corredores de GC que llegan al sábado de la tercera semana todavía con algo en las piernas son los que llegan al crono del domingo con algo en las piernas*. Era circular pero era cierto. El Monte Avena era la última montaña. Después del Monte Avena solo quedaba Verona.
+Las piernas estaban a noventa y cuatro. No el noventa y cuatro forzado de los días después del Stelvio sino el noventa y cuatro recuperado — el noventa y cuatro del cuerpo que en los últimos dos días había recibido lo que necesitaba y que en el sábado primero de junio tenía algo parecido al fondo real disponible. Ferretti lo había dicho la noche anterior en la reunión táctica: *los corredores de GC que llegan al sábado de la tercera semana todavía con algo en las piernas son los que llegan al crono del domingo con algo en las piernas*. Era circular pero era cierto. El Monte Avena era la última montaña. Después del Monte Avena solo quedaba Verona.
 
 Verona.
 
@@ -73,7 +73,7 @@ Hoffmann llegó con el plato de pasta y se sentó sin decir nada. Luego Delacroi
 
 — Yo igual — dijo Fanetti.
 
-Rieron. No la risa grande — la risa breve del que reconoce lo absurdo de la situación desde adentro. Eran los hombres que llevaban veinte días de Giro en el cuerpo y que al día siguiente tenían que subirse en una bicicleta y pedalear ciento setenta y cuatro kilómetros más, y lo iban a hacer porque era su trabajo y porque en algún punto de sus carreras habían decidido que ese era el trabajo que querían hacer.
+Rieron. No la risa grande — la risa breve del que reconoce lo absurdo de la situación desde adentro. Eran los hombres que llevaban veinte días de Giro en el cuerpo y que en unas horas tenían que subirse en una bicicleta y pedalear ciento setenta y cuatro kilómetros más, y lo iban a hacer porque era su trabajo y porque en algún punto de sus carreras habían decidido que ese era el trabajo que querían hacer.
 
 Ferretti entró al comedor a las siete y veinte.
 
@@ -113,7 +113,7 @@ Nadie habló.
 
 — ¿Y Roglič? — dijo Hoffmann.
 
-— Roglič está a dos quince. Roglič mañana en el crono nos va a ganar tiempo, pero no suficiente para amenazar la GC a menos que hoy pierda cuarenta segundos. Que no va a pasar.
+— Roglič está a dos quince. Roglič mañana en el crono nos va a ganar tiempo, pero no suficiente para amenazar la GC a menos que hoy nos saque cuarenta segundos más. Que no va a pasar.
 
 Santi escuchó todo esto con los auriculares en el cuello — sin música todavía, el ritual de poner la música era para los últimos veinte minutos antes de la salida, cuando la reunión táctica había terminado y el cuerpo necesitaba el ritmo que lo llevara al inicio con las piernas listas y la cabeza en el lugar correcto.
 
@@ -177,7 +177,7 @@ La brecha con Nibali: cinco metros. Siete. El siciliano subía sin mirar atrás 
 
 Santi fue.
 
-El cuerpo no tenía entusiasmo — tenía eficiencia. Era la diferencia del kilómetro ocho del Monte Avena en el día veintiuno del Giro: el corredor fresco ataca con hambre, el corredor que lleva tres semanas de carrera encima ataca con exactitud. Santi sabía lo que tenía disponible y lo puso todo en la rueda de Nibali sin desperdiciar nada en el gesto.
+El cuerpo no tenía entusiasmo — tenía eficiencia. Era la diferencia del kilómetro ocho del Monte Avena en la vigésima etapa del Giro: el corredor fresco ataca con hambre, el corredor que lleva tres semanas de carrera encima ataca con exactitud. Santi sabía lo que tenía disponible y lo puso todo en la rueda de Nibali sin desperdiciar nada en el gesto.
 
 La brecha no creció más.
 
@@ -195,11 +195,11 @@ Cuatro.
 
 En el kilómetro diez, Santi estaba a cuatro metros de Nibali. La diferencia que no crecía ni decrecía — la diferencia de los dos corredores que han encontrado el equilibrio de sus límites y que en los tres kilómetros que quedan van a subir a esa distancia porque ninguno tiene lo que le falta al otro.
 
-*Cuatro metros*, pensó Santi. *Cuatro metros a tres kilómetros de la cima es dieciocho segundos.*
+*Cuatro metros*, pensó Santi. *Cuatro metros no son nada. Cuatro metros, a tres kilómetros de la cima y con veinte etapas en las piernas, pueden ser todo.*
 
-Dieciocho segundos que mañana en el crono de Verona Nibali iba a recuperar. Los especialistas del crono —y Nibali era especialista del crono— ganaban treinta, cuarenta segundos en diecisiete kilómetros contra los escaladores puros. Dieciocho más dieciocho era treinta y seis segundos. Treinta y seis segundos menos de un minuto cuarenta y dos — un minuto seis de diferencia final.
+Hizo la cuenta, porque hacer la cuenta era una manera de no pensar en las piernas. Un minuto cuarenta y dos. Si hoy se dejaba treinta segundos, quedaba un minuto y algo. Mañana, en diecisiete kilómetros contra el reloj, Nibali podía quitarle otros veinte, treinta en un día perfecto.
 
-Un minuto seis sí alcanzaba para ganar el Giro.
+Un minuto y algo alcanzaba para ganar el Giro.
 
 Ferretti, por el pinganillo:
 
@@ -217,11 +217,11 @@ No lo procesó en ese momento. Lo procesó dos horas después, en la habitación
 
 ---
 
-*En la sala de espera de la UCI del Pablo Tobón Uribe, a las cuatro y diez de la tarde:*
+*En la sala de espera de la UCI del Pablo Tobón Uribe, a las diez y diez de la mañana:*
 
-Carmen había llegado a las doce.
+Carmen había llegado a las seis.
 
-La enfermera le había permitido entrar a las dos — quince minutos al lado de la cama cuatro, la mano de Hernando sin responder del todo pero tampoco ausente. Había salido a las dos y dieciséis y se había sentado en la silla anaranjada con el teléfono.
+La enfermera le había permitido entrar a las ocho — quince minutos al lado de la cama cuatro, la mano de Hernando sin responder del todo pero tampoco ausente. Había salido a las ocho y dieciséis y se había sentado en la silla anaranjada con el teléfono.
 
 *— ¡Kilómetro siete del Monte Avena! ¡Nibali ataca! ¡El gran Vincenzo Nibali ataca en el kilómetro siete de la última montaña del Giro de Italia! ¡Este es su último intento, señoras y señores, su última bala — el siciliano que ha ganado dos Giros y que hoy necesita recuperar tiempo en este bosque del Bellunese! ¡Diez metros, quince — el gregario del FCV-Procycling cierra! ¡Pero Nibali se va!*
 
@@ -259,7 +259,7 @@ Eran los dos de la fuga que habían sobrevivido hasta aquí — los dos escalado
 
 Nibali cruzó la línea del Monte Avena dieciséis segundos después que Bilbao.
 
-Santi cruzó treinta y cuatro segundos después de Nibali.
+Santi cruzó treinta y cuatro segundos después de Nibali. En el último kilómetro Carapaz y Roglič, que habían subido todo el puerto a su propio ritmo, lo habían alcanzado y lo habían soltado: diez segundos el ecuatoriano, cinco el esloveno.
 
 ---
 
@@ -281,7 +281,7 @@ Esta vez no empezó con las preguntas sobre la carrera.
 
 Santi la miró.
 
-No fue el segundo de confusión de la zona mixta de Anterselva. Fue otra cosa — el segundo del corredor que ha estado esperando esta pregunta sin saber que la esperaba, que en los últimos cuatro días la ha guardado en el cajón de las cosas que no puede atender ahora y que en el kilómetro uno de la zona mixta del Monte Avena el cajón se abre solo.
+No fue el segundo de confusión de la zona mixta de Anterselva. Fue otra cosa — el segundo del corredor que ha estado esperando esta pregunta sin saber que la esperaba, que en los últimos tres días la ha guardado en el cajón de las cosas que no puede atender ahora y que en el kilómetro uno de la zona mixta del Monte Avena el cajón se abre solo.
 
 *Tres fuentes independientes.*
 
@@ -289,7 +289,7 @@ No fue el segundo de confusión de la zona mixta de Anterselva. Fue otra cosa �
 
 — Mi papá — dijo Santi, con la voz del corredor que está controlando algo — está recibiendo tratamiento. Estamos en contacto.
 
-Era la respuesta más exacta que pudo dar sin saber la verdad completa y sin repetir la mentira de cuatro días atrás.
+Era la respuesta más exacta que pudo dar sin saber la verdad completa y sin repetir lo que había dicho tres días atrás.
 
 La periodista anotó.
 
@@ -303,7 +303,7 @@ Una pausa.
 
 — No puedo confirmar nada ahora mismo.
 
-La periodista asintió. Era la respuesta que a una periodista experimentada le decía más que el *no* de cuatro días atrás.
+La periodista asintió. Era la respuesta que a una periodista experimentada le decía más que el *no* de tres días atrás.
 
 — Gracias, Santi. Y suerte mañana.
 
@@ -335,7 +335,7 @@ No en horas — en textura. Era esa tarde específica del penúltimo día de una
 
 El masaje de Gilles duró una hora y cuarenta minutos.
 
-Era el masaje más largo de las tres semanas — el fisioterapeuta belga trabajando los cuádriceps y los gemelos con una presión que en el kilómetro uno del Giro habría sido excesiva y que en el kilómetro cinco mil cien era exactamente lo que el cuerpo necesitaba. Santi estaba boca abajo en la camilla con la cara en el hueco del apoyo y los ojos cerrados y el sonido de las manos de Gilles en los músculos.
+Era el masaje más largo de las tres semanas — el fisioterapeuta belga trabajando los cuádriceps y los gemelos con una presión que en el kilómetro uno del Giro habría sido excesiva y que en el kilómetro tres mil cuatrocientos era exactamente lo que el cuerpo necesitaba. Santi estaba boca abajo en la camilla con la cara en el hueco del apoyo y los ojos cerrados y el sonido de las manos de Gilles en los músculos.
 
 — ¿Cómo están? — dijo Gilles, en francés.
 
@@ -419,7 +419,7 @@ Volvieron al hotel antes de las siete. La cena era a las siete y media.
 
 La cena del último sábado del Giro fue distinta a las otras cenas.
 
-No en el menú — la pasta con salsa pomodoro y el pollo de siempre y el arroz de los días de carrera y la fruta y el agua con gas y sin gas y el café al final. En la atmósfera. En la manera en que los ocho corredores del equipo FCV-Procycling que habían llegado hasta aquí se sentaron alrededor de la mesa del hotel de Feltre con la conciencia de que este era el último de los veinte cenas del Giro, el último de los veinte desayunos que vendrían mañana, la última noche en una de las veinte habitaciones de hotel que habían ocupado en los últimos veintiún días.
+No en el menú — la pasta con salsa pomodoro y el pollo de siempre y el arroz de los días de carrera y la fruta y el agua con gas y sin gas y el café al final. En la atmósfera. En la manera en que los ocho corredores del equipo FCV-Procycling que habían llegado hasta aquí se sentaron alrededor de la mesa del hotel de Feltre con la conciencia de que este era el último de las veinte cenas del Giro, el último de los veinte desayunos que vendrían mañana, la última noche en una de las veinte habitaciones de hotel que habían ocupado en los últimos veintiún días.
 
 Ferretti habló.
 
@@ -443,7 +443,7 @@ Clarke, el australiano veterano que llevaba dieciséis años en el pelotón y qu
 
 — Al campeón — dijo.
 
-No fue un brindis ruidoso. Fue un gesto breve — los vasos levantados brevemente, sin discurso, sin los aspavientos del celebración prematura. La versión del equipo ciclista del reconocimiento: conciso, directo, suficiente.
+No fue un brindis ruidoso. Fue un gesto breve — los vasos levantados brevemente, sin discurso, sin los aspavientos de la celebración prematura. La versión del equipo ciclista del reconocimiento: conciso, directo, suficiente.
 
 Santi bajó el vaso.
 
@@ -465,111 +465,67 @@ La voz de Carmen. Un poco más baja de lo normal.
 
 — Mamá.
 
+— Lo vi — dijo Carmen. — Te quedan un minuto y ocho.
+
 — Sí.
 
-— Hoy en la zona mixta una periodista de Semana me dijo que tiene tres fuentes que confirman que papá está hospitalizado desde antes del Stelvio.
+El silencio de los dos. En la habitación de Feltre había una viga de madera en el techo y un velador con la pantalla naranja. Santi miró la viga.
 
-Silencio.
+— Hoy en la zona mixta una periodista de *Semana* me dijo que tiene tres fuentes en Medellín — dijo. — Que papá está hospitalizado desde antes del Stelvio.
 
-No el silencio de dos segundos de las noches anteriores. El silencio largo — el silencio de la persona que ha estado esperando este momento durante cinco días y que cuando llega no sabe cómo empezar.
+Carmen no dijo *son rumores*. Eso lo había dicho el miércoles.
 
-— Mamá — dijo Santi. La voz sin acusación. La voz de quien solo necesita saber. — ¿Papá está en el hospital?
+No fue el silencio de dos segundos de las noches anteriores. Fue el silencio largo de la persona que lleva cinco días esperando una pregunta y que, cuando la pregunta llega, descubre que tiene dos respuestas y que ninguna de las dos se puede decir.
 
-El silencio duró cuatro segundos más.
+Santi oyó un pitido detrás de ella. Suave. Regular. Uno, y después otro, con la misma distancia.
 
-— Sí — dijo Carmen.
+En el apartamento de Laureles no había nada que sonara así.
 
-Una sola palabra. Cuatro letras. El final de cinco días de medias verdades y mentiras completas y el *bien* con textura diferente y el *queda un día* y *esta tarde tomamos café en el balcón*.
+— La gente habla, Santi — dijo Carmen por fin.
 
-— Desde cuándo — dijo Santi.
+— Mamá.
 
-— Desde la noche antes del Stelvio. — La voz de Carmen quebrada por primera vez en todo el Giro. — El segundo ciclo de quimioterapia le bajó las defensas. Infección pulmonar. Urgencias, luego UCI.
+— Tu papá está descansando. — La voz le aguantó hasta el final de la frase, pero justo. — Mañana hablamos con calma. Mañana, cuando termines, te lo cuento todo.
 
-Santi procesó.
+*Todo.*
 
-La noche antes del Stelvio. El lunes veintisiete de mayo. Hacía cinco días.
-
-— ¿Por qué no me dijiste?
-
-— Porque tu papá no quería. — Carmen respiró. — Porque el dos de junio era el Giro, Santi. Porque Hernando dijo *déjalo terminar*. Porque si te decía no ibas a poder hacer lo que hiciste en el Stelvio ni en el Avena ni en ninguna otra etapa.
-
-Santi miró la viga de madera del techo de la habitación de Feltre.
-
-No dijo nada durante un momento.
-
-— ¿Cómo está ahora?
-
-— Mejor — dijo Carmen. La voz más firme. — Estable desde hace tres días. Los antibióticos funcionaron. Hoy por la tarde estuvo despierto un rato largo. — Una pausa. — Hoy habló.
-
-— ¿Habló?
-
-— Poco. Pero habló.
+Ahí estaba. No había dicho que sí. No había dicho que no. Había dicho que existía un *todo*, y que el *todo* tenía hora.
 
 Santi cerró los ojos.
 
-— ¿Puedo hablar con él?
+Tenía la pregunta en la boca. Cuatro palabras. *¿Papá está en el hospital?* Si la hacía, su madre iba a contestar, porque Carmen Cardona podía mentir una vez por una buena razón pero no dos veces sobre lo mismo. Y después de la respuesta vendría otra noche, otro desayuno, otra rampa de salida. O no vendría ninguna.
 
-Silencio breve. El ruido de pasos de hospital. Una puerta. El sonido de una habitación diferente.
+El pitido, detrás de la voz de su madre, no se había detenido.
 
-— Santi. — La voz de Carmen, ahora en voz baja. — Santi, te paso a tu papá.
+*Sigue*, pensó Santi. No supo por qué pensó esa palabra.
 
-El sonido de la transferencia del teléfono. Pasos. El ruido suave del monitor cardíaco de fondo.
+— ¿Me lo contarías hoy — dijo despacio — si fuera de las cosas que no esperan?
 
-Y luego la voz de Hernando.
+Carmen tardó.
 
-Débil. Sin el volumen de siempre — la voz del hombre que lleva cinco días con el oxígeno y los antibióticos y el gotero y que en la voz tiene el esfuerzo de quien ha tenido que guardar todo lo que tiene para el momento en que el teléfono llegara a su mano.
+— Sí — dijo. — Te lo contaría hoy.
 
-— Santi.
+Era verdad. Era la primera cosa enteramente verdadera que le decía en cinco días, y los dos la oyeron distinto del resto.
 
-— Papá.
+— Bien — dijo Santi. — Mañana.
 
-Silencio. El que no hacía falta llenar.
-
-— Mañana — dijo Hernando. Cada palabra pesada, medida, como si el aire en los pulmones fuera un recurso que administrar con la misma economía con que administraba todo lo demás. — Mañana es el crono.
-
-— Sí.
-
-— ¿Las piernas?
-
-— Al noventa y cuatro.
-
-Una pausa. El sonido de Hernando respirando.
-
-— No te atrevas a volver — dijo Hernando — sin haberlo ganado.
-
-No era una instrucción. Era lo que Hernando Reyes sabía decir cuando lo que quería decir era *te quiero* y *estoy orgulloso* y *gracias* y *volvé pronto* y *sé que podés* y *ya sé que vas a ganar* — todo lo que en cuarenta y dos años de vida Hernando no había sabido decir de otra manera que con la instrucción directa que en la boca de este hombre contenía todas esas cosas al mismo tiempo.
-
-Santi lo sabía.
-
-Lo había sabido desde el primer puerto.
-
-— Bien — dijo Santi.
-
-Y fue suficiente.
-
-Carmen tomó el teléfono de vuelta.
-
-— Mañana — dijo.
-
-— Mañana — dijo Santi.
+— Mañana — dijo Carmen.
 
 Y colgaron.
 
-Santi se quedó con el teléfono en la mano en la habitación del hotel de Feltre durante un tiempo que no midió. La viga de madera del techo. El velador naranja. El silencio del hotel a las nueve y cuarto de la noche del primero de junio.
+Santi se quedó con el teléfono en la mano durante un tiempo que no midió.
 
-Pensó en Hernando en la cama cuatro de la UCI del Pablo Tobón con el monitor y el oxígeno y la voz débil que había guardado lo que le quedaba para decir cuatro palabras.
+No era que no supiera. Era que había llegado hasta la puerta, había puesto la mano en la manija y la había sentido caliente. Y la había soltado. Su padre se habría dado cuenta de una cosa así con solo mirarle la espalda en la bicicleta. Su madre también se había dado cuenta. Ahora eran tres los que callaban lo mismo, cada uno por cuidar a los otros dos, y el más joven acababa de entrar en el negocio.
 
-*No te atrevas a volver.*
+Diecisiete kilómetros. Después, todo.
 
 Apagó el velador.
 
-No durmió de inmediato.
-
-Pero a las diez y media, el cuerpo tomó la decisión que la mente no había podido tomar: lo apagó todo, lo archivó todo, y durmió. Porque mañana era el crono de Verona. Porque las piernas iban a estar al noventa y cuatro. Porque Hernando había dicho *no te atrevas a volver sin haberlo ganado* y eso era exactamente lo que Santi iba a hacer.
+No durmió de inmediato. Pero a las diez y media el cuerpo tomó la decisión que la mente no había podido tomar, y lo apagó.
 
 ---
 
-*La noche del primero de junio, en el Hospital Pablo Tobón Uribe, Medellín:*
+*A esa misma hora, las dos y media de la tarde, en el Hospital Pablo Tobón Uribe, Medellín:*
 
 Hernando Reyes estaba en la cama cuatro de la UCI con los ojos cerrados.
 
@@ -577,15 +533,15 @@ No dormía del todo — era ese estado intermedio que el oncólogo Urquijo llama
 
 Carmen estaba en la silla junto a la cama.
 
-Había llegado a las ocho, después de cenar en la cafetería del hospital — la cafetería del hospital colombiano que era igual que todas las cafeterías de todos los hospitales: el arroz, la sopa, el jugo de mora, la bandeja plástica. Había comido porque el doctor Urquijo le había dicho que necesitaba comer. Había vuelto a la UCI a las ocho y veinte y se había sentado en la silla con el teléfono en la mano.
+Había almorzado en la cafetería del hospital, que era igual que todas las cafeterías de todos los hospitales: el arroz, la sopa, el jugo de mora, la bandeja plástica. Había comido porque el doctor Urquijo le había dicho que necesitaba comer. Después había vuelto a la UCI y se había sentado en la silla con el teléfono en la mano.
 
-Santi había llamado a las nueve y cuarto.
+Santi había llamado a las dos y cuarto. Las nueve y cuarto en Italia.
 
-Ella había respondido en el pasillo, afuera de la UCI, con la voz baja de los pasillos de hospital.
+Ella había alcanzado a levantarse, pero no a salir. Le había contestado de pie, junto a la puerta, con la mano ahuecada sobre el teléfono y el monitor a tres metros.
 
 No le había dicho.
 
-Era la decisión que había tomado desde el lunes — la decisión de la madre que sabe que hay dos batallas en curso, una en las montañas del norte de Italia y otra en la cama cuatro de la UCI del Pablo Tobón, y que la segunda batalla no puede interferir con la primera porque la primera termina mañana y porque Hernando en sus treinta segundos de lucidez del martes había dicho exactamente eso: *déjalo terminar*.
+Tampoco le había mentido, y eso le parecía más peligroso. Era la decisión que sostenía desde el lunes: hay dos batallas en curso, una en las montañas del norte de Italia y otra en la cama cuatro, y la segunda no puede interferir con la primera, porque la primera termina mañana y porque Hernando, en sus treinta segundos de lucidez, había dicho exactamente eso: *déjalo terminar*.
 
 Mañana era Verona.
 
@@ -595,19 +551,35 @@ El monitor cardiaco marcaba el ritmo estable de las últimas horas — la línea
 
 En la pantalla del teléfono de Carmen: la imagen del crono de Verona que había descargado del sitio del Giro. Diecisiete kilómetros. Salida de la Arena. El circuito por el centro histórico de Verona — el Adige, los puentes, el anfiteatro.
 
-Santi salía a las cuatro y dos de la tarde.
+Santi salía el último, a las cuatro y dieciséis de la tarde. Las nueve y dieciséis de la mañana de aquí.
 
 *Mañana*, pensó Carmen.
 
 Puso el teléfono boca abajo sobre las rodillas y miró a Hernando.
 
-La cara de Hernando dormido era la cara de Hernando sin la máscara de la economía — sin el gesto contenido, sin el silencio calculado, sin la expresión del hombre que sabe exactamente cuánto mostrar y cuánto guardar. Era la cara de un hombre de sesenta y un años que había vivido una vida entera en bicicleta y que ahora dormía en una cama de hospital con el cuerpo peleando su propia carrera.
+La cara de Hernando dormido era la cara de Hernando sin la máscara de la economía — sin el gesto contenido, sin el silencio calculado, sin la expresión del hombre que sabe exactamente cuánto mostrar y cuánto guardar. Era la cara de un hombre de cuarenta y nueve años que había vivido una vida entera en bicicleta y que ahora dormía en una cama de hospital con el cuerpo peleando su propia carrera.
 
-— Mañana Santi gana el Giro — dijo Carmen, en voz muy baja.
+— ¿Llamó? — dijo Hernando.
 
-No era una pregunta.
+No había abierto los ojos. La voz le salía sin aire, como si viniera de otro cuarto.
 
-Era, como las cosas de Hernando, una declaración de lo que tenía que ser.
+Carmen se inclinó.
+
+— Llamó.
+
+— ¿Las piernas?
+
+— No me dijo. Le quedan un minuto y ocho.
+
+Hernando respiró. Una vez, dos. Cada respiración era un trabajo, y él las administraba como había administrado siempre los trabajos.
+
+— Decile — dijo — que no se atreva a volver sin haberlo ganado.
+
+Carmen le acomodó el cobertor. No había manera de decírselo a Santi sin decirle desde dónde lo mandaba a decir.
+
+— Mañana le digo — dijo.
+
+Pero Hernando ya dormía otra vez, y ella se quedó con la frase guardada, como quien se queda con un recado.
 
 ---
 

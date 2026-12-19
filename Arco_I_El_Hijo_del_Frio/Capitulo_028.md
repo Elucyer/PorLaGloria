@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco I — El Hijo del Frío
-### Capítulo 28 — El hombre de la tablet (Colombia–Francia, agosto–septiembre de 2017)
+### Capítulo 28 — El hombre de la tablet (Medellín, agosto de 2017)
 
 ---
 
@@ -20,15 +20,17 @@ En el video del Puerto de Boyacá, Santi atacó en el kilómetro veintitrés —
 
 Moreau lo consideró exactamente lo contrario.
 
-Cuatro segundos en siete etapas a diecisiete años. Eso no era fracasar. Eso era anunciar.
+Cuatro segundos en cinco etapas a diecisiete años. Eso no era fracasar. Eso era anunciar.
 
-Escribió un correo a los directores del Tour de l'Avenir preguntando si había capacidad para invitar a un corredor colombiano que no estaba en la lista inicial.
+Moreau sabía además otra cosa. Sabía que el Tour de l'Avenir empezaba en una semana, y que esa mañana la selección Colombia había perdido a uno de sus seis corredores en un entrenamiento. Una curva mojada. La clavícula.
+
+Buscó el número del director de la selección y lo llamó sin mirar qué hora era en Bogotá.
 
 ---
 
-La llamada de Ospina llegó un miércoles de septiembre.
+La noticia llegó el viernes, dos días después del Puerto de Boyacá.
 
-Santi estaba en el taller de La América, terminando la sesión de revisión de datos post-temporada que hacían con Mejía los últimos miércoles del mes. La pantalla de Mejía mostraba gráficas de potencia y frecuencia cardíaca de las últimas doce semanas. Ospina entró al cuarto desde el taller, con el teléfono todavía en la mano, con la expresión que tenía cuando algo le importaba de verdad y estaba decidiendo cómo decirlo.
+Santi estaba en el taller de La América, terminando con Mejía la revisión de datos de la carrera. La pantalla de Mejía mostraba gráficas de potencia y frecuencia cardíaca de las últimas doce semanas. Ospina entró al cuarto desde el taller, con el teléfono todavía en la mano, con la expresión que tenía cuando algo le importaba de verdad y estaba decidiendo cómo decirlo.
 
 —Hay una llamada que tenés que escuchar —dijo.
 
@@ -50,11 +52,11 @@ El Tour de l'Avenir. La carrera que cada año mostraba quiénes serían los pró
 
 —¿Qué querría que hiciera? —dijo Santi.
 
-—Tenemos un lugar en el equipo invitado de la UCI —dijo Moreau—. Seis corredores de América Latina y el Caribe. Tú serías uno de ellos. La carrera es en septiembre, por los Alpes franceses. Ocho etapas.
+—Hay un lugar libre en la selección de tu país —dijo Moreau—. Seis corredores. Ayer eran seis y hoy son cinco: uno se rompió la clavícula entrenando. Hablé con tu federación y están de acuerdo, si tú estás de acuerdo. La carrera empieza el viernes que viene. Nueve etapas. Termina en los Alpes.
 
 —¿Cuándo necesita saber?
 
-—Esta semana, si es posible.
+—Ahora, si es posible.
 
 Santi miró la pantalla de Mejía, que todavía mostraba las gráficas de la temporada. Doce semanas de datos. Los puertos que conocía de memoria. La temporada que había sido.
 
@@ -64,7 +66,7 @@ Una sola sílaba. Ospina, al otro lado, no dijo nada más; solo se quedó mirand
 
 ---
 
-El jueves Ospina llamó al apartamento de Floresta.
+Esa noche Ospina llamó al apartamento de Floresta.
 
 Contestó Carmen. Santi lo escuchó desde el cuarto —la voz de su madre preguntando qué era exactamente el Tour de l'Avenir, Ospina explicándolo con paciencia, su madre diciendo *un momento* y poniendo el teléfono en la mesa para ir a buscar a Hernando.
 
@@ -84,9 +86,11 @@ Santi salió del cuarto. Su padre estaba parado en el corredor con el teléfono 
 
 —¿Cuándo? —dijo Hernando.
 
-—Finales de septiembre. Sale el próximo martes para un campo de entrenamiento en Francia con el equipo de la UCI.
+—El martes. Se le cayó un corredor a la selección y lo llamaron a él. —Ospina dudó un segundo—. Clavícula.
 
-Hernando bajó el teléfono. Lo miró. Volvió a ponérselo en la oreja.
+Hernando no dijo nada. Se llevó la mano libre al hombro izquierdo, sin darse cuenta, y la dejó ahí.
+
+Bajó el teléfono. Lo miró. Volvió a ponérselo en la oreja.
 
 —Édgar, ¿puede llamarme mañana? Necesito... —Pausa—. Necesito un momento.
 
@@ -96,7 +100,7 @@ Su padre colgó. Se quedó de pie en el corredor sin moverse, con el teléfono e
 
 Santi no dijo nada.
 
-No porque no tuviera qué decir. Sino porque entendió, viéndolo ahí, que su padre necesitaba ese silencio para procesar algo que no era fácil de procesar: que el hijo al que había enseñado a pedalear en una carretera de San José de la Montaña, entre la niebla y las vacas, iba a subir los Alpes franceses antes de cumplir dieciocho años.
+A su padre una clavícula le había quitado la carrera más grande que iba a correr en la vida. Treinta años después, otra clavícula, la de un muchacho al que ninguno de los dos conocía, le abría los Alpes a su hijo. No había manera decente de alegrarse de eso, y no había manera de no alegrarse. *La última*, la había llamado Hernando una noche, bajando de San José, sin apartar los ojos de la carretera. La única que había perdido sin que lo dejaran correrla. Santi lo dejó ahí, mirando la pared, hasta que encontrara dónde ponerlo.
 
 Hernando Reyes se volvió hacia él.
 
@@ -106,7 +110,7 @@ Santi aceptó el abrazo. Olía a la distribuidora, a cartón y a sudor de jornad
 
 ---
 
-El sábado, Carmen Cardona hizo sancocho.
+Al día siguiente, Carmen Cardona hizo sancocho.
 
 No porque era el plato de las celebraciones —en la familia Reyes era el plato de todo, de las celebraciones, los duelos, los domingos sin nada especial— sino porque era la manera en que su madre procesaba las cosas que la sobrepasaban: cocinar. Mientras el sancocho hervía y el olor llenaba el apartamento de Floresta con esa densidad que solo tiene la comida cocinada despacio, Carmen le fue preguntando cosas sobre Francia.
 
@@ -134,9 +138,9 @@ Carmen movió el sancocho. Lo probó. Agregó sal. Lo probó de nuevo.
 
 —¿Cuánto tiempo vas a estar?
 
-—La carrera son ocho etapas. Más el viaje. Tres semanas, más o menos.
+—La carrera son nueve etapas. Más el viaje. Dos semanas, más o menos.
 
-Tres semanas. Para Carmen, que no había visto a su hijo salir del país en diecisiete años, tres semanas en los Alpes franceses era un concepto que no cabía del todo en la escala de referencia que tenía. San José de la Montaña. Bello. Floresta. Las carreteras del oriente antioqueño. Esos eran los tamaños del mundo de Santi tal como ella lo conocía.
+Dos semanas. Para Carmen, que no había visto a su hijo salir del país en diecisiete años, dos semanas en los Alpes franceses era un concepto que no cabía del todo en la escala de referencia que tenía. San José de la Montaña. Bello. Floresta. Las carreteras del oriente antioqueño. Esos eran los tamaños del mundo de Santi tal como ella lo conocía.
 
 Los Alpes eran otra cosa.
 

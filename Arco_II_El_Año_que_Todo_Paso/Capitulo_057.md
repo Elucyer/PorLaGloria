@@ -8,7 +8,7 @@
 
 ---
 
-La Vuelta a Burgos empezaba el primero de agosto y el equipo viajó en van desde Waregem — siete corredores, dos mecánicos, Ferretti al volante del coche de director — cruzando Francia de norte a sur por la A1 hasta la frontera de Irún y luego la meseta castellana con sus campos de cereal cosechado y sus cielos anchos y el calor seco que era un calor distinto al calor húmedo de Bélgica en verano, un calor que te deshidrataba despacio sin que te enteraras.
+La Vuelta a Burgos empezaba el primero de agosto y el equipo viajó en van desde Waregem — seis corredores, dos mecánicos, Ferretti al volante del coche de director — cruzando Francia de norte a sur por la A1 hasta la frontera de Irún y luego la meseta castellana con sus campos de cereal cosechado y sus cielos anchos y el calor seco que era un calor distinto al calor húmedo de Bélgica en verano, un calor que te deshidrataba despacio sin que te enteraras.
 
 Santi iba sentado junto a la ventana del último asiento.
 
@@ -22,9 +22,9 @@ En la reunión de la tarde, en la sala de conferencias del segundo piso con el m
 
 Señaló el perfil de la etapa tres en el mapa. Santi lo conocía de memoria — lo había estudiado la semana anterior en el apartamento de Waregem con el mismo método que usaba para los perfiles del Giro: sector a sector, porcentaje a porcentaje, con la potencia teórica calculada para cada tramo.
 
-— Lagunas de Neila tiene ocho kilómetros al ocho y medio por ciento — continuó Ferretti —. Al nivel del mar, en agosto, con dos etapas en las piernas, ese perfil es manejable. El objetivo en la etapa tres es ganar. No atacar antes de tiempo. Ganar.
+— Lagunas de Neila tiene ocho kilómetros al ocho y medio por ciento — continuó Ferretti —. En agosto, con dos etapas en las piernas, ese perfil es manejable. El objetivo en la etapa tres es ganar. No atacar antes de tiempo. Ganar.
 
-Nadie preguntó por qué Santi tenía que ganar y no simplemente entrar bien clasificado. La respuesta estaba en los contratos del año anterior, en el segundo puesto del Giro, en la manera en que el equipo había reorganizado sus objetivos para la temporada después de mayo.
+Nadie preguntó por qué Santi tenía que ganar y no simplemente entrar bien clasificado. La respuesta estaba en el contrato de junio, en el segundo puesto del Giro, en la manera en que el equipo había reorganizado sus objetivos para la temporada después de mayo.
 
 Armand Broeckx, el gregario belga que había trabajado para Santi en el Giro, levantó la mano.
 
@@ -34,7 +34,7 @@ Ferretti mencionó tres nombres: un corredor español del Movistar que había ga
 
 Santi los conocía a los tres. Los había estudiado en videos.
 
-— El español controla — dijo Santi —. No va a atacar pronto. El italiano tampoco. El danés sí puede atacar temprano porque no tiene otra opción — si llega a la contrarreloj sin diferencia ya perdió.
+— El español controla — dijo Santi —. No va a atacar pronto. El italiano tampoco. El danés sí puede atacar temprano porque no tiene otra opción — si llega al pie de Neila sin diferencia ya perdió.
 
 Ferretti lo miró.
 
@@ -46,7 +46,7 @@ La primera etapa fue lo que tenían que ser las primeras etapas de las carreras 
 
 Santi rodó en el grupo.
 
-Posición quince o veinte en el pelotón — protegido del viento, lejos de las caídas del frente, con Armand y un gregario luxemburgués cubriendo los flancos. No había nada que hacer en esta etapa excepto llegar. El sprint lo ganó un italiano del Deceuninck con la misma explosividad que tenía en las clásicas del norte y que en llano castellano funcionaba igual.
+Posición quince o veinte en el pelotón — protegido del viento, lejos de las caídas del frente, con Armand y un gregario luxemburgués cubriendo los flancos. No había nada que hacer en esta etapa excepto llegar. El sprint lo ganó un italiano del Quick-Step con la misma explosividad que tenía en las clásicas del norte y que en llano castellano funcionaba igual.
 
 Santi cruzó la línea en el pelotón.
 
@@ -82,7 +82,7 @@ En el hotel, esa noche, estudió el perfil de la etapa tres durante cuarenta y c
 
 Lagunas de Neila.
 
-El último puerto de la jornada, después de ciento cuarenta y dos kilómetros de carretera serrana. La rampa final: ocho kilómetros al ocho y medio de media, con dos tramos al once en la parte central y la cima a más de dos mil metros de altitud — la altitud que en agosto, con el sol, producía un calor seco diferente al de la meseta.
+El último puerto de la jornada, después de ciento cuarenta y dos kilómetros de carretera serrana. La rampa final: ocho kilómetros al ocho y medio de media, con dos tramos al once en la parte central y la cima a casi mil novecientos metros de altitud — la altitud que en agosto, con el sol, producía un calor seco diferente al de la meseta.
 
 Ospina le había mandado los datos de potencia que necesitaba al pie del puerto para llegar con el margen correcto a la meta.
 
@@ -94,13 +94,13 @@ Las persianas del hotel filtraban la luz de la calle.
 
 ---
 
-**TELEVISIÓN COLOMBIA — RCN — 16:15 HORA COLOMBIANA**
+**TELEVISIÓN COLOMBIA — RCN — 9:15 HORA COLOMBIANA**
 
 *Narrador: "Etapa dos de la Vuelta a Burgos y Santi Reyes en el pelotón, bien posicionado, bien manejado por el equipo Élan Cycliste, y mañana es la etapa de montaña, mañana es donde vamos a ver de qué está hecho este muchacho de San José de la Montaña en su primera temporada completa en Europa..."*
 
 En Laureles, Hernando bajó el volumen.
 
-Carmen estaba en la cocina preparando el sancocho de la tarde — el olor llegaba hasta el salón con el olor de la cebolla y el cilantro y la yuca hirviendo. Hernando había hecho los ejercicios de respiración de la tarde — cuatro series, el protocolo del fisioterapeuta — y ahora estaba en el sofá con el cojín en la espalda y el control remoto en la mano.
+Carmen estaba en la cocina preparando el sancocho del almuerzo — el olor llegaba hasta el salón con el olor de la cebolla y el cilantro y la yuca hirviendo. Hernando había hecho los ejercicios de respiración de la mañana — cuatro series, el protocolo del fisioterapeuta — y ahora estaba en el sofá con el cojín en la espalda y el control remoto en la mano.
 
 La imagen mostraba el pelotón en los collados de la meseta. Cuarenta y dos corredores. La cámara del helicóptero los captaba desde arriba — un gusano de maillots de colores moviéndose por la carretera serrana entre encinas y pastizales.
 

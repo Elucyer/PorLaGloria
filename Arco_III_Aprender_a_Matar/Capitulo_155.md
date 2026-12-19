@@ -22,9 +22,9 @@ El valle apareciendo desde arriba.
 
 El domingo veintiuno, el Alto de Minas.
 
-Las seis de la mañana. Las bicicletas bajando por el ascensor. La calle de Laureles en la oscuridad.
+Las seis de la mañana. Las bicicletas al hombro, escaleras abajo. La calle de Laureles en la oscuridad.
 
-Hernando ya tenía el casco puesto cuando Santi salió del ascensor.
+Hernando ya tenía el casco puesto cuando Santi salió a la calle.
 
 La bicicleta azul marino en la mano — la que tres meses atrás no había existido y que en los sábados de enero y febrero había acumulado los kilómetros del hombre que volvía a pedalear después de tres años.
 
@@ -126,7 +126,7 @@ No hacía falta.
 
 El lunes veintidós, Santi fue a Floresta.
 
-No el barrio de los primeros años — el barrio había cambiado en los diez años desde que la familia se había mudado a Laureles: los edificios nuevos, el local de la miga en la esquina que ahora era una ferretería, la cancha de microfútbol de la carrera 80 con el mural nuevo que el JAC del barrio había encargado a un grafitero de Robledo.
+No el barrio de los primeros años — el barrio había cambiado en los casi tres años desde que la familia se había mudado a Laureles: los edificios nuevos, el local de la miga en la esquina que ahora era una ferretería, la cancha de microfútbol de la carrera 80 con el mural nuevo que el JAC del barrio había encargado a un grafitero de Robledo.
 
 El local de Ospina seguía.
 
@@ -222,7 +222,7 @@ Hernando cerró el cuaderno.
 
 — El primero de enero de 2019 — dijo Hernando. — El día que Ferretti te llamó para decirte que ibas al Giro ese año. El año del Stelvio.
 
-El Giro 2019. El Stelvio. El año en que Hernando murió en la ficción de cada lector y vivió en la realidad de la familia.
+El Giro 2019. El Stelvio. El año en que Hernando estuvo a una noche de no poder abrir más ese cuaderno.
 
 — ¿Y? — dijo Santi.
 

@@ -8,9 +8,9 @@ El aeropuerto de Rionegro el veintidós de diciembre era el aeropuerto de Rioneg
 
 Esta vez, cuando Santi cruzó la puerta de salida, había cuatro personas con un cartel.
 
-El cartel decía *SANTI REYES CAMPEÓN* en letras hechas a mano con marcador azul sobre cartulina blanca. Debajo del texto habían pegado una foto impresa — la foto de la llegada de la etapa de Neila, Santi con las dos manos levantadas y el maillot de líder. La foto era de baja resolución, como si la hubieran descargado de una página de noticias deportivas y la hubieran impreso en la impresora de casa.
+El cartel decía *SANTI REYES CAMPEÓN* en letras hechas a mano con marcador azul sobre cartulina blanca. Debajo del texto habían pegado una foto impresa — la foto de la llegada en el Alto de la Muela, Santi con las dos manos levantadas y el maillot de líder. La foto era de baja resolución, como si la hubieran descargado de una página de noticias deportivas y la hubieran impreso en la impresora de casa.
 
-Las cuatro personas eran un hombre de unos cuarenta años, dos adolescentes — probablemente sus hijos — y una señora mayor con la mochila medellinense.
+Las cuatro personas eran un hombre de unos cuarenta años, dos adolescentes — probablemente sus hijos — y una señora mayor con una bolsa de mercado llena de buñuelos.
 
 Santi los miró.
 
@@ -28,7 +28,7 @@ Santi tardó un segundo en procesar eso.
 
 *Ospina les avisó.*
 
-Ospina, que hacía los mensajes de tres palabras y que había mandado el mensaje sobre Rodolfo con ocho, había llamado a la junta del barrio de La América para decirles que Santi llegaba hoy.
+Ospina, que hacía los mensajes de tres palabras y que para contarle lo de Rodolfo se había gastado diecisiete, había llamado a la junta del barrio de La América para decirles que Santi llegaba hoy.
 
 — Gracias — dijo Santi.
 
@@ -46,13 +46,13 @@ Y siguió hacia la salida donde Hernando y Carmen lo esperaban.
 
 ---
 
-Hernando estaba mejor que en agosto.
+Hernando estaba mejor que en junio.
 
 Era visible en la manera en que estaba de pie — sin el cojín en la espalda, sin la postura específica de los operados del tórax que compensan el dolor con la inclinación. Estaba de pie como siempre se había parado Hernando Reyes: vertical, con los hombros hacia atrás, con la cara del hombre que espera y que tiene tiempo para esperar.
 
 Carmen lo abrazó primero.
 
-— Llegaste menos flaco que en agosto — dijo.
+— Llegaste menos flaco que en junio — dijo.
 
 — Noviembre fue de recuperación.
 
@@ -64,7 +64,7 @@ Carmen lo soltó.
 
 Hernando.
 
-El apretón de mano de siempre. Esta vez Santi notó algo diferente en la fuerza del apretón — no mucho, pero presente: los músculos del antebrazo de Hernando tenían más firmeza que en agosto, el agarre era más completo.
+El apretón de mano de siempre. Esta vez Santi notó algo diferente en la fuerza del apretón — no mucho, pero presente: los músculos del antebrazo de Hernando tenían más firmeza que en junio, el agarre era más completo.
 
 Los ejercicios de fisioterapia. Los meses de recuperación.
 
@@ -72,7 +72,7 @@ Los ejercicios de fisioterapia. Los meses de recuperación.
 
 — Bien — dijo Hernando.
 
-— ¿Mejor que en agosto?
+— ¿Mejor que en junio?
 
 — El fisio dice que sí.
 
@@ -84,11 +84,11 @@ Salieron al sol de diciembre del Valle de Aburrá.
 
 ---
 
-Laureles en diciembre tenía la decoración de siempre — las luces en los edificios, el pesebre en la ventana del vecino del segundo piso, el olor a natilla que llegaba desde alguna ventana cuando pasaban por la esquina de la 65 con la 30. El apartamento tenía el arbolito de plástico de quince años y la guirnalda de la puerta y la vela de pino que Carmen encendía desde el primero de diciembre.
+Era la primera Navidad en Laureles — las luces en los edificios, el pesebre en la ventana del vecino del segundo piso, el olor a natilla que llegaba desde alguna ventana cuando pasaban por la esquina de la 65 con la 30. El apartamento era nuevo pero la Navidad era la de siempre: el arbolito de plástico de dieciséis años y la guirnalda de la puerta y la vela de pino que Carmen encendía desde el primero de diciembre, puestos en una sala donde todavía no tenían un sitio fijo.
 
-Santi dejó la maleta en el cuarto.
+Santi subió la maleta los cuatro pisos y la dejó en el cuarto.
 
-El cuarto de siempre. La cama individual. La ventana al norte.
+Un cuarto donde había dormido dos semanas en su vida. La cama individual. La ventana al norte.
 
 Fue a la cocina.
 
@@ -98,7 +98,7 @@ Los tres se sentaron.
 
 Comieron.
 
-Hernando preguntó por el Lombard ia — lo había visto por televisión pero quería la versión directa. Santi le explicó el Civiglio, los seiscientos metros, los cinco segundos al alto.
+Hernando preguntó por el Lombardia — lo había visto por televisión pero quería la versión directa. Santi le explicó el Civiglio, los quinientos metros, los cinco segundos al alto.
 
 — El descenso de la Colma — dijo Hernando.
 
@@ -143,4 +143,4 @@ Y en esa palabra estaba todo: la evaluación, el plan, la confianza, la deuda em
 *Llegada: bien. Hernando mejor — postura, agarre, respiración.*
 *Pulmones al 82% → objetivo: 85% para junio.*
 *Control semestral: 27 diciembre.*
-*Días en Colombia: 22-31.*
+*En casa hasta el 26 de enero.*

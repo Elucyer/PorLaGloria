@@ -22,7 +22,7 @@ Se quedaron en la casa de una prima de Hernando, porque la casa de bahareque ya 
 
 Salió a entrenar a las seis de la mañana.
 
-La carretera de San José tiene pendientes que no están catalogadas en ningún blog de altimetrías, no tienen nombre en Strava ni datos de potencia en ninguna base de datos. Son simplemente carreteras de municipio —asfalto en los tramos principales, afirmado en los desvíos— con las vacas al borde mirando pasar a los ciclistas con esa indiferencia que da el haber visto pasar todo durante siglos. Santi subió durante cuarenta minutos por una de esas carreteras sin nombre, hacia una vereda que no recordaba haber visitado de niño, y en la subida el cuerpo registró algo que los datos de potencia no habrían sabido capturar: que este terreno —este frío, esta niebla, este asfalto sin marcas de kilometraje— era donde había aprendido lo primero. Antes de los geles y los watts y los datos de cadencia. Antes de Ospina y de las librettas y del Alto de Santa Elena. Aquí.
+La carretera de San José tiene pendientes que no están catalogadas en ningún blog de altimetrías, no tienen nombre en Strava ni datos de potencia en ninguna base de datos. Son simplemente carreteras de municipio —asfalto en los tramos principales, afirmado en los desvíos— con las vacas al borde mirando pasar a los ciclistas con esa indiferencia que da el haber visto pasar todo durante siglos. Santi subió durante cuarenta minutos por una de esas carreteras sin nombre, hacia una vereda que no recordaba haber visitado de niño, y en la subida el cuerpo registró algo que los datos de potencia no habrían sabido capturar: que este terreno —este frío, esta niebla, este asfalto sin marcas de kilometraje— era donde había aprendido lo primero. Antes de los geles y los watts y los datos de cadencia. Antes de Ospina y de las libretas y del Alto de Santa Elena. Aquí.
 
 Llegó a la vereda. Se detuvo. Respiró el aire que olía a eucalipto y a boñiga de vaca y a tierra que nunca termina de secarse.
 
@@ -52,7 +52,7 @@ Santi no respondió de inmediato. Sabía que esto iba a pasar —Ospina se lo ha
 
 Manzana Postobón. El equipo que había formado a media generación de ciclistas colombianos que llegaron a Europa —algunos a quedarse, otros a volver, todos con algo aprendido que no se aprende de otra manera. Era el equipo de transición por excelencia en el ciclismo colombiano: el puente entre ser un buen corredor de departamento y ser alguien que puede pararse a mirar a un europeo de frente.
 
-—Tengo dieciséis años —dijo Santi.
+—Tengo quince años —dijo Santi.
 
 —Saben cuántos tienes.
 

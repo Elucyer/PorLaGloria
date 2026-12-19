@@ -118,7 +118,7 @@ Los últimos kilómetros, con un descenso técnico pero no excesivamente peligro
 
 Cruzó la línea con los brazos abiertos, la segunda victoria de etapa de la temporada en el Tour, con una ventaja final de veintitrés segundos sobre Pogačar, que llegó visiblemente agotado, reconociendo con un gesto de la cabeza la superioridad táctica que había definido la jornada.
 
-Los tiempos oficiales, sumados a la bonificación de la victoria, devolvieron el maillot amarillo a Santi: tres segundos de ventaja sobre Pogačar, con Vingegaard tercero a más de un minuto y medio, una diferencia que empezaba a consolidar una pelea de solo dos nombres en la cima de la clasificación general.
+Los tiempos oficiales, sumados a la bonificación de la victoria, devolvieron el maillot amarillo a Santi: tres segundos de ventaja sobre Pogačar, con Vingegaard tercero a más de tres minutos y medio, una diferencia que empezaba a consolidar una pelea de solo dos nombres en la cima de la clasificación general.
 
 ---
 
@@ -132,7 +132,7 @@ En la zona de meta, Pogačar buscó a Santi antes que a ningún periodista, con 
 
 Vingegaard, llegando minutos después junto a Remco, se acercó también a la zona donde Santi y Pogačar todavía conversaban, con una expresión más seria que la habitual.
 
-— Ese ritmo fue brutal, incluso para mirarlo desde atrás —dijo Vingegaard—. Voy a necesitar revisar seriamente algunas cosas con mi equipo esta noche. Un minuto y medio hoy es mucho más de lo que puedo permitirme perder, tan seguido.
+— Ese ritmo fue brutal, incluso para mirarlo desde atrás —dijo Vingegaard—. Voy a necesitar revisar seriamente algunas cosas con mi equipo esta noche. Casi dos minutos hoy es mucho más de lo que puedo permitirme perder, tan seguido.
 
 ---
 

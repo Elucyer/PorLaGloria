@@ -27,7 +27,7 @@ Al cuarto día, Rusconi llamó.
 
 Santi pensó la respuesta, sentado en el balcón de su apartamento, con vista a las murallas medievales de la ciudad.
 
-— Después del primer Giro, en 2018, quedé destruido —dijo Santi—. Después del segundo, el del año pasado, quedé cansado pero bien. Esta vez... —hizo una pausa— esta vez es distinto. Es como si el cuerpo no hubiera gastado todo lo que tenía.
+— Después del primer Giro, en 2018, quedé destruido —dijo Santi—. Después del segundo, el de 2019, quedé cansado pero bien. Esta vez... —hizo una pausa— esta vez es distinto. Es como si el cuerpo no hubiera gastado todo lo que tenía.
 
 — Eso es exactamente lo que dicen los datos —dijo Rusconi—. Comparé tu fatiga acumulada de este Giro con la de los dos anteriores. Es, por lejos, la más baja de los tres. Y no es porque hayas corrido menos —corriste más kilómetros de ataque que en cualquiera de los dos Giros anteriores. Es que tu cuerpo absorbió ese esfuerzo de una manera distinta.
 

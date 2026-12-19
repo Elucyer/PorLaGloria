@@ -8,7 +8,7 @@
 
 ---
 
-Con Santi de amarillo por primera vez en el Tour —Pogačar segundo a seis segundos—, la vigésima etapa proponía algo que ningún Tour de Francia había hecho antes: subir el Alpe d'Huez dos veces en menos de veinticuatro horas, con un recorrido que bajaba la montaña por primera vez para volver a subirla, en la revancha inmediata que toda Europa esperaba después del drama de la tarde anterior.
+Con Santi de amarillo —Pogačar segundo a seis segundos—, la vigésima etapa proponía algo que el Tour de Francia no hacía desde 1979: terminar en el Alpe d'Huez dos días seguidos, esta vez con un recorrido que además bajaba la montaña para volver a subirla, en la revancha inmediata que toda Europa esperaba después del drama de la tarde anterior.
 
 La reunión matutina tuvo un tono distinto al de cualquier otro día, con el equipo completo todavía procesando la magnitud emocional de la etapa anterior, pero con la concentración táctica intacta para lo que se aproximaba.
 
@@ -40,7 +40,7 @@ Arroyave, escuchando el intercambio, agregó una perspectiva desde su propio rol
 
 La salida de Le Bourg-d'Oisans, con el Alpe d'Huez visible desde el primer kilómetro como un recordatorio constante de lo vivido el día anterior, tuvo un desarrollo activo desde temprano, con una fuga numerosa saliendo con la clara intención de disputar la victoria de etapa, sabiendo que los dos favoritos principales probablemente se marcarían mutuamente durante todo el recorrido.
 
-*— Día histórico en su formato, el de hoy: primera vez que el Tour de Francia sube el Alpe d'Huez dos veces en la misma edición, con apenas un día de diferencia —dijo el comentarista de RTVE, con las cámaras mostrando el recorrido que bajaba primero la montaña antes de completar la vuelta que la subiría de nuevo—. Después de lo que vimos ayer, es difícil imaginar que esto pueda superarse. Pero este deporte siempre encuentra la forma de sorprender.*
+*— Día histórico en su formato, el de hoy: dos finales seguidos en el Alpe d'Huez, algo que no se veía desde 1979, y con la montaña subida dos veces en la misma etapa, como en 2013 —dijo el comentarista de RTVE, con las cámaras mostrando el recorrido que bajaba primero la montaña antes de completar la vuelta que la subiría de nuevo—. Después de lo que vimos ayer, es difícil imaginar que esto pueda superarse. Pero este deporte siempre encuentra la forma de sorprender.*
 
 Richard Carapaz, con el respaldo de su equipo y una ambición renovada después de haber quedado descolgado el día anterior, se sumó a la fuga numerosa con la clara intención de buscar la victoria de etapa desde adelante, aprovechando que los ojos de todo el mundo estarían puestos en la pelea entre Santi y Pogačar.
 
@@ -108,7 +108,7 @@ Santi cruzó la línea pocos segundos después de Pogačar, visiblemente agotado
 
 ---
 
-Los tiempos oficiales confirmaron el resultado final: Pogačar recuperaba el liderato con una ventaja de apenas cuatro segundos sobre Santi, el margen más pequeño de todo el Tour hasta ese momento, con una sola etapa restante antes de la llegada ceremonial a París.
+Los tiempos oficiales confirmaron el resultado final: Pogačar recuperaba el liderato con una ventaja de apenas cuatro segundos sobre Santi, con una sola etapa restante antes de la llegada ceremonial a París.
 
 En la zona de meta, Pogačar buscó a Santi de inmediato, con una expresión que mezclaba el alivio de haber recuperado el amarillo y el respeto genuino por la batalla que ambos acababan de librar.
 
@@ -132,9 +132,9 @@ Remco, llegando a la zona de meta varios minutos después junto a del Toro y Sei
 
 *Cabina de RTVE, análisis post-etapa.*
 
-*— Pogačar recupera el amarillo por el margen más pequeño de su carrera, después de dos días consecutivos de batalla en la montaña más mítica del ciclismo mundial.*
+*— Pogačar recupera el amarillo por cuatro segundos, después de dos días consecutivos de batalla en la montaña más mítica del ciclismo mundial.*
 
-*— Y hay que ponerlo en contexto: cuatro segundos, después de tres mil quinientos kilómetros de carrera. Este es, sin ninguna duda, el Tour de Francia más apretado que este deporte presenció en generaciones.*
+*— Y hay que ponerlo en contexto: cuatro segundos, después de tres mil quinientos kilómetros de carrera. Los mismos con los que Reyes ganó en 2023, dos más de los que le costaron el Tour de 2021. No hay otro corredor al que esta carrera se le decida siempre así.*
 
 ---
 

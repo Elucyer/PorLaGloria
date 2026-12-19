@@ -48,7 +48,7 @@ Usar este documento como fuente única para características físicas, estilo de
 - **Físico actual**: Hombros anchos del exciclista, cintura que ha cambiado con los años. Manos de trabajador.
 - **Carácter**: Economía emocional extrema. Expresa el afecto en gestos fijos (ir a buscarlos a la terminal, poner el teléfono boca abajo para esconder la emoción, cuatro monedas en el bolsillo). Dice cosas simples que no lo son.
 - **Trabajo**: Distribuidora (inventario, logística). Trabaja algunos martes hasta las diez.
-- **Salud**: A partir de abril 2018, diagnóstico de gravedad en el pulmón. Se confirma en el Arco II durante el Giro. Muere en el Stelvio (Arco II, etapa 14 del Giro de Italia 2018, 29 de mayo de 2018).
+- **Salud**: Cáncer de pulmón diagnosticado en mayo de 2018, operado en junio. Recaída en abril de 2019; entra en la UCI del Pablo Tobón Uribe la víspera del Stelvio (27 de mayo de 2019) y **sobrevive**. Remisión completa en noviembre de 2020. Vuelve a montar en bicicleta en diciembre de 2020.
 - **Residencia**: Apartamento en Floresta, Medellín.
 
 ### Carmen Reyes (née Cardona)
@@ -150,12 +150,12 @@ Usar este documento como fuente única para características físicas, estilo de
 - **Nombre**: Simon Clarke (nombre ficticio inspirado en el ciclista australiano real)
 - **Nacimiento**: ~1986 (32 años en enero 2018)
 - **Equipo**: **Élan Cycliste** (compañero de Santi desde enero 2018) — NO es externo. Es miembro del equipo.
-- **Origen**: Australiano, lleva 4 temporadas en equipos belgas y europeos
+- **Origen**: Australiano, lleva 8 temporadas en equipos belgas
 - **Tipo**: Rodador veterano, especialista en clásicas de pavé y carreras de un día. Conoce Flandes como la palma de su mano.
 - **Carácter**: Silencios funcionales. Cuando habla, vale la pena escuchar. Hombre del proceso, no del resultado.
-- **Relación con Santi**: Mentor no declarado. Le enseña a pedalear sobre adoquines (cap. 33). Les une la filosofía del trabajo sobre la gloria. Su mención del Stelvio en cap. 34 tiene peso de ironía dramática (Hernando muere mientras Santi escala el Stelvio).
-- **Frase clave**: "El Stelvio es solo una subida. Larga, alta, difícil. Pero solo una subida."
-- **REGLA**: Clarke es compañero de equipo desde el primer día en Bélgica (enero 2018). En Mallorca (cap. 35) ya se conocen; esa escena debe reflejar una amistad ya establecida, no un primer encuentro.
+- **Relación con Santi**: Mentor no declarado. Le enseña a pedalear sobre adoquines (cap. 34). Les une la filosofía del trabajo sobre la gloria. Su mención del Stelvio en cap. 35 tiene peso de ironía dramática (Hernando está en la UCI mientras Santi escala el Stelvio, en 2019).
+- **Frase clave**: "El Stelvio también es solo una subida. Pero a ese no se lo digas en la cara." (cap. 35; la recuerda en el 127)
+- **REGLA**: Clarke es compañero de equipo desde el primer día en Bélgica (enero 2018). En Mallorca (cap. 36) ya se conocen; esa escena debe reflejar una amistad ya establecida, no un primer encuentro.
 - **Retiro (canon revisado, julio 2026)**: Tenía decidido retirarse a fines de 2023, pero cuando el Tourmalet dejó a Santi en el hospital (julio 2024) pospuso el retiro — corrió 2024 y 2025 de fondo, fuera de foco, esperando. En julio de 2025, cuando Santi arranca la preparación del regreso, viaja a verlo junto a Colombo y Rensen y se lo dice en persona: *nos quedamos para verte volver, no para correr otro Tour* (cap. 262). Su última carrera es **Il Lombardia, 11 de octubre de 2025** — el mismo día del regreso de Santi (cap. 264). En la despedida se paga el callback del cap. 120 (Tour 2020): "hoy nadie nos vio" — Santi confiesa que aquella noche lo escuchó desde adelante del bus y nunca dijo nada. Tenía ~39 años al retirarse.
 
 ### Marco Colombo

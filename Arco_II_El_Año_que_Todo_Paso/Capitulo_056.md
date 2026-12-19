@@ -10,19 +10,19 @@ Es un detalle menor, casi ridículo de notar, pero Santi lo notó el primer día
 
 Llegó el veintitrés a las cuatro de la tarde.
 
-El apartamento tenía las persianas bajas — las había dejado así antes de irse — y el silencio específico de los espacios cerrados durante dos semanas en verano: un calor levemente rancio, el olor de la madera y el tejido de las cortinas absorbiendo el calor de las tardes de junio, el polvo invisible que se asentaba en las superficies cuando nadie respiraba el mismo aire. Abrió la ventana. El jardín del vecino con los rosales — los mismos rosales del invierno, ahora en plena floración, con los pétalos rosados que se caían sobre el adoquín del jardín. El sonido del tráfico de la N43. El cielo de junio de Bélgica con la luz larga de las seis que en verano no terminaba de irse hasta las diez de la noche.
+El apartamento tenía las persianas bajas — las había dejado así antes de irse — y el silencio específico de los espacios cerrados durante dos semanas y media en verano: un calor levemente rancio, el olor de la madera y el tejido de las cortinas absorbiendo el calor de las tardes de junio, el polvo invisible que se asentaba en las superficies cuando nadie respiraba el mismo aire. Abrió la ventana. El jardín del vecino con los rosales — los mismos rosales del invierno, ahora en plena floración, con los pétalos rosados que se caían sobre el adoquín del jardín. El sonido del tráfico de la N43. El cielo de junio de Bélgica con la luz larga de las seis que en verano no terminaba de irse hasta las diez de la noche.
 
 Dejó la maleta en el cuarto sin abrirla.
 
 Fue a la cocina.
 
-No había nada en el refrigerador — lo había vaciado antes del Giro, antes del viaje a Waregem para firmar el contrato, en aquella secuencia de semanas que ahora parecía pertenecer a otra persona o al menos a otra temporada de la misma persona. Desde el primero de mayo no había dormido en esta cama más de tres noches seguidas. Había corrido el Giro de Italia, había firmado el contrato más grande de su vida en esta misma ciudad, había cruzado el Atlántico para estar con su padre en la operación. Había cruzado el Atlántico cuatro veces en cuarenta días.
+No había nada en el refrigerador — lo había vaciado antes del Giro, antes del viaje a Waregem para firmar el contrato, en aquella secuencia de semanas que ahora parecía pertenecer a otra persona o al menos a otra temporada de la misma persona. Desde el primero de mayo no había dormido en esta cama más de una semana seguida. Había corrido el Giro de Italia, había firmado el contrato más grande de su vida en esta misma ciudad, había volado a Medellín para estar con su padre en la operación. El Atlántico, dos veces en diecisiete días.
 
 El cuerpo lo sabía.
 
 No como dolor — como una fatiga de fondo que no era el agotamiento de la etapa dura sino algo más difuso: la acumulación de zonas horarias y aeropuertos y camas distintas y días sin rutina, el tipo de cansancio que los médicos del equipo llamaban fatiga del sistema nervioso central y que Ospina llamaba, con más precisión, *estar quemado por dentro sin que se note por fuera*.
 
-Fue al supermercado Delhaize que estaba a diez minutos caminando por la rue du Canal.
+Fue al supermercado Delhaize que estaba a diez minutos caminando por la Kanaalstraat.
 
 Compró lo de siempre: arroz, pollo, brócoli, pimiento rojo, el yogur de proteínas que el nutricionista del equipo había incorporado al protocolo de recuperación post-etapa, plátanos — no los plátanos maduros de Medellín sino los plátanos de Bélgica que eran más pequeños y más dulces y que Santi había aprendido a comer sin compararlos —, agua mineral, el café en cápsulas que era la única forma de café que funcionaba en la máquina del apartamento.
 
@@ -36,15 +36,15 @@ Comió solo en la mesa de la cocina con la ventana abierta y el olor de los rosa
 
 Leyó.
 
-Había comprado un libro en el aeropuerto de Amsterdam — una novela del autor noruego que Clarke le había recomendado en el invierno y que Santi no había tenido tiempo de empezar. Lo abrió en la página uno. Leyó cuatro páginas. Las relleyó porque las había leído sin procesar nada.
+Había comprado un libro en el aeropuerto de Amsterdam — una novela del autor noruego que Clarke le había recomendado en el invierno y que Santi no había tenido tiempo de empezar. Lo abrió en la página uno. Leyó cuatro páginas. Las releyó porque las había leído sin procesar nada.
 
 Apagó la luz a las nueve y cuarenta.
 
 ---
 
-El primer mensaje de Ospina llegó esa misma noche, a las once y diecisiete hora de Medellín — que eran las seis y diecisiete de la mañana en Bélgica, lo que significaba que Ospina había empezado el día con el café y con esto.
+El primer mensaje de Ospina llegó esa misma noche, a las once y diecisiete hora de Medellín — que eran las seis y diecisiete de la mañana en Bélgica, lo que significaba que Ospina no se había acostado hasta calcular que él ya estaría despierto.
 
-Decía: *Mañana caminás. Nada más. ¿Entendido?*
+Decía: *Hoy caminás. Nada más. ¿Entendido?*
 
 Santi respondió: *Entendido.*
 
@@ -64,25 +64,25 @@ Las ocho horas de Ospina no eran una sugerencia.
 
 ---
 
-El martes veinticuatro fue, efectivamente, un día de caminar.
+El domingo veinticuatro fue, efectivamente, un día de caminar.
 
-Santi salió a las nueve de la mañana con el anorak del equipo y los auriculares. El podcast de los exdirectores deportivos italianos — llevaba dos temporadas escuchándolo, episodio por episodio, como quien estudia para un examen que dura toda la vida. Ese martes el episodio era sobre la táctica de la contrarreloj en los Grandes Giros: cuándo empujar, cuándo administrar, cómo leer el viento en los tramos rectos.
+Santi salió a las nueve de la mañana con el anorak del equipo y los auriculares. El podcast de los exdirectores deportivos italianos — llevaba dos temporadas escuchándolo, episodio por episodio, como quien estudia para un examen que dura toda la vida. Ese domingo el episodio era sobre la táctica de la contrarreloj en los Grandes Giros: cuándo empujar, cuándo administrar, cómo leer el viento en los tramos rectos.
 
 Caminó por Waregem durante noventa minutos.
 
-El pueblo en martes de junio tenía el ritmo de los pueblos flamencos de mediados de semana: los negocios abiertos, los jubilados en las terrazas de los bares con la cerveza de las once, los camiones de reparto en la rue du Canal descargando cajas en los comercios, dos o tres ciclistas en la plaza central con las bicicletas de carrera y los maillots de los clubes locales.
+El pueblo en domingo de junio tenía el ritmo de los domingos flamencos: los negocios cerrados, los jubilados en las terrazas de los bares con la cerveza de las once, la salida de misa, un hombre lavando el carro en la Kanaalstraat con la radio puesta, dos o tres ciclistas en la plaza central con las bicicletas de carrera y los maillots de los clubes locales.
 
 Santi caminó sin que nadie lo reconociera.
 
-Eso también era nuevo, o más exactamente era la misma normalidad de siempre, pero notada de manera diferente después del Giro. En Italia, en los últimos días de la carrera, había sido imposible ir a cualquier parte sin que alguien lo señalara. En la zona mixta de Roma, en el hotel de Milán, en el aeropuerto de Fiumicino: el colombiano del segundo puesto, el que había llevado la maglia rosa, el chico de dieciocho años. Aquí, en Waregem, era el corredor del equipo Élan que vivía en el apartamento 14 de la rue des Acacias.
+Eso también era nuevo, o más exactamente era la misma normalidad de siempre, pero notada de manera diferente después del Giro. En Italia, en los últimos días de la carrera, había sido imposible ir a cualquier parte sin que alguien lo señalara. En la zona mixta de Roma, en el hotel de la Via Veneto, en el aeropuerto de Fiumicino: el colombiano del segundo puesto, el que había llevado la maglia rosa, el chico de dieciocho años. Aquí, en Waregem, era el corredor del equipo Élan que vivía en el apartamento 14 de la Acaciastraat.
 
 Le gustaba más esta versión de sí mismo.
 
-Entró al bar de la esquina de la Grand'Place.
+Entró al bar de la esquina de la Grote Markt.
 
 Pidió un café.
 
-El camarero — un hombre de unos cincuenta con el delantal verde del bar, que Santi había visto siete u ocho veces en el año anterior — le puso el café sin decir nada. Luego dijo, en un francés flamenco despacio:
+El camarero — un hombre de unos cincuenta con el delantal verde del bar, que Santi había visto siete u ocho veces desde enero — le puso el café sin decir nada. Luego dijo, en un inglés flamenco, despacio:
 
 — *Vi la carrera. La italiana. ¿Eras vos?*
 
@@ -92,7 +92,7 @@ El camarero asintió.
 
 — *Estuvo bien* — dijo. Y se fue a atender la mesa del fondo.
 
-Era la cantidad correcta de reconocimiento para un martes de junio en Waregem.
+Era la cantidad correcta de reconocimiento para un domingo de junio en Waregem.
 
 ---
 
@@ -104,7 +104,7 @@ Ferretti llegó con el portafolios y dos cafés.
 
 — *Allora* — dijo, y empujó uno de los cafés hacia Santi.
 
-Santi lo recibió. Era el café italiano de Ferretti, no el café belga del camarero de la Grand'Place: más oscuro, más denso, el tipo de café que Ferretti decía que era la única cosa que Italia había hecho bien en los últimos cincuenta años.
+Santi lo recibió. Era el café italiano de Ferretti, no el café belga del camarero de la Grote Markt: más oscuro, más denso, el tipo de café que Ferretti decía que era la única cosa que Italia había hecho bien en los últimos cincuenta años.
 
 — ¿Cómo estás? — dijo Ferretti en español. El español de Ferretti era funcional y directo, sin el acento italiano que aparecía cuando se emocionaba o cuando estaba cansado.
 
@@ -146,7 +146,7 @@ Ferretti lo miró.
 
 Ferretti cerró la hoja de datos.
 
-— El problema no fue la respuesta — dijo —. El problema fue el techo. Froome tiene más techo que vos en ese puerto, en esa altitud, en ese momento de la carrera. No porque sea más fuerte en absoluto. Porque tiene doce años más de experiencia en cómo gestionar el cuerpo en el kilómetro cinco de la etapa veinte de un Giro.
+— El problema no fue la respuesta — dijo —. El problema fue el techo. Froome tiene más techo que vos en ese puerto, en esa altitud, en ese momento de la carrera. No porque sea más fuerte en absoluto. Porque tiene doce años más de experiencia en cómo gestionar el cuerpo en el kilómetro cinco del último puerto de la etapa diecinueve de un Giro.
 
 Santi lo procesó.
 
@@ -172,7 +172,7 @@ Un papel A3 con los meses de julio a julio del año siguiente dispuestos en colu
 
 Santi estudió el mapa.
 
-Julio: bloque de entrenamiento. Agosto: la Vuelta a Burgos. Septiembre: bloque con altitud. Octubre: Il Lombardia. Noviembre: descanso activo. Diciembre: vacaciones, pretemporada colombiana. Enero: bloque intensivo en Bélgica. Febrero: campo de entrenamiento en Mallorca o Tenerife. Marzo: primera carrera del año — posiblemente Paris-Nice o la Tirreno. Abril: Tour de Romandía o Critérium du Dauphiné como preparación final. Mayo: el Giro.
+Julio: bloque de entrenamiento. Agosto: la Vuelta a Burgos. Septiembre: bloque con altitud. Octubre: Il Lombardia. Noviembre: descanso activo. Diciembre: vacaciones, pretemporada colombiana. Enero: bloque intensivo en Bélgica. Febrero: campo de entrenamiento en Mallorca o Tenerife. Marzo: primera carrera del año — posiblemente Paris-Nice o la Tirreno. Abril: el Tour de Romandía como preparación final. Mayo: el Giro.
 
 — Burgos en agosto — dijo Santi —. Il Lombardia en octubre.
 
@@ -184,13 +184,13 @@ Ferretti lo miró.
 
 — Vos — dijo.
 
-Era la primera vez que lo decía explícitamente. No había sido necesario decirlo antes — en el Giro había sido obvio por la posición en la CG general y la manera en que el equipo había trabajado para él en las etapas de montaña. Pero dicho así, en esta sala, con el mapa en la mesa, tenía un peso diferente. Era el enunciado formal del estatuto. El corredor que hace seis meses llegaba como neo-pro a una primera carrera ahora era el hombre al que el equipo iba a proteger en las primeras cinco etapas de una carrera de una semana.
+Era la primera vez que lo decía explícitamente. No había sido necesario decirlo antes — en el Giro había sido obvio por la posición en la CG general y la manera en que el equipo había trabajado para él en las etapas de montaña. Pero dicho así, en esta sala, con el mapa en la mesa, tenía un peso diferente. Era el enunciado formal del estatuto. El corredor que hace seis meses llegaba como neo-pro a una primera carrera ahora era el hombre al que el equipo iba a proteger en las cinco etapas de una carrera de una semana.
 
 Santi asintió.
 
 — ¿El mismo equipo que el Giro?
 
-— Armand, sí. Hoffmann y tres más. Clarke posiblemente no — tiene las carreras británicas en julio. — Ferretti hizo una pausa —. Clarke se va a quedar en el equipo el año que viene. Eso lo sé ya. El Giro 2019: lo quiero con vos.
+— Armand, sí. Hoffmann y tres más. Clarke posiblemente no — tiene las carreras británicas en julio. — Ferretti hizo una pausa —. A Clarke se le acaba el contrato en diciembre. Para el Giro 2019 lo quiero con vos.
 
 Santi miró el mapa.
 
@@ -202,11 +202,11 @@ El Stelvio todavía no estaba en ese papel — el recorrido oficial no se presen
 
 Ferretti lo miró sin sorpresa.
 
-— Etapa veinte — dijo —. Penúltima. El recorrido oficial se presenta en Milán en octubre. Pero lo tenemos. Ferretti cerró el portafolios un momento y volvió a abrirlo. El Stelvio a dos mil setecientos cincuenta y ocho metros. Cuarenta y ocho curvas desde Prato allo Stelvio. El puerto más alto de las grandes vueltas europeas.
+— Etapa dieciséis — dijo —. Después del segundo descanso. El recorrido oficial se presenta en Milán en octubre. Pero lo tenemos. — Cerró el portafolios un momento y volvió a abrirlo —. El Stelvio a dos mil setecientos cincuenta y ocho metros. Cuarenta y ocho curvas desde Prato allo Stelvio. El puerto más alto de las grandes vueltas europeas.
 
 — Lo conozco.
 
-— Lo conocés de los videos. — Ferretti cerró el portafolios —. El año que viene lo vas a conocer de verdad.
+— Lo conocés de los videos. — Ferretti guardó la hoja —. El año que viene lo vas a conocer de verdad.
 
 — *Bene* — dijo Santi.
 
@@ -214,9 +214,9 @@ Ferretti lo miró sin sorpresa.
 
 ---
 
-El bloque de entrenamiento empezó oficialmente el miércoles veintiséis.
+El bloque de entrenamiento empezó oficialmente el martes veintiséis.
 
-Ospina había diseñado el programa en cuatro fases, cada una de una semana, con una lógica de construcción progresiva que Santi había aprendido a leer en los años de La América: primero el sistema nervioso, luego el aeróbico de base, luego la potencia, luego la puesta a punto. Cuatro semanas de veinte de junio a uno de agosto. El Burgos el primero.
+Ospina había diseñado el programa en cuatro fases de una semana, con unos días de margen al final, con una lógica de construcción progresiva que Santi había aprendido a leer en los años de La América: primero el sistema nervioso, luego el aeróbico de base, luego la potencia, luego la puesta a punto. Del veintitrés de junio al fin de julio. El Burgos, el primero de agosto.
 
 **Semana uno (23-29 junio): despertar**
 
@@ -228,7 +228,7 @@ Despertarlo demasiado despacio era perder días que no sobraban.
 
 Ospina había encontrado el punto exacto.
 
-Miércoles 26: una hora en el rodillo al sesenta y dos por ciento del umbral. Sin más. El medidor registró los datos y los mandó automáticamente a la tablet de Ospina.
+Martes 26: una hora en el rodillo al sesenta y dos por ciento del umbral. Sin más. El medidor registró los datos y los mandó automáticamente a la tablet de Ospina.
 
 Ospina llamó a las ocho de la tarde.
 
@@ -256,7 +256,7 @@ Ospina llamó a las ocho de la tarde.
 
 El PDF llegó quince minutos después: tres ejercicios de estiramiento para el tendón cuadricipital y la inserción en la rótula, con las posiciones fotografiadas y los tiempos de retención. Santi los hizo en el suelo de la sala del apartamento con el ruido del tráfico de la N43 afuera y el olor de los rosales del vecino entrando por la ventana.
 
-Jueves 27: dos horas en la bicicleta por las carreteras al este de Waregem. Sin cronómetro. Sin datos de potencia registrados — Ospina le había dicho explícitamente que dejara el medidor en casa. Salió con la bicicleta y los bidones y sin nada más.
+Miércoles 27: dos horas en la bicicleta por las carreteras al este de Waregem. Sin cronómetro. Sin datos de potencia registrados — Ospina le había dicho explícitamente que dejara el medidor en casa. Salió con la bicicleta y los bidones y sin nada más.
 
 Las carreteras al este de Waregem en junio: los campos de trigo cosechado, los girasoles que empezaban a girar, los caseríos con los muros de ladrillo rojo y los jardines delanteros con las hortensias azules que en Bélgica florecían en junio y que Santi había aprendido a identificar porque eran uno de los pocos elementos decorativos que diferenciaban una casa flamenca de otra. El cielo ancho y plano. El olor a tierra y a hierba cortada.
 
@@ -270,9 +270,9 @@ Era exactamente el punto.
 
 Ospina se lo había explicado una vez en La América: *El medidor te dice lo que hacés. El cuerpo te dice lo que podés. Tienen que aprender a hablarse sin intermediarios. Si siempre usás el medidor, el cuerpo se olvida de mandar las señales solo.*
 
-Viernes 28: descanso activo. Caminar. El mismo recorrido del martes, los mismos auriculares, el mismo podcast. Esta vez el episodio era sobre la preparación psicológica para las carreras de una semana, grabado por un exdirector del ONCE que hablaba con el acento del Barça y la precisión de alguien que había pensado mucho en el tema.
+Jueves 28: descanso activo. Caminar. El mismo recorrido del domingo, los mismos auriculares, el mismo podcast. Esta vez el episodio era sobre la preparación psicológica para las carreras de una semana, grabado por un exdirector del ONCE que hablaba con el acento del Barça y la precisión de alguien que había pensado mucho en el tema.
 
-Sábado 29: el primer Kluisberg.
+Viernes 29: el primer Kluisberg.
 
 El Kluisberg — el Muur van Kluisbergen — era la subida que Ferretti había elegido para los tests de recuperación porque tenía la pendiente correcta, la distancia correcta y estaba a cuarenta minutos de Waregem en bicicleta. Cuatro kilómetros al ocho por ciento, con los tramos de adoquín en los dos kilómetros centrales que activaban los músculos estabilizadores de una manera que el asfalto no podía reproducir.
 
@@ -282,7 +282,7 @@ Tiempo: diecinueve minutos y once segundos.
 
 Su mejor marca personal en el Kluisberg era dieciséis y cuarenta y ocho.
 
-El diferencial de dos minutos veintidós era la deuda que quedaba por pagar.
+El diferencial de dos minutos veintitrés era la deuda que quedaba por pagar.
 
 Ospina, esa tarde: — ¿Cuánto?
 
@@ -334,7 +334,7 @@ Tenía razón.
 
 Martes 3: el Kluisberg dos veces. Primera subida al tempo, segunda al ochenta y cinco por ciento.
 
-Primera: dieciocho cuarenta y tres. Dieciséis segundos menos que el sábado.
+Primera: dieciocho cuarenta y tres. Veintiocho segundos menos que el viernes.
 
 Segunda: diecisiete diecinueve.
 
@@ -346,27 +346,27 @@ Miércoles 4: el día de la comida.
 
 Ospina tenía un protocolo de nutrición para la segunda semana que el nutricionista del equipo había revisado y ajustado: más carbohidratos en los días de carga, más proteína en los días de recuperación, sin grasa saturada, sin alcohol, sin el café más allá de uno por la mañana. El protocolo era estricto porque la segunda semana era donde el cuerpo incorporaba la base aeróbica, y la incorporación era un proceso metabólico que requería los macronutrientes correctos en los momentos correctos.
 
-Santi cocinó pasta el miércoles por la noche — la pasta con la salsa de tomate y el atún que hacía cuando necesitaba los carbohidratos y tenía poco tiempo, una receta que en dos años en Waregem había depurado hasta el punto en que tardaba exactamente doce minutos desde que ponía el agua hasta que estaba en el plato.
+Santi cocinó pasta el miércoles por la noche — la pasta con la salsa de tomate y el atún que hacía cuando necesitaba los carbohidratos y tenía poco tiempo, una receta que en seis meses en Waregem había depurado hasta el punto en que tardaba exactamente doce minutos desde que ponía el agua hasta que estaba en el plato.
 
 Comió solo.
 
 Abrió el portátil.
 
-Había tres mensajes de medios colombianos esperando respuesta — el número de contacto del equipo que Torres había dado a las cadenas había producido una corriente de solicitudes desde el final del Giro. RCN quería una entrevista. Semana quería un perfil. El periódico El Colombiano había mandado un cuestionario de veinte preguntas.
+Había tres mensajes de medios colombianos esperando respuesta. Desde el final del Giro las cadenas habían descubierto el teléfono de Diego Patiño, el abogado de Medellín que Ferretti le había recomendado después de la firma —*para que la próxima vez no negociés solo*, había dicho—, y por ahí entraba una corriente de solicitudes. RCN quería una entrevista. Semana quería un perfil. El periódico El Colombiano había mandado un cuestionario de veinte preguntas.
 
 Santi los miró.
 
 Los cerró.
 
-Le mandó los tres a Torres: *Después del Burgos.*
+Le mandó los tres a Patiño: *Después del Burgos.*
 
-Torres respondió: *Te están pidiendo ahora. El momento es ahora.*
+Patiño respondió: *Te están pidiendo ahora. El momento es ahora.*
 
 Santi: *El momento de las entrevistas es después del Burgos. El momento de ahora es el entrenamiento.*
 
-Torres tardó cuatro minutos.
+Patiño tardó cuatro minutos.
 
-Torres: *Entendido.*
+Patiño: *Entendido.*
 
 ---
 
@@ -382,17 +382,17 @@ No era una pregunta. Era el nombre dicho como se dicen los nombres de los lugare
 
 Clarke tomó la cerveza.
 
-— Estaba en el coche de Ferretti cuando atacó. Duchêne repetía los tiempos por el radio cada kilómetro — cuánto llevabais, cuánto os separabais del grupo, cuánto quedaba de sterrato. El Zoncolan yo lo vi por el retrovisor cuando me descolgué en el kilómetro tres. Pero el Finestre lo escuché entero.
+— Yo iba veinticinco minutos atrás, en el grupo de los que solo quieren llegar — dijo —. El Zoncolan te lo vi hasta el kilómetro tres, que fue donde me descolgué. Pero el Finestre lo escuché entero. Duchêne cantaba los tiempos por el radio cada kilómetro: cuánto llevaban, cuánto los separaba del grupo, cuánto quedaba de sterrato.
 
 — ¿Todo el radio?
 
-— Todo. Noventa kilómetros de Duchêne repitiendo números y de Ferretti callado.
+— Todo. Ochenta kilómetros de Duchêne repitiendo números y de Ferretti callado. En el grupo nadie hablaba. Un italiano del Bardiani me pedía que le tradujera.
 
 Santi no dijo nada.
 
 — ¿Qué perdiste en el kilómetro cinco del Jafferau?
 
-— Cuarenta segundos de cadencia. Dos segundos en el CG.
+— La cadencia. Y detrás de la cadencia, dos minutos.
 
 — ¿Y si hubieras gestionado antes? ¿En el tres en vez del cinco?
 
@@ -418,7 +418,7 @@ Bebió la cerveza.
 
 Clarke miró el canal desde el balcón. Las barcazas de carga que pasaban en el verano con la carga de materiales de construcción, lentas, con los hombres en la cubierta sin camiseta en el calor de julio.
 
-— Correr el Stelvio como jefe de filas con diecinueve años — dijo Clarke —. La primera vez que lo vi, en el Tour 2011, me bajé de la bicicleta en el tornante veintidós y pensé que no llegaba.
+— Correr el Stelvio como jefe de filas con diecinueve años — dijo Clarke —. La primera vez que lo subí, en el Giro de 2012, conté las curvas hasta la veintidós y ahí dejé de contar, porque pensé que no llegaba.
 
 — ¿Llegaste?
 
@@ -426,7 +426,7 @@ Clarke miró el canal desde el balcón. Las barcazas de carga que pasaban en el 
 
 — ¿Y ahora?
 
-— Ahora llegaría trigésimo. — Clarke tomó la cerveza — . La diferencia entre vos y yo es que a vos el Stelvio no os va a pedir que llegués. Os va a pedir que ganés.
+— Ahora llegaría trigésimo. — Clarke tomó la cerveza — . La diferencia entre vos y yo es que a vos el Stelvio no te va a pedir que llegués. Te va a pedir que ganés.
 
 Santi lo miró.
 
@@ -460,7 +460,7 @@ La cuarta fue al noventa y cuatro por ciento del umbral actual.
 
 Tiempo: dieciséis cincuenta y cinco.
 
-Nueve segundos del récord personal.
+Siete segundos del récord personal.
 
 Ospina esa tarde: — ¿Cómo están los cuádriceps?
 
@@ -502,7 +502,7 @@ Ospina los vio en la tablet en tiempo real y mandó un mensaje mientras Santi to
 
 Santi leyó el mensaje en el teléfono en el pie del muro, con el corazón todavía a ciento ochenta y cuatro pulsaciones.
 
-El Jafferau. Aquella rampa donde el cuerpo había dicho no en el kilómetro seis y donde Froome se había ido. El Jafferau que había costado el segundo puesto del Giro, que había costado dos segundos en la CG general, que en los datos de potencia que Ferretti mostró en la reunión era una línea de vatios que subía y luego caía.
+El Jafferau. Aquella rampa donde el cuerpo había dicho no en el kilómetro cinco y donde Froome se había ido. El Jafferau que había costado la rosa, dos minutos y trece segundos, y que en los datos de potencia que Ferretti mostró en la reunión era una línea de vatios que subía y luego caía.
 
 Cuatro vatios de umbral anaeróbico. El Jafferau le había dejado cuatro vatios.
 
@@ -512,9 +512,9 @@ Santi fue a Oudenaarde.
 
 No en bicicleta — en tren. El tren regional de Waregem a Oudenaarde tardaba veintidós minutos y pasaba por los campos y los canales y los pueblos del Flandes Occidental con sus campanarios y sus molinos de viento históricos que ahora eran museos o restaurantes pero que todavía se veían desde el tren como si fueran del siglo XVII.
 
-Oudenaarde era la ciudad del Muur van Geraardsbergen y del Tour de Flandes, la ciudad donde cada abril el ciclismo se convertía en religión local y donde en julio era solo una ciudad mediana con el mercado en la plaza y los turistas en el museo del Tour. Santi fue al museo. No a ver el Tour — a ver la historia de las clásicas belgas, los nombres que Ospina le había puesto en la cabeza desde los doce años: Merckx, De Vlaeminck, Van Looy, los corredores que habían ganado estas mismas carreteras décadas antes.
+Oudenaarde era la ciudad del Tour de Flandes, la ciudad donde cada abril el ciclismo se convertía en religión local y donde en julio era solo una ciudad mediana con el mercado en la plaza y los turistas en el museo del Tour. Santi fue al museo. No a ver el Tour — a ver la historia de las clásicas belgas, los nombres que Ospina le había puesto en la cabeza desde los doce años: Merckx, De Vlaeminck, Van Looy, los corredores que habían ganado estas mismas carreteras décadas antes.
 
-Una placa decía que Eddy Merckx había ganado el Tour de Flandes en 1969 con una ventaja de cinco minutos y treinta y nueve segundos sobre el segundo. Cinco minutos treinta y nueve segundos en una carrera clásica era una aberración estadística que no se había vuelto a ver.
+Una placa decía que Eddy Merckx había ganado el Tour de Flandes en 1969 con una ventaja de cinco minutos y treinta y seis segundos sobre el segundo. Cinco minutos treinta y seis segundos en una carrera clásica era una aberración estadística que no se había vuelto a ver.
 
 Santi miró la placa un rato.
 
@@ -530,13 +530,13 @@ Ospina, al día siguiente: — ¿Nueve horas?
 
 Silencio aprobatorio de Ospina.
 
-Jueves 12: la sesión más larga de la semana. Cinco horas en la bicicleta. Las carreteras de Bélgica y el sur de los Países Bajos — la ruta que cruzaba la frontera en Maasmechelen y seguía por los diques del Mosa con el río a la derecha y los campos de tulipanes ya cosechados a la izquierda.
+Jueves 12: la sesión más larga de la semana. Cinco horas en la bicicleta. Las carreteras del norte de Flandes y el sur de los Países Bajos — la ruta que cruzaba la frontera en Sluis y seguía por los diques del Escalda con el agua a la izquierda y los campos de lino ya segado a la derecha.
 
 Cinco horas era el tiempo que Ospina había calculado como el mínimo necesario para simular la duración de la etapa larga del Burgos — la etapa que iban a correr en verano en Castilla con el calor seco y la altitud de la sierra, que era un contexto completamente diferente a Bélgica en julio, pero donde la capacidad del cuerpo de sostener el esfuerzo durante cuatro o cinco horas era la misma.
 
 Las últimas dos horas las hizo al ochenta por ciento.
 
-Las piernas en el kilómetro cuatrocientos estaban al setenta y uno — por debajo del objetivo, pero el objetivo era llegar a eso. La última hora al setenta y uno era el entrenamiento.
+Las piernas en el kilómetro ciento sesenta estaban al setenta y uno — por debajo del objetivo, pero el objetivo era llegar a eso. La última hora al setenta y uno era el entrenamiento.
 
 Viernes 13: descanso.
 
@@ -584,7 +584,7 @@ Santi no necesitó más que eso.
 
 ---
 
-**Semana cuatro (15-21 julio): la puesta a punto**
+**Semana cuatro (16-22 julio): la puesta a punto**
 
 La cuarta semana era la inversa de la tercera.
 
@@ -594,11 +594,11 @@ El tapering, en el lenguaje del entrenamiento, era el arte de llegar al día uno
 
 Ospina lo había explicado una vez en La América: *Entrená duro tres semanas y descansá la cuarta. Si te sentís fresco el día de la carrera, el bloque funcionó. Si te sentís cansado, lo sobreentrenaste. Si te sentís demasiado fresco, lo subentrenaste.*
 
-El lunes quince fue una hora de rodillo al sesenta y cinco por ciento. El martes fue dos horas suave en la carretera. El miércoles fue el Kluisberg dos veces al ochenta por ciento — sin forzar, sin cronómetro, solo para mantener la activación neuromuscular.
+El lunes dieciséis fue una hora de rodillo al sesenta y cinco por ciento. El martes fue dos horas suave en la carretera. El miércoles fue el Kluisberg dos veces al ochenta por ciento — sin forzar, sin cronómetro, solo para mantener la activación neuromuscular.
 
 El jueves fue el día donde las piernas dijeron algo distinto.
 
-Santi salió a las ocho de la mañana para la salida en bicicleta de tres horas que Ospina había programado. Cinco kilómetros después del apartamento, en la recta de la N43 pasando Zulte, el cuerpo mandó la señal que Ospina había descrito y que Santi conocía de las semanas previas a las grandes carreras — no la señal del cuerpo cargado que pedía descasar, sino la señal del cuerpo que había descansado lo suficiente y que quería cargar. La diferencia era sutil pero inconfundible: las piernas giraban con esa fluidez específica que aparecía cuando la fatiga aguda había pasado y la adaptación del bloque todavía estaba fresca.
+Santi salió a las ocho de la mañana para la salida en bicicleta de tres horas que Ospina había programado. Cinco kilómetros después del apartamento, en la recta de la N43 pasando Zulte, el cuerpo mandó la señal que Ospina había descrito y que Santi conocía de las semanas previas a las grandes carreras — no la señal del cuerpo cargado que pedía descansar, sino la señal del cuerpo que había descansado lo suficiente y que quería cargar. La diferencia era sutil pero inconfundible: las piernas giraban con esa fluidez específica que aparecía cuando la fatiga aguda había pasado y la adaptación del bloque todavía estaba fresca.
 
 Llamó a Ospina desde la bicicleta.
 
@@ -690,9 +690,9 @@ Hernando consideró eso.
 
 ---
 
-El test final fue el sábado veintisiete de julio.
+El test final fue el viernes veintisiete de julio.
 
-Ospina lo coordinaba por teléfono con los datos que el medidor mandaba en tiempo real a su tablet en Medellín — eran las nueve de la mañana en Bélgica y las cuatro de la mañana en Colombia, y Ospina estaba despierto a las cuatro porque ese era el tipo de cosa que Ospina hacía sin que nadie se lo pidiera.
+Ospina lo coordinaba por teléfono con los datos que el medidor mandaba en tiempo real a su tablet en Medellín — eran las nueve de la mañana en Bélgica y las dos de la mañana en Colombia, y Ospina estaba despierto a las dos porque ese era el tipo de cosa que Ospina hacía sin que nadie se lo pidiera.
 
 El test era el mismo que el del sábado catorce: el CRI de diez kilómetros en la recta de la N43.
 
@@ -720,7 +720,7 @@ Siete vatios más que el test del sábado catorce.
 
 Ospina tardó cuarenta segundos en mandar el mensaje. Cuarenta segundos era el tiempo que Ospina tardaba en calcular las implicaciones de un resultado antes de responder.
 
-El mensaje decía: *Trescientos diecinueve. Quince vatios más que en abril. El bloque funcionó. Descansá el domingo y el lunes. El martes salís para Burgos.*
+El mensaje decía: *Trescientos diecinueve. Quince vatios más que en abril. El bloque funcionó. Descansá el fin de semana. El martes salís para Burgos.*
 
 Y luego, después de un segundo: *Ganá algo.*
 
@@ -732,9 +732,9 @@ El Burgos empezaba el primero de agosto.
 
 ---
 
-Los dos días antes de la salida — el domingo veintinueve y el lunes treinta — fueron los días de preparación logística que Santi había aprendido a gestionar en el año y medio de profesional: lavar el equipo, preparar las maletas, llevar la bicicleta al mecánico para el chequeo de pretemporada, revisar el recorrido del Burgos una última vez en la tablet.
+Los dos días antes de la salida — el domingo veintinueve y el lunes treinta — fueron los días de preparación logística que Santi había aprendido a gestionar en el medio año de profesional: lavar el equipo, preparar las maletas, llevar la bicicleta al mecánico para el chequeo de carrera, revisar el recorrido del Burgos una última vez en la tablet.
 
-El perfil de la etapa tres — Salas de los Infantes hasta Lagunas de Neila — lo había estudiado cinco veces en las tres semanas de bloque. Lo conocía de memoria: los kilómetros, los porcentajes, el punto donde la rampa pasaba a once por ciento en el tramo central, la altitud de la meta a dos mil ciento quince metros.
+El perfil de la etapa tres — Salas de los Infantes hasta Lagunas de Neila — lo había estudiado cinco veces en las tres semanas de bloque. Lo conocía de memoria: los kilómetros, los porcentajes, el punto donde la rampa pasaba a once por ciento en el tramo central, la altitud de la meta a mil ochocientos setenta y dos metros.
 
 Lo que no conocía todavía — lo que no se podía conocer desde una pantalla — era cómo se sentía estar en ese kilómetro con las piernas de ese día.
 
@@ -788,13 +788,13 @@ Apagó la luz a las diez.
 
 *23 junio – 31 julio 2018. Waregem.*
 
-*Bloque de preparación para Burgos: 4 semanas.*
+*Bloque de preparación para Burgos: 5 semanas.*
 *FTP inicial (23 junio): 304w / FTP final (27 julio): 319w. +15w.*
 *FTP anaeróbico: 385w. +4w desde abril.*
 *Cuádriceps: inserción derecha resuelta. Ambos al 98%.*
-*Kluisberg (record personal): 16:48 / Mejor del bloque: 16:52.*
+*Kluisberg (record personal): 16:48 / Mejor del bloque: 16:55.*
 
-*Clarke: confirmado Giro 2019.*
-*Stelvio: etapa 20. Penúltima.*
+*Clarke: contrato hasta diciembre. Ferretti lo quiere en el Giro.*
+*Stelvio: etapa 16. Después del descanso.*
 
 *El martes salís para Burgos. Ganá algo.*

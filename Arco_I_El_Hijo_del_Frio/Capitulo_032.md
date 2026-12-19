@@ -10,11 +10,11 @@ Contrato con el equipo Élan Cycliste —cinco páginas en francés que Santi le
 
 Y entre todo eso, los entrenamientos de octubre y noviembre que eran los últimos con Ospina.
 
-No lo dijeron así. Ninguno de los dos usó la palabra despedida. Las cosas con Ospina nunca se nombraban de frente —se hacían, se anotaban en la libreta, se ejecutaban. Pero los dos sabían que los martes y jueves en Santa Elena, las salidas largas del domingo, los tintos en la oficina detrás del taller de La América, tenían los días contados.
+No lo dijeron así. Ninguno de los dos usó la palabra despedida. Las cosas con Ospina nunca se nombraban de frente —se hacían, se anotaban en la libreta, se ejecutaban. Pero los dos sabían que los martes y jueves de subidas, las salidas largas del domingo, los tintos en la oficina detrás del taller de La América, tenían los días contados.
 
 El último entrenamiento oficial fue un jueves de diciembre, el catorce.
 
-Santi subió Santa Elena por la vertiente de Medellín —dieciséis kilómetros, pendiente media del seis punto siete, máxima del dieciséis, el sol de la mañana antioqueña golpeando de frente en los tramos orientados al este— en cuarenta y cuatro minutos y once segundos. Era su mejor tiempo personal en ese puerto por dos minutos y diecisiete segundos. Llegó a la cima con el pecho trabajando fuerte y las piernas en ese estado de agotamiento satisfecho que distingue el esfuerzo completo del esfuerzo a medias.
+Santi eligió el puerto. Dijo el Boquerón, por la carretera vieja, y Ospina no preguntó por qué. Lo subió con el sol de la mañana a la espalda y el nogal torcido del kilómetro seis esperándolo en el mismo sitio de siempre, en cuarenta y un minutos y once segundos. Llegó a la cima con el pecho trabajando fuerte y las piernas en ese estado de agotamiento satisfecho que distingue el esfuerzo completo del esfuerzo a medias.
 
 Ospina llegó en el carro cuatro minutos después, con el motor todavía tosiendo por la altura.
 
@@ -22,17 +22,19 @@ Bajó. Lo miró sin decir nada —un repaso rápido, de arriba abajo, como quien
 
 —¿Cuánto? —preguntó Santi.
 
-—Cuarenta y cuatro con once.
+—Cuarenta y uno con once.
 
-—¿Cuál es el récord del club?
+—¿Y el mío de hace dos años?
 
-—El absoluto, cuarenta y un minutos con cuatro. El sub-23, cuarenta y tres con cincuenta y dos.
+Ospina no necesitó buscarlo.
 
-—Batí el sub-23.
+—Cuarenta y uno treinta y ocho. Lo bajaste veintisiete segundos.
 
-—Y te faltaron tres minutos y siete segundos para el absoluto.
+—¿Y Díaz?
 
-Santi miró el valle. Medellín abajo, extendida entre las montañas, con el smog de la mañana atrapado en el fondo del cañón y el sol por encima de todo. El sudor se le enfriaba en la espalda, un frío repentino que contrastaba con el calor todavía vivo en las piernas.
+—Díaz sigue ahí. Cuarenta y uno exactos. —Ospina pasó el pulgar por el borde de la hoja—. Te faltaron once segundos.
+
+Santi miró el valle. Medellín abajo, extendida entre las montañas, con el smog de la mañana atrapado en el fondo del cañón y el sol por encima de todo. Hacía dos años le habían faltado treinta y ocho. El sudor se le enfriaba en la espalda, un frío repentino que contrastaba con el calor todavía vivo en las piernas.
 
 —El año que viene subo eso en cuarenta —dijo.
 
@@ -44,7 +46,7 @@ Ospina no respondió de inmediato. Cerró la libreta. La guardó en el bolsillo 
 
 —Siéntate —dijo.
 
-Se sentaron en el capó del carro, el metal todavía tibio del sol que empezaba a calentarlo. El viento de Santa Elena a dos mil quinientos metros olía a pino y a algo eléctrico que no tenía nombre, y abajo, muy lejos, un gallo cantaba fuera de horario, como si no le importara que ya fueran las nueve de la mañana.
+Se sentaron en el capó del carro, el metal todavía tibio del sol que empezaba a calentarlo. El viento del Boquerón a dos mil quinientos metros olía a pino y a algo eléctrico que no tenía nombre, y abajo, muy lejos, un gallo cantaba fuera de horario, como si no le importara que ya fueran las nueve de la mañana.
 
 —Tengo que decirte algo —dijo Ospina— antes de que te vayas.
 
@@ -156,7 +158,7 @@ Sin bicicleta esta vez: solo corriendo, por las carreteras del pueblo, con los p
 
 Corrió durante cuarenta minutos. No marcó el tiempo. No llevaba el pulsómetro.
 
-Era la primera vez en dos años que hacía algo relacionado con el deporte sin datos.
+Hacía mucho que no ponía el cuerpo a trabajar sin anotarlo después en alguna parte.
 
 Se detuvo en un punto de la carretera donde la niebla se abría ligeramente y el valle quedaba visible por un momento —verde y frío y silencioso, con una finca en el fondo donde las vacas pastaban sin urgencia. Lo miró.
 
@@ -164,9 +166,9 @@ Hernando Reyes había corrido por estas carreteras treinta años antes. Había s
 
 Santi miró el valle.
 
-En cuatro meses iba a estar en Italia.
+En mayo iba a estar en el Giro de Italia.
 
-En mayo, en el Giro de Italia, en el puerto más alto de los Alpes.
+La noche en que publicaron el recorrido había buscado un solo nombre en el mapa, antes que cualquier otro, y no estaba. El Stelvio no se subía ese año. Se subiría otro. Los puertos, al contrario que los corredores, no tienen afán.
 
 La distancia entre San José de la Montaña y el Stelvio era incalculable en todos los sentidos que importaban, y al mismo tiempo era exactamente la misma distancia que su padre había recorrido en la dirección contraria, sin llegar.
 
@@ -226,7 +228,7 @@ Su madre asintió. No con alivio ni con alarma. Con el gesto de quien confirma a
 
 No dijo más.
 
-Hernando llegó a las tres y cuarenta con las llaves del taxi en la mano.
+Hernando entró a las tres y cuarenta con las llaves de la camioneta de la distribuidora en la mano.
 
 Santi se levantó. Tomó la mochila. Carmen también se levantó.
 
@@ -238,6 +240,6 @@ Le puso la mano en la mejilla. Un segundo. La retiró.
 
 —Llamo cuando llegue.
 
-Hernando ya tenía el carro encendido en la puerta. Carmen se quedó en el umbral, los brazos cruzados sobre el suéter, mirando cómo subían el equipaje al taxi en la oscuridad casi total de la calle. No salió a despedirlos en la acera. Se quedó justo ahí, en el marco de la puerta, hasta que las luces traseras del carro desaparecieron en la curva.
+Hernando ya tenía el carro encendido en la puerta. Carmen se quedó en el umbral, los brazos cruzados sobre el suéter, mirando cómo subían el equipaje en la oscuridad casi total de la calle. No salió a despedirlos en la acera. Se quedó justo ahí, en el marco de la puerta, hasta que las luces traseras del carro desaparecieron en la curva.
 
 Salieron.

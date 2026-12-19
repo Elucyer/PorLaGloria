@@ -107,13 +107,10 @@
 
 ---
 
-## ERROR CORREGIDO: Alto de Minas ≠ Puerto de entrenamiento de Medellín
+## ALTO DE MINAS: un puerto, dos vertientes
 
-El **Alto de Minas** real (también llamado "Alto de Minas, por La Pintada") es un puerto clásico del ciclismo antioqueño pero está ubicado en **La Pintada**, a ~80–90 km al suroeste de Medellín por la autopista hacia Caldas. La subida mide **42 km** desde el puente sobre el Cauca, a una pendiente de ~5.5% media. Tiempo desde Medellín hasta la base del Alto de Minas: ~1h 45min en carro. Es imposible hacerlo como entrenamiento matutino desde Floresta.
-
-**En los capítulos revisados del Arco I, todas las referencias al "Alto de Minas" como puerto cercano a Medellín fueron reemplazadas por "Alto de Santa Elena" o "el Boquerón", según corresponda al contexto.**
-
-El "Alto de Minas" puede aparecer en el texto como referencia histórica (mencionado por Hernando como puerto legendario del ciclismo colombiano) pero NO como destino de entrenamiento de Santi desde su apartamento en Floresta.
+- **Vertiente de Antioquia (salida a Caldas, al sur de Medellín):** la que Hernando le enseña a Santi (caps. 4–6) y la que sube en salidas largas. No es el entrenamiento diario: para eso están Santa Elena, el Boquerón y Las Palmas.
+- **Vertiente sur (desde La Pintada, a orillas del Cauca):** 41 km al 4,2 %, últimos 11 km al 7–8 %. Es la de la etapa reina del Clásico RCN juvenil de 2016 (caps. 14–15).
 
 ---
 

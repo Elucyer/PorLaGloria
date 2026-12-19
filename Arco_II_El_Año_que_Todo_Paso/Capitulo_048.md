@@ -6,7 +6,7 @@
 
 ---
 
-Ciento cincuenta y cinco kilómetros de llano entre Riva del Garda y el lago de Iseo, con Viviani ganando el sprint sin complicaciones y el pelotón llegando en bloque cinco minutos después en un día que no había sido de nadie en particular.
+Ciento cincuenta y cinco kilómetros de llano entre Riva del Garda y el lago de Iseo, con Viviani ganando el sprint sin complicaciones y el pelotón llegando en bloque detrás de él en un día que no había sido de nadie en particular.
 
 Santi rodó. Bebió. Llevó dos bidones en el kilómetro ochenta. Llegó.
 
@@ -30,7 +30,7 @@ Un silencio breve. No era el silencio del que no tiene nada que decir —era el 
 
 —Vi el perfil en internet.
 
-Santi lo imaginó —a su padre sentado en la mesa de la cocina con el portátil que le había comprado dos años antes, mirando el perfil de altimetría de la Etapa 18 con esa concentración específica de los ex ciclistas que leen los perfiles de la manera en que los demás leen mapas.
+Santi lo imaginó —a su padre sentado en la mesa de la cocina con el portátil que le había comprado con el primer sueldo europeo, mirando el perfil de altimetría de la Etapa 18 con esa concentración específica de los ex ciclistas que leen los perfiles de la manera en que los demás leen mapas.
 
 —¿Y? —dijo Santi.
 
@@ -54,7 +54,7 @@ Silencio.
 
 —¿Y la cabeza?
 
-Era una pregunta que Hernando nunca había hecho. En cuatro años de carreras profesionales, en cientos de llamadas después de etapas, su padre nunca había preguntado por la cabeza. Preguntaba por las piernas, por el tiempo, por la clasificación. El ciclismo era un deporte físico y Hernando Reyes era un hombre que hablaba de las cosas físicas.
+Era una pregunta que Hernando nunca había hecho. En todos los años de carreras, en cientos de llamadas después de etapas, su padre nunca había preguntado por la cabeza. Preguntaba por las piernas, por el tiempo, por la clasificación. El ciclismo era un deporte físico y Hernando Reyes era un hombre que hablaba de las cosas físicas.
 
 Santi tardó un segundo.
 
@@ -78,7 +78,7 @@ Un silencio.
 
 Santi calculó. Acá en Italia ya era noche del miércoles 23; en Medellín, por las siete horas de diferencia, todavía era media tarde del mismo miércoles. El examen era al día siguiente, jueves 24, en los dos lugares a la vez aunque a horas distintas.
 
-—Entonces mañana cuando corra ya vos ya sabés los resultados.
+—Entonces mañana, cuando yo esté corriendo, vos ya vas a tener los resultados.
 
 —Sí.
 
@@ -94,7 +94,7 @@ Santi se quedó mirando el lago de Iseo desde la ventana del hotel — el agua o
 
 No había forma de hacer que esas dos cosas no existieran al mismo tiempo.
 
-Lo que sí había era la posibilidad de correr de la manera en que había corrido estos dos años — como si cada kilómetro importara exactamente lo que importaba y no más.
+Lo que sí había era la posibilidad de correr de la manera en que había corrido hasta ahí — como si cada kilómetro importara exactamente lo que importaba y no más.
 
 Abrió el cuaderno.
 

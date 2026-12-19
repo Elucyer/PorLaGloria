@@ -7,9 +7,9 @@
 
 ---
 
-Santi supo lo de la rodilla la noche anterior.
+La rodilla de Verstraeten, la noche anterior, había hecho ruido.
 
-No porque alguien se lo dijera. Sino porque a las once y cuarto de la noche, cuando ya debería estar dormido pero no podía — la misma insomnia previa de siempre, el cuerpo respondiendo a lo que venía antes de que el cerebro terminara de formularlo — escuchó pasos en el pasillo del hotel de San Vito al Tagliamento y reconoció los de Verstraeten. No por el sonido exactamente, sino por el ritmo: el belga caminaba siempre con una cadencia pareja y ligeramente cargada hacia la derecha, como si fuera más pesado de un lado. Era la manera de caminar de los ciclistas que han acumulado años de desequilibrios musculares. Santi lo conocía de meses de compartir autobuses y hoteles.
+No era que Santi no lo supiera. Lo tenía escrito en el cuaderno desde hacía una hora. Pero a las once y cuarto de la noche, cuando ya debería estar dormido pero no podía — el mismo insomnio previo de siempre, el cuerpo respondiendo a lo que venía antes de que el cerebro terminara de formularlo — escuchó pasos en el pasillo del hotel y reconoció los de Verstraeten. No por el sonido exactamente, sino por el ritmo: el belga caminaba siempre con una cadencia pareja y ligeramente cargada hacia la derecha, como si fuera más pesado de un lado. Era la manera de caminar de los ciclistas que han acumulado años de desequilibrios musculares. Santi lo conocía de meses de compartir autobuses y hoteles.
 
 Los pasos de esa noche tenían algo diferente. Un compás. Una irregularidad mínima en el apoyo de la pierna izquierda, tan pequeña que alguien que no conociera el paso habitual del belga no la habría notado.
 
@@ -19,7 +19,7 @@ Escuchó los pasos detenerse delante de la máquina de hielo del pasillo. El son
 
 No abrió la puerta.
 
-Se quedó mirando el techo oscuro de la habitación durante un rato más antes de que el sueño lo encontrara.
+Se quedó mirando el techo oscuro de la habitación. Una cosa era escribirlo. Otra era oír el hielo. Iban a pasar más de dos horas, y un rato de pie frente a la ventana, antes de que el sueño lo encontrara.
 
 ---
 
@@ -81,7 +81,7 @@ No dijo nada. Fue hacia donde estaba Santi —que estaba en el tercero o cuarto 
 
 Santi lo miró.
 
-El belga tenía la cara de siempre. No la cara de la despedida, no la cara de la emoción no resuelta. La cara de Pieter Verstraeten era siempre la misma cara — los ojos claros, la mandíbula cuadrada, la expresión de quien ha pasado doce años en el deporte y ya no le queda sorpresa para sus propias reacciones. Pero algo en esa cara estaba diferente. Estaba más quieta. Como si hubiera llegado a algún lugar que había estado buscando durante días.
+El belga tenía la cara de siempre. No la cara de la despedida, no la cara de la emoción no resuelta. La cara de Pieter Verstraeten era siempre la misma cara — los ojos claros, la mandíbula cuadrada, la expresión de quien ha pasado quince temporadas en el deporte y ya no le queda sorpresa para sus propias reacciones. Pero algo en esa cara estaba diferente. Estaba más quieta. Como si hubiera llegado a algún lugar que había estado buscando durante días.
 
 Le tendió la mano derecha.
 
@@ -97,9 +97,9 @@ El autobús arrancó.
 
 *Eurosport España — 8:47 a.m., hora Colombia*
 
-En el apartamento de Laureles, Hernando Reyes estaba sentado en el sofá con el café de las ocho y media todavía sin terminar. Carmen Cardona estaba a su lado —había llegado a las ocho menos cuarto, cuando él la llamó para decirle que encendiera el televisor, que hoy era el Zoncolan.
+En el apartamento de Laureles, Hernando Reyes estaba sentado en el sofá con el café de las ocho y media todavía sin terminar. Carmen Cardona estaba a su lado —había vuelto de la panadería a las ocho menos cuarto, cuando él la llamó para decirle que se apurara, que hoy era el Zoncolan.
 
-Carmen no sabía exactamente qué era el Zoncolan. Sabía lo que Hernando le había explicado: que era una montaña del norte de Italia que subía al veintidós por ciento y que desde que su hijo había ganado en el Etna y en Sappada llevaba nueve días siendo el segundo en la clasificación general del Giro.
+Carmen no sabía exactamente qué era el Zoncolan. Sabía lo que Hernando le había explicado: que era una montaña del norte de Italia que subía al veintidós por ciento y que desde que su hijo había ganado en el Etna, nueve días atrás, ella no había vuelto a dormir una noche completa.
 
 —¿Cuándo empieza la subida? —preguntó.
 
@@ -111,7 +111,7 @@ Carmen no sabía exactamente qué era el Zoncolan. Sabía lo que Hernando le hab
 
 —¿Y Santi va a atacar?
 
-Hernando miró la pantalla donde la señal mostraba el pelotón saliendo del punto de partida — ciento sesenta y cuatro corredores en el llano del Friuli, con los banderines de los equipos y los coches de los directores detrás.
+Hernando miró la pantalla donde la señal mostraba el pelotón acercándose a las montañas — ciento sesenta y cuatro corredores dejando atrás el llano del Friuli, con los coches de los directores detrás.
 
 —Si tiene piernas —dijo—, va a atacar.
 
@@ -127,7 +127,7 @@ El belga pedaleaba. No pedaleaba bien — pedaleaba con la economía de quien es
 
 En el kilómetro ciento cuarenta, durante el descenso del Varmost, Santi vio en la cuneta de la carretera los primeros nombres pintados en el asfalto para el Zoncolan: YATES en amarillo, FROOME en negro, NIBALI en letras de metro y medio que alguien había pintado con spray semanas antes y que el sol y la lluvia habían comenzado a difuminar. Y debajo, en letras rojas más recientes — pintadas en los últimos días, todavía brillantes — REYES.
 
-No llevaba ese nombre dos semanas. Antes del Etna, ese nombre no habría estado en ningún asfalto italiano. Ahora estaba en el Zoncolan.
+Ese nombre no llevaba allí ni una semana. Antes del Etna no habría estado en ningún asfalto italiano. Ahora estaba en el Zoncolan.
 
 Siguió pedaleando.
 
@@ -197,7 +197,7 @@ Pausa.
 
 ---
 
-*Transmisión Eurosport, 9:14 a.m., etapa 14*
+*Transmisión Eurosport, 9:26 a.m., etapa 14*
 
 —¡Verstraeten abandona! ¡El líder de Élan Cycliste abandona en el pie del Zoncolan con la rodilla izquierda. Riccardo, ¿qué significa esto para el equipo?
 
@@ -215,7 +215,7 @@ Hernando miró la pantalla. El pelotón estaba ya en los primeros metros de la s
 
 —Si tiene piernas —dijo Hernando— va a atacar.
 
-Carmen no dijo nada. Se quedó mirando la pantalla con los brazos cruzados, y en el silencio de ese apartamento de Laureles a las nueve y cuarto de una mañana de sábado, Hernando pensó — sin decirlo, sin necesitar decirlo — que hacía cinco días había recibido los primeros resultados del médico y que ese hecho y este momento existían en el mismo tiempo y en la misma vida.
+Carmen no dijo nada. Se quedó mirando la pantalla con los brazos cruzados, y en el silencio de ese apartamento de Laureles a las nueve y media de una mañana de sábado, Hernando pensó — sin decirlo, sin necesitar decirlo — que hacía ocho días había recibido los resultados del especialista y que ese hecho y este momento existían en el mismo tiempo y en la misma vida.
 
 ---
 
@@ -237,7 +237,7 @@ Uno más en el kilómetro cinco.
 
 El gregario final de Yates se dio la vuelta en el kilómetro seis — había hecho su trabajo, había sacrificado su clasificación personal para llevar al líder hasta ese punto, y ahora el grupo era de seis: Yates, Froome, Pinot, Pozzovivo, López, Santi. Seis corredores en el Zoncolan, con cuatro kilómetros para la cima y el bosque cerrado a ambos lados de la carretera.
 
-Pozzovivo subía en la posición de siempre: encorvado sobre el manillar, los hombros estrechos hundidos hacia adentro, el cuerpo pequeño que en las rampas más duras del Zoncolan parecía cargar una bicicleta demasiado grande para él. A los treinta y seis años seguía ahí, en el sexto lugar del grupo de favoritos de un Giro de Italia, sin equipo capaz de pelear el GC a su nombre y sin necesidad aparente de que lo fuera. Subía como subía siempre: sin gesto de sufrimiento visible, sin mirar a los lados, con la cabeza baja y la mirada fija en el metro de asfalto que tenía delante de la rueda.
+Pozzovivo subía en la posición de siempre: encorvado sobre el manillar, los hombros estrechos hundidos hacia adentro, el cuerpo pequeño que en las rampas más duras del Zoncolan parecía cargar una bicicleta demasiado grande para él. A los treinta y cinco años seguía ahí, en el sexto lugar del grupo de favoritos de un Giro de Italia, sin equipo capaz de pelear el GC a su nombre y sin necesidad aparente de que lo fuera. Subía como subía siempre: sin gesto de sufrimiento visible, sin mirar a los lados, con la cabeza baja y la mirada fija en el metro de asfalto que tenía delante de la rueda.
 
 Santi hizo su inventario.
 
@@ -263,11 +263,11 @@ El grupo de favoritos tardó tres segundos en reaccionar. En esos tres segundos,
 
 ---
 
-*Canal Internacional — 9:22 a.m.*
+*Canal Internacional — 9:54 a.m.*
 
-—¡¡Reyes ataca!! ¡¡El colombiano ataca en el kilómetro ocho del Zoncolan!! ¡Nadie le sigue! ¡Yates mira a Froome! ¡Froome mira a Yates! ¡Y Reyes se va solo!
+—¡¡Reyes ataca!! ¡¡El colombiano ataca en el kilómetro siete del Zoncolan!! ¡Nadie le sigue! ¡Yates mira a Froome! ¡Froome mira a Yates! ¡Y Reyes se va solo!
 
-—Fernando, lo que estamos viendo es extraordinario. Este chico no tiene gregarios. Está solo en el Zoncolan, a cuatro kilómetros de la cima, y acaba de atacar sin previo aviso. La cámara de la moto lo tiene ahora — miren la cadencia. Miren cómo sube de pie. Este es el tipo de ritmo que los comentaristas de la RAI compararon con Pantani ayer cuando vieron el replay del Zoncolan 2011.
+—Fernando, lo que estamos viendo es extraordinario. Este chico no tiene gregarios. Está solo en el Zoncolan, a tres kilómetros de la cima, y acaba de atacar sin previo aviso. La cámara de la moto lo tiene ahora — miren la cadencia. Miren cómo sube de pie. Este es el tipo de ritmo que uno solo había visto en las grabaciones viejas.
 
 Carmen Cardona se puso de pie.
 
@@ -301,7 +301,7 @@ Pero escuchar las vuvuzelas en el Zoncolan, a dos kilómetros de la cima, con el
 
 En el kilómetro nueve y medio, Ferretti dijo por el pinganillo:
 
-—Veinte segundos de ventaja. Treinta metros.
+—Cuarenta y cinco segundos de ventaja. Seiscientos metros.
 
 Una pausa.
 
@@ -333,7 +333,7 @@ Levantó los ojos.
 
 ---
 
-*Señal internacional — Eurosport España, 9:31 de la mañana (hora Colombia)*
+*Señal internacional — Eurosport España, 10:06 de la mañana (hora Colombia)*
 
 —¡¡SANTIAGO REYES GANA EL ZONCOLAN!! ¡¡El colombiano de dieciocho años gana la etapa más dura del Giro 2018!! ¡¡Cuarenta y dos segundos sobre Yates!! Riccardo—
 
@@ -365,11 +365,11 @@ La diferencia más grande no era el espacio.
 
 Era la cantidad de preguntas.
 
-En el Etna, los periodistas italianos habían llegado con la actitud de quien está cubriendo una curiosidad — el jovencísimo colombiano que ganó una etapa de montaña, que quién sabe. Dos semanas después, con dos victorias de etapa más y el segundo puesto en la general a dos minutos y diez del líder, los periodistas del Zoncolan llegaron con otra actitud completamente distinta.
+En el Etna, los periodistas italianos habían llegado con la actitud de quien está cubriendo una curiosidad — el jovencísimo colombiano que ganó una etapa de montaña, que quién sabe. Nueve días después, con la montaña más dura de Italia ganada en solitario y el segundo puesto en la general a un minuto y cincuenta y cuatro del líder, los periodistas del Zoncolan llegaron con otra actitud completamente distinta.
 
 El de la RAI fue el primero. Esta vez sin traductora — había traído una que hablaba castellano con acento venezolano.
 
-—Santiago, *complimenti*. Dos semanas hace usted ganó el Etna. Hoy gana el Zoncolan. ¿Tiene usted mentalidad de ganar el Giro?
+—Santiago, *complimenti*. Hace nueve días usted ganó el Etna. Hoy gana el Zoncolan. ¿Tiene usted mentalidad de ganar el Giro?
 
 Santi lo miró.
 
@@ -379,7 +379,7 @@ Era la primera vez que alguien formulaba esa pregunta en voz alta. La primera ve
 
 El periodista esperó.
 
-—Yates es el mejor corredor de esta carrera —continuó—. Y yo estoy a veinticinco segundos de Froome en la general. Hay dos etapas alpinas.
+—Yates es el mejor corredor de esta carrera —continuó—. Y yo tengo a Froome a trece segundos en la general. Hay dos etapas alpinas.
 
 —¿Pero usted cree que puede ganar?
 
@@ -387,13 +387,13 @@ Santi tardó un segundo.
 
 —Creo que puedo correr bien los próximos siete días —dijo.
 
-El de Caracol llegó inmediatamente después, con el mismo micrófono del Etna pero esta vez con una energía diferente — la energía de quien sabe que lo que está cubriendo ya no es una nota de color sino la primera vez en décadas que un colombiano de dieciocho años se planta en el podio de un Grand Tour.
+El de Caracol llegó inmediatamente después, con el mismo micrófono del Etna pero esta vez con una energía diferente — la energía de quien sabe que lo que está cubriendo ya no es una nota de color sino un colombiano de dieciocho años segundo en la general de un Grand Tour.
 
 —Santi, Colombia entera te está viendo. ¿Qué les decís?
 
-Santi pensó en su padre en el sofá de Laureles. Pensó en su madre con la mano en la boca. Pensó en Ospina en el cuarto detrás del taller de La América. Pensó en San José de la Montaña.
+Santi pensó en su padre en el sofá de Laureles. Pensó en su madre al lado, sin entender los porcentajes y entendiendo todo lo demás. Pensó en Ospina en el cuarto detrás del taller de La América. Pensó en San José de la Montaña.
 
-—Que estoy bien —dijo—. Y que mañana hay que descansar.
+—Que estoy bien —dijo—. Y que mañana hay otra etapa.
 
 El de Caracol quiso más. No lo obtuvo.
 
@@ -419,31 +419,13 @@ Le devolvió las flores a la presentadora.
 
 Caminó hasta el área de los equipos.
 
----
+Los últimos del pelotón seguían llegando por goteo, de a dos y de a tres, con la cara de los que han subido el Zoncolan sin que nadie los mirara. Uno de los mecánicos del Élan Cycliste se acercó a Santi. Se llamaba Joris, era flamenco, llevaba tres Giros con el equipo, y esa mañana estaba en la puerta del autobús con una rueda en cada mano.
 
-Más tarde, en el autobús de regreso al hotel, mientras el Friuli pasaba afuera por la ventana y Duchêne revisaba los tiempos y Clarke dormía con la cabeza apoyada en el cristal, Santi abrió Instagram.
-
-La foto que había hecho desde la tarima de podio.
-
-No le hizo nada. No la editó. No la recortó. La subió tal cual — el Friuli desde el Zoncolan, el bosque en primer plano, el valle al fondo, el cielo.
-
-Sin texto.
-
-Solo la ubicación: *Monte Zoncolan, Friuli-Venezia Giulia, Italia.*
-
-La puso.
-
-Cerró la aplicación.
-
----
-
-En la zona de llegada, mientras Yates y Froome y Pinot llegaban por intervalos con sus respectivas diferencias, uno de los mecánicos de Élan Cycliste se acercó a Santi. Se llamaba Joris, era flamenco, llevaba tres Giros con el equipo.
-
-—¿Qué te dijo Pieter esta mañana? —dijo Santi. En inglés.
+—¿Qué me dijo Pieter? —dijo Santi. En inglés.
 
 Joris lo miró.
 
-—En el autobús. Me dio la mano y dijo algo en flamenco.
+—En el autobús. Cuando me dio la mano.
 
 El mecánico asintió despacio.
 
@@ -457,9 +439,25 @@ Santi no dijo nada. Miró hacia el bosque del Zoncolan que bajaba detrás de las
 
 —¿Dónde está?
 
-—En el coche de Ferretti. Ya van camino al hotel.
+—Camino al hotel. Con el médico.
 
-—Dile que lo llamo esta noche.
+—Dile que esta noche paso a verlo.
+
+---
+
+Más tarde, en el autobús de regreso, mientras el Friuli pasaba afuera por la ventana y Duchêne revisaba los tiempos y Clarke dormía con la cabeza apoyada en el cristal, Santi abrió Instagram.
+
+La foto que había hecho desde la tarima de podio.
+
+No le hizo nada. No la editó. No la recortó. La subió tal cual — el Friuli desde el Zoncolan, el bosque en primer plano, el valle al fondo, el cielo.
+
+Sin texto.
+
+Solo la ubicación: *Monte Zoncolan, Friuli-Venezia Giulia, Italia.*
+
+La puso.
+
+Cerró la aplicación.
 
 ---
 
@@ -483,13 +481,15 @@ Un silencio. No era el silencio de quien no tiene nada que decir. Era el silenci
 
 —Estaba tu mamá aquí.
 
-—Lo sé. La vi en la pantalla de la zona de llegada. Estaba al lado tuyo.
+—Me imaginé. ¿Gritó?
 
 Hernando tardó un segundo.
 
-—¿Cómo la viste?
+—No. Se tapó la boca.
 
-—En uno de los cortes. Apareció tres segundos.
+Santi vio el gesto sin haberlo visto.
+
+—¿Y vos?
 
 Un silencio.
 
@@ -517,7 +517,7 @@ Colgaron.
 
 Santi abrió el cuaderno.
 
-*Etapa 14. Zoncolan. 1º. +0:42 sobre Yates. GC: 3º, +2:10. Verstraeten: abandona. Rodilla.*
+*Etapa 14. Zoncolan. 1º. +0:42 sobre Yates. GC: 2º, +1:54. Froome a 13 segundos. Verstraeten: abandona. Rodilla.*
 
 Debajo escribió una sola frase más:
 

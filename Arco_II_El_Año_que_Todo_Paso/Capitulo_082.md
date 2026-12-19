@@ -50,7 +50,7 @@ El esloveno no respondió inmediatamente. Pedaleó un par de metros en silencio,
 
 Y se fue al frente del pelotón sin más.
 
-Santi miró su espalda alejarse. Era, pensó, el respeto del profesional por el profesional — la admisión mutua de que los dos están al cien por ciento y que lo que viene al día siguiente va a depender de algo más que el estado de las piernas.
+Santi miró su espalda alejarse. Era, pensó, el respeto del profesional por el profesional — la admisión mutua de que los dos están enteros y que lo que viene al día siguiente va a depender de algo más que el estado de las piernas.
 
 ---
 
@@ -76,7 +76,7 @@ Cerró la tablet.
 
 *Mañana el Agnello*, escribió en el cuaderno.
 
-*Conti está a 3:40. La Maglia no es mañana. Mañana es el primero de los candidatos de GC.*
+*Conti está a 5:08. La Maglia no es mañana. Mañana es el primero de los candidatos de GC.*
 
 Debajo, sin pensar demasiado:
 
@@ -98,7 +98,7 @@ Guardó el cuaderno.
 *1º Roglič (SLO / Jumbo-Visma)*
 *2º Nibali (ITA / Bahrain-Merida) +1:05*
 *3º Santi (COL / FCV-Procycling) +1:38*
-*4º Carapaz (ECU / Movistar) +3:30*
+*4º Carapaz (ECU / Movistar) +2:05*
 *Maglia Rosa: Valerio Conti (UAE) — diferencia virtual con Santi: 5:08*
 
 *Mañana: Pinerolo–Lago Serrù. El Izoard, el Agnello, el Serrù. El Giro empieza aquí.*

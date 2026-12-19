@@ -12,7 +12,7 @@ Dos minutos. En el ciclismo, dos minutos en una subida de quince kilómetros no 
 
 Santi lo anotó en la libreta que había empezado a llevar —no porque alguien se lo dijera, sino porque su padre tenía una, y había algo en el acto de escribir los números que los hacía más reales, más irrebatibles. Tiempo. Puerto. Condiciones del día. La libreta era barata, de esas que venden en los papelerías del barrio, con la cubierta de cartón azul oscuro que con los meses empezó a curvarse por la humedad de los bolsillos.
 
-Tenía trece años y ya llevaba la cuenta de lo que hacía con la precisión de alguien que entiende que los progresos pequeños son los únicos progresos reales.
+Le faltaba un mes para cumplir trece años y ya llevaba la cuenta de lo que hacía con la precisión de alguien que entiende que los progresos pequeños son los únicos progresos reales.
 
 ---
 
@@ -20,7 +20,7 @@ Medellín tenía una cosa que San José no tenía: ciclistas por todas partes.
 
 En San José el ciclismo era cosa de adultos —los hombres que entrenaban los domingos, los que habían corrido el Clásico RCN alguna vez, los que hablaban de Lucho Herrera y de Fabio Parra con la reverencia que se reserva para los santos regionales. Los niños montaban bicicleta pero nadie lo llamaba entrenamiento. Era juego.
 
-En Medellín había clubes. Había ligas. Había chicos de doce, trece, catorce años que entrenaban de verdad, con camisetas de equipo y cascos y directores técnicos y programas de competencia. Santi lo descubrió la tercera semana, cuando en una de sus salidas matineras al Boquerón se topó con un grupo de seis ciclistas jóvenes que subían el puerto en formación, en silencio, con esa concentración que distingue el deporte de la actividad.
+En Medellín había clubes. Había ligas. Había chicos de doce, trece, catorce años que entrenaban de verdad, con camisetas de equipo y cascos y directores técnicos y programas de competencia. Santi lo descubrió a comienzos de ese año, cuando en una de sus salidas matineras al Boquerón se topó con un grupo de seis ciclistas jóvenes que subían el puerto en formación, en silencio, con esa concentración que distingue el deporte de la actividad.
 
 El más lento de ellos subía más rápido que Santi.
 

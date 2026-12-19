@@ -112,7 +112,7 @@ Esa noche, en el vuelo de vuelta a Girona, Ferretti repasó con Rusconi los núm
 
 — Catorce segundos en Andalucía. Un minuto cuarenta y ocho en Tirreno. Veintidós segundos de ventaja en un puerto, contra el corredor más en forma de Europa, en Itzulia —dijo Rusconi, repasando la lista en la tablet—. La curva sigue subiendo, carrera tras carrera, exactamente como proyectamos en enero. Si esto se mantiene, no quiero ni pensar en el número que vamos a ver en junio.
 
-— No lo pienses todavía —dijo Ferretti—. Disfrutá esto primero. Hace catorce meses estábamos en un hospital de Tarbes sin saber si esto iba a volver a pasar alguna vez.
+— No lo pienses todavía —dijo Ferretti—. Disfrutá esto primero. Hace menos de dos años estábamos en un hospital de Tarbes sin saber si esto iba a volver a pasar alguna vez.
 
 Rusconi se quedó un momento en silencio, mirando por la ventanilla del avión las luces de Bilbao alejándose abajo.
 

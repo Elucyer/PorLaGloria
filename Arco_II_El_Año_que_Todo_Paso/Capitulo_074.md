@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco II — El Año que Todo Pasó
-### Capítulo 74 — Tour de Romandia I: Neuchâtel (Prólogo y Etapas 1–2, 28–29 de abril de 2019)
+### Capítulo 74 — Tour de Romandia I: Neuchâtel (Prólogo y Etapas 1–2, 29 de abril–1 de mayo de 2019)
 
 *Tour de Romandía 2019 — Prólogo y Etapas 1-2.*
 *Prólogo — CRI urbana de Neuchâtel. 3,4 km. Subida final de 600 m al 5% en el km 2,8.*
@@ -13,11 +13,11 @@ Suiza en abril tenía una calidad de luz que Santi no había encontrado en ning�
 
 No era el gris húmedo de Flandes ni el azul seco de la Côte d'Azur ni el blanco de alta altitud del Giro. Era una luz intermedia — la luz de un país que todavía no había decidido entre el invierno que terminaba y el verano que comenzaba, y que producía esa claridad particular de los días en que el cielo está limpio pero no es azul intenso sino azul claro, casi blanco en el horizonte, con las montañas al fondo que en esta época del año todavía tenían nieve en las cimas pero ya no en los valles.
 
-Santi llegó a Neuchâtel el veintiséis de abril.
+Santi llegó a Neuchâtel el veintisiete de abril, desde Livigno, con tres semanas de altura en la sangre y la cara quemada por la nieve.
 
 El equipo se instaló en un hotel a orillas del lago — el Neuchâtel de las casas con fachadas rosas y ocres sobre el agua, el casco histórico con su colegiata románica en lo alto de la colina, y el lago que a esta hora de la tarde tenía esa superficie inmóvil de los lagos alpinos cuando el viento no ha llegado todavía y el reflejo de las montañas nevadas del Jura es tan preciso que cuesta saber dónde termina el agua y dónde empieza el cielo.
 
-La reunión del equipo fue la noche del veintisiete.
+La reunión del equipo fue la noche del veintiocho.
 
 Ferretti con los perfiles de las cinco etapas y el prólogo. Broeckx ya había corrido el Romandia dos veces. Hoffmann una. El joven danés del equipo estaba en su primer Romandia.
 
@@ -35,17 +35,17 @@ Santi miró el perfil.
 
 Ferretti lo miró.
 
-— En el Romandia, los últimos tres años, el prólogo lo ha ganado siempre alguien que el resto de la carrera no existe. — Una pausa —. Lo que importa del prólogo es cuánto perdés con los candidatos a la GC. Si perdés menos de diez segundos con Thomas, estamos bien.
+— En el Romandia, los últimos tres años, el prólogo lo ha ganado siempre alguien que el resto de la carrera no vuelve a aparecer. — Una pausa —. Lo que importa del prólogo es cuánto perdés con los candidatos a la GC. Si perdés menos de diez segundos con Thomas, estamos bien.
 
 — ¿Thomas?
 
-— Geraint Thomas. El galés del Ineos — dijo Duchêne —. Ganó el Tour de France el año pasado. No el Romandia — el Romandia 2018 fue Roglič. Pero Thomas en esta carrera siempre ha estado entre los cinco primeros, conoce las carreteras del Jura de haberlas entrenado durante años viviendo en Mónaco, y este año viene con el equipo construido alrededor de él y de Bernal.
+— Geraint Thomas. El galés del Sky, que desde el miércoles se llama Ineos — dijo Duchêne —. Ganó el Tour de France el año pasado. No el Romandia — el Romandia 2018 fue Roglič. Pero Thomas en esta carrera siempre ha estado entre los cinco primeros, conoce las carreteras del Jura de haberlas entrenado durante años viviendo en Mónaco, y este año viene con el equipo construido alrededor de él y de Bernal.
 
 Santi archivó el nombre.
 
 — ¿Y Gaudu?
 
-— El francés del Groupama — confirmó Ferretti —. Veintidós años. Ganó una etapa en la Vuelta a España el año pasado. En el Romandia siempre aparecen los franceses jóvenes — las carreteras del Jura son sus carreteras. Aprende rápido.
+— El francés del Groupama — confirmó Ferretti —. Veintidós años. Ganó el Porvenir en 2016, el año antes del tuyo. En el Romandia siempre aparecen los franceses jóvenes — las carreteras del Jura son sus carreteras. Aprende rápido.
 
 — Lo sé — dijo Santi.
 
@@ -83,13 +83,13 @@ La etapa uno fue ciento cuarenta y siete kilómetros de Neuchâtel a La Chaux-de
 
 La Chaux-de-Fonds estaba a novecientos metros de altitud en el corazón del Jura. La llegada no era en sprint llano — era una ciudad de calles anchas y trazado en cuadrícula, el resultado de haberse reconstruido después de un incendio en el siglo diecinueve, y la llegada era en una recta larga con una inclinación final del cuatro por ciento que favorecía a los corredores con potencia en la subida.
 
-Primavera Roglič se aprovechó de eso.
+Primož Roglič se aprovechó de eso.
 
 El esloveno del Jumbo-Visma atacó en los últimos cuatrocientos metros — no el sprint de los velocistas puros sino el sprint del escalador que en los últimos cien metros tiene más piernas que cualquiera que no sea un climber de verdad. Era Roglič en el terreno donde se sentía cómodo: ni llano puro ni montaña, sino ese territorio intermedio donde su potencia explosiva convertía los últimos metros en una contrarreloj de bolsillo.
 
-Santi llegó cuarto en el mismo grupo. Thomas tercero.
+Santi llegó cuarto en el mismo grupo. Thomas quinto.
 
-GC tras la etapa uno: Roglič primero — las bonificaciones del sprint lo ponían al frente, por encima de Tratnik que conservaba el maillot de líder del prólogo por diferencia de tiempo total. Thomas segundo a cuatro segundos de Tratnik. Santi cuarto.
+GC tras la etapa uno: Roglič primero — los diez segundos de bonificación lo ponían al frente, cuatro por encima de Tratnik. Thomas tercero a ocho. Santi cuarto a doce.
 
 ---
 
@@ -123,9 +123,9 @@ Era el orden del día — el orden en que los candidatos principales habían lle
 
 La bajada del Mollendruz fue rápida. Stefan Küng del Groupama atacó en el descenso — el suizo que en las carreras de su país siempre encontraba ese tramo técnico donde sacaba veinte segundos al grupo y los usaba para llegar al sprint final con margen suficiente para aguantar.
 
-Küng ganó la etapa en la llegada a Cossonay con cuarenta y cuatro segundos de ventaja sobre el grupo de GC.
+Küng ganó la etapa en la llegada a Cossonay con cuarenta y cuatro segundos de ventaja sobre el grupo de GC. La víspera había perdido seis minutos, así que a nadie le importó.
 
-GC tras la etapa dos: Tratnik primero. Thomas segundo a cuatro segundos. Roglič tercero a seis. Santi cuarto a ocho.
+GC tras la etapa dos: Roglič primero. Thomas segundo a ocho segundos. Santi tercero a doce. Tratnik se había quedado en las primeras rampas del Mollendruz, como estaba previsto.
 
 La carrera seguía igual.
 
@@ -155,17 +155,17 @@ La pausa del otro lado fue un segundo más larga de lo habitual.
 
 — Bien — dijo Hernando.
 
-Fue la palabra de siempre. El tono de siempre. Nada en la voz de Hernando que Santi pudiera haber identificado como diferente — porque Hernando había pasado doce días perfeccionando el tono de *bien* desde el diecisiete de abril en el consultorio del Pablo Tobón, el tono que sonaba exactamente igual al *bien* de los meses anteriores y no al *bien* del hombre que lleva una semana con el suero de quimioterapia en el brazo y que a esta hora de la noche estaba sentado en el salón del apartamento de Laureles con Carmen al lado y el turno de la náusea del primer ciclo que llegaba todos los días a las nueve y que Hernando manejaba con el mismo silencio con que manejaba todo lo que el cuerpo hacía sin permiso.
+Fue la palabra de siempre. El tono de siempre. Nada en la voz de Hernando que Santi pudiera haber identificado como diferente — porque Hernando había pasado dos semanas perfeccionando el tono de *bien* desde el diecisiete de abril en el consultorio del Pablo Tobón, el tono que sonaba exactamente igual al *bien* de los meses anteriores y no al *bien* del hombre al que dos días antes le habían puesto el primer suero de quimioterapia en el brazo y que en Medellín, donde eran las tres de la tarde, estaba sentado en la sala del apartamento de Laureles con Carmen al lado y la náusea del primer ciclo, que llegaba después del almuerzo y que Hernando manejaba con el mismo silencio con que manejaba todo lo que el cuerpo hacía sin permiso.
 
-— ¿Y Carmen? — dijo Santi.
+— ¿Y mi mamá? — dijo Santi.
 
 — Aquí está.
 
 — Que me salude.
 
-— *Hola, hijo*— dijo Carmen desde el fondo, con la voz cuidada de la mujer que lleva doce días cuidando la voz.
+— *Hola, hijo* — dijo Carmen desde el fondo, con la voz cuidada de la mujer que lleva dos semanas cuidando la voz.
 
-— Bien — dijo Santi —. Mañana hay una etapa de transición. El jueves es Thyon.
+— Bien — dijo Santi —. Mañana hay una etapa de transición. El viernes es Thyon.
 
 — Thyon — repitió Hernando. El nombre del puerto con el que Ferretti había terminado la última reunión antes de que Santi saliera para Suiza: *el Romandia se gana en Thyon*.
 
@@ -173,7 +173,7 @@ Fue la palabra de siempre. El tono de siempre. Nada en la voz de Hernando que Sa
 
 — ¿Las piernas?
 
-— Al noventa y cuatro — dijo Santi —. Mañana descansamos. El miércoles también. El jueves van a estar bien.
+— Al noventa y cuatro — dijo Santi —. Mañana no se gasta nada. El viernes van a estar bien.
 
 — Bien — dijo Hernando.
 
@@ -181,14 +181,14 @@ Santi guardó el teléfono sin que ninguno de los dos hubiera dicho nada más.
 
 Del lado de Santi: la ventana del hotel de Cossonay, el Jura al norte, la oscuridad del valle.
 
-Del lado de Hernando: el apartamento de Laureles, Carmen que fue a la cocina a buscar el té que el oncólogo había recomendado para las náuseas, las palomas del vecino del cuarto piso ya quietas a esta hora, y la televisión apagada porque Hernando había apagado la televisión cuando había empezado a hablar con Santi y no la había vuelto a encender.
+Del lado de Hernando: el apartamento de Laureles, Carmen que fue a la cocina a buscar el té que el oncólogo había recomendado para las náuseas, las palomas del vecino del tercer piso amontonadas en la baranda, y la televisión apagada porque Hernando había apagado la televisión cuando había empezado a hablar con Santi y no la había vuelto a encender.
 
 ---
 
 *Tour de Romandia — Prólogo: Neuchâtel. Tratnik gana. 4º, +0:08. GC: 4º.*
-*Etapa 1: Neuchâtel–La Chaux-de-Fonds. Roglič gana. GC: 4º, +0:08 de Thomas.*
-*Etapa 2: Col du Mollendruz. Küng gana. GC: 4º, +0:08 de Thomas.*
+*Etapa 1: Neuchâtel–La Chaux-de-Fonds. Roglič gana. GC: 4º, a 0:12 de Roglič.*
+*Etapa 2: Col du Mollendruz. Küng gana. GC: 3º, a 0:12 de Roglič y 0:04 de Thomas.*
 
-*Thyon 2000: jueves 2 de mayo.*
+*Thyon 2000: viernes 3 de mayo.*
 
 ---

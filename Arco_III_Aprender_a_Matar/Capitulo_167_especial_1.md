@@ -30,7 +30,7 @@ Contador había respondido en dos horas.
 
 El treinta de mayo, Santiago Reyes Cardona ganó el Giro de Italia 2021 en Milán.
 
-Su segunda maglia rosa. La primera había sido en 2019, con Hernando todavía en el equipo, antes del Stelvio, antes del Pablo Tobón. Esta era diferente — la del corredor que ya no necesitaba el Giro para probar que podía ganar un Grand Tour sino para confirmar que lo que había hecho en 2020 no había sido circunstancial.
+Su segundo Giro. El primero había sido el de 2019, el del Stelvio, el del Pablo Tobón. Este era diferente — el del corredor que ya no necesitaba el Giro para probar que podía ganar un Grand Tour sino para confirmar que lo que había hecho en 2020 no había sido circunstancial.
 
 Cuatro días después de la llegada a Milán, Santi estaba sentado frente al micrófono del podcast en el apartamento de Girona.
 

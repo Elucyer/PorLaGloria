@@ -56,7 +56,7 @@ Sin el público que en el País Vasco el ciclismo normalmente atraía — el pro
 
 Los equipos de los favoritos.
 
-Jumbo-Visma con Primož Roglič al frente — el esloveno de treinta años que venía de haber ganado la Vuelta 2019 y de haber perdido el Tour 2020 en la crono de La Planche. El tricampeón de la Vuelta que en Irún llegaba como favorito absoluto, con Jonas Vingegaard como gregario de montaña — el danés de veintitrés años que había hecho su debut en un Grand Tour un mes antes, en el Tour de France, y que en la Vuelta 2020 corría su segundo Grand Tour del año, el mismo corredor que el año siguiente iba a ser el subcampeón del Tour de France.
+Jumbo-Visma con Primož Roglič al frente — el esloveno de treinta años que venía de haber ganado la Vuelta 2019 y de haber perdido el Tour 2020 en la crono de La Planche. El campeón defensor que en Irún llegaba como favorito absoluto, con Jonas Vingegaard como gregario de montaña — el danés de veintitrés años que había hecho su debut en un Grand Tour un mes antes, en el Tour de France, y que en la Vuelta 2020 corría su segundo Grand Tour del año, el mismo corredor que el año siguiente iba a subir al podio del Tour de France.
 
 Ineos Grenadiers con Richard Carapaz — el ecuatoriano de veintisiete años que venía de ganar el Giro de Italia hacía menos de un mes — el campeón vigente, el corredor que llegaba a la Vuelta con la confianza del que acaba de demostrar que está en el mejor momento de su carrera. El corredor que en el pelotón era el rival de la misma generación, el que había llegado al profesionalismo por el mismo camino de la montaña sudamericana aunque por diferente ruta geográfica y diferente estilo de carrera.
 
@@ -138,7 +138,7 @@ Mas a seis segundos.
 
 Santi a siete segundos.
 
-Roglič ganó la etapa 1. La primera Vuelta comenzaba como las dos anteriores — con el esloveno del Jumbo primero en la primera etapa de montaña.
+Roglič ganó la etapa 1. La Vuelta comenzaba como había terminado la anterior — con el esloveno del Jumbo primero en la primera etapa de montaña.
 
 En la línea, Roglič no levantó los brazos hasta el último metro — el gesto corto, casi administrativo, del corredor que ya sabe lo que es ganar la primera etapa de una Vuelta que piensa ganar entera. Ni un golpe al pecho ni una mirada hacia atrás. Se quitó el casco antes de que la cámara llegara, como si el dato de la victoria ya estuviera registrado y lo demás fuera protocolo.
 

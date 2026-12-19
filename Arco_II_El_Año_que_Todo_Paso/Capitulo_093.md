@@ -18,7 +18,7 @@ La infección respiratoria había sido secundaria al segundo ciclo de quimiotera
 
 La buena noticia: el drenaje había funcionado. La infección respondía a los antibióticos.
 
-La noticia que no era buena pero tampoco era mala: el tercer ciclo de quimioterapia iba a tener que esperar al menos tres semanas mientras el cuerpo se recuperaba de la infección. El tumor — la metástasis en el pulmón contralateral detectada en abril — seguía ahí. El tratamiento lo había contenido pero no eliminado. El objetivo del tercer ciclo era la reducción adicional, la reducción que podía llegar a la remisión.
+La noticia que no era buena pero tampoco era mala: el tercer ciclo de quimioterapia iba a tener que esperar al menos tres semanas mientras el cuerpo se recuperaba de la infección. El tumor — la recaída en el pulmón derecho, la misma mancha de abril — seguía ahí. El tratamiento lo había contenido pero no eliminado. El objetivo del tercer ciclo era la reducción adicional, la reducción que podía llegar a la remisión.
 
 — ¿Cuándo lo trasladan a planta? — dijo Santi.
 
@@ -80,7 +80,7 @@ Y se fue a Laureles a las nueve de la noche.
 
 ---
 
-La primera noche de Santi en la habitación 412 fue la primera noche en veintiún días que no era la noche de un hotel del Giro.
+La primera noche de Santi en la habitación 412 fue también la primera en un mes que no le anunciaba una etapa.
 
 Era diferente de todas las maneras en que algo puede ser diferente. La cama auxiliar de espuma en el cuarto de hospital versus el colchón del Due Torri. El olor del hospital versus el olor específico de los hoteles italianos — la mezcla de lavanda y madera y el limpiador italiano que en las alfombras de las habitaciones dejaba ese rastro particular. El sonido de la habitación 412 versus el sonido de las habitaciones del Giro: aquí el pitido suave del monitor cardiaco de Hernando, el ruido ocasional del pasillo, la tos de alguien en el cuarto de al lado.
 
@@ -132,7 +132,7 @@ Carmen no era de las que forzaban. Pero era de las que ofrecían con la frecuenc
 
 Y Hernando tomaba el caldo.
 
-Era la negociación de décadas entre los dos — la economía de Hernando y la persistencia tranquila de Carmen, que en cuarenta y dos años habían encontrado el equilibrio exacto entre lo que el uno no pedía y lo que la otra conseguía de todas maneras.
+Era la negociación de décadas entre los dos — la economía de Hernando y la persistencia tranquila de Carmen, que en veintidós años habían encontrado el equilibrio exacto entre lo que el uno no pedía y lo que la otra conseguía de todas maneras.
 
 Santi lo observaba desde la silla junto a la puerta.
 
@@ -160,13 +160,13 @@ Duró tres o cuatro minutos. No el silencio incómodo — el silencio de los dos
 
 Hernando miró la ventana un momento antes de responder.
 
-— Los primeros siete kilómetros fueron buenos — dijo. — En el corso Porta Nuova perdiste dos o tres segundos en el sector quince al dieciséis. Técnicamente.
+— Los primeros siete kilómetros fueron buenos — dijo. — Entrando al corso Porta Nuova perdiste dos o tres segundos en el sector quince al dieciséis. Técnicamente.
 
 Santi lo miró.
 
 — ¿Viste en detalle?
 
-— Pusieron el crono completo en el canal — dijo Hernando. — Con los datos.
+— Anoche lo repitieron completo en el canal — dijo Hernando. — Con los datos.
 
 Era exactamente lo que hacía Hernando con las carreras de su hijo desde el día que Santi había empezado a correr en serio: las veía con la mirada del exgregario que sabe lo suficiente para ver lo que el comentarista no ve, los detalles técnicos que en la pantalla son invisibles para el espectador casual y que para Hernando Reyes eran exactamente el tipo de información que le importaba.
 
@@ -197,6 +197,20 @@ Pausa.
 — Ferretti tiene razón más veces de las que cree — dijo Hernando. Una pausa. — Pero vos sabés cuándo atacar.
 
 Era la frase más larga que Hernando había dicho sobre la carrera. Era también, en el lenguaje comprimido de Hernando, algo que en cualquier otro padre habría ocupado un párrafo.
+
+Se quedó mirando los cerros.
+
+— Yo te había dicho que allá te veía — dijo.
+
+Santi tardó en encontrar de qué estaba hablando. Un hotel de Jerusalén, un año atrás. Una ventana que daba al parqueadero. *Allá te veo.*
+
+— Estabas en la UCI, papá.
+
+— Estaba en la UCI — dijo Hernando —. Tu mamá me llevó la foto. Vos arriba, con los brazos cruzados, muerto de frío. — Una pausa —. Te vi. Con unos días de retraso, pero te vi.
+
+Santi miró la mano de su padre sobre la sábana, la cinta que sujetaba la vía. Pensó en otra cosa de Jerusalén, una que no le había contado a nadie: un papel doblado en una grieta, entre miles de papeles, con tres palabras que no eran una petición porque él no sabía cómo se pedía. *Papá. El Giro.* Las había escrito en ese orden.
+
+Las dos cosas estaban en Medellín. Una estaba doblada en una maleta, rosada, sin lavar. La otra quería saber si ya había llegado el almuerzo.
 
 — El próximo año — dijo Santi — el Tour.
 
@@ -244,7 +258,7 @@ Salía caminando por el barrio alrededor del hospital — el barrio de Robledo, 
 
 Compraba un café en la cafetería de la esquina — una cafetería familiar, sin nombre en la fachada, con el mostrador de fórmica y las fotos del municipio de Andes en la pared porque el dueño era andino y no había razón para no tenerlas. El café de tinto de las once con el pan de queso que en Medellín existe en esa versión específica — el pan pequeño, caliente, con el queso apenas derretido — que fuera de Colombia no existe exactamente así.
 
-El dueño de la cafetería, que se llamaba don Eugenio, lo reconoció el segundo día.
+El dueño de la cafetería, que se llamaba don Eugenio, lo reconoció el primer día.
 
 No lo celebró — en el barrio alrededor del Hospital Pablo Tobón Uribe la gente tenía otra clase de urgencias y el campeón del Giro en la cafetería de la esquina era una novedad que el barrio procesó con la misma discreción con que procesaba las otras novedades. Don Eugenio le dijo *bienvenido* el primer día y *¿lo de siempre?* el segundo y a partir del segundo era parte de la mañana como cualquier otro cliente.
 
@@ -262,7 +276,7 @@ Subió Las Palmas.
 
 No con el ritmo de la carrera — con el ritmo de quien sale a conocer dónde están las piernas después de que el Giro termina. El ritmo de recuperación: setenta y cinco, ochenta por ciento del umbral, el ritmo donde el cuerpo trabaja sin estrés, donde el corazón sube pero no pide permiso para cada latido adicional.
 
-Las Palmas a las cuatro de la tarde de un jueves de junio — los eucaliptos de la subida, el olor de los eucaliptos que en los días de lluvia reciente era más intenso, el pavimento mojado de las lluvias del mediodía que en la ladera este de Medellín llegaban con la puntualidad de las dos, tres de la tarde.
+Las Palmas a las cuatro de la tarde de un miércoles de junio — los eucaliptos de la subida, el olor de los eucaliptos que en los días de lluvia reciente era más intenso, el pavimento mojado de las lluvias del mediodía que en la ladera este de Medellín llegaban con la puntualidad de las dos, tres de la tarde.
 
 Las piernas estaban.
 
@@ -292,7 +306,7 @@ El Stelvio y el Pablo Tobón. La cima y la UCI. El noventa y cuatro que bastó y
 
 Hernando sobrevivió.
 
-Era la cosa más importante. Era la única cosa que en los últimos días, cuando el Giro ya era el Giro y el Pablo Tobón era el Pablo Tobón, Santi podía sostener como verdad sin necesitar procesar el resto: Hernando sobrevivió y estaba en la habitación 412 comiendo el sancocho de Carmen y diciendo *bien* al doctor Gustavo y evaluando el crono de Verona con la exactitud del exgregario que ve los splits y encuentra el metro de más en la curva del kilómetro dieciséis.
+Era la cosa más importante. Era la única cosa que en los últimos días, cuando el Giro ya era el Giro y el Pablo Tobón era el Pablo Tobón, Santi podía sostener como verdad sin necesitar procesar el resto: Hernando sobrevivió y estaba en la habitación 412 comiendo el sancocho de Carmen y diciendo *bien* al doctor Gustavo y evaluando el crono de Verona con la exactitud del exgregario que ve los splits y encuentra el metro de más en la última curva.
 
 Bajó Las Palmas.
 
@@ -300,7 +314,7 @@ La bajada en la tarde — la carretera mojada todavía de la lluvia del mediodí
 
 Llegó a Laureles.
 
-Duchó. Comió algo. Volvió al hospital para la visita de la tarde.
+Se duchó. Comió algo. Volvió al hospital para la visita de la tarde.
 
 ---
 
@@ -384,7 +398,7 @@ Santi sonrió. No era una sonrisa grande. Era la sonrisa breve del corredor que 
 
 En el televisor de la pared, el canal de deportes empezó el resumen del Giro.
 
-Las tres estaban mirando el televisor — Carmen, Santi, Hernando — con la pantalla mostrando la imagen de la Arena di Verona y el podio y la Maglia Rosa y el nombre del ganador.
+Los tres estaban mirando el televisor — Carmen, Santi, Hernando — con la pantalla mostrando la imagen de la Arena di Verona y el podio y la Maglia Rosa y el nombre del ganador.
 
 Hernando miró la pantalla un momento.
 

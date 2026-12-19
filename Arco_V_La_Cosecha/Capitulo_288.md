@@ -154,7 +154,7 @@ En Girona, Cano vio la etapa tranquila con menos intensidad que las anteriores, 
 
 *Cano: Día tranquilo, por fin, después de todo lo de ayer. ¿Cómo seguís, con la cabeza?*
 
-*Santi: Liviano. De verdad liviano, por primera vez en mucho tiempo. Hoy fue el primer día en catorce meses donde no pensé ni un segundo en esa curva. Se siente raro, en el buen sentido.*
+*Santi: Liviano. De verdad liviano, por primera vez en mucho tiempo. Hoy fue el primer día en dos años donde no pensé ni un segundo en esa curva. Se siente raro, en el buen sentido.*
 
 *Cano: Me alegra mucho leer eso. Toda la Fundación estuvo pendiente ayer, no sé si te lo conté. Restrepo organizó una proyección especial solo para la etapa del Tourmalet.*
 
@@ -170,7 +170,7 @@ En Laureles, Hernando y Carmen, todavía en Francia para acompañar de cerca los
 
 Se detuvieron a tomar un café en una terraza cerca del río Garona, con el sol de la tarde reflejándose en el agua, en un momento de calma que ninguno de los dos recordaba haber tenido en meses.
 
-— ¿Sabés qué pienso, sentada acá? —dijo Carmen, revolviendo el café sin necesitarlo—. Que hace catorce meses no me hubiera imaginado nunca un día así, tranquilo, en una terraza de Burdeos, con Santiago corriendo el Tour como si nada hubiera pasado.
+— ¿Sabés qué pienso, sentada acá? —dijo Carmen, revolviendo el café sin necesitarlo—. Que hace dos años no me hubiera imaginado nunca un día así, tranquilo, en una terraza de Burdeos, con Santiago corriendo el Tour como si nada hubiera pasado.
 
 — Yo tampoco —admitió Hernando—. Cada día así, tan simple como este, se siente como un regalo que no dábamos por seguro hace un año.
 
@@ -188,7 +188,7 @@ Esa noche, en el hotel de Burdeos, Santi encontró un momento a solas con Ferret
 
 — Mañana hay etapa otra vez —dijo Santi—. Y pasado, y pasado. Todavía queda mucho Tour.
 
-— Todavía queda mucho Tour —confirmó Ferretti—. Pero la parte más difícil, la que llevaba catorce meses pesando en tu cabeza, ya pasó. Lo que venga de acá en adelante, sea lo que sea, lo vas a enfrentar con una libertad que no tenías hace dos días.
+— Todavía queda mucho Tour —confirmó Ferretti—. Pero la parte más difícil, la que llevaba dos años pesando en tu cabeza, ya pasó. Lo que venga de acá en adelante, sea lo que sea, lo vas a enfrentar con una libertad que no tenías hace dos días.
 
 Rusconi, que se sumó a la conversación en el pasillo con la tablet todavía en la mano, agregó una última observación antes de que los tres se dirigieran hacia el comedor.
 

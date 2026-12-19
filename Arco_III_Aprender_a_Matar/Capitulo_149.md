@@ -22,9 +22,9 @@ Duarte había coordinado con el distribuidor de Specialized en Medellín. El ped
 
 ---
 
-Santi la subió al apartamento por el ascensor con la caja de cartón todavía puesta — la caja de las bicicletas de gama alta que en los lados tenía el logo del fabricante y las instrucciones de manejo en seis idiomas.
+Santi la subió al apartamento por las escaleras, al hombro, con la caja de cartón todavía puesta — la caja de las bicicletas de gama alta que en los lados tenía el logo del fabricante y las instrucciones de manejo en seis idiomas.
 
-Hernando estaba en el balcón cuando escuchó el ascensor.
+Hernando estaba en el balcón cuando escuchó los pasos en la escalera.
 
 La caja por el pasillo.
 
@@ -150,7 +150,7 @@ El sábado veintiuno de noviembre, la salida fue a las cinco de la mañana.
 
 El mismo ritual de siempre — el ritual que Santi conocía desde los ocho años y que en los años del profesionalismo había hecho cientos de veces solo y que esta mañana hacía con Hernando al lado.
 
-Las bicicletas bajando por el ascensor.
+Las bicicletas bajando por la escalera.
 
 La puerta del edificio.
 
@@ -290,7 +290,7 @@ La primera vez en la historia del ciclismo de los dos que la posición era esa �
 
 De vuelta en Laureles, a las siete y cuarto de la mañana.
 
-Las bicicletas en el ascensor.
+Las bicicletas al hombro, escalera arriba.
 
 El apartamento del cuarto piso.
 
@@ -316,7 +316,7 @@ No dijo nada.
 
 Tomó su café.
 
-La luz de noviembre en el apartamento de Laureles — la luz de las siete de la mañana que entraba por el balcón con el ángulo del sol de diciembre, el ángulo que en el Valle de Aburrá a esa hora era el ángulo de siempre, el que en cuarenta años de mañanas en el apartamento del cuarto piso Hernando conocía sin pensarlo.
+La luz de noviembre en el apartamento de Laureles — la luz de las siete de la mañana que entraba por el balcón con el ángulo del sol de fin de año, el ángulo que en el Valle de Aburrá a esa hora era el ángulo de siempre, el que en dos años y medio de mañanas en el apartamento del cuarto piso Hernando ya conocía sin pensarlo.
 
 El Valle de Aburrá abajo.
 

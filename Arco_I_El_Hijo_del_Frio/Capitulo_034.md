@@ -6,7 +6,7 @@
 
 La lluvia en Flandes no caía. Estaba.
 
-Era una presencia horizontal, fina y constante, que no hacía el ruido dramático de los aguaceros antioqueños sino que simplemente ocupaba el aire como si el aire fuera en parte agua y en parte otra cosa y la diferencia no importara. Santi salió al primer entrenamiento de equipo un miércoles de finales de enero con el maillot de invierno, los guantes largos y los cubrezapatillas nuevos que había comprado en la tienda de ciclismo de Waregem el día anterior, y en el kilómetro tres ya tenía la espalda mojada.
+Era una presencia horizontal, fina y constante, que no hacía el ruido dramático de los aguaceros antioqueños sino que simplemente ocupaba el aire como si el aire fuera en parte agua y en parte otra cosa y la diferencia no importara. Santi salió a su primer entrenamiento sobre adoquines el último miércoles de enero con el maillot de invierno, los guantes largos y los cubrezapatillas nuevos que había comprado en la tienda de ciclismo de Waregem el día anterior, y en el kilómetro tres ya tenía la espalda mojada.
 
 No por la lluvia. Por el spray de la rueda del corredor de adelante.
 
@@ -22,11 +22,11 @@ Clarke tenía treinta y dos años y había corrido el Giro, el Tour y la Vuelta.
 
 Era el corredor más experimentado del Élan Cycliste por ocho años y dos Grand Tours de diferencia.
 
-El miércoles de enero Duchêne había anunciado en la reunión de equipo que la salida sería por el circuito del Waregem Koerse —la clásica local que se corría en septiembre y que los ciclistas del equipo conocían metro a metro. Sesenta kilómetros de reconocimiento, ritmo tranquilo, sin datos de potencia.
+Esa mañana Duchêne había anunciado en la reunión de equipo que la salida sería por el circuito del Waregem Koerse —la clásica local que se corría en septiembre y que los ciclistas del equipo conocían metro a metro. Sesenta kilómetros de reconocimiento, ritmo tranquilo, sin datos de potencia.
 
 —El objetivo de hoy —dijo Duchêne— es que los nuevos conozcan el terreno. Nada más.
 
-Los nuevos eran tres: Santi, Marek el polaco, y un chico de veintidós años del Limburg que se llamaba Pieter y que nunca había corrido fuera de Bélgica pero que en los pavés se movía como si hubiera nacido encima de ellos.
+Los nuevos eran cuatro: Santi, Marek el polaco, Tom Briggs, que no había parado de hablar desde el garaje, y un chico de veintidós años del Limburg que se llamaba Pieter y que nunca había corrido fuera de Bélgica pero que en los pavés se movía como si hubiera nacido encima de ellos.
 
 ---
 
@@ -42,11 +42,11 @@ No era el dolor —era la energía que la vibración absorbía de las manos, de 
 
 Clarke, a su lado, pedaleaba con los codos flexionados y las manos apenas apoyadas en el manillar, absorbiendo la vibración con el cuerpo en lugar de combatirla.
 
-—Suelta —dijo Clarke.
+—Soltá —dijo Clarke.
 
 —¿Qué?
 
-—Las manos. Suelta. Si aguantas el manillar la vibración sube por los brazos hasta los hombros y te destroza en dos horas. Si sueltas, el cuerpo absorbe. La bici hace lo que quiere un poco, pero las piernas siguen funcionando.
+—Las manos. Soltá. Si aguantás el manillar la vibración sube por los brazos hasta los hombros y te destroza en dos horas. Si soltás, el cuerpo absorbe. La bici hace lo que quiere un poco, pero las piernas siguen funcionando.
 
 Santi soltó.
 
@@ -110,7 +110,7 @@ Los adoquines tienen un costo que no aparece en el medidor de potencia. El medid
 
 —Que las piernas están más cargadas de lo que deberían.
 
-—Bien. Ese es el gasto que nadie te dice. En el Giro no hay pavés, pero hay adoquines en los descensos del norte, hay grava en los primeros kilómetros del Stelvio, hay baches en cualquier carretera italiana de segunda categoría. El cuerpo que sabe gestionar superficies irregulares gasta veinte por ciento menos en esas condiciones. —Una pausa—. El cuerpo que no sabe explota en el momento que más importa.
+—Bien. Ese es el gasto que nadie te dice. En el Giro no hay pavés, pero hay adoquines en los descensos del norte, hay ocho kilómetros de tierra en el Finestre, hay baches en cualquier carretera italiana de segunda categoría. El cuerpo que sabe gestionar superficies irregulares gasta veinte por ciento menos en esas condiciones. —Una pausa—. El cuerpo que no sabe explota en el momento que más importa.
 
 ---
 
@@ -184,7 +184,7 @@ El plan de Santi para ese día decía: *Antebrazos / cuádriceps / isquiotibiale
 
 —Los pavés trabajan los flexores del dedo. Los tendones del pulgar. —Clarke señaló su propio antebrazo—. Tres horas de mantener el manillar en superficie irregular es como apretar una pelota de tenis dos mil veces. Al día siguiente, sin Bart, no podés abrir bien la mano.
 
-Santi sintió los pulgares de Bart trabajando en el tejido del antebrazo y entendió de qué hablaba: había algo ahí, en los músculos que corrían desde los codos hasta los dedos, que no era dolor sino tensión acumulada —el rastro físico del segundo sector, de los cuatrocientos metros donde había apretado el manillar antes de aprender a soltarlo.
+Santi sintió los pulgares de Bart trabajando en el tejido del antebrazo y entendió de qué hablaba: había algo ahí, en los músculos que corrían desde los codos hasta los dedos, que no era dolor sino tensión acumulada —el rastro físico del primer sector, de los cuatrocientos metros donde había apretado el manillar antes de aprender a soltarlo.
 
 Pieter, desde la camilla de al lado, dijo algo en flamenco.
 
@@ -220,7 +220,7 @@ Santi miró el techo.
 
 Un silencio. Luego Clarke se rió desde su camilla —la misma risa breve y genuina de antes, la que producía sin esfuerzo.
 
-—Eso es la pregunta más importante que le he escuchado a alguien en tres semanas —dijo.
+—Esa es la pregunta más importante que le he escuchado a alguien en tres semanas —dijo.
 
 Pieter pensó con la seriedad de quien considera una pregunta que merece una respuesta real.
 

@@ -16,7 +16,7 @@ La carga de septiembre era mayor que la de cualquier mes anterior en su carrera 
 
 La primera: la resistencia de base — el volumen largo, las cinco y seis horas en la bicicleta por las carreteras de Bélgica y los Países Bajos y el norte de Francia, el tipo de entrenamiento que construía el sistema aeróbico que en mayo iba a sostener veintiún días de Giro.
 
-La segunda: la potencia en las rampas cortas y empinadas — los intervalos de treinta segundos al ciento treinta por ciento del umbral, las repeticiones en los muros de los Flandes que tenía cerca, los ejercicios de cadencia en el rodillo que trabajaban la fuerza de los cuádriceps en el tipo de pendiente que encontraría en el Stelvio.
+La segunda: la potencia en las rampas cortas y empinadas — los intervalos de treinta segundos al ciento treinta por ciento del umbral, las repeticiones en los muros de Flandes que tenía cerca, los ejercicios de cadencia en el rodillo que trabajaban la fuerza de los cuádriceps en el tipo de pendiente que encontraría en el Stelvio.
 
 Las dos cosas juntas producían una fatiga específica que Ospina conocía y que Santi había aprendido a reconocer: no el agotamiento del corredor que ha dado todo en una carrera, sino la fatiga densa y profunda del corredor que está construyendo algo que todavía no existe y cuyo progreso solo es visible en los datos de potencia, no en el cuerpo.
 
@@ -110,7 +110,7 @@ Santi lo miró.
 
 Paternoster sonrió — la sonrisa de quien ha pensado mucho en esa pregunta.
 
-— En el veintinueve. Todavía podía, pero diferente.
+— A los veintinueve. Todavía podía, pero diferente.
 
 Santi procesó eso. Tenía once años.
 
@@ -124,7 +124,7 @@ Santi se quedó un momento quieto en el arcén.
 
 Once años en los que el cuerpo respondía de esta manera. Once años desde ahora hasta los treinta. No era mucho. Era también todo lo que tenía y más de lo que necesitaba si lo usaba bien.
 
-Pensó en Ospina con las cuatro repeticiones del Grammont. Pensó en Ferretti con el mapa de la temporada. Pensó en Hernando en el sofá de Laureles con el maillot de la selección.
+Pensó en Ospina con las cuatro repeticiones del Grammont. Pensó en Ferretti con el mapa de la temporada. Pensó en Hernando en el sofá de Laureles, con el cojín en la espalda, soplando en un aparato de plástico para que subieran tres bolitas.
 
 Once años.
 
@@ -136,6 +136,6 @@ Siguió pedaleando.
 
 *Bloque septiembre: completo.*
 *Cuádriceps: recuperados al 96% del umbral base.*
-*Test 28 sept: 341 vatios FTP. Mejor marca personal.*
+*Test 28 sept: 322 vatios FTP. Mejor marca personal.*
 *Grammont × 4: completado semana 2.*
 *Lombardia: 13 octubre.*

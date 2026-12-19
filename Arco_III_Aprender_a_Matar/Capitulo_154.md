@@ -172,7 +172,7 @@ Egan Bernal. El corredor del Ineos que en 2019 había ganado el Tour de France a
 
 — ¿Qué más? — dijo Santi.
 
-— Simon Yates — dijo Rusconi. — El británico del BikeExchange. Ganó el Giro de 2018 por tres semanas y lo perdió en la última por el Finestre. Sabe correr el Giro. En los puertos cortos de la segunda semana es el corredor que puede hacer daño a Bernal y a Santi al mismo tiempo.
+— Simon Yates — dijo Rusconi. — El británico del BikeExchange. Lideró el Giro de 2018 casi dos semanas y lo perdió en Prato Nevoso, a tres días de Roma. Sabe correr el Giro. En los puertos cortos de la segunda semana es el corredor que puede hacer daño a Bernal y a Santi al mismo tiempo.
 
 — ¿Roglič?
 
@@ -256,7 +256,7 @@ El segundo puesto en el Tour después de ganar el Giro no era el fracaso. Era la
 
 Pero Ferretti miró la pantalla con la expresión del hombre que todavía no cierra la puerta.
 
-— Los doce segundos — dijo Ferretti — los construís en los Pirineos. Si en el Portet y en Luz-Ardiden Santi saca doce segundos sobre Pogačar, llega a la E20 con el Tour en las manos. — Pausa. — En el Portet el año pasado Pogačar sacó veinte segundos sobre Roglič. Vos llevabas el maillot amarillo ese día, y la ventaja de cuarenta y cinco segundos te alcanzó igual. — Otra pausa. — El Portet no tiene memoria del que llega de líder. Tiene memoria del que ataca primero.
+— Los doce segundos — dijo Ferretti — los construís en los Pirineos. Si en el Portet y en Luz-Ardiden Santi saca doce segundos sobre Pogačar, llega a la E20 con el Tour en las manos. — Pausa. — El Tour lo subió una sola vez, en 2018. Ganó Nairo, que atacó desde abajo y llegó solo. Preguntá en Colombia quién iba de amarillo ese día. — Otra pausa. — El Portet no tiene memoria del que llega de líder. Tiene memoria del que ataca primero.
 
 ---
 
@@ -354,7 +354,7 @@ Los datos del Veleta del treinta de enero — los splits del danés que el técn
 
 El CdA de Vingegaard: 0,207.
 
-El VO2 max estimado: 92,3 ml/kg/min.
+El VO2 max estimado: 95,1 ml/kg/min.
 
 La potencia en el umbral en altitud: 6,8 W/kg.
 

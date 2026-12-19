@@ -24,7 +24,7 @@ Santi lo anotó: *Esta semana: llegar. No prepararse.*
 
 El lunes fue una hora de rodaje suave por el norte de Medellín.
 
-Sin subidas, sin cronómetro. La bicicleta como instrumento de moverse, no de rendir. Las calles del barrio Castilla, la autopista hacia Copacabana, vuelta por Bello. Tres horas de nada que era todo: el cuerpo en movimiento pero sin deuda, los músculos recordando la mecánica del pedaleo sin que se les exigiera nada por encima de lo cómodo.
+Sin subidas, sin cronómetro. La bicicleta como instrumento de moverse, no de rendir. Las calles del barrio Castilla, la autopista hacia Copacabana, vuelta por Bello. Una hora de nada que era todo: el cuerpo en movimiento pero sin deuda, los músculos recordando la mecánica del pedaleo sin que se les exigiera nada por encima de lo cómodo.
 
 Mejía lo revisó al terminar.
 
@@ -38,7 +38,7 @@ Mejía lo revisó al terminar.
 
 El martes llamó su padre.
 
-Hernando no llamaba de día —Hernando llamaba de noche, cuando terminaba el turno en la distribuidora y tenía un rato antes de dormir. La llamada a las dos de la tarde era una variación del patrón que Santi interpretó de inmediato: su padre quería decir algo que no podía esperar a la noche.
+Hernando no llamaba de día. Lo que tenía que decir lo decía en la mesa, al volver de la distribuidora, o no lo decía. Una llamada a las dos de la tarde, viviendo los dos bajo el mismo techo, solo podía significar una cosa: que por teléfono le salía más fácil.
 
 —¿Qué pasó? —dijo Santi.
 
@@ -54,13 +54,13 @@ Silencio corto.
 
 —¿Cuándo llegás a Tunja?
 
-—El jueves a las tres, más o menos. La presentación de equipos es el viernes en la tarde.
+—El jueves a las cuatro, más o menos. La presentación de equipos es el viernes en la tarde.
 
 —Voy el sábado.
 
 —¿Qué etapa es el sábado?
 
-—La primera. Medellín–Tunja es seis horas en bus. Llego bien a tiempo para la salida.
+—La primera. Salgo el viernes en la noche y duermo en el bus. Llego a tiempo para la salida.
 
 Santi lo dejó hablar porque había algo en la voz de su padre que no era el texto de las palabras sino lo de debajo: el esfuerzo específico de Hernando para estar presente en las cosas que importaban sin hacerlo notar demasiado. Como siempre. Como cuando miraba el teléfono en la mesa con los resultados de la Federación y lo ponía boca abajo con un movimiento que pretendía ser casual.
 
@@ -130,7 +130,7 @@ No sonrió al decirlo. Lo dijo igual que decía los datos de potencia, con la mi
 
 El tinto se había enfriado. Ninguno de los dos lo había notado.
 
-—¿Me vas a llamar el viernes antes de la salida? —preguntó Santi.
+—¿Me vas a llamar el sábado antes de la salida? —preguntó Santi.
 
 —Como siempre —dijo Ospina.
 
@@ -160,11 +160,11 @@ Abajo, con la misma letra que había usado para los datos de entrenamiento duran
 
 Y debajo, una sola palabra que no era un dato sino una intención:
 
-*Hoy.*
+*Ya.*
 
 ---
 
-La noche antes de la primera etapa, en la habitación del hotel de Tunja que compartía con uno de los gregarios del equipo, Santi tardó mucho en dormirse.
+La noche antes de la primera etapa, en la habitación del hotel de Tunja que compartía con Cifuentes, Santi tardó mucho en dormirse.
 
 No por ansiedad —o no solo. Era el tipo de vigilia que tiene el cuerpo cuando está demasiado listo para algo, cuando la condición física ha llegado exactamente al punto donde debía llegar y el sistema nervioso lo sabe antes que la cabeza.
 
@@ -172,11 +172,11 @@ Pensó en el Alto de la Línea, en los cuarenta y tres segundos.
 
 Pensó en el Alto del Vino, en la Juventud, en los cincuenta y tres segundos que le había sacado a Ríos.
 
-Pensó en su padre viajando en bus desde Medellín a Tunja a las seis de la mañana del sábado para estar en la primera etapa.
+Pensó en su padre, que a esa hora iba en un bus nocturno por la mitad del país, con la cabeza contra el vidrio, para estar en la primera etapa.
 
 Pensó en Ospina con la libreta y los dos tintos y la pregunta que no era retórica.
 
 Pensó en Arroyave durmiendo en algún hotel de Tunja —el mismo Tunja, quizás a tres cuadras, quizás a diez— con las mismas piernas preparadas, el mismo objetivo, la misma certeza de que los cinco últimos kilómetros del Puerto de Boyacá iban a decidirlo todo.
 
-Y en algún momento, sin darse cuenta del instante exacto, dejó de pensar. El gregario en la otra cama ya respiraba hondo, dormido, y afuera una moto se alejó calle abajo hasta que el ruido se volvió nada. Lo último que sintió fue el peso de las piernas hundiéndose en el colchón, pesadas y listas a la vez, como una herramienta guardada justo antes de usarla.
+Y en algún momento, sin darse cuenta del instante exacto, dejó de pensar. Cifuentes, en la otra cama, ya respiraba hondo, dormido, y afuera una moto se alejó calle abajo hasta que el ruido se volvió nada. Lo último que sintió fue el peso de las piernas hundiéndose en el colchón, pesadas y listas a la vez, como una herramienta guardada justo antes de usarla.
 

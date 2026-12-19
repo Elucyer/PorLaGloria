@@ -1,22 +1,20 @@
 # POR LA GLORIA
 ## Arco I — El Hijo del Frío
-### Capítulo 38 — Jerusalén (Israel, 2 de mayo de 2018)
+### Capítulo 38 — Jerusalén (Israel, 3 de mayo de 2018)
 
 ---
 
 *Giro de Italia 2018. Grande Partenza — Gerusalemme/Jerusalén, Israel.*
 *Etapa 1 (prólogo) — CRI de 9,7 km por la Ciudad Vieja. Calles angostas, curvas cerradas, tramo de adoquines cerca de la Puerta de Jaffa. Km 7: descenso suave bajo la muralla, ~70 km/h.*
-*Salida de la carrera: 4 de mayo de 2018.*
+*Salida de la carrera: 5 de mayo de 2018.*
 
 ---
 
 El avión aterrizó en el Aeropuerto Ben Gurión a las seis de la tarde, hora local.
 
-Santi miraba por la ventanilla mientras el Boeing descendía sobre el desierto de Judea —la tierra amarilla y árida, sin el verde de Antioquia, sin las curvas de los cafetales, sin ninguna de las referencias visuales con las que su cerebro había aprendido a leer el mundo desde niño— y tuvo la sensación de que estaba aterrizando en un planeta diferente. No de forma poética. De forma literal: el color del suelo era otro color. La manera en que la luz caía sobre las colinas era otra manera. Incluso la geometría del horizonte era distinta —más plano, más abierto, sin las montañas verticales que en Antioquia hacen que el cielo siempre sea un recorte entre cimas.
+Santi miraba por la ventanilla mientras el Boeing descendía hacia la llanura, con las colinas de Judea al fondo —la tierra amarilla y árida, sin el verde de Antioquia, sin las curvas de los cafetales, sin ninguna de las referencias visuales con las que su cerebro había aprendido a leer el mundo desde niño— y tuvo la sensación de que estaba aterrizando en un planeta diferente. No de forma poética. De forma literal: el color del suelo era otro color. La manera en que la luz caía sobre las colinas era otra manera. Incluso la geometría del horizonte era distinta —más plano, más abierto, sin las montañas verticales que en Antioquia hacen que el cielo siempre sea un recorte entre cimas.
 
-Era la tercera vez que salía de Colombia y la segunda vez que salía de Europa.
-
-Era la primera vez que entendía que el mundo era realmente grande. El aire acondicionado de la cabina le secaba la garganta, y afuera, sobre la pista, el calor del desierto ya se notaba subiendo en ondas desde el asfalto, incluso a esa hora.
+Francia, Bélgica, España. Con Israel eran cuatro los países que conocía aparte del suyo, y este era el primero que lo hacía pensar que el mundo era realmente grande. El aire acondicionado de la cabina le secaba la garganta, y afuera, sobre la pista, el calor del desierto ya se notaba subiendo en ondas desde el asfalto, incluso a esa hora.
 
 ---
 
@@ -36,13 +34,13 @@ Santi lo miró.
 
 —Todo lugar parece así la primera vez.
 
-—¿Has estado en muchos lugares?
+—¿Estuviste en muchos lugares?
 
 —No. Pero imagino que sí.
 
 Tom soltó una carcajada, breve y genuina, de las que producía sin esfuerzo porque para él la risa era un reflejo y no una decisión, y la dejó rebotar contra el cristal de la ventana antes de seguir hablando, como hacía siempre, sin pausa entre la risa y la frase siguiente.
 
-—Eres raro para un chico de dieciocho años —dijo.
+—Sos raro para un chico de dieciocho años —dijo.
 
 —¿En qué sentido?
 
@@ -66,41 +64,41 @@ El hotel era un Sheraton en el lado oeste de la ciudad, con vistas a la muralla 
 
 La miró durante diez minutos.
 
-No pensó nada en particular. O pensó muchas cosas que no llegaban a ser pensamientos completos: su padre, los resultados de la tomografía que habían llegado dos días antes y que confirmaban lo que el primer médico había querido descartar. El diagnóstico todavía en evaluación, las opciones de tratamiento, la conversación con su madre que había durado cuarenta minutos y de la que solo recordaba el tono —el tono de quien está siendo valiente mientras dice algo difícil.
+No pensó nada en particular. O pensó muchas cosas que no llegaban a ser pensamientos completos: su padre, la tomografía que había salido dos días antes y que no había aclarado nada. *Puede ser una infección vieja*, había dicho el médico, y había pedido otra, con un especialista, para después. La conversación con su madre había durado cuarenta minutos y de ella solo recordaba el tono —el tono de quien está siendo valiente mientras dice que no hay nada por lo que ser valiente.
 
-Hernando Reyes lo había llamado él mismo esa noche, cuando ya Santi estaba en el aeropuerto de Bruselas esperando el vuelo.
+Hernando Reyes lo había llamado él mismo esa mañana, cuando en Medellín todavía no amanecía y Santi ya estaba en el aeropuerto de Bruselas esperando el vuelo.
 
 —Santi.
 
 —Papá. Estoy a punto de embarcar.
 
-—Lo sé. —Una pausa—. ¿Tienes el número del médico?
+—Lo sé. —Una pausa—. ¿Tenés el número del médico?
 
 —Sí.
 
-—¿Tienes todo lo que necesitas?
+—¿Tenés todo lo que necesitás?
 
 —Sí.
 
-—Bien. —Otra pausa, más corta—. Ve al Giro y gánalo.
+—Bien. —Otra pausa, más corta—. Andá al Giro y ganalo.
 
 —Papá. No soy el líder del equipo. Soy gregario.
 
-—Eso es lo que eres en papel —dijo Hernando—. Lo que eres en realidad ya lo sabemos los dos.
+—Eso es lo que sos en el papel —dijo Hernando—. Lo que sos de verdad ya lo sabemos los dos.
 
 El vuelo había anunciado el embarque en ese momento. Santi tuvo que colgar.
 
 Ahora, mirando la muralla de Jerusalén iluminada en la noche tibia del Mediterráneo oriental, con el ruido lejano de un claxon que no terminaba de apagarse, pensó que su padre había dicho algo que él todavía no estaba seguro de poder cumplir pero que estaba completamente seguro de querer intentar.
 
-*Gánalo.*
+*Ganalo.*
 
-No *hazlo bien*. No *llega donde puedas*. No *aprende*.
+No *hacelo bien*. No *llegá hasta donde podás*. No *aprendé*.
 
 Volvió al hotel. Subió al quinto. Se metió en la cama en la oscuridad.
 
-Mañana era día libre —la carrera empezaba el cuatro, pasado mañana. El día libre lo ocuparía el equipo en reconocimiento del recorrido del prólogo, una contrarreloj de nueve kilómetros y setecientos metros por las calles de la ciudad antigua que los cronometros habían diseñado con una crueldad particular: calles angostas, curvas cerradas, un tramo de adoquines cerca de la Puerta de Jaffa que en la humedad de la tarde podía ser traicionero.
+Mañana era día libre —la carrera empezaba el cinco, pasado mañana. El día libre lo ocuparía el equipo en reconocimiento del recorrido del prólogo, una contrarreloj de nueve kilómetros y setecientos metros por las calles de la ciudad antigua que los organizadores habían diseñado con una crueldad particular: calles angostas, curvas cerradas, un tramo de adoquines cerca de la Puerta de Jaffa que en la humedad de la tarde podía ser traicionero.
 
-Santi no era cronometrador. El prólogo no era su terreno.
+Santi no era contrarrelojista. El prólogo no era su terreno.
 
 Pero los nueve kilómetros y setecientos metros pasaban por debajo de la muralla que acababa de mirar. Y eso, de alguna manera que no supo articular, le pareció importante.
 
@@ -108,7 +106,7 @@ Pero los nueve kilómetros y setecientos metros pasaban por debajo de la muralla
 
 El día libre fue extraño.
 
-El equipo hizo el reconocimiento en autobús por la mañana —Duchêne señalando desde la ventanilla los puntos clave del recorrido del prólogo, los mecánicos tomando notas, Verstraeten y los dos cronometrados del equipo prestando atención con esa concentración profesional de quien sabe que un punto de reconocimiento puede valer diez segundos—. Santi miraba también, aunque sus diez segundos en el prólogo eran irrelevantes en el contexto de tres semanas de carrera.
+El equipo hizo el reconocimiento en autobús por la mañana —Duchêne señalando desde la ventanilla los puntos clave del recorrido del prólogo, los mecánicos tomando notas, Verstraeten y los dos contrarrelojistas del equipo prestando atención con esa concentración profesional de quien sabe que un punto de reconocimiento puede valer diez segundos—. Santi miraba también, aunque sus diez segundos en el prólogo eran irrelevantes en el contexto de tres semanas de carrera.
 
 Lo que sí le importó fue el tramo bajo la muralla.
 
@@ -166,4 +164,4 @@ Se miró en el espejo del baño durante cinco segundos. La cara que le devolvió
 
 Luego bajó a reunirse con el equipo.
 
-Afuera, entre los focos y la música y el rumor de ciento setenta y seis corredores de veintidós países, Jerusalén esperaba.
+Afuera, entre los focos y la música y el rumor de ciento setenta y seis corredores de veintidós equipos, Jerusalén esperaba.

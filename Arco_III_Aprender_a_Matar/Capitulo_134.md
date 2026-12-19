@@ -54,11 +54,11 @@ Santi miró el túnel pasar por la ventanilla, las luces amarillas marcando el r
 
 ---
 
-El apartamento de Laureles estaba en el cuarto piso de un edificio de la calle 34 — el barrio al que la familia había llegado en 2017 cuando el primer contrato serio de FCV lo había permitido, el apartamento con el balcón que daba al parque y desde el que en las mañanas despejadas se veía el Cerro El Volador al norte.
+El apartamento de Laureles estaba en el cuarto piso de un edificio de la calle 34 — el barrio al que la familia había llegado en 2018 cuando el primer contrato serio de FCV lo había permitido, el apartamento con el balcón que daba al parque y desde el que en las mañanas despejadas se veía el Cerro El Volador al norte.
 
 Duarte lo dejó en la puerta del edificio.
 
-Santi subió las maletas por el ascensor. Tercer piso, cuarto piso, el pasillo corto, la puerta.
+Santi subió las maletas por la escalera. Segundo piso, tercer piso, cuarto piso, el pasillo corto, la puerta.
 
 Tocó el timbre.
 
@@ -146,9 +146,9 @@ No los recibimientos masivos del aeropuerto que el protocolo pandémico había c
 
 Santi lo escuchaba desde afuera.
 
-No desde adentro — el corredor que ha ganado el Tour no procesa la victoria de la misma manera que la procesa quien la ve. El que la ve tiene el clip. El que la vivió tiene los cuarenta y siete segundos que en el llano de La Planche perdió con Roglič y que ahora tenía en el cuaderno como el único número que importaba del Tour.
+No desde adentro — el corredor que ha ganado el Tour no procesa la victoria de la misma manera que la procesa quien la ve. El que la ve tiene el clip. El que la vivió tiene los cuarenta y siete segundos que en la crono de La Planche perdió con Roglič y que ahora tenía en el cuaderno como el único número que importaba del Tour.
 
-El tercer día, la madre de una vecina del segundo piso lo detuvo en el ascensor.
+El tercer día, la madre de una vecina del segundo piso lo detuvo en la escalera.
 
 — Usted es el muchacho del Tour — dijo la señora, con la mascarilla empañada de los lentes.
 
@@ -158,7 +158,7 @@ El tercer día, la madre de una vecina del segundo piso lo detuvo en el ascensor
 
 — Gracias — dijo Santi.
 
-La señora bajó en el segundo piso.
+La señora se quedó en el segundo piso, con la mano en el pasamanos, mirándolo subir.
 
 Santi siguió al cuarto.
 
@@ -184,7 +184,7 @@ Ferretti lo había arreglado con el equipo en dos días.
 
 ---
 
-Hernando estaba en el balcón cuando el ascensor abrió.
+Hernando estaba en el balcón cuando Santi abrió la puerta.
 
 Escuchó la caja entrar por el pasillo — el ruido de las ruedas sobre el piso de madera, el peso del cartón contra el marco de la puerta.
 
@@ -284,7 +284,7 @@ Los tres se quedaron quietos en la carretera mirándolo alejarse — la figura d
 
 *En el balcón de Laureles, esa mañana, Hernando tomó el café de las seis.*
 
-*La bicicleta de Santi había salido veinte minutos antes — la había escuchado bajar por el ascensor, la había escuchado cruzar la puerta del edificio, y desde el balcón había visto la luz trasera encenderse en la calle y moverse hacia el norte, hacia Floresta, hacia el Minas.*
+*La bicicleta de Santi había salido veinte minutos antes — la había escuchado bajar por la escalera, la había escuchado cruzar la puerta del edificio, y desde el balcón había visto la luz trasera encenderse en la calle y moverse hacia el norte, hacia Floresta, hacia el Minas.*
 
 *El cuaderno cerrado sobre las rodillas.*
 

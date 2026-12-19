@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco II — El Año que Todo Pasó
-### Capítulo 89— Giro: San Martino di Castrozza (Etapa 19, 31 de mayo de 2019)
+### Capítulo 89 — Giro: San Martino di Castrozza (Etapa 19, 31 de mayo de 2019)
 
 *Giro de Italia 2019 — Etapa 19, en detalle. Treviso → San Martino di Castrozza. 151 km.*
 *Passo Rolle: cima cercana a los 2.000 m. Llegada final: 4 km al 7%.*
@@ -13,7 +13,7 @@ En el número puro era la etapa más corta de la tercera semana. En el perfil er
 
 La mañana del treinta y uno de mayo fue la mañana más fría de la tercera semana.
 
-No el frío del Stelvio — el frío no existía en el valle del Piave en Treviso como existía en los dos mil setecientos cincuenta y ocho metros de la cima del Stelvio. Pero la lluvia de la madrugada había dejado el asfalto húmedo y el cielo bajo con las nubes del Véneto que en mayo a veces cerraban el valle con una grises específica de los días donde la luz no llega directa sino filtrada, amortiguada, sin los contrastes que hacen el paisaje alpino lo que es.
+No el frío del Stelvio — el frío no existía en el valle del Piave en Treviso como existía en los dos mil setecientos cincuenta y ocho metros de la cima del Stelvio. Pero la lluvia de la madrugada había dejado el asfalto húmedo y el cielo bajo con las nubes del Véneto que en mayo a veces cerraban el valle con un gris específico de los días donde la luz no llega directa sino filtrada, amortiguada, sin los contrastes que hacen el paisaje alpino lo que es.
 
 Santi desayunó a las siete.
 
@@ -61,7 +61,7 @@ Lo que el pelotón de GC iba a perseguir era lo que pasara en el Rolle.
 
 ---
 
-El Passo Rolle comienza en San Martino di Castrozza — el pueblo turístico de las Dolomitas donde en invierno llegaban los esquiadores de todo el norte de Italia y donde en mayo el Giro hacía escala en la dirección contraria, subiendo hacia el paso por la carretera que en el fondo del valle seguía el río Cismon antes de que la carretera decidiera que ya era suficiente el río y que era hora de subir.
+El Passo Rolle comienza en Predazzo, en la Val di Fiemme — el pueblo de donde salen los esquiadores en invierno y donde en mayo el Giro doblaba hacia el paso por la carretera que sigue el torrente Travignolo hasta que la carretera decide que ya es suficiente el agua y que es hora de subir. Al otro lado del paso, abajo, esperaba San Martino: había que bajar hasta Primiero, dar la vuelta y subir otra vez los cuatro kilómetros finales.
 
 Veintidós kilómetros al seis y medio por ciento.
 
@@ -79,7 +79,7 @@ La mano del gregario que ha llegado al punto donde le corresponde llegar. El ges
 
 Cuatro corredores: Santi, Nibali, Roglič, Carapaz.
 
-El Rolle en el kilómetro ocho de veintidós. Catorce kilómetros de Passo Rolle. El ascenso a mil novecientos setenta metros con el bosque de pinos que en la cara sur del Rolle era el bosque espeso del Trentino, la masa verde que hacía de las carreteras del Rolle las carreteras de los corredores que nunca habían sentido el silencio de la montaña alpina y que en el Rolle lo sentían por primera vez.
+El Rolle en el kilómetro ocho de veintidós. Catorce kilómetros de Passo Rolle. El ascenso a mil novecientos setenta metros con el bosque de pinos que en la cara norte del Rolle era el bosque espeso del Trentino, la masa verde que hacía de las carreteras del Rolle las carreteras de los corredores que nunca habían sentido el silencio de la montaña alpina y que en el Rolle lo sentían por primera vez.
 
 Nibali esperó hasta el kilómetro diez.
 
@@ -123,7 +123,7 @@ Nibali lo sintió cerrar y subió el ritmo.
 
 Santi fue con él.
 
-Diez metros durante tres kilómetros — del doce al quince, la rampa más dura del Rolle donde la pendiente sube del seis y medio al ocho antes de volver al seis en los últimos seis kilómetros. La rampa donde los corredores del Giro en el decimonoveno día daban lo que les quedaba en los músculos de los tres kilos de glucógeno que Lefebvre había calculado que estarían disponibles si la pasta de la noche anterior y el desayuno de la mañana habían sido los correctos.
+Diez metros durante tres kilómetros — del doce al quince, la rampa más dura del Rolle donde la pendiente sube del seis y medio al ocho antes de volver al seis en los últimos seis kilómetros. La rampa donde los corredores del Giro en el decimonoveno día daban lo que les quedaba en los músculos, el último glucógeno que Lefebvre había calculado que estarían disponibles si la pasta de la noche anterior y el desayuno de la mañana habían sido los correctos.
 
 La pasta había sido la correcta.
 
@@ -137,11 +137,11 @@ No los veinte del kilómetro diez. Los cuatro del kilómetro veintidós. La dife
 
 ---
 
-*En la sala de espera de la UCI del Pablo Tobón Uribe, a las cuatro y veinte de la tarde:*
+*En la sala de espera de la UCI del Pablo Tobón Uribe, a las nueve y veinte de la mañana:*
 
 Carmen tenía el teléfono horizontal sobre las rodillas.
 
-Le habían dicho que podía entrar a las seis — el turno de visita de la tarde. Faltaba hora y cuarenta.
+Le habían dicho que podía entrar a las once — el turno de visita de la mañana. Faltaba hora y cuarenta.
 
 *— ¡La cima del Passo Rolle! ¡Nibali en primer lugar entre los candidatos de GC — cuatro segundos, señoras y señores, cuatro segundos entre el siciliano y la Maglia Rosa Santi Reyes! ¡El colombiano controló el daño, gente — el corredor que lleva diecinueve días de Giro y que en el decimonoveno día limita la pérdida a cuatro segundos tiene suficiente para mañana! ¡Pero el Monte Avena viene, señoras y señores — el último intento de Nibali antes del crono de Verona!*
 
@@ -149,13 +149,13 @@ Carmen miró el número en la pantalla.
 
 Cuatro segundos.
 
-Hernando le había dicho el lunes — en los treinta segundos de lucidez entre la sedación y el sueño — que el corredor que había ganado el Stelvio ganaba el Giro. El Stelvio había sido de Santi.
+Hernando le había dicho el lunes — en el último rato de lucidez antes de la sedación — que el corredor que ganara el Stelvio ganaba el Giro. El Stelvio había sido de Santi.
 
 Cuatro segundos en el Rolle no eran el Stelvio.
 
 ---
 
-El descenso a Primiero — los quince kilómetros de bajada técnica de la cara norte del Rolle que en el ciclismo de descenso eran los quince kilómetros donde la destreza del descenso superaba a la potencia del motor, donde el corredor que bajaba mejor recuperaba lo que el motor no había podido en la subida.
+El descenso a Primiero — los quince kilómetros de bajada técnica de la cara sur del Rolle que en el ciclismo de descenso eran los quince kilómetros donde la destreza del descenso superaba a la potencia del motor, donde el corredor que bajaba mejor recuperaba lo que el motor no había podido en la subida.
 
 Santi bajó.
 
@@ -163,21 +163,21 @@ No con el riesgo innecesario — con la precisión del corredor que conoce sus l
 
 Recuperó dos segundos en el descenso.
 
-Al pie: Nibali a dos segundos. El grupo de GC con Roglič a veintitrés segundos.
+Al pie: Nibali a dos segundos. Roglič y Carapaz, que habían bajado sin nada que perder, a nueve y cerrando.
 
 ---
 
-*En la sala de espera de la UCI, a las cinco menos cuarto:*
+*En la sala de espera de la UCI, a las diez menos cuarto:*
 
 *— ¡El grupo de GC entra en los cuatro kilómetros finales de San Martino di Castrozza! ¡Nibali al frente, Santi Reyes a dos segundos — el siciliano conserva dos segundos de ventaja todavía! ¡Señoras y señores, cuatro kilómetros en las Pale di San Martino — esas torres de dolomita de doscientos millones de años que miran desde arriba y que no saben que abajo se decide el Giro de Italia! ¡Queda poco, gente — queda muy poco!*
 
 Carmen levantó la vista del teléfono hacia la puerta de la UCI. Adentro, la línea del monitor seguía su ritmo. La enfermera pasó por el pasillo.
 
-*— ¡Nibali entra primero entre los candidatos! ¡Y a cuatro segundos, la Maglia Rosa Santi Reyes! ¡La diferencia en la GC no cambia, señoras y señores — el Giro sigue siendo del colombiano! ¡Mañana el Monte Avena — el último intento!*
+*— ¡Nibali entra primero entre los candidatos! ¡Y en su rueda, pegada, la Maglia Rosa Santi Reyes! ¡Mismo tiempo! ¡La diferencia en la GC no cambia, señoras y señores — el Giro sigue siendo del colombiano! ¡Mañana el Monte Avena — el último intento!*
 
 Carmen bajó el teléfono.
 
-Esperó a que llegaran las seis.
+Esperó a que llegaran las once.
 
 ---
 
@@ -187,17 +187,15 @@ La llegada en el pueblo turístico de las Pale di San Martino — las cuatro tor
 
 Esteban Chaves cruzó la línea con la cara del corredor que ha aguantado.
 
-Cuatro kilómetros después, el grupo de GC.
+Cuatro minutos después, el grupo de GC.
 
-Nibali entró a cuatro segundos de Santi.
+Nibali entró primero de los cuatro. Santi, en su rueda.
 
-Los cuatro segundos de la cima del Rolle — los cuatro segundos que el descenso había reducido a dos y que los cuatro kilómetros finales habían vuelto a cuatro porque Nibali en los últimos kilómetros todavía tenía el sprint del siciliano y Santi en el decimonoveno día no tenía el sprint sino el noventa y dos que lo mantenía cerca.
+Los cuatro segundos de la cima del Rolle se habían quedado en el descenso: dos en las curvas de Primiero y dos en la rampa final, donde Santi los fue comiendo sin levantarse del sillín, metro a metro, hasta que la rueda trasera del siciliano dejó de alejarse. Roglič y Carapaz llegaron soldados a ellos. El cronómetro dio a los cuatro el mismo tiempo.
 
-Cuatro segundos.
+Cero segundos.
 
-No cambiaban la GC. Eran los cuatro segundos del corredor que ha atacado y no ha ganado lo suficiente y que en el Monte Avena mañana iba a tener que intentarlo de nuevo con lo que le quedara.
-
-Santi llegó segundo.
+Nibali había quemado el Rolle entero para no ganar nada. Los dos lo sabían, y el siciliano, al pasar la línea, ni siquiera miró el marcador. En el Monte Avena mañana iba a tener que intentarlo de nuevo con lo que le quedara.
 
 Ferretti esperaba al pie del arco.
 
@@ -213,76 +211,92 @@ Era la instrucción. Era también la predicción. Era la versión de Ferretti de
 
 — Sí — dijo Santi.
 
-Fue a buscar el teléfono.
+*La noche del treinta y uno de mayo, en el hotel de Treviso:*
+
+Santi llamó a las nueve y cuarto.
 
 Carmen respondió al primer timbre.
 
-— Hola, Santi.
+— Hola.
 
 — Hola. Llegué bien.
 
-— Lo vi. Chaves ganó.
+— Lo vi. Ganó Chaves.
 
 — Sí.
 
-La pausa de Carmen. La pausa de siempre.
+El silencio breve de siempre. Santi escuchó la respiración de su madre al otro lado. Era Carmen. Era la voz de Carmen. Pero había algo en el ritmo de la respiración — algo en el segundo entre una frase y la siguiente — que Santi reconoció sin poder nombrarlo.
 
-— ¿Papá? — dijo Santi.
+— ¿Cómo está papá? — dijo.
 
-— Bien — dijo Carmen. La voz de Carmen — más baja que siempre, más cercana al susurro que al tono normal. — Descansando.
+— Bien — dijo Carmen.
+
+Pausa.
+
+— ¿Segura?
+
+— Sí.
+
+La palabra llegó un momento después de lo que tendría que haber llegado si fuera simplemente verdad. En las tres semanas del Giro el cuerpo aprendía a leer los silencios con la misma precisión con que leía los movimientos del pelotón, y un corredor que lleva diecinueve etapas leyendo señales mínimas en los cuerpos de los otros se vuelve incapaz de no leerlas, aunque vengan por teléfono, aunque vengan desde Colombia, aunque la persona al otro lado sea Carmen y no Nibali.
 
 — ¿Puedo hablar con él?
 
-— Duerme mucho, Santi. El tratamiento lo tiene así.
+Un silencio más largo.
 
-El tratamiento. La explicación de siempre — verdadera, siempre verdadera, y siempre también la mitad de la verdad que Carmen podía decir sin decir lo que no podía decir.
+— Está durmiendo — dijo Carmen. — El tratamiento lo cansa mucho.
 
-— Bien — dijo Santi. — Mañana es el Monte Avena. Llamo después.
+Era cierto. Era también exactamente lo que diría alguien que quisiera no decir algo.
 
-— Bien — dijo Carmen. Y luego, con el tono que usaba cuando las palabras tenían que hacer el trabajo de lo que no podía decirse: — Queda un día, Santi. Un día más.
+— Bien — dijo Santi. — Mañana llamo.
 
-Un día más.
+— Sí — dijo Carmen. Y luego, con la voz que usaba cuando quería que la última palabra fuera suficiente: — Quedan dos días, Santi. Dos días más.
 
-El Monte Avena mañana. Verona el domingo.
+Colgaron.
 
-— Sí — dijo Santi. — Ya sé.
+Santi se quedó con el teléfono en la mano durante un minuto. Pensó en llamar de nuevo. Pensó en preguntar sin rodeos: *¿qué es lo que no me estás diciendo, mamá?* Pero el pensamiento llegó y se fue, porque un líder en la decimonovena etapa tiene exactamente la energía que necesita para lo que viene mañana y no una unidad más para lo que no puede resolver desde un hotel en la llanura véneta.
 
-No quedaba nada más que decirse esa noche.
+Lo puso en el cajón.
+
+Apagó la luz.
+
+Se durmió.
 
 ---
 
-*La noche del treinta y uno de mayo, en la sala de espera de la UCI del Pablo Tobón Uribe:*
+*A esa misma hora, primera hora de la tarde en Medellín:*
 
-Carmen apagó el teléfono y lo puso en el bolsillo del abrigo.
+Carmen guardó el teléfono en el bolsillo del abrigo.
 
-Hernando dormía en la cama cuatro.
+Estaba en el pasillo de la UCI, con las sillas de plástico anaranjado y la máquina de café de la esquina, que costaba ochocientos pesos y que ella había usado cuatro veces en los últimos tres días sin que el café supiera a nada en particular. La luz fluorescente de esos pasillos no es de día ni de noche. Es la luz de un lugar donde el tiempo funciona de otra manera.
 
-*Queda un día*, había dicho.
+Hernando estaba en la cama cuatro.
 
-Era para Santi y era también para ella misma — el recordatorio de que la distancia entre el treinta y uno de mayo y el dos de junio era la distancia entre lo que todavía no podía decir y lo que iba a poder decir.
+Estable, decía el parte. La infección cedía con los antibióticos del doctor Urquijo. Saturación al noventa y tres por ciento: no la resolución sino el no-empeoramiento, la meseta antes de que el cuerpo decidiera hacia qué lado bajar.
 
-El monitor cardiaco marcaba el ritmo estable de las últimas horas.
+Carmen le había dicho a Santi que su padre dormía. Era verdad. No le había dicho dónde.
 
-Carmen miraba la línea verde.
+Esa mañana, en el turno de visita, Hernando había abierto los ojos. Treinta segundos, quizá menos. Había buscado el televisor que no había en la pared, y después la había mirado a ella.
 
-Afuera, en algún lugar de las Dolomitas italianas, su hijo había llegado segundo en la etapa de San Martino di Castrozza y mañana iba a subir el Monte Avena y el domingo iba a correr el crono de Verona y en el crono de Verona iba a ganar el Giro di Italia de 2019.
+— Queda poco — dijo.
 
-Lo sabía.
+No de él. Del Giro.
 
-No con los datos de Duchêne ni con el análisis de la GC — con la certeza de la madre que lleva diecinueve años conociendo al corredor que su hijo es y que en el decimonoveno día de la carrera más grande que su hijo ha corrido sabe, sin ninguna proyección táctica, que va a ganar.
+— Déjalo terminar.
 
-Hernando también lo sabía.
+Y había vuelto a dormirse, como quien ya dejó dicho lo único que tenía pendiente.
 
-Lo había dicho el lunes, en los treinta segundos de lucidez entre el sueño y el sueño: *queda poco. Déjalo terminar.*
+Carmen fue a la máquina. Puso ochocientos pesos. Esperó que cayera el vaso de plástico.
 
-Quedaba un día.
+En algún lugar del norte de Italia su hijo se estaba quedando dormido con la camiseta rosada doblada en una silla.
 
-Carmen esperó.
+Dos días.
+
+Se tomó el café de pie.
 
 ---
 
 *Giro de Italia 2019 — Etapa 19 (San Martino di Castrozza):*
-*Chaves gana la etapa. Nibali 2º entre candidatos GC. Santi 3º a 4 segundos.*
+*Chaves gana la etapa. Nibali, Santi, Roglič y Carapaz, mismo tiempo. GC sin cambios.*
 
 *GC tras E19 (favoritos):*
 *1º Santi (COL / FCV-Procycling) — Maglia Rosa*

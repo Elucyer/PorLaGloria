@@ -6,7 +6,7 @@
 
 El plan de Ospina para enero llegó el treinta de noviembre, como había prometido.
 
-Santi lo había leído esa noche en Waregem, antes del viaje a Colombia. Lo había leído de nuevo en el avión — el PDF en el teléfono, la luz de la pantalla en la cabina oscura mientras los demás pasajeros dormían y el avión cruzaba el Atlántico sobre las nubes. Lo había leído una tercera vez el veintinueve de diciembre, en la cama del cuarto de siempre del apartamento de Laureles, con la ventana al norte y el cerro de Picacho y el ruido de la calle de abajo.
+Santi lo había leído esa noche en Waregem, antes del viaje a Colombia. Lo había leído de nuevo en el avión — el PDF en el teléfono, la luz de la pantalla en la cabina oscura mientras los demás pasajeros dormían y el avión cruzaba el Atlántico sobre las nubes. Lo había leído una tercera vez el veintinueve de diciembre, en la cama del cuarto nuevo del apartamento de Laureles, con la ventana al norte y el cerro de Picacho y el ruido de la calle de abajo.
 
 Doce páginas.
 
@@ -28,7 +28,7 @@ Y al final de la última página, la nota que Santi ya había leído dos veces y
 
 ---
 
-El treinta de diciembre, Santi le dijo a Hernando que iba a salir a correr por el Boquerón.
+El treinta de diciembre, Santi le dijo a Hernando que iba a salir a subir el Boquerón.
 
 — ¿A qué hora? — dijo Hernando.
 
@@ -40,11 +40,11 @@ Hernando lo miró.
 
 Santi lo miró.
 
-Era la primera vez que Hernando ofrecía acompañarlo desde la operación. En junio, cuando Santi había salido a correr por Las Palmas, Hernando no había dicho nada — los pulmones todavía estaban en la fase de recuperación inicial, la distancia de una cuadra costaba. En diciembre la distancia de una cuadra no costaba. No era lo que era antes. Pero costaba de otra manera.
+Era la primera vez que Hernando ofrecía acompañarlo desde la operación. En junio, cuando Santi había salido a rodar por Las Palmas, Hernando no había dicho nada — los pulmones todavía estaban en la fase de recuperación inicial, la distancia de una cuadra costaba. En diciembre la distancia de una cuadra no costaba. No era lo que era antes. Pero era.
 
 — ¿Podés? — dijo Santi.
 
-— Hasta la entrada del Boquerón — dijo Hernando. Que eran cuatro kilómetros. Cuatro kilómetros sin desnivel desde el apartamento hasta donde la carretera del Boquerón empezaba a subir —. Dame el paso tuyo.
+— Hasta la entrada del Boquerón — dijo Hernando. Que eran cuatro kilómetros. Cuatro kilómetros casi sin desnivel desde el apartamento hasta donde la carretera vieja empezaba a subir —. Caminando. Dame el paso tuyo.
 
 — El paso tuyo — dijo Santi.
 
@@ -58,15 +58,15 @@ Salieron a las cinco y veinticinco de la mañana.
 
 Medellín de madrugada en diciembre — el fresco del Valle de Aburrá antes de que el sol calentara, el cielo todavía negro hacia el oriente con las últimas estrellas visibles sobre los cerros, el ruido del primer bus de la ruta 155 que empezaba a las cinco y que se escuchaba desde la 30 cuando doblaba la esquina.
 
-Santi corrió al paso de Hernando.
+Santi caminó al paso de Hernando, con la bicicleta de la mano y las zapatillas de ciclismo en los bolsillos del maillot.
 
-El paso de Hernando en diciembre era diferente al paso de Hernando antes de la operación — más corto, más medido, con una cadencia respiratoria que revelaba el trabajo de los músculos intercostales en cada zancada. No era el paso del exgregario que había subido el Boquerón cientos de veces. Era el paso del hombre que lleva seis meses reconstruyendo la capacidad pulmonar y que sale a las cinco y veinticinco de la mañana en diciembre porque puede.
+El paso de Hernando en diciembre era diferente al paso de Hernando antes de la operación — más corto, más medido, con una cadencia respiratoria que revelaba el trabajo de los músculos intercostales en cada cuadra. No era el paso del exgregario que había subido el Boquerón cientos de veces. Era el paso del hombre que lleva seis meses reconstruyendo la capacidad pulmonar y que sale a las cinco y veinticinco de la mañana en diciembre porque puede.
 
-Santi corrió a su lado.
+Santi caminó a su lado.
 
-No adelante. A su lado.
+No adelante. A su lado. Entre los dos, el clic-clic-clic de la rueda libre.
 
-Cuatro kilómetros desde la 65 hasta la entrada del Boquerón — por la avenida Las Palmas, bordeando el parque de Los Deseos, cruzando la quebrada Santa Elena bajo el puente, subiendo la cuesta suave hacia el punto donde la carretera se angosta y empieza el primer repecho del puerto.
+Cuatro kilómetros desde la 65 hasta la entrada del Boquerón — por la 80 hacia el norte, bordeando Robledo con las cortinas de los negocios todavía abajo, cruzando la quebrada La Iguaná por el puente, subiendo la cuesta suave hacia el punto donde la carretera de San Cristóbal se angosta y empieza el primer repecho del puerto.
 
 En el pie de la subida, Hernando se detuvo.
 
@@ -76,19 +76,19 @@ Respiró.
 
 — ¿Bien?
 
-— Bien. — Una pausa para que la respiración se regulara —. Subí.
+— Bien. — Una pausa para que la respiración se regulara —. Deme los tenis, pues.
 
-Santi lo miró un momento.
+Santi se sentó en el sardinel, se cambió los tenis por las zapatillas y se los entregó.
 
-Hernando estaba de pie en el pie del Boquerón con el chandal azul y los tenis y el vapor del aliento visible en el frío de las seis de la mañana. La luz de los postes en la carretera lo iluminaba desde atrás. Tenía la cara del esfuerzo moderado — no el agotamiento, no el dolor, sino el esfuerzo medido del hombre que ha hecho lo que se propuso hacer y que lo sabe.
+Hernando estaba de pie en el pie del Boquerón con el chandal azul y los tenis del hijo colgando de dos dedos y el vapor del aliento visible en el frío de las seis de la mañana. La luz de los postes en la carretera lo iluminaba desde atrás. Tenía la cara del esfuerzo moderado — no el agotamiento, no el dolor, sino el esfuerzo medido del hombre que ha hecho lo que se propuso hacer y que lo sabe.
 
-— Subí — dijo Santi.
+— Suba — dijo Hernando.
 
 Y subió.
 
 ---
 
-El Boquerón en la oscuridad era el Boquerón de siempre — las curvas cerradas, el asfalto irregular en los tramos donde el agua de las lluvias había erosionado el pavé, el olor a eucalipto y a tierra húmeda que era el olor de este puerto desde que Santi tenía doce años y que reconocería en cualquier lugar del mundo como el olor específico de este lugar y no de otro.
+El Boquerón en la oscuridad era el Boquerón de siempre — las curvas cerradas, el asfalto irregular en los tramos donde el agua de las lluvias se había comido la capa, el olor a eucalipto y a tierra húmeda que era el olor de este puerto desde que Santi tenía doce años y que reconocería en cualquier lugar del mundo como el olor específico de este lugar y no de otro.
 
 Subió la primera repetición al tempo de conversación.
 
@@ -104,9 +104,9 @@ El Giro empezaba el once de mayo.
 
 Cuatro meses y medio.
 
-Ciento treinta y un días contando el de hoy.
+Ciento treinta y dos días.
 
-Hernando en el pie del puerto, cuatro kilómetros abajo, de vuelta al apartamento ya para este momento, con la respiración regulada y el paso medido de quien ha decidido que los pulmones al ochenta y dos por ciento son suficientes para salir a las cinco y veinticinco en diciembre.
+Hernando, cuatro kilómetros abajo, de vuelta en el apartamento ya para ese momento, con la respiración regulada y unos tenis ajenos en la mano y el paso medido de quien ha decidido que los pulmones al ochenta y dos por ciento son suficientes para salir a las cinco y veinticinco en diciembre.
 
 *No malgastés un día*, había escrito Ospina.
 
@@ -116,7 +116,7 @@ Cuatro kilómetros de vuelta al apartamento, al paso de la bajada, con la luz de
 
 Carmen tenía el desayuno cuando llegó.
 
-Hernando estaba sentado en el sofá con el tinto.
+Los tenis estaban en la puerta, uno al lado del otro. Hernando estaba sentado en el sofá con el tinto.
 
 — ¿Cómo estuvo? — dijo Hernando.
 
@@ -140,4 +140,4 @@ Y bebió el tinto.
 *Hernando: 4km al pie de la subida. Sin asistencia.*
 *Plan enero: claro. 43h. Belmira semana 3. Test 31 enero.*
 
-*Giro 2019: 11 de mayo. 131 días.*
+*Giro 2019: 11 de mayo. 132 días.*

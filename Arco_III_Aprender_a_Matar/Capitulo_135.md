@@ -63,7 +63,7 @@ Santi tenía el cuaderno cerrado sobre la mesa. No escribía durante las grabaci
 
 ---
 
-**JULIÁN:** Santi ganó el Tour este año por catorce segundos. Roglič lo perdió en la crono final por cincuenta y siete. La diferencia entre ganar y perder el Tour en 2020 fue menos de un minuto. ¿Eso en tu época existía?
+**JULIÁN:** Santi ganó el Tour este año por catorce segundos. Roglič le recortó cuarenta y siete en la crono final y no le alcanzó. La diferencia entre ganar y perder el Tour en 2020 fue menos de un minuto. ¿Eso en tu época existía?
 
 **MERCKX:** En 1989 LeMond ganó el Tour por ocho segundos sobre Fignon en la última etapa. Una contrarreloj de veinticuatro kilómetros. Fignon llegó en bicicleta de ruta, LeMond en bicicleta de crono con casco aerodinámico. Ocho segundos. *(pausa)* Pero en mi época, no. Yo ganaba el Tour por más minutos. No porque los demás fueran más lentos — porque yo atacaba antes. La diferencia grande en la GC viene de atacar antes, no de administrar mejor.
 
@@ -115,7 +115,7 @@ El que te marca no puede ganar.
 
 **MERCKX:** El cronómetro era la carrera más honesta. En la montaña, el rival puede tener el día malo por razones que no son tuyas. En el cronómetro, el resultado es solo tuyo. Si ganás la crono, ganaste porque eras el mejor ese día. Si perdés la crono, perdiste porque alguien era mejor. No hay excusas.
 
-**SANTI:** En el Tour perdí cuarenta y siete segundos con Roglič en la crono. En treinta y seis kilómetros. Pogačar me ganó la etapa y todavía me dijo que el Tour fue mío. Sin que se lo preguntara dos veces.
+**SANTI:** En el Tour perdí cuarenta y siete segundos con Roglič en la crono. En treinta y seis kilómetros. Y Pogačar, que ese día perdió la etapa y el Tour, dijo delante de las cámaras que el Tour lo había ganado yo. Sin que se lo preguntaran dos veces.
 
 **MERCKX:** *(asintió, despacio)* Ese es un corredor que no le tiene miedo a perder en público. Hay pocos así. La mayoría esconde la cara cuando pierde. Él la muestra entera — la sonrisa y todo. *(pausa)* Eso, con los años, lo va a hacer más peligroso, no menos.
 
@@ -123,7 +123,7 @@ El que te marca no puede ganar.
 
 **SANTI:** ¿Qué vio?
 
-**MERCKX:** Vi que en los primeros treinta kilómetros perdiste en el llano lo que el cuerpo no sabe sostener todavía en posición aerodinámica. Y vi que en La Planche recuperaste casi todo porque en la montaña el cuerpo volvió a su idioma. *(pausa)* El problema no es la potencia. El problema es la posición. Y la posición es trabajo de invierno.
+**MERCKX:** Vi que en los primeros treinta kilómetros perdiste en el llano lo que el cuerpo no sabe sostener todavía en posición aerodinámica. Y vi que en La Planche, que es tu terreno, ya no tenías con qué recuperarlo porque lo habías gastado en el llano. *(pausa)* El problema no es la potencia. El problema es la posición. Y la posición es trabajo de invierno.
 
 **SANTI:** ¿Cuánto trabajo?
 

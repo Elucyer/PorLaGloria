@@ -13,7 +13,7 @@ No en el sentido literal — el tejido es el mismo que el de cualquier otra mail
 
 Santi lo entendió en el momento en que salió del hotel de Courmayeur la mañana de la decimoquinta etapa.
 
-Había dos fotógrafos esperando en la puerta. No al equipo — a él. Específicamente a él, con la Maglia Rosa puesta para la foto de salida, que en la estructura del Giro de Italia es uno de los rituales que el líder cumple cada mañana: la foto con la camiseta rosa antes de montar en la bicicleta, la foto que al día siguiente va a aparecer en las portadas deportivas de Italia y Francia y España y que en Colombia — donde el ciclismo tiene la condición de deporte nacional con la fe que en otros países reservan para el fútbol — va a aparecer en todos los periódicos y en todos los noticieros y en todos los grupos de WhatsApp de todos los colombianos que llevan diecisiete días siguiendo el Giro.
+Había dos fotógrafos esperando en la puerta. No al equipo — a él. Específicamente a él, con la Maglia Rosa puesta para la foto de salida, que en la estructura del Giro de Italia es uno de los rituales que el líder cumple cada mañana: la foto con la camiseta rosa antes de montar en la bicicleta, la foto que al día siguiente va a aparecer en las portadas deportivas de Italia y Francia y España y que en Colombia — donde el ciclismo tiene la condición de deporte nacional con la fe que en otros países reservan para el fútbol — va a aparecer en todos los periódicos y en todos los noticieros y en todos los grupos de WhatsApp de todos los colombianos que llevan dos semanas siguiendo el Giro.
 
 Santi se puso la camiseta rosa para la foto.
 
@@ -47,7 +47,7 @@ Santi lo vio venir.
 
 Ferretti también.
 
-— Van a intentar en los últimos cuarenta kilómetros — dijo Ferretti por el pinganillo en el kilómetro ciento veinte —. Cuando la carretera suba hacia el lago, el Jumbo va a poner el tren para agotaros. No respondáis a nada que no sea el ataque de Roglič en persona.
+— Van a intentar en los últimos cuarenta kilómetros — dijo Ferretti por el pinganillo en el kilómetro ciento veinte —. Cuando la carretera suba hacia el lago, el Jumbo va a poner el tren para agotarnos. No respondan a nada que no sea el ataque de Roglič en persona.
 
 El protocolo del corredor que lleva la Maglia Rosa frente a un rival que intenta recuperarla en la montaña: no perseguir las provocaciones del equipo, esperar al corredor mismo, responder solo cuando la amenaza es real.
 
@@ -67,27 +67,27 @@ Roglič lo vio llegar a su rueda y no dijo nada.
 
 Siguieron juntos durante quince kilómetros — el esloveno y el colombiano pedaleando al límite por la carretera del lago de Como, con el agua a la derecha y las villas del lago pasando como postales de una Europa donde el dinero siempre encontró la vista más bonita para instalarse, y detrás Nibali y Carapaz que no podían cerrar la brecha de veinte metros pero que tampoco se perdían de vista.
 
-En el descenso hacia la llegada de Como, Roglič perdió contacto.
+En el descenso hacia la llegada de Como, Roglič cayó.
 
-No en el ataque — en el descenso. La rueda trasera derrapó en una curva cerrada, el esloveno tocó el freno, perdió el ritmo, y cuando volvió a la velocidad de crucero la brecha ya era de quince metros y cerraria costaba más de lo que valía.
+No fue en el ataque: fue después, en una curva cerrada, cuando el asfalto todavía guardaba el agua de la mañana. La rueda trasera derrapó, el esloveno tocó el freno medio segundo tarde y se fue al suelo.
 
-Roglič cayó.
+Santi oyó el golpe. No miró atrás. No aceleró tampoco.
 
-Fue la caída de los descensos técnicos de la tercera semana — el corredor que ha dado todo en el ataque y que en el descenso posterior no tiene ya el margen de concentración que el asfalto mojado de Como exigía. No fue grave: se levantó, volvió a la bicicleta, llegó a la meta con un sangrado menor en el codo y un retraso de dieciséis segundos que en la GC significaba que el gap con Santi se ampliaba de cuarenta y cinco segundos a un minuto y uno.
+Fue la caída de los descensos técnicos de la tercera semana — el corredor que ha dado todo en el ataque y que en la bajada ya no tiene el margen de concentración que la carretera exige. No fue grave: se levantó, volvió a la bicicleta y llegó a la meta con un sangrado menor en el codo y un retraso de dieciséis segundos, que en la general convertían los cuarenta y cinco en un minuto y uno.
 
 Ganó la etapa Dario Cataldo, desde la escapada, con esa euforia del corredor que lleva horas solo y que al cruzar la línea llora sin vergüenza porque eso también es el ciclismo: el llanto del gregario que un día fue líder por un kilómetro y medio antes de que el pelotón lo alcanzara, y que hoy, por una vez, llegó a la meta antes que todos.
 
 Santi llegó en el grupo de GC.
 
-— GC — dijo Ferretti cuando Santi bajó de la bicicleta —. Santi primero. Roglič segundo, a un minuto y uno. Nibali tercero, a un cincuenta. Carapaz cuarto, a dos cincuenta y nueve.
+— GC — dijo Ferretti cuando Santi bajó de la bicicleta —. Santi primero. Nibali segundo, a cincuenta y seis segundos. Roglič tercero, a un minuto y uno. Carapaz cuarto, a uno treinta.
 
-Una pausa.
+Nibali había pasado al segundo puesto sin atacar, sin caerse y sin que nadie lo nombrara en toda la tarde. Era, pensó Santi, la manera más siciliana de acercarse.
 
 — ¿Las piernas?
 
 — Al noventa y uno — dijo Santi.
 
-Era la primera vez en el Giro que la respuesta bajaba del noventa y dos.
+Era la primera vez en el Giro que después de una etapa le daba a Ferretti un número por debajo del noventa y dos.
 
 Ferretti asintió. Era lo esperado — después de las etapas del Agnello y Courmayeur en días consecutivos, el cuerpo había pagado el precio de dos días de esfuerzo máximo. El descanso de mañana era el descanso que el cuerpo necesitaba con más urgencia de lo que el calendario podía saber cuando el organizador del Giro armó el recorrido en el invierno anterior.
 
@@ -100,9 +100,9 @@ Ferretti asintió. Era lo esperado — después de las etapas del Agnello y Cour
 
 *GC tras E15:*
 *1º Santi (COL / FCV-Procycling) — Maglia Rosa*
-*2º Roglič (SLO / Jumbo-Visma) +1:01*
-*3º Nibali (ITA / Bahrain-Merida) +1:50*
-*4º Carapaz (ECU / Movistar) +2:59*
+*2º Nibali (ITA / Bahrain-Merida) +0:56*
+*3º Roglič (SLO / Jumbo-Visma) +1:01*
+*4º Carapaz (ECU / Movistar) +1:30*
 
 *Segundo descanso: lunes 27 de mayo. Lovere, lago Iseo.*
 *Martes 28 de mayo: Etapa 16. El Mortirolo. La Gavia. El Stelvio.*

@@ -51,7 +51,7 @@ Santi anotó internamente.
 
 La tercera vuelta: Valverde puso el ritmo en el Jenkin Road.
 
-El español veterano — treinta y nueve años, la quinta vez en el podio del Mundial o cerca de él — subió el ritmo en la segunda mitad del Jenkin Road con la eficiencia del escalador que en el sprint de montaña tenía suficiente potencia para eliminar a los que no podían seguirlo. El grupo bajó de veinte a dieciséis.
+El español veterano — treinta y nueve años, campeón del mundo vigente, siete podios en la prueba — subió el ritmo en la segunda mitad del Jenkin Road con la eficiencia del escalador que en el sprint de montaña tenía suficiente potencia para eliminar a los que no podían seguirlo. El grupo bajó de veinte a dieciséis.
 
 Iván Sosa cedió en la bajada del Jenkin Road — el primer colombiano en no poder seguir el ritmo del circuito. Peña, por el pinganillo:
 
@@ -71,17 +71,17 @@ Bernal fue solo — no porque Peña lo ordenara sino porque Bernal leyó el mome
 
 Bernal regresó al grupo con la respiración del esfuerzo máximo sostenido.
 
-Había gastado algo. Y algo en el kilómetro ciento treinta del circuito era algo que en el kilómetro ciento treinta y seis podía ser la diferencia entre estar en la pelea y no estar.
+Había gastado algo. Y algo en la cuarta vuelta era algo que en la octava podía ser la diferencia entre estar en la pelea y no estar.
 
 ---
 
-La quinta vuelta: el grupo era catorce.
+La quinta vuelta: el grupo era catorce. Dani Martínez ya no estaba en él.
 
 La lluvia seguía. El asfalto negro, las curvas, el frío de los once grados que en el cuerpo del corredor después de cinco horas y media de carrera era el frío que entraba por las manos y los pies primero y luego por el pecho.
 
 Santi pedaleaba.
 
-No pensaba en el frío. El frío era información. El frío decía que la octava vuelta del Jenkin Road iba a ser el momento más difícil de los últimos dos meses — el esfuerzo más cercano al límite desde el kilómetro dieciséis del Stelvio.
+No pensaba en el frío. El frío era información. El frío decía que la octava vuelta del Jenkin Road iba a ser el momento más difícil de los últimos cuatro meses — el esfuerzo más cercano al límite desde el kilómetro dieciséis del Stelvio.
 
 El noventa y cuatro de VO2 máximo estaba ahí.
 
@@ -91,25 +91,25 @@ No se sentía. Solo el cuerpo que respondía.
 
 La sexta vuelta: Nairo.
 
-En el Jenkin Road de la sexta pasada, Nairo Quintana hizo lo que Peña le había pedido: subió el ritmo desde el kilómetro trescientos de la subida, sostuvo el incremento durante los últimos ochocientos metros y dejó al grupo reducido en once corredores.
+En el Jenkin Road de la sexta pasada, Nairo Quintana hizo lo que Peña le había pedido: subió el ritmo desde el metro trescientos de la subida, sostuvo el incremento hasta la cima y dejó al grupo reducido en once corredores.
 
 Once corredores al pie del descenso de la sexta vuelta.
 
-Colombia: Santi, Bernal, Nairo. Bélgica: Van Aert. Francia: Alaphilippe. España: Valverde, Mas. Holanda: Van der Poel. Australia: Matthews. Dos más.
+Colombia: Santi, Bernal, Nairo. Bélgica: Van Aert. Francia: Alaphilippe. España: Valverde, Mas. Holanda: Van der Poel. Australia: Matthews. Y dos más: Bardet y el italiano Trentin.
 
 Nairo cedió en el descenso — el escalador boyacense que había subido el Jenkin Road al límite y que en el descenso no tenía lo que tenía Van Aert. Fue atrás con los que ya no podían.
 
-Diez corredores más Colombia sin Nairo.
+Diez corredores.
 
 Dos colombianos: Santi y Bernal.
 
 ---
 
-*En el apartamento de Laureles, a las seis y cuarenta y cinco de la tarde:*
+*En el apartamento de Laureles, a las once y cuarto de la mañana:*
 
 Carmen se había sentado en el sofá junto a Hernando.
 
-No en la silla del rincón — en el sofá, a treinta centímetros de Hernando, con el té en la mano y los ojos en la pantalla donde la imagen del helicóptero mostraba el circuito de Harrogate y los diez corredores del grupo que en la sexta pasada por el Jenkin Road habían hecho la selección definitiva.
+No en la silla del rincón — en el sofá, a treinta centímetros de Hernando, con el café frío en la mano y los ojos en la pantalla donde la imagen del helicóptero mostraba el circuito de Harrogate y los diez corredores del grupo que en la sexta pasada por el Jenkin Road habían hecho la selección definitiva.
 
 *— ¡Sexta vuelta del circuito de Harrogate! ¡Quedan diez corredores, señoras y señores — la élite del ciclismo mundial en el asfalto mojado del Yorkshire! ¡Dos colombianos todavía — Santiago Reyes y Egan Bernal! ¡El campeón del Giro y el campeón del Tour en el mismo equipo buscando el arcoíris!*
 
@@ -125,7 +125,7 @@ Carmen no respondió.
 
 — En el Harlow Hill — continuó Hernando. — Antes del Jenkin Road. Para que nadie pueda usar el Jenkin Road para cerrarlo.
 
-Carmen miró a Hernando con la expresión que llevaba cuarenta y dos años aprendiendo a leer: la concentración del corredor que ya no corre pero que en el sofá de Laureles sigue calculando la carrera con el mismo cerebro que calculó las etapas de doce años de pelotón.
+Carmen miró a Hernando con la expresión que llevaba más de veinte años aprendiendo a leer: la concentración del corredor que ya no corre pero que en el sofá de Laureles sigue calculando la carrera con el mismo cerebro que calculó las etapas de doce años de pelotón.
 
 Sano o enfermo, Hernando Reyes seguía siendo el hombre que leía las carreras.
 
@@ -145,7 +145,7 @@ Santi fue — no esperó, porque dejar a Bernal solo era dejar ir al campeón de
 
 El grupo reabsorbió a Bernal en la base del Jenkin Road — todos habían gastado para cerrar, y eso era exactamente lo que Bernal necesitaba que pasara.
 
-Pero la séptima subida del Jenkin Road fue la más rápida hasta entonces — el grupo de nueve corredores que habían sobrevivido al Harlow Hill subiendo al cuatro minutos veinte, cuatro minutos veinticinco, el ritmo que eliminó a Bardet y a Mas y a Matthews.
+Pero la séptima subida del Jenkin Road fue la más rápida hasta entonces — los diez que habían sobrevivido al Harlow Hill subiendo en cuatro minutos veinte, cuatro minutos veinticinco, el ritmo que eliminó a Bardet y a Mas y a Matthews y a Trentin.
 
 Seis corredores al inicio de la bajada de la séptima vuelta.
 
@@ -165,7 +165,7 @@ La rueda delantera perdió tracción.
 
 Alaphilippe cayó.
 
-No una caída espectacular — la caída en el asfalto húmedo de la curva que el cuerpo no pudo sostener, el corredor que en medio segundo pasó de estar en la bicicleta a estar en el suelo. Diez metros de deslizamiento. Los compañeros de equipo que venían detrás frenaron a tiempo.
+No una caída espectacular — la caída en el asfalto húmedo de la curva que el cuerpo no pudo sostener, el corredor que en medio segundo pasó de estar en la bicicleta a estar en el suelo. Diez metros de deslizamiento. Los que venían detrás frenaron a tiempo.
 
 Alaphilippe se levantó. Seguía — el francés tenía la dureza de los corredores clásicos, el tipo que se levanta de una caída porque levantarse es lo que se hace. Pero había perdido treinta segundos. Y treinta segundos en el penúltimo tramo del circuito del Mundial con el Jenkin Road final por delante era treinta segundos que no iban a cerrarse.
 
@@ -205,11 +205,9 @@ Bernal detrás de él.
 
 Peña, por el pinganillo:
 
-— Octava vuelta. Harlow Hill en dos kilómetros. Luego el Jenkin Road final. Santi: al kilómetro de la subida — no progresión, no vatios extra. Te parás en los pedales y te vas. Uno solo. El que pueda que te siga.
+— Octava vuelta. Harlow Hill en dos kilómetros. Luego el Jenkin Road final. Santi: a ochocientos de la cima — no progresión, no vatios extra. Te parás en los pedales y te vas. Uno solo. El que pueda que te siga.
 
-Al kilómetro del Jenkin Road final.
-
-Ochocientos metros para la cima.
+A ochocientos metros de la cima. El mismo punto que él le había dicho a Bernal el martes, en la silla del cuarto del hotel.
 
 — Lo sé — dijo Santi.
 
@@ -219,7 +217,7 @@ Y el Harlow Hill apareció.
 
 En el Harlow Hill de la octava vuelta, Bernal atacó.
 
-Era la última apuesta del colombiano de veintidós años — no el gregario que sacrifica, sino el co-líder que después de siete vueltas y un Harlow Hill anterior y cuatro horas de pelea todavía tenía la convicción de que podía ganar el Campeonato del Mundo. Bernal iba a ganar o iba a reventar en el intento, y en el Harlow Hill de la octava vuelta eligió el intento.
+Era la última apuesta del colombiano de veintidós años — no el gregario que sacrifica, sino el co-líder que después de siete vueltas y un Harlow Hill anterior y dos horas de pelea todavía tenía la convicción de que podía ganar el Campeonato del Mundo. Bernal iba a ganar o iba a reventar en el intento, y en el Harlow Hill de la octava vuelta eligió el intento.
 
 Veinte metros.
 
@@ -231,7 +229,7 @@ Bernal cedió.
 
 El grupo pasó sobre él como pasa el agua sobre la piedra.
 
-Pero el Harlow Hill los había costado. Los tres kilómetros al límite habían sacado de Van Aert, de Van der Poel, de Valverde, algo que no iban a recuperar en el Jenkin Road. Bernal lo sabía desde que atacó. Era el precio que había cobrado.
+Pero el Harlow Hill les había costado. Los dos kilómetros al límite habían sacado de Van Aert, de Van der Poel, de Valverde, algo que no iban a recuperar en el Jenkin Road. Bernal lo sabía desde que atacó. Era el precio que había cobrado.
 
 La base del Jenkin Road.
 
@@ -247,15 +245,13 @@ Santi.
 
 Los primeros cuatrocientos metros: el grupo unido. El catorce por ciento empezando a hacer lo que el catorce por ciento hacía — separar. Van Aert marcaba el ritmo, el ritmo del belga que en los finales de la Strade Bianche y del Flandes sabía exactamente a qué velocidad subir para no gastar más de lo necesario mientras eliminaba a los que podían gastar menos.
 
-El kilómetro.
-
 Ochocientos metros para la cima.
 
 ---
 
 Santi se paró en los pedales.
 
-No fue una progresión ni una aceleración calculada — fue el gesto del corredor que abandona el sillín y pone todo el peso del cuerpo sobre los pedales en el kilómetro exacto que habían acordado, el gesto que en la montaña significa una sola cosa: me voy ahora y el que pueda que venga.
+No fue una progresión ni una aceleración calculada — fue el gesto del corredor que abandona el sillín y pone todo el peso del cuerpo sobre los pedales en el punto exacto que habían acordado, el gesto que en la montaña significa una sola cosa: me voy ahora y el que pueda que venga.
 
 El cambio fue inmediato y violento. La bicicleta saltó hacia adelante como si el asfalto hubiera desaparecido. Cinco metros en tres segundos. Diez.
 
@@ -271,7 +267,7 @@ No gradualmente. En el momento en que la brecha pasó de quince metros a veinte 
 
 Veinte metros. Treinta.
 
-Santi volvió al sillín — pero no para administrar. Para seguir. Los últimos ochocientos metros del Jenkin Road los subió al mismo ritmo del ataque, el ritmo del cuerpo que tiene noventa y cuatro de VO2 máximo y que en el kilómetro final del Campeonato del Mundo todavía no ha llegado al fondo real.
+Santi volvió al sillín — pero no para administrar. Para seguir. Lo que quedaba del Jenkin Road lo subió al mismo ritmo del ataque, el ritmo del cuerpo que tiene noventa y cuatro de VO2 máximo y que en el kilómetro final del Campeonato del Mundo todavía no ha llegado al fondo real.
 
 Cuarenta metros. Cincuenta. Sesenta.
 
@@ -283,7 +279,7 @@ Con la cima a doscientos metros y el pelotón a más de cien metros atrás.
 
 ---
 
-*En Laureles, a las siete y doce de la tarde:*
+*En Laureles, a las doce menos diez de la mañana:*
 
 *— ¡Santi Reyes ataca! ¡El colombiano SE PARA EN LOS PEDALES y va — señoras y señores Van Aert intenta responder y NO PUEDE — Reyes se va — se va — REYES SE VA SOLO EN EL JENKIN ROAD!*
 

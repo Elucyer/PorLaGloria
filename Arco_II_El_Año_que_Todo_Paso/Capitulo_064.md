@@ -14,7 +14,7 @@ No por el barro. Por el tiempo sin estructura.
 
 La temporada había terminado. El plan de enero todavía no había empezado. En el medio había noviembre, que era el mes de las decisiones administrativas del ciclismo — contratos, calendarios, ruedas de prensa de equipos — y de la vida de los corredores que no tenía nada que ver con el ciclismo.
 
-Santi cocinó. Leyó. Caminó por las calles de Waregem bajo la lluvia fina de noviembre con el anorak del equipo y los auriculares con el podcast de estrategia de carrera que escuchaba desde hacía dos años — grabaciones de exdirectores deportivos italianos hablando de tácticas con el acento del norte de Italia que Santi había aprendido a descifrar letra a letra.
+Santi cocinó. Leyó. Caminó por las calles de Waregem bajo la lluvia fina de noviembre con el anorak del equipo y los auriculares con el podcast de estrategia de carrera que escuchaba desde enero — grabaciones de exdirectores deportivos italianos hablando de tácticas con el acento del norte de Italia que Santi había aprendido a descifrar letra a letra.
 
 Fue al cine una vez — una película americana de acción en versión original en el único cine del pueblo, en una sala con veinte personas, con los subtítulos en holandés que Santi leía por inercia aunque su holandés todavía era el holandés del supermercado y del "buenos días" al portero del complejo del equipo.
 
@@ -30,9 +30,9 @@ Luego llamó a Ospina.
 
 — El treinta de noviembre — dijo Ospina.
 
-— Son dos semanas.
+— Falta un mes.
 
-— Son dos semanas que necesitás para recuperar lo que todavía no recuperaste — dijo Ospina. Una pausa —. ¿Cómo dormís?
+— Un mes que necesitás para recuperar lo que todavía no recuperaste — dijo Ospina. Una pausa —. ¿Cómo dormís?
 
 — Bien.
 
@@ -52,15 +52,15 @@ El número que ofrecían era el doble del bono de imagen del contrato.
 
 Santi lo leyó dos veces.
 
-Luego lo mandó a Torres con un mensaje: *¿Qué opinas?*
+Luego se lo mandó a Patiño con un mensaje: *¿Qué opinás?*
 
-Torres respondió en veinte minutos: *Es dinero. ¿Pero querés que tu cara sea la cara de un banco este año?*
+Patiño respondió en veinte minutos: *Es dinero. ¿Pero querés que tu cara sea la cara de un banco este año?*
 
 Santi pensó.
 
 *No todavía* — respondió.
 
-*Bien* — dijo Torres. *Les digo que el año que viene.*
+*Bien* — dijo Patiño. *Les digo que el año que viene.*
 
 Era la primera vez que Santi rechazaba una oferta de patrocinio. No porque el dinero no importara — importaba, seguía importando, los cuatrocientos cuarenta mil euros del contrato eran más de lo que su familia había tenido nunca pero no eran suficientes para que el dinero dejara de importar. Sino porque había algo en la imagen del banco que no encajaba con lo que quería que fuera la imagen de Santi Reyes antes del Giro de 2019. El banco pedía que Santi sonriera en las fotos con la cara del corredor exitoso. Y Santi no había decidido todavía cómo quería mostrarse al mundo.
 
@@ -68,7 +68,7 @@ Esa decisión se iba a ir aclarando sola. Pero no todavía.
 
 ---
 
-Clarke le dijo el doce de noviembre que se quedaba.
+Clarke le dijo el catorce de noviembre que se quedaba.
 
 Lo dijo en el bar de Waregem donde los corredores del equipo se reunían a veces los miércoles — el bar con la cerveza Trappist y los cuadros de las clásicas del norte en las paredes — con la misma economía de palabras con que Clarke decía casi todo.
 
@@ -86,11 +86,11 @@ Santi lo miró.
 
 Clarke tomó la cerveza.
 
-— A mi edad, el Giro es lo último que te va a recordar el pelotón. — Pausa —. Prefiero ir a ayudarte en el Stelvio que ganar más dinero en una carrera que no va a recordar nadie.
+— A mi edad, lo último que hagás en un Giro es lo que el pelotón va a recordar de vos. — Pausa —. Prefiero ir a ayudarte en el Stelvio que ganar más dinero en una carrera de la que no se va a acordar nadie.
 
 Santi no respondió de inmediato.
 
-El Stelvio. La palabra que Ferretti había puesto en el mapa de la temporada en octubre y que desde entonces Santi llevaba en alguna parte del pensamiento — no como obsesión, sino como referencia, el punto al que todo lo demás conducía.
+El Stelvio. La palabra que Ferretti había puesto en el mapa de la temporada en junio y que desde entonces Santi llevaba en alguna parte del pensamiento — no como obsesión, sino como referencia, el punto al que todo lo demás conducía.
 
 — Bien — dijo Santi.
 

@@ -5,7 +5,7 @@
 ---
 
 *Aprender a Matar, episodio 14.*
-*Invitado: Tadej Pogačar. Subcampeón del Tour de France 2020 (Santiago Reyes 1.º). Campeón del Tour de France 2021 (+2" sobre Santiago Reyes). 23 años.*
+*Invitado: Tadej Pogačar. Tercero en el Tour de France 2020 (Santiago Reyes 1.º). Campeón del Tour de France 2021 (+2" sobre Santiago Reyes). 23 años.*
 *Grabado el 20 de octubre de 2021, once días después de Il Lombardia. Duración: 58 minutos.*
 
 ---
@@ -14,7 +14,7 @@ Era la segunda vez que Pogačar se sentaba frente al micrófono de Julián Estra
 
 Once meses después, las circunstancias eran distintas en todos los sentidos posibles.
 
-En noviembre de 2020, Pogačar llegaba al podcast como campeón del Tour de France, el corredor de veintidós años que había ganado la carrera más grande del ciclismo en su segundo intento, con la crono de La Planche des Belles Filles todavía fresca en la memoria del pelotón. Santi llegaba como el corredor que en ese Tour había sido segundo, a cuarenta y cinco segundos, y que en el episodio había dicho la frase que se hizo viral: *Pogačar es el corredor que me obliga a ser mejor de lo que soy normalmente.*
+En noviembre de 2020, Pogačar llegaba al podcast como el corredor de veintidós años que en su primer Tour de France había terminado tercero, a cincuenta segundos del amarillo, con la crono de La Planche des Belles Filles todavía fresca en la memoria del pelotón. Santi llegaba como el campeón de ese Tour, y en el episodio había dicho la frase que se hizo viral: *Pogačar es el corredor que me obliga a ser mejor de lo que soy normalmente.*
 
 En octubre de 2021, los dos llegaban al episodio con el resultado invertido en el detalle pero no en el fondo: Pogačar había ganado el Tour 2021 por dos segundos — la diferencia más pequeña en la historia moderna de la carrera —, y once días antes, en Il Lombardia, Santi le había ganado un sprint de dos por ocho.
 

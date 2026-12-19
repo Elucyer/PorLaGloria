@@ -6,7 +6,7 @@
 
 El primer día que Santi sintió que era ciclista europeo fue en Mallorca, en una subida al Puig Major.
 
-Llevaba seis semanas en Bélgica. Seis semanas de Flandes gris y frío y plano, de entrenamiento en carreteras que no subían, de adaptación progresiva a un ritmo de vida que era distinto al de Medellín en todo: la hora de las comidas, la temperatura de las duchas, el silencio de las noches de Waregem que era diferente al silencio de Floresta que era diferente al silencio de San José de la Montaña. Había aprendido a pedir café en flamenco. Había aprendido que Tom hablaba rápido pero si le pedías que repitiera no se ofendía. Había aprendido que Marek cocinaba borscht los domingos y que el olor llenaba el apartamento de una manera que no era desagradable pero tampoco era esperada.
+Llevaba ocho semanas en Bélgica. Ocho semanas de Flandes gris y frío y plano, de entrenamiento en carreteras que no subían, de adaptación progresiva a un ritmo de vida que era distinto al de Medellín en todo: la hora de las comidas, la temperatura de las duchas, el silencio de las noches de Waregem que era diferente al silencio de Floresta que era diferente al silencio de San José de la Montaña. Había aprendido a pedir café en flamenco. Había aprendido que Tom hablaba rápido pero si le pedías que repitiera no se ofendía. Había aprendido que Marek cocinaba borscht los domingos y que el olor llenaba el apartamento de una manera que no era desagradable pero tampoco era esperada.
 
 La concentración de marzo en Mallorca fue diez días. Sol, carreteras limpias, paisaje mediterráneo que en los colores y en la luz tenía algo que Santi no sabía que había extrañado: el color vivo, el contraste, la sensación de que el mundo era más que gris y adoquines.
 
@@ -28,7 +28,7 @@ El desayuno del hotel era diferente al del cuartel: más fruta, más aceite de o
 
 Los once corredores del equipo desayunaron en la terraza bajo el sol mediterráneo de principios de marzo con la expresión colectiva de personas que han sobrevivido algo y que ahora están procesando que sobrevivieron. Los belgas del equipo —acostumbrados al clima de Flandes de la manera en que uno se acostumbra a una condición crónica— también se veían distintos: más livianos, menos comprimidos hacia adentro. El sol hace eso con la gente del norte de Europa: la descomprime.
 
-Pieter Verstraeten —el líder provisional del equipo para el Giro, el belga de veintiocho años con el Tour de Wallonie en el palmarés— se sentó frente a Santi durante el desayuno del tercer día.
+Pieter Verstraeten —el líder provisional del equipo para el Giro, el belga de treinta y tres años con el Tour de Wallonie en el palmarés— se sentó frente a Santi durante el desayuno del tercer día.
 
 —¿Cómo van las piernas? —le preguntó en inglés, con ese acento flamenco que convertía las palabras en algo ligeramente más angular.
 
@@ -40,7 +40,7 @@ Pieter Verstraeten —el líder provisional del equipo para el Giro, el belga de
 
 —Cambia la calidad. —Verstraeten se sirvió más café—. En Flandes los vatios cuestan más porque el frío tiene su propio costo energético. Aquí el cuerpo no gasta en calentarse. Esos vatios van al pedal.
 
-Santi lo consideró. Era el tipo de observación fisiológica que Ospina habría hecho y que Clarke habría dejado caer en conversación como si fuera obvio. Verstraeten lo dijo con la precisión de alguien que lleva diez años entrenando y ha tenido tiempo de pensar en los mecanismos.
+Santi lo consideró. Era el tipo de observación fisiológica que Ospina habría hecho y que Clarke habría dejado caer en conversación como si fuera obvio. Verstraeten lo dijo con la precisión de alguien que lleva quince años entrenando y ha tenido tiempo de pensar en los mecanismos.
 
 —¿Cuántos Giros has corrido? —preguntó Santi.
 
@@ -84,7 +84,7 @@ Santi fue al pueblo.
 
 Pollença —el pueblo real, no el puerto— estaba a cuatro kilómetros del hotel, en el interior de la isla, al pie de una loma donde había una iglesia y ciento sesenta y cinco escalones de piedra que subían hasta ella. Santi los subió. No porque quisiera llegar a la iglesia —no era particularmente creyente— sino porque eran ciento sesenta y cinco escalones y estaban ahí.
 
-El pueblo en jueves por la tarde tenía la quietud del lugar que no necesita convencer a nadie de que vale la pena: un mercado semanal que estaba terminando de recoger sus puestos, una plaza con naranjos en flor, dos o tres cafeterías donde los hombres mayores bebían café y jugaban algo que Santi no reconoció hasta que se acercó y vio que era dominó, con las fichas de marfil amarillento golpeando la mesa de mármol con ese sonido específico e inconfundible.
+El pueblo en viernes por la tarde tenía la quietud del lugar que no necesita convencer a nadie de que vale la pena: un mercado semanal que estaba terminando de recoger sus puestos, una plaza con naranjos en flor, dos o tres cafeterías donde los hombres mayores bebían café y jugaban algo que Santi no reconoció hasta que se acercó y vio que era dominó, con las fichas de marfil amarillento golpeando la mesa de mármol con ese sonido específico e inconfundible.
 
 Entró a una de las tiendas de la plaza —ropa y artesanía local, el tipo de tienda que existe en todos los pueblos mediterráneos con la misma arquitectura interna y diferente mercancía. La señora detrás del mostrador le habló en catalán. Santi le respondió en español. Ella cambió al español con la facilidad de quien habla dos idiomas y no hace drama de ello.
 
@@ -118,13 +118,15 @@ Santi compró un pañuelo de tela con el mapa de Mallorca impreso en azul y ocre
 
 Volvió al hotel por la carretera — cuatro kilómetros caminando, sin bicicleta, sin datos, mirando los olivos y los almendros en flor que bordeaban la carretera y que en Colombia no existían y que en Bélgica tampoco y que aquí, en Mallorca en marzo, existían de una manera tan natural y tan presente que costaba creer que hubiera un mundo donde no existieran.
 
-El Puig Major —el punto más alto de la sierra de Tramuntana, con sus mil doscientos veintiún metros sobre el nivel del mar— no era el Stelvio ni el Galibier ni ninguno de los gigantes que estaban en el horizonte de mayo. Era un puerto de isla, moderado en pendiente, con vistas al Mediterráneo que a cierta altura se volvían tan azules que parecían pintadas. Pero era una subida real en una carretera real, y en la subida real el cuerpo de Santi encontró lo que seis semanas en Flandes le había quitado: la gravedad trabajando a su favor.
+---
+
+El Puig Major —la montaña más alta de la sierra de Tramuntana, mil cuatrocientos treinta y seis metros, aunque la carretera se queda bastante más abajo, en la boca de un túnel— no era el Stelvio ni el Galibier ni ninguno de los gigantes que estaban en el horizonte de mayo. Era un puerto de isla, moderado en pendiente, con vistas al Mediterráneo que a cierta altura se volvían tan azules que parecían pintadas. Pero era una subida real en una carretera real, y en la subida real el cuerpo de Santi encontró lo que ocho semanas en Flandes le habían quitado: la gravedad trabajando a su favor.
 
 Subió el Puig Major en el segundo entrenamiento del campo, un martes de cielo sin nubes.
 
 Lo subió solo —Duchêne había dado el grupo libre para explorar la isla— y lo subió sin datos, sin referencias de tiempo, solo siguiendo lo que el cuerpo pedía. Y lo que el cuerpo pedía era atacar. No atacar a alguien —no había nadie. Atacar el puerto, la pendiente, la distancia entre donde estaba y donde terminaba la subida.
 
-Los primeros tres kilómetros del Puig Major están al cinco por ciento —la pendiente de la introducción, la que el puerto usa para preguntar quién eres antes de decirte quién tiene que ser. Santi los hizo en cadencia alta, noventa y dos revoluciones por minuto, sin forzar la potencia, dejando que el cuerpo encontrara el ritmo. Las seis semanas de Flandes estaban en las piernas como una base que no se veía pero se sentía: la capacidad aeróbica construida en las carreteras planas, el motor largo que Duchêne había estado entrenando con paciencia de constructor. Aquí, en la pendiente, todo eso se convertía en algo concreto.
+Los primeros tres kilómetros del Puig Major están al cinco por ciento —la pendiente de la introducción, la que el puerto usa para preguntar quién eres antes de decirte quién tiene que ser. Santi los hizo en cadencia alta, noventa y dos revoluciones por minuto, sin forzar la potencia, dejando que el cuerpo encontrara el ritmo. Las ocho semanas de Flandes estaban en las piernas como una base que no se veía pero se sentía: la capacidad aeróbica construida en las carreteras planas, el motor largo que Duchêne había estado entrenando con paciencia de constructor. Aquí, en la pendiente, todo eso se convertía en algo concreto.
 
 En el kilómetro cuatro la pendiente subió al siete.
 
@@ -134,13 +136,13 @@ El kilómetro seis fue donde el Puig Major mostró su cara real: un tramo al nue
 
 En el kilómetro ocho la carretera se abrió y apareció el Mediterráneo.
 
-No al frente —al costado derecho, a través de los pinos que bordeaban la carretera, el mar de un azul que era difícil de procesar después de seis semanas de gris. Santi lo vio. No detuvo el ritmo —no era el momento de detenerse— pero lo registró con la parte del cerebro que registra las cosas que importan aunque el cuerpo esté haciendo otra cosa. El azul del Mediterráneo desde el kilómetro ocho del Puig Major. La diferencia entre ese color y el color del cielo de Flandes era la diferencia entre dos ideas del mundo.
+No al frente —al costado derecho, a través de los pinos que bordeaban la carretera, el mar de un azul que era difícil de procesar después de ocho semanas de gris. Santi lo vio. No detuvo el ritmo —no era el momento de detenerse— pero lo registró con la parte del cerebro que registra las cosas que importan aunque el cuerpo esté haciendo otra cosa. El azul del Mediterráneo desde el kilómetro ocho del Puig Major. La diferencia entre ese color y el color del cielo de Flandes era la diferencia entre dos ideas del mundo.
 
 Los últimos cuatro kilómetros los subió en el límite. No en el límite del colapso. En el del rendimiento óptimo, ese umbral donde el esfuerzo es máximo sostenible y cualquier décima de más empieza a costar más de lo que da. Por dentro ardía con ese ardor limpio que distingue el esfuerzo muscular real del daño: el fuego de una hoguera bien controlada, no el de algo que se quema sin control.
 
-Llegó a la cima en veintidós minutos y cuarenta segundos.
+Llegó al túnel en veintinueve minutos y cuarenta segundos.
 
-No sabía si era un tiempo bueno o malo para ese puerto —no conocía los tiempos de referencia, no había buscado datos antes de subir. Lo supo después, cuando Duchêne le preguntó y revisó en su base de datos: el mejor tiempo del equipo en ese tramo era de veintitrés minutos con cuatro segundos.
+No sabía si era un tiempo bueno o malo para ese puerto —no conocía los tiempos de referencia, no había buscado datos antes de subir. Lo supo después, cuando Duchêne le preguntó y revisó en su base de datos: el mejor tiempo del equipo en ese tramo era de treinta minutos con cuatro segundos.
 
 Lo había batido. Su primera vez en el puerto.
 
@@ -148,7 +150,7 @@ Duchêne no dijo nada de eso en el momento. Anotó en su tablet. Continuó con l
 
 Esa noche le mandó un mensaje a Santi:
 
-*22:40 Puig Major. Primera vez. Buena señal para mayo.*
+*29:40 Puig Major. Primera vez. Buena señal para mayo.*
 
 Santi leyó el mensaje dos veces, sentado al borde de la cama con la ventana abierta y el ruido distante del mar entrando junto con el aire tibio de la noche. Lo archivó en la carpeta del teléfono donde guardaba los mensajes que quería releer.
 
@@ -156,9 +158,9 @@ Santi leyó el mensaje dos veces, sentado al borde de la cama con la ventana abi
 
 En Mallorca, la conversación con Simon Clarke cambió de carácter.
 
-Desde el primer día en Waregem habían coincidido en los entrenamientos, en las reuniones de equipo, en los desayunos del cuartel, pero la convivencia de los primeros dos meses había sido funcional más que íntima: Simon tenía doce años más, dos décadas de carreteras europeas, y esa manera de moverse por un cuartel de equipo que tienen los veteranos cuando ya no necesitan probar nada a nadie. Santi había aprendido a leerlo sin palabras, que era la manera en que Clarke operaba. En Mallorca, con los entrenamientos más largos y las tardes más vacías, empezaron a hablar.
+Desde el primer día en Waregem habían coincidido en los entrenamientos, en las reuniones de equipo, en los desayunos del cuartel, pero la convivencia de los primeros dos meses había sido funcional más que íntima: Simon tenía catorce años más, una década larga de carreteras europeas, y esa manera de moverse por un cuartel de equipo que tienen los veteranos cuando ya no necesitan probar nada a nadie. Santi había aprendido a leerlo sin palabras, que era la manera en que Clarke operaba. En Mallorca, con los entrenamientos más largos y las tardes más vacías, empezaron a hablar.
 
-El tercer día de concentración coincidieron en el desayuno del hotel antes de la sesión de la mañana. Clarke tenía treinta y dos años en ese momento, once temporadas de profesional en el cuerpo, y esa manera de hablar de la bicicleta que tienen los veteranos: sin adornos, con precisión, sin el entusiasmo de quien todavía descubre cosas pero tampoco con el cansancio de quien ya no le quedan cosas por descubrir.
+El sexto día de concentración coincidieron solos en el desayuno del hotel antes de la sesión de la mañana. Clarke tenía treinta y dos años en ese momento, once temporadas de profesional en el cuerpo, y esa manera de hablar de la bicicleta que tienen los veteranos: sin adornos, con precisión, sin el entusiasmo de quien todavía descubre cosas pero tampoco con el cansancio de quien ya no le quedan cosas por descubrir.
 
 Simon untó mermelada en la tostada con la deliberación de alguien que hace muchas cosas en automático y esta no era una de ellas. Tomó café. Luego, sin preámbulo:
 
@@ -166,23 +168,23 @@ Simon untó mermelada en la tostada con la deliberación de alguien que hace muc
 
 Santi lo miró.
 
-—El Giro el primer año es una experiencia —dijo—. La primera semana vas a querer morirte. No por las etapas —las primeras etapas son relativamente manejables. Sino por el ritmo de vida: el bus, el hotel, el bus, la carrera, el hotel, el bus. Tres semanas de eso es un organismo diferente al que entrenas.
+—El Giro el primer año es una experiencia —dijo—. La primera semana vas a querer morirte. No por las etapas —las primeras etapas son relativamente manejables. Sino por el ritmo de vida: el bus, el hotel, el bus, la carrera, el hotel, el bus. Tres semanas de eso es un organismo diferente al que entrenás.
 
 —¿Cómo se prepara eso?
 
-—No se prepara. Se vive y se sobrevive y al año siguiente ya sabes lo que te espera.
+—No se prepara. Se vive y se sobrevive y al año siguiente ya sabés lo que te espera.
 
 —¿Y el ciclismo en sí?
 
 Simon lo miró.
 
-—¿Cuántos años tienes?
+—¿Cuántos años tenés?
 
 —Dieciocho.
 
 Una pausa.
 
-—En el pelotón del Giro hay corredores que tienen el doble. Que llevan más años corriendo Grand Tours que tú años en la tierra. Eso no significa que te van a ganar —significa que van a ver cosas que tú no ves todavía, y que van a usar esas cosas. La diferencia entre un corredor joven con talento y un corredor veterano sin él es que el veterano conoce todos los trucos y el joven solo conoce sus propias piernas.
+—En el pelotón del Giro hay corredores que tienen el doble. Que empezaron a correr Grand Tours cuando vos estabas aprendiendo a leer. Eso no significa que te van a ganar —significa que van a ver cosas que vos no ves todavía, y que van a usar esas cosas. La diferencia entre un corredor joven con talento y un corredor veterano sin él es que el veterano conoce todos los trucos y el joven solo conoce sus propias piernas.
 
 —¿Y el que tiene las dos cosas?
 
@@ -202,9 +204,9 @@ Simon lo miró durante un momento.
 
 El día cuatro de la concentración Duchêne organizó la primera sesión de intervalos VO2max de la temporada.
 
-VO2max: el consumo máximo de oxígeno. El techo fisiológico, el número que en el laboratorio diferencia a los ciclistas ordinarios de los extraordinarios y a los extraordinarios de los que ganan Grand Tours. El de Santi —medido en la prueba de Waregem— era de ochenta y dos mililitros de oxígeno por kilómetro por minuto. Duchêne no lo había comentado delante del equipo pero sí con Santi: *Es el número más alto que he visto en un corredor joven. No te emociones. El VO2max es el techo. El trabajo es construir las habitaciones.*
+VO2max: el consumo máximo de oxígeno. El techo fisiológico, el número que en el laboratorio diferencia a los ciclistas ordinarios de los extraordinarios y a los extraordinarios de los que ganan Grand Tours. El de Santi —medido en la prueba de Waregem— era de ochenta y dos mililitros de oxígeno por kilogramo por minuto. Duchêne no lo había comentado delante del equipo pero sí con Santi: *Es el número más alto que he visto en un corredor joven. No te emociones. El VO2max es el techo. El trabajo es construir las habitaciones.*
 
-La sesión: ocho repeticiones de cuatro minutos al ciento diez por ciento del umbral —trescientos sesenta y siete vatios— con cuatro minutos de recuperación entre cada una. El objetivo no era llegar al cuatro minutos limpio sino aprender la sensación de estar al techo: la respiración que se convierte en jadeo controlado, el ácido láctico acumulándose más rápido de lo que el cuerpo puede eliminarlo, el sistema nervioso autónomo tomando el control de los pulmones y el corazón porque la corteza prefrontal tiene otras cosas en las que enfocarse.
+La sesión: ocho repeticiones de cuatro minutos al ciento diez por ciento del umbral —trescientos sesenta y siete vatios— con cuatro minutos de recuperación entre cada una. El objetivo no era llegar limpio a los cuatro minutos sino aprender la sensación de estar al techo: la respiración que se convierte en jadeo controlado, el ácido láctico acumulándose más rápido de lo que el cuerpo puede eliminarlo, el sistema nervioso autónomo tomando el control de los pulmones y el corazón porque la corteza prefrontal tiene otras cosas en las que enfocarse.
 
 Primera repetición: tres minutos cincuenta y ocho segundos a trescientos sesenta y nueve vatios. Limpia.
 Segunda: cuatro minutos exactos a trescientos sesenta y cuatro. Limpia.
@@ -241,7 +243,7 @@ Duchêne bajó la ventanilla.
 
 —¿Qué haces aquí?
 
-—El trabajo del kilómetro ocho al doce ya lo hice. Ahora estoy a la suya.
+—El trabajo del kilómetro ocho al doce ya lo hice. Ahora voy a la mía.
 
 —Verstraeten todavía necesita apoyo.
 
@@ -261,9 +263,9 @@ Santi aceleró.
 
 Llegó a la cima cuarenta y ocho segundos antes que Verstraeten.
 
-Esa noche la cena fue en un restaurante del puerto —un sitio largo con mesas de madera frente al mar, que en marzo todavía estaba tranquilo y sin turistas, con el olor de la cocina mediterránea mezclándose con el del agua salada afuera. Duchêne había reservado para el equipo completo: once corredores, dos directores deportivos, el médico del equipo, Ludo y dos mecánicos, Bart el fisioterapeuta.
+Esa noche la cena fue en un restaurante del puerto —un sitio largo con mesas de madera frente al mar, que en marzo todavía estaba tranquilo y sin turistas, con el olor de la cocina mediterránea mezclándose con el del agua salada afuera. Duchêne había reservado para el equipo completo: once corredores, dos directores deportivos, el médico del equipo, Ludo y dos mecánicos, Bart el fisioterapeuta. El segundo director era un italiano delgado, de gafas de montura fina, que se llamaba Maurizio Ferretti y que en diez días no le había dicho a Santi más de veinte palabras. Todas habían sido en español. Esa tarde, en el simulacro, iba en el asiento de atrás del carro de Duchêne, y cuando Santi aceleró lo había visto anotar algo.
 
-Treinta y cinco personas en cuatro mesas largas empujadas a formas distintas de la misma conversación.
+Dieciocho personas en tres mesas largas, empujadas a formas distintas de la misma conversación.
 
 En la mesa de Santi estaban Tom, Marek, Verstraeten y Pieter el del Limburg. El camarero —un mallorquín con barba que hablaba español y algo de inglés— tardó diez minutos en tomar el pedido porque Tom tenía preguntas específicas sobre los ingredientes de la *sobrasada* y Marek quería saber si el pan con aceite venía incluido o era aparte.
 

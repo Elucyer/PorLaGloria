@@ -25,7 +25,7 @@ Se levantó.
 
 ---
 
-El hotel de Susa — donde el equipo había pernoctado después de Cervinia para estar cerca del punto de partida de la etapa veintiuno — tenía una terraza que daba al Arco de Augusto: el arco de triunfo romano que lleva dos mil años en la misma esquina de la misma ciudad alpina y que a las siete y veinte de la mañana del 27 de mayo, con el sol entrando desde el este y el cielo sin nubes que prometía el mejor día climático del Giro, captaba la luz de una manera que hacía que la piedra romana pareciera de un color que no existía en ningún otro contexto.
+El hotel de Cervinia tenía una terraza que daba al Cervino: la pirámide que a las siete y veinte de la mañana del 27 de mayo, con el sol entrando desde el este y el cielo sin nubes que prometía el mejor día climático del Giro, captaba la luz de una manera que hacía que la nieve pareciera de un color que no existía en ningún otro contexto.
 
 Santi estuvo en la terraza durante cinco minutos.
 
@@ -33,7 +33,7 @@ No pensó en nada específico.
 
 O pensó en todo al mismo tiempo, que a veces es la misma cosa.
 
-En San José de la Montaña y en el frío de las cinco de la mañana en las carreteras de Antioquia. En el primer cronómetro que Hernando le puso en la muñeca para que aprendiera a medir el esfuerzo en el tiempo. En la primera bicicleta de verdad — la Colnago que Hernando le compró con el salario de dos meses de gregario. En Ospina y el taller de La América y los puertos del Alto de Minas y el Boquerón y Las Palmas. En la Vuelta del Porvenir y los cuatro segundos de David Arroyave. En Waregem y el pavé y Clarke y el frío que sí era el frío de los Alpes pero con agua encima. En el Etna y el volcán y la manera en que el humo de la caldera olía diferente a cualquier cosa que hubiera olido antes. En el Zoncolan y los ojos cerrados en la meta y las dos lágrimas que salieron sin que él lo decidiera. En el Finestre y el sterrato y los noventa kilómetros con Froome y el momento en el kilómetro cinco del Jafferau en que el cuerpo dijo *ya no* con esa calma definitiva que no era rendición sino verdad.
+En San José de la Montaña y en el frío de las cinco de la mañana en las carreteras de Antioquia. En el primer cronómetro que Hernando le puso en la muñeca para que aprendiera a medir el esfuerzo en el tiempo. En la primera bicicleta de verdad — la Colnago roja de segunda mano que Hernando le consiguió en Santa Elena y que bajó a Floresta recostada sobre él en el asiento de atrás. En Ospina y el taller de La América y los puertos del Alto de Minas y el Boquerón y Las Palmas. En la Vuelta del Porvenir y los cuatro segundos de David Arroyave. En Waregem y el pavé y Clarke y el frío que sí era el frío de los Alpes pero con agua encima. En el Etna y el volcán y la manera en que el humo de la caldera olía diferente a cualquier cosa que hubiera olido antes. En el Zoncolan y los ojos cerrados en la meta y las dos lágrimas que salieron sin que él lo decidiera. En el Finestre y el sterrato y los setenta y cinco kilómetros con Froome y el momento en el kilómetro cinco del Jafferau en que el cuerpo dijo *ya no* con esa calma definitiva que no era rendición sino verdad.
 
 En el jersey rosa colgado en la silla.
 
@@ -41,7 +41,7 @@ Una sola noche.
 
 En la voz de su padre diciendo *cáncer confirmado, pronóstico razonable*, y en el silencio de los dos al teléfono desde continentes distintos que no era falta de palabras sino la presencia de algo para lo que las palabras todavía no se habían inventado.
 
-El Arco de Augusto abajo. Roma al sur, a cuatro horas de carretera.
+El Cervino encima. Roma al sur, a una hora de avión desde Turín.
 
 Santi estuvo en la terraza hasta que Joris vino a buscarle para el desayuno.
 
@@ -51,7 +51,7 @@ En el comedor del hotel, la atmósfera era diferente a todas las mañanas anteri
 
 Era más ruidosa.
 
-No mucho — el equipo de Santi no era un equipo ruidoso en general, y Clarke tenía esa compostura del hombre del norte de Europa que no necesita el volumen para comunicar que está bien. Pero había algo en el ambiente de esa mañana del 27 de mayo que hacía que las conversaciones fueran más largas, que los brazos se pusieran en los respaldos de las sillas de los demás, que alguien —el segundo gregario francés— trajera un croissant que en ningún momento del Giro habría pedido porque en ningún momento del Giro los croissants eran nutricionalmente justificables.
+No mucho — el equipo de Santi no era un equipo ruidoso en general, y Clarke tenía esa compostura del que lleva media vida en hoteles y no necesita el volumen para comunicar que está bien. Pero había algo en el ambiente de esa mañana del 27 de mayo que hacía que las conversaciones fueran más largas, que los brazos se pusieran en los respaldos de las sillas de los demás, que alguien —el segundo gregario francés— trajera un croissant que en ningún momento del Giro habría pedido porque en ningún momento del Giro los croissants eran nutricionalmente justificables.
 
 Era el ambiente del final.
 
@@ -75,15 +75,15 @@ Clarke lo miró. Asintió despacio.
 
 —Sí —dijo—. Hoy importa más.
 
-Ferretti no tuvo reunión táctica esa mañana. El briefing fue de cuatro minutos en el autobús, con Duchêne describiendo el circuito de Roma — ocho kilómetros de bucle alrededor del centro histórico, catorce vueltas, salida y llegada en la Via della Conciliazione con el Vaticano al fondo — y con Ferretti diciendo solo: *Rodamos juntos. En el sprint no hacemos nada. Llegamos al Foro Italico y hay un podio.*
+Ferretti no tuvo reunión táctica esa mañana. El briefing fue de cuatro minutos en el autobús, camino del aeropuerto, con Duchêne describiendo el circuito de Roma — ocho kilómetros de bucle alrededor del centro histórico, catorce vueltas, salida y llegada en la Via della Conciliazione con el Vaticano al fondo — y con Ferretti diciendo solo: *Rodamos juntos. En el sprint no hacemos nada. Llegamos al Foro Italico y hay un podio.*
 
 Nada más.
 
 ---
 
-*Eurosport España — 9:41 a.m., hora Colombia*
+*Eurosport España — 7:24 a.m., hora Colombia*
 
-—Buenos días y bienvenidos al último día del Giro d'Italia 2018. Hoy, el pelotón rueda hacia Roma. Ciento quince kilómetros. La Via della Conciliazione. El Foro Italico. Y esta tarde, el podio con los tres clasificados: Chris Froome, Santiago Reyes, y Miguel Ángel López.
+—Buenos días y bienvenidos al último día del Giro d'Italia 2018. Hoy el pelotón rueda dentro de Roma. Ciento quince kilómetros. La Via della Conciliazione. El Foro Italico. Y esta tarde, el podio con los tres clasificados: Chris Froome, Santiago Reyes, y Miguel Ángel López.
 
 Carmen Cardona estaba de pie frente al televisor.
 
@@ -91,19 +91,19 @@ Hernando estaba sentado con el café entre las manos — el café que no había 
 
 —¿A qué hora es el podio? —dijo Carmen.
 
-—Sobre las seis de la tarde de allá —dijo Hernando—. Las once aquí.
+—Sobre las siete de la tarde de allá —dijo Hernando—. Las doce aquí.
 
-—¿Once de la noche?
+—¿Las doce de la noche?
 
-—Once de la noche.
+—Del día, mujer.
 
 Carmen asintió.
 
-—Me quedo despierta.
+—Entonces almorzamos después.
 
-—Ya sé que te quedás despierta.
+—Ya sé que almorzamos después.
 
-En la pantalla, la retransmisión mostraba el pelotón saliendo de Susa con la escolta policial y los coches de la organización: los colores de los equipos mezclados en la masa del pelotón, los dorsales que en los primeros días del Giro habían sido números anónimos y que ahora, después de tres semanas, eran personajes con historia propia. El número ochenta y dos era Santi. El número uno era Froome. El número doce era López.
+En la pantalla, la retransmisión mostraba el pelotón saliendo de la Via della Conciliazione con la escolta policial y los coches de la organización: los colores de los equipos mezclados en la masa del pelotón, los dorsales que en los primeros días del Giro habían sido números anónimos y que ahora, después de tres semanas, eran personajes con historia propia. El número ochenta y dos era Santi. El número uno era Froome. El número doce era López.
 
 Hernando conocía esos números de memoria.
 
@@ -115,9 +115,9 @@ Hernando conocía esos números de memoria.
 
 Hernando tardó.
 
-—Bien —dijo. Y era una versión de la verdad — no toda la verdad, que era más compleja, más enredada con lo del médico y con lo del Giro y con la manera específica en que las dos cosas habían coexistido en las últimas dos semanas de una forma que no tenía precedente en su experiencia de ser padre de un corredor. Pero *bien* era la parte que podía decir en voz alta sin que se volviera algo diferente a lo que era.
+—Bien —dijo. Y era una versión de la verdad — no toda la verdad, que era más compleja, más enredada con lo del médico y con lo del Giro y con la manera específica en que las dos cosas habían coexistido en los últimos días de una forma que no tenía precedente en su experiencia de ser padre de un corredor. Pero *bien* era la parte que podía decir en voz alta sin que se volviera algo diferente a lo que era.
 
-—Bien —repitió Carmen. No como confirmación. Como el reconocimiento de alguien que sabe que el *bien* tiene más contenido de lo que caben en la palabra pero que respeta eso.
+—Bien —repitió Carmen. No como confirmación. Como el reconocimiento de alguien que sabe que el *bien* tiene más contenido del que cabe en la palabra pero que respeta eso.
 
 Se sentó.
 
@@ -125,7 +125,7 @@ Le pasó el café a Hernando. El suyo. El que ella todavía no había tocado.
 
 Hernando lo tomó.
 
-Y los dos miraron la pantalla donde el pelotón del Giro d'Italia 2018 rodaba hacia Roma.
+Y los dos miraron la pantalla donde el pelotón del Giro d'Italia 2018 rodaba por Roma.
 
 ---
 
@@ -137,9 +137,9 @@ Los hombres de la general rodaron al fondo.
 
 No era una posición táctica. Era una posición de cortesía — el reconocimiento implícito de que hoy la carrera no era de ellos, que hoy la carrera era de Bennett y de Viviani y de Gaviria y de los cuarenta hombres que en los últimos veintiún días habían hecho el trabajo invisible de los sprinters en los días de montaña y que hoy tenían su día.
 
-Froome rodó junto a Santi durante un tramo de carretera llana entre el kilómetro cuarenta y el cincuenta.
+Froome rodó junto a Santi durante más de media vuelta, entre el kilómetro cuarenta y el cincuenta.
 
-No fue un gesto deliberado — fue la mecánica del pelotón que los había puesto juntos, como en los días de carrera el pelotón ponía juntos a los corredores que tienen posiciones similares en la clasificación. Pero estuvieron cinco kilómetros uno al lado del otro, Froome con el maillot del Sky y los ojos en la carretera, Santi con el maillot blanco de la clasificación de jóvenes y los ojos también en la carretera, sin hablar.
+No fue un gesto deliberado — fue la mecánica del pelotón que los había puesto juntos, como en los días de carrera el pelotón ponía juntos a los corredores que tienen posiciones similares en la clasificación. Pero estuvieron cinco kilómetros uno al lado del otro, Froome con la maglia rosa y los ojos en la carretera, Santi con el maillot blanco de la clasificación de jóvenes y los ojos también en la carretera, sin hablar.
 
 En el kilómetro cuarenta y cuatro, Froome dijo:
 
@@ -155,21 +155,21 @@ Froome no dijo nada más.
 
 Santi tampoco.
 
-Rodaron cinco kilómetros más en silencio y luego el pelotón se reorganizó para una rotunda y quedaron separados por cuatro posiciones, y eso fue toda la conversación que tuvieron en tres semanas de Giro.
+Rodaron cinco kilómetros más en silencio y luego el pelotón se reorganizó para una rotonda y quedaron separados por cuatro posiciones, y eso fue casi toda la conversación que tuvieron en tres semanas de Giro.
 
 Entre corredores de ese nivel, no hacía falta más.
 
 ---
 
-*Señal internacional — Eurosport España, 12:03 de la tarde (hora Colombia)*
+*Señal internacional — Eurosport España, 9:08 de la mañana (hora Colombia)*
 
-—El pelotón entra en el cinturón de Roma. A menos de cuarenta kilómetros de la meta, Fernando.
+—El pelotón vuelve a pasar frente a San Pedro. A menos de cuarenta kilómetros de la meta, Fernando.
 
 —Un espectáculo, Riccardo. Las calles de Roma llenas de aficionados. Y en el pelotón, los hombres de la general — Froome, Reyes, López — rodando al fondo, disfrutando de un día que después de lo del Finestre se lo han ganado completamente.
 
 —¿Cuándo era la última vez que Roma vio un podio con un corredor de dieciocho años?
 
-—No existe. No hay precedente. El registro histórico del Giro tiene corredores de diecinueve — Merckx ganó en 1968 con veintitrés, que en aquel tiempo se consideraba joven. Pero dieciocho años en el podio de un Grand Tour: no existe.
+—No existe. No hay precedente. Coppi ganó en 1940 con veinte y todavía se cuenta como un milagro. Merckx ganó en 1968 con veintidós, y ya se consideraba joven. Pero dieciocho años en el podio de un Grand Tour: no existe.
 
 —Y sin embargo existirá. Esta tarde.
 
@@ -187,7 +187,7 @@ Hernando tenía el teléfono en la mano.
 
 Carmen asintió.
 
-Afuera el sol de Medellín al mediodía. El apartamento de Laureles con las persianas a medio abrir para que no hiciera tanto calor. El televisor. Y en el televisor, el Coliseo de Roma en el fondo de una toma aérea del pelotón que cruzaba el río Tíber con los aficionados en las barandillas del puente.
+Afuera el sol de Medellín a media mañana. El apartamento de Laureles con las persianas a medio abrir para que no hiciera tanto calor. El televisor. Y en el televisor, el Coliseo de Roma en el fondo de una toma aérea del pelotón que cruzaba el río Tíber con los aficionados en las barandillas del puente.
 
 Carmen llevaba semanas viendo ciudades en esa pantalla que nunca había visitado y que ahora — después de Jerusalén y Tel Aviv y Catania y Palermo y las ciudades de Calabria y de Campania y de Umbría y de los valles alpinos del Piamonte y del Valle de Aosta — le eran familiares de una manera específica y abstracta, la familiaridad de los lugares que solo se conocen a través de los ojos de alguien que está en ellos.
 
@@ -195,7 +195,7 @@ Roma era la última.
 
 Después de Roma, su hijo volvía.
 
-Eso era lo que pensaba Carmen Cardona esa tarde del 27 de mayo — no el Giro, no el podio, no los análisis que los comentaristas iban a hacer durante las próximas semanas sobre lo que había ocurrido en el sterrato del Finestre y en el Zoncolan y en el Etna. Pensaba que después de Roma su hijo volvía, que iba a verlo en el aeropuerto, que iba a ver la cara de alguien que tiene dieciocho años y que acaba de hacer algo para lo que no existe un marco de referencia en la historia de este deporte, y que probablemente esa cara iba a tener exactamente la misma expresión que tenía cuando salía del colegio un martes cualquiera.
+Eso era lo que pensaba Carmen Cardona esa mañana del 27 de mayo — no el Giro, no el podio, no los análisis que los comentaristas iban a hacer durante las próximas semanas sobre lo que había ocurrido en el sterrato del Finestre y en el Zoncolan y en el Etna. Pensaba que después de Roma su hijo volvía, que iba a verlo en el aeropuerto, que iba a ver la cara de alguien que tiene dieciocho años y que acaba de hacer algo para lo que no existe un marco de referencia en la historia de este deporte, y que probablemente esa cara iba a tener exactamente la misma expresión que tenía cuando salía del colegio un martes cualquiera.
 
 Ese era Santi.
 
@@ -203,17 +203,17 @@ Eso era exactamente lo que hacía que todo lo demás fuera posible.
 
 ---
 
-El pelotón entró en el circuito romano a las dos de la tarde hora italiana.
+El circuito romano se corría entero dentro de la ciudad.
 
 Ocho kilómetros de bucle. Catorce vueltas. La salida en la Via della Conciliazione, con la cúpula de San Pedro al fondo, la explanada vaticana, y los aficionados que llenaban los márgenes de la carretera con las banderas de doce países diferentes y los nombres pintados en el asfalto con la pintura en aerosol que los organizadores iban a tener que limpiar durante semanas.
 
-Santi hizo la primera vuelta del circuito con Clarke a su izquierda.
+Santi había hecho la primera vuelta con Clarke a su izquierda.
 
-El Coliseo al frente en la recta larga — la primera vez que lo veía, y lo vio como lo ven las personas que llegan a Roma en bicicleta después de veintiún días de Giro, que es diferente a como lo ve cualquier turista o cualquier viajero habitual, porque el Coliseo visto desde el sillín de una bicicleta en el día de llegada del Giro tiene esa dimensión específica de las cosas que están en el lugar exacto en que tienen que estar.
+El Coliseo había aparecido al frente en la recta larga — la primera vez que lo veía, y lo vio como lo ven las personas que llegan a Roma en bicicleta después de veintiún días de Giro, que es diferente a como lo ve cualquier turista o cualquier viajero habitual, porque el Coliseo visto desde el sillín de una bicicleta en el día de llegada del Giro tiene esa dimensión específica de las cosas que están en el lugar exacto en que tienen que estar.
 
 Dos mil años.
 
-El anfiteatro romano de dos mil años de antigüedad, ochenta metros de altura, en la misma esquina del mismo barrio desde que había noventa mil personas viendo gladiadores.
+El anfiteatro romano de casi cincuenta metros de altura, en la misma esquina del mismo barrio desde que había cincuenta mil personas viendo gladiadores.
 
 Y ahora el Giro d'Italia.
 
@@ -235,11 +235,11 @@ Lo observó con la atención del corredor que en este momento no tiene ninguna f
 
 La última vuelta.
 
-El tren de Bora al frente a cuatrocientos metros. Viviani del Quick-Step intentando la rueda. Van Poppel del LottoNL en la tercera posición. Bennett en la punta del tren, esperando el kilómetro para soltarse.
+El tren de Bora al frente a un kilómetro. Viviani del Quick-Step intentando la rueda. Van Poppel del LottoNL en la tercera posición. Bennett en la punta del tren, esperando el kilómetro para soltarse.
 
 Quinientos metros.
 
-El tren de Bora se disolvió. Bennett se soltó solo — ese momento específico del sprint masivo en que el lanzador ha cumplido y el sprinter toma la carretera por sí mismo con la velocidad de quién lleva dos días guardando las piernas para exactamente este momento.
+El tren de Bora se disolvió. Bennett se soltó solo — ese momento específico del sprint masivo en que el lanzador ha cumplido y el sprinter toma la carretera por sí mismo con la velocidad de quien lleva dos días guardando las piernas para exactamente este momento.
 
 Cuatrocientos metros.
 
@@ -267,11 +267,11 @@ El Giro de Italia 2018 había terminado.
 
 ---
 
-*Canal Internacional — 4:41 p.m.*
+*Canal Internacional — 10:17 a.m., hora Colombia*
 
-—¡¡BENNETT GANA EN ROMA!! ¡¡El irlandés del Bora-Hansgrohe gana el sprint de la Etapa 21 del Giro d'Italia 2018!! ¡¡Y el pelotón de los favoritos cruza a continuación, con Chris Froome, Santiago Reyes y Miguel Ángel López llegando juntos al Foro Italico!!
+—¡¡BENNETT GANA EN ROMA!! ¡¡El irlandés del Bora-Hansgrohe gana el sprint de la Etapa 21 del Giro d'Italia 2018!! ¡¡Y el pelotón de los favoritos cruza a continuación, con Chris Froome, Santiago Reyes y Miguel Ángel López llegando juntos!!
 
-—Fernando, dentro de unas horas el podio. El podio que llevamos tres semanas anticipando. Froome, Reyes, López. El inglés, el colombiano de dieciocho años, el ecuatoriano.
+—Fernando, dentro de unas horas el podio. El podio que llevamos tres semanas anticipando. Froome, Reyes, López. Un británico y dos colombianos. Dos, Riccardo.
 
 —Y la maglia bianca para Reyes — la clasificación de los jóvenes. Que en este Giro, con este corredor, tiene la particularidad de ser la clasificación del corredor más joven del podio general. Un detalle histórico.
 
@@ -289,7 +289,7 @@ Hernando la miró un momento más. Asintió.
 
 Carmen fue al cuarto.
 
-Hernando se quedó solo en el salón con el televisor mostrando las imágenes del sprint y el fondo del Coliseo y las cámaras del estudio que ya anunciaban el horario del podio de esa tarde. Cuatro horas. El podio era en cuatro horas.
+Hernando se quedó solo en el salón con el televisor mostrando las imágenes del sprint y el fondo del Coliseo y las cámaras del estudio que ya anunciaban el horario del podio de esa tarde. Faltaban casi dos horas.
 
 Tomó el teléfono.
 
@@ -317,7 +317,7 @@ Silencio.
 
 —A las siete de aquí. Las doce de ahí.
 
-—Estaremos despiertos.
+—Acá vamos a estar.
 
 —Ya sé.
 
@@ -341,15 +341,15 @@ La voz de Carmen desde el cuarto:
 
 —¡De nada, mi amor!
 
-Santi no dijo nada. Pero Hernando escuchó algo al teléfono — no palabras, no un sonido preciso. Solo la textura del silencio que tiene alguien que acaba de escuchar la voz de su madre después de veintitrés días fuera y que tiene dieciocho años aunque el Giro d'Italia a veces haga que parezca mayor.
+Santi no dijo nada. Pero Hernando escuchó algo al teléfono — no palabras, no un sonido preciso. Solo la textura del silencio que tiene alguien que acaba de escuchar la voz de su madre después de cinco meses lejos y que tiene dieciocho años aunque el Giro d'Italia a veces haga que parezca mayor.
 
 —Cuídate en el podio —dijo Hernando.
 
 —Sí.
 
-—Buenas noches, Santi.
+—Nos vemos ahorita, Santi.
 
-—Buenas noches, papá.
+—Nos vemos, papá.
 
 Colgaron.
 
@@ -379,11 +379,11 @@ Había algo en eso que Santi no supo formular en ese momento y que no formuló d
 
 ---
 
-*Transmisión Eurosport, 7:04 p.m., etapa 21*
+*Transmisión Eurosport, 12:12 p.m., hora Colombia*
 
 El presentador del podio habló en italiano.
 
-El presentador mencionó a Miguel Ángel López primero — el tercer clasificado subía primero al podio, como mandan los protocolos de las carreras grandes. López subió los tres escalones con esa sonrisa abierta del corredor ecuatoriano que en este Giro había cumplido exactamente lo que le pedían — estar en el podio, ser el ecuatoriano del podio, ser el puente entre Carapaz de hace diez años y el ciclismo latinoamericano que venía.
+El presentador mencionó a Miguel Ángel López primero — el tercer clasificado subía primero al podio, como mandan los protocolos de las carreras grandes. López subió los tres escalones con esa sonrisa abierta del corredor de Pesca, Boyacá, que en este Giro había cumplido exactamente lo que le pedían: estar en el podio. Lo que nadie había previsto era que el escalón de al lado también fuera colombiano.
 
 López recibió el ramo.
 
@@ -415,9 +415,9 @@ No estaba sonriendo. No estaba serio. Tenía una expresión que no era ninguna d
 
 El fotógrafo no supo en el momento que era la foto del Giro 2018.
 
-Lo supo tres días después, cuando la editora de la Gazzetta la eligió para la portada de la edición especial de fin de Giro.
+Lo supo esa misma noche, cuando la editora de la Gazzetta la puso en la edición digital y la reservó para la portada de la edición especial del lunes.
 
-Y fue esa portada — recortada con tijeras de una copia que alguien dejó en una consulta de Roma en algún momento del año siguiente — la que años después aparecería pegada con cinta adhesiva en la primera página del cuaderno de trabajo de una fotógrafa bogotana que en mayo de 2018 estaba terminando su carrera en la Universidad Nacional y que no sabía nada de ciclismo ni tenía ningún motivo para saber nada de ciclismo salvo que la imagen de ese chico mirando hacia algo fuera del encuadre le decía algo que no sabía cómo nombrar.
+Y fue esa portada — recortada con tijeras de un ejemplar atrasado que alguien dejó olvidado en la sala de espera de un laboratorio de fotografía de Bogotá — la que años después aparecería pegada con cinta adhesiva en la primera página del cuaderno de trabajo de una fotógrafa bogotana que en mayo de 2018 estaba terminando su carrera en la Universidad Nacional y que no sabía nada de ciclismo ni tenía ningún motivo para saber nada de ciclismo salvo que la imagen de ese chico mirando hacia algo fuera del encuadre le decía algo que no sabía cómo nombrar.
 
 Mariana Castañeda lo diría así, años después, cuando alguien le preguntara:
 
@@ -429,11 +429,11 @@ El presentador mencionó a Chris Froome.
 
 Froome subió al escalón central.
 
-Medalla. Ramo. Las manos levantadas del ganador, el gesto universal que en el Giro tiene la particularidad del rosa — el rosa de la maglia che il Giro, el color que en los últimos veintiún días había cambiado de hombros cuatro veces y que esta tarde pertenecía definitivamente al hombre del equipo azul en el centro del podio.
+Medalla. Ramo. Las manos levantadas del ganador, el gesto universal que en el Giro tiene la particularidad del rosa — el rosa de la maglia, el color que en los últimos veintiún días había cambiado de hombros cuatro veces y que esta tarde pertenecía definitivamente al hombre del equipo azul en el centro del podio.
 
 La Gazzetta dello Sport tomó fotos del podio: Froome, Reyes, López.
 
-El corredor inglés de treinta y tres años. El colombiano de dieciocho. El ecuatoriano de veinticuatro.
+El británico de treinta y tres años. El colombiano de dieciocho. El colombiano de veinticuatro.
 
 Los tres mirando al frente.
 
@@ -441,15 +441,15 @@ Froome con los ojos bien abiertos y la expresión del ganador que ha ganado tant
 
 Sonó el himno.
 
-God Save the Queen, el himno del Reino Unido, el himno del ganador, tres minutos de música que Santi escuchó de pie en el segundo escalón del podio del Giro d'Italia con el ramo en las manos y el Foro Italico a su alrededor y la luz del atardecer de Roma sobre los tejados de la ciudad.
+God Save the Queen, el himno del Reino Unido, el himno del ganador, un minuto largo de música que Santi escuchó de pie en el segundo escalón del podio del Giro d'Italia con el ramo en las manos y el Foro Italico a su alrededor y la luz del atardecer de Roma sobre los tejados de la ciudad.
 
 No pensó en el himno.
 
-Pensó en Hernando y Carmen en el apartamento de Laureles viendo esto por televisión. En la imagen que ellos estaban viendo: su hijo de pie en el podio de un Grand Tour a dos escalones del ganador, con el maillot blanco de la clasificación de jóvenes, a dieciocho años de San José de la Montaña.
+Pensó en Hernando y Carmen en el apartamento de Laureles viendo esto por televisión. En la imagen que ellos estaban viendo: su hijo de pie en el podio de un Grand Tour a un escalón del ganador, con el maillot blanco de la clasificación de jóvenes, a dieciocho años de San José de la Montaña.
 
 La manera en que Hernando estaría mirando la pantalla. Con esa fijeza. Con las manos sobre las rodillas.
 
-La manera en que Carmen habría elegido la ropa que llevaría para el podio — no el podio de ella, el podio de su hijo, el que iba a ver por televisión a las doce de la noche en Laureles.
+La manera en que Carmen habría elegido la ropa que llevaría para el podio — no el podio de ella, el podio de su hijo, el que iba a ver por televisión a las doce del día en Laureles.
 
 Sonrió.
 
@@ -499,7 +499,7 @@ Fue la respuesta que más veces se citó en los días siguientes. No porque fuer
 
 La periodista de RCN preguntó por el Finestre.
 
-—¿Cuándo cediste en el Jafferau, qué pasó por tu cabeza?
+—Cuando cediste en el Jafferau, ¿qué pasó por tu cabeza?
 
 Santi la miró.
 
@@ -511,11 +511,11 @@ Santi la miró.
 
 Eso era todo. El periodista italiano del Corriere dello Sport esperó su turno y preguntó en inglés, que era el idioma de los periodistas que no tenían intérprete:
 
-—You were the youngest on the podium in thirty years. How does that feel?
+—You're the youngest man ever on this podium. A hundred and nine years. How does that feel?
 
 Santi lo miró.
 
-—Thirty years is a long time —dijo.
+—A hundred and nine years is a long time —dijo.
 
 El periodista esperó.
 
@@ -551,7 +551,7 @@ Lo miró.
 
 —Buena carrera —dijo.
 
-Era lo mismo que había dicho Froome en el pelotón esa mañana, con las mismas palabras exactas. Pero venía de un lugar diferente. Venía de Maurizio Ferretti, que llevaba veintidós años en el ciclismo profesional y que había dicho esas palabras a corredores que ganaron el Tour, que ganaron el Giro, que ganaron la Vuelta, y que esta tarde se las decía a un corredor de dieciocho años que había terminado segundo en su primer Grand Tour y que en este momento estaba sentado al fondo del autobús con el teléfono en el bolsillo mirando Roma por la ventana.
+Era lo mismo que había dicho Froome en el pelotón unas horas antes, con las mismas palabras exactas. Pero venía de un lugar diferente. Venía de Maurizio Ferretti, que llevaba veintidós años en el ciclismo profesional y que había dicho esas palabras a corredores que ganaron el Tour, que ganaron el Giro, que ganaron la Vuelta, y que esta tarde se las decía a un corredor de dieciocho años que había terminado segundo en su primer Grand Tour y que en este momento estaba sentado al fondo del autobús con el teléfono en el bolsillo mirando Roma por la ventana.
 
 —Gracias —dijo Santi.
 
@@ -563,11 +563,11 @@ El autobús arrancó.
 
 ---
 
-*Eurosport España — 11:47 p.m., hora Colombia*
+*Eurosport España — resumen de la jornada, 8:47 p.m., hora Colombia*
 
-En el apartamento de Laureles, el televisor seguía encendido.
+En el apartamento de Laureles, el televisor volvía a estar encendido.
 
-Hernando estaba sentado con la taza del último café de la noche — la cuarta o la quinta, había perdido la cuenta — y Carmen a su lado con la ropa elegida para el podio que había resultado ser el vestido azul oscuro que se ponía en los cumpleaños y que había servido para las dos horas que llevaban viendo la ceremonia y la zona mixta y el resumen de la jornada.
+Hernando estaba sentado con la taza del último café de la noche — la cuarta o la quinta, había perdido la cuenta — y Carmen a su lado con la ropa elegida para el podio que había resultado ser el vestido azul oscuro que se ponía en los cumpleaños y que no se había quitado en toda la tarde.
 
 La pantalla mostraba las imágenes del podio por tercera vez: Froome en el centro, Santi a la derecha, López a la izquierda.
 
@@ -587,7 +587,7 @@ No se lo iba a decir a nadie. No lo iba a escribir. Solo lo sabía, de la manera
 
 Hernando miró el reloj.
 
-Las doce menos trece.
+Las nueve y media.
 
 —Sí —dijo.
 
@@ -599,7 +599,7 @@ Miró la pantalla un momento más — el podio, los tres corredores, el segundo 
 
 Luego apagó.
 
-El apartamento de Laureles a oscuras, con solo la luz de la calle entrando por la persiana, el silencio de Medellín de medianoche, y en algún lugar en el vuelo entre Roma y Medellín que salía a las seis de la mañana del aeropuerto de Fiumicino, su hijo.
+El apartamento de Laureles a oscuras, con solo la luz de la calle entrando por la persiana, el ruido de la calle apagándose de a poco, y al otro lado del mar, en un hotel de Roma donde ya era de madrugada, su hijo.
 
 Fueron a dormir.
 
@@ -607,7 +607,7 @@ Fueron a dormir.
 
 Esa noche, Santi no escribió en el cuaderno.
 
-No porque no hubiera qué escribir — había veintiún días de Grand Tour, trescientas noventa páginas de carrera, el Etna y el Zoncolan y el Finestre y el sterrato y el Jafferau y el podio y la foto y la zona mixta y el bus y Roma por la ventana.
+No porque no hubiera qué escribir — había veintiún días de Grand Tour, tres mil quinientos kilómetros de carrera, el Etna y el Zoncolan y el Finestre y el sterrato y el Jafferau y el podio y la foto y la zona mixta y el bus y Roma por la ventana.
 
 Había demasiado para el cuaderno.
 
@@ -615,7 +615,7 @@ O el cuaderno no era el lugar para lo que había.
 
 Se quedó en la cama del hotel de Roma con el cuaderno cerrado sobre la mesita y los ojos abiertos en el techo, y pensó — o no pensó, porque a veces la mente después de una cosa muy grande hace algo que se parece al pensamiento pero que no tiene la estructura del pensamiento, que es más parecido al reposo de los elementos antes de que se reorganicen en algo reconocible.
 
-Treinta y ocho por ciento esta mañana.
+Treinta y ocho por ciento la mañana anterior.
 
 Y llegó.
 
@@ -629,12 +629,12 @@ Santi lo pensó durante un rato.
 
 Luego cerró los ojos.
 
-Mañana el aeropuerto de Fiumicino. Mañana el vuelo. Mañana, en algún momento de la tarde colombiana, el aeropuerto de Rionegro y el camino a Laureles y el apartamento y sus padres.
+Mañana el aeropuerto de Fiumicino. Bruselas, los médicos y los patrocinadores del equipo, el tren a Waregem. Y al final de todo eso, el seis de junio, el aeropuerto de Rionegro y el camino a Laureles y sus padres.
 
 El médico. La fecha de la operación. Las cosas que tenían nombre aunque el nombre fuera difícil.
 
-Todo eso mañana.
+Todo eso después.
 
 Esta noche, Roma.
 
-Esta noche, el chico de dieciocho años de San José de la Montaña que había terminado segundo en el Giro d'Italia cerró los ojos en el hotel de la Via Veneto y durmió la última noche italiana del verano de 2018 con el silencio de la ciudad antigua afuera y el Coliseo invisible a dos kilómetros, indiferente, de pie desde hacía dos mil años y sin ninguna prisa de ir a ningún sitio.
+Esta noche, el chico de dieciocho años de San José de la Montaña que había terminado segundo en el Giro d'Italia cerró los ojos en el hotel de la Via Veneto y durmió la última noche italiana de aquella primavera con el silencio de la ciudad antigua afuera y el Coliseo invisible a dos kilómetros, indiferente, de pie desde hacía dos mil años y sin ninguna prisa de ir a ningún sitio.

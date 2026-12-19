@@ -5,7 +5,7 @@
 ---
 
 *Vuelta de la Juventud de Colombia 2017. Ocho etapas — Eje Cafetero, Cauca, Valle del Cauca.*
-*Llegadas en alto: Etapa 4, Alto de Miraflores (32 km desde Manizales, últimos 15 km al 6,5%). Etapa 6, CRI Buga (28 km, llano con viento cruzado). Etapa 7 (reina), Alto del Vino (36 km desde Buga: 18 de aproximación + 18 de ascenso puro, pendiente media 6,5%, rampas al 10% en los últimos 4 km, altitud en cima 1.950 m).*
+*Etapas decisivas: Etapa 4, Alto de Miraflores (32 km desde Manizales, últimos 15 km al 6,5%). Etapa 6, CRI Buga (28 km, llano con viento cruzado). Etapa 7 (reina), Alto del Vino (36 km desde Buga: 18 de aproximación + 18 de ascenso puro, pendiente media 6,5%, rampas al 10% en los últimos 4 km, altitud en cima 1.950 m).*
 *Salida: Armenia, primer jueves de abril de 2017.*
 
 ---
@@ -48,7 +48,7 @@ Santi anotó la frase y se quedó mirándola un rato, hasta que las letras dejar
 
 La Vuelta de la Juventud arrancó de Armenia el primer jueves de abril.
 
-Ocho etapas por el Eje Cafetero, el Cauca y el Valle del Cauca, con tres llegadas en alto: el Alto de Miraflores en la cuarta etapa, la contrarreloj de Buga en la sexta, y el Alto del Vino como etapa reina en la séptima. La climatología de la región en abril: calor húmedo en los valles —Armenia, Buga, Palmira—, frío seco en las cimas, lluvia posible en cualquier punto del recorrido y en cualquier momento, la clase de lluvia que en el Eje Cafetero no avisa.
+Ocho etapas por el Eje Cafetero, el Cauca y el Valle del Cauca, con tres días decisivos: el Alto de Miraflores en la cuarta etapa, la contrarreloj de Buga en la sexta, y el Alto del Vino como etapa reina en la séptima. La climatología de la región en abril: calor húmedo en los valles —Armenia, Buga, Palmira—, frío seco en las cimas, lluvia posible en cualquier punto del recorrido y en cualquier momento, la clase de lluvia que en el Eje Cafetero no avisa.
 
 Las tres primeras etapas fueron de transición.
 
@@ -70,11 +70,11 @@ En el kilómetro doce del ascenso, con once corredores en el grupo delantero, R�
 
 Atacó.
 
-No de manera explota-el-pelotón —no tenía intención de ganar la etapa, Mejía había dicho que las tres primeras llegadas en alto eran para datos, no para victorias— sino con una aceleración controlada que forzó a los once a decidir si respondían o no.
+No para reventar el pelotón —no tenía intención de ganar la etapa, Mejía había dicho que Miraflores era para datos, no para victorias— sino con una aceleración controlada que forzó a los once a decidir si respondían o no.
 
 Ríos respondió en cuatro segundos.
 
-Cuatro. Eso era la información que necesitaba: que la reacción era rápida pero no instantánea, que había ventana, que en un puerto más largo esa ventana podía convertirse en diferencia.
+Cuatro. Esa era la información que necesitaba: que la reacción era rápida pero no instantánea, que había ventana, que en un puerto más largo esa ventana podía convertirse en diferencia.
 
 Ganó la etapa de todos modos, sin proponérselo, porque cuando miró atrás en el kilómetro catorce Ríos estaba a ocho metros y los demás a más.
 
@@ -100,15 +100,15 @@ La contrarreloj de Buga fue el problema esperado.
 
 Veintiocho kilómetros en terreno llano con viento cruzado del sur, condiciones que beneficiaban a los especialistas. Ríos recorrió el trayecto en treinta y seis minutos doce segundos. Santi en treinta y siete minutos cuarenta y cuatro. Un minuto y treinta y dos segundos de diferencia que puso a Ríos en el segundo puesto de la general y a Santi en el cuarto, a cuarenta y seis segundos del líder general —un corredor del Valle que había ganado las dos primeras etapas de sprints y que iba a derrumbarse en la montaña, como todos sabían que iba a pasar.
 
-*Contrarreloj: el agujero sigue ahí*, escribió Santi esa noche. *Pero más pequeño que en diciembre. Treinta y siete segundos más pequeño.*
+*Contrarreloj: el agujero sigue ahí*, escribió Santi esa noche. *Y es más hondo de lo que parecía.*
 
-El año anterior, en la Clásica del Café, la diferencia con Ríos había sido de un minuto cuarenta y siete. Ahora era un minuto treinta y dos. Quince segundos de mejora en cuatro meses de trabajo específico. La dirección era correcta.
+En la Clásica del Café, la diferencia con Ríos había sido de quince segundos, y Ospina le había dicho que no se engañara con el quince: la subida del medio le había tapado la mitad del problema. Buga no tenía ninguna subida. Buga era él solo contra el viento y contra el reloj, y la cuenta completa era esa: un minuto y treinta y dos.
 
 Pero en el Puerto de Boyacá, en agosto, la contrarreloj no existía. Lo que existía era la montaña, y Santi se durmió esa noche pensando en eso, en la diferencia entre un crono que se mide en segundos contra el reloj y una subida que se mide en lo que el cuerpo del rival decide darle al otro.
 
 ---
 
-La séptima etapa — el Alto del Vino — salió de Buga un sábado a las ocho de la mañana.
+La séptima etapa — el Alto del Vino — salió de Buga un miércoles a las ocho de la mañana.
 
 Buga amaneció caliente y con el olor a caña de azúcar que la rodeaba por todos lados: los cañaverales del Valle del Cauca llegaban hasta las afueras del pueblo y el primer olor del día era ese, azucarado y un poco pesado, el olor de la agroindustria que definía el paisaje de esa región de Colombia como los cafetales definían el Eje y los cultivos de papa definían Boyacá. El Valle del Cauca era así: generoso en lo verde pero con un verde de industria, organizado, sin la exuberancia caótica de Antioquia.
 
@@ -121,7 +121,7 @@ El estado de la general en la mañana de la séptima etapa:
 3. Corredor de Caldas a 34 segundos
 4. Santi a 46 segundos
 
-Cuarenta y seis segundos. La diferencia con el líder era recuperable en la montaña. La diferencia con Ríos —que era el único que le preocupaba— era de dieciocho segundos. Veintiocho segundos en dieciocho kilómetros de subida era menos de dos segundos por kilómetro: matemáticamente cómodo, estratégicamente exigente.
+Cuarenta y seis segundos. La diferencia con el líder era recuperable en la montaña. La diferencia con Ríos —que era el único que le preocupaba— era de veintiocho segundos. Veintiocho segundos en dieciocho kilómetros de subida era menos de dos segundos por kilómetro: matemáticamente cómodo, estratégicamente exigente.
 
 En la reunión del equipo, Mejía dibujó el perfil:
 
@@ -197,7 +197,7 @@ El gregario de Ríos, todavía presente en la posición dos, marcó el ritmo en 
 
 Santi contó posiciones: el gregario de Ríos, Ríos, un corredor de Santander, un chico del Nariño, el corredor de Antioquia, Santi, y tres más detrás.
 
-Ocho. En nueve kilómetros de llegada.
+Nueve. A nueve kilómetros de la meta.
 
 Mejía en el auricular: —Kilómetro veintisiete. ¿Cómo están las piernas?
 
@@ -241,7 +241,7 @@ Ríos. Un corredor de Antioquia. Santi. Un chico del Huila. Y dos más cuya iden
 
 ---
 
-El kilómetro treinta y tres tenía una recta de trescientos metros desde donde la cima del Alto del Vino era visible por primera vez: una antena de repetidor en lo alto de la montaña, blanca y discreta, que a esa hora tenía niebla en la base y el sol en la punta. Cinco kilómetros. Cuatro si la cima estaba donde parecía. La niebla que empezaba a formarse en los flancos del cerro significaba que el último kilómetro iba a ser más frío y más húmedo que todo lo anterior.
+El kilómetro treinta y tres tenía una recta de trescientos metros desde donde la cima del Alto del Vino era visible por primera vez: una antena de repetidor en lo alto de la montaña, blanca y discreta, que a esa hora tenía niebla en la base y el sol en la punta. Tres kilómetros. Menos, si la cima estaba donde parecía. La niebla que empezaba a formarse en los flancos del cerro significaba que el último kilómetro iba a ser más frío y más húmedo que todo lo anterior.
 
 Santi miró a Ríos.
 
@@ -319,11 +319,11 @@ El cuerpo no se perturbó. El cuerpo había aprendido a ignorar el clima cuando 
 
 El kilómetro treinta y seis al nueve.
 
-Mejía en el auricular: —Ríos a veintisiete metros. Veintidós segundos. Necesitas treinta y uno para la general.
+Mejía en el auricular: —Ríos a ciento diez metros. Veintidós segundos. Necesitas veintiocho para la general.
 
 Veintidós segundos. Un kilómetro.
 
-Santi cambió al piñón doce. Ochenta y seis revoluciones. Trescientos ochenta vatios. La cima visible en la niebla a quinientos metros: la antena que había visto desde la recta del treinta y tres, ahora cercana y ya sin el sol de antes, envuelta en la nube que la tarde había subido desde el Valle.
+Santi bajó un piñón. Ochenta y seis revoluciones. Trescientos ochenta vatios. La cima visible en la niebla a quinientos metros: la antena que había visto desde la recta del treinta y tres, ahora cercana y ya sin el sol de antes, envuelta en la nube que la tarde había subido desde el Valle.
 
 El letrero de meta a trescientos metros.
 
@@ -339,17 +339,17 @@ La línea.
 
 Cruzó en silencio.
 
-No había grito, no había celebración. Solo la línea cruzada y el cuerpo empezando a bajar de las cuatro horas de esfuerzo con esa lentitud particular que tienen los descensos del esfuerzo máximo —graduales, un poco dolorosos al principio cuando el ácido se disuelve, luego esa sensación de vaciamiento que es lo más parecido al alivio que el cuerpo conoce después de un trabajo así.
+No había grito, no había celebración. Solo la línea cruzada y el cuerpo empezando a bajar de la hora y media de esfuerzo con esa lentitud particular que tienen los descensos del esfuerzo máximo —graduales, un poco dolorosos al principio cuando el ácido se disuelve, luego esa sensación de vaciamiento que es lo más parecido al alivio que el cuerpo conoce después de un trabajo así.
 
 Se detuvo. Mantuvo los pies en los pedales. La niebla alrededor. El frío.
 
 Mejía llegó al margen de la meta con el tiempo en la libreta:
 
-—Cincuenta y tres segundos sobre Ríos. General: primero, treinta y cinco segundos sobre el segundo.
+—Cincuenta y tres segundos sobre Ríos. General: primero, veinticinco segundos sobre el segundo.
 
 Primero.
 
-Treinta y cinco segundos.
+Veinticinco segundos.
 
 Santi lo procesó sin decir nada. Tomó el bidón que Mejía le extendió. Bebió. El agua fría después del esfuerzo tenía ese sabor que no es exactamente dulce ni exactamente salado sino algo entre los dos, la hidratación que el cuerpo recibe como una respuesta a una pregunta que llevaba noventa minutos esperando ser contestada.
 
@@ -359,7 +359,9 @@ Ríos se dio media vuelta y caminó hacia su bicicleta sin decir nada más, arra
 
 ---
 
-El podio fue en Manizales, la ciudad donde el año anterior había terminado cuarto.
+La octava etapa, de vuelta a Manizales, fue un paseo vigilado: Ríos lo intentó una vez, en un repecho sin nombre, miró atrás, vio la rueda de Santi y no lo intentó más.
+
+El podio fue en la misma ciudad donde el año anterior había terminado cuarto.
 
 El mismo escenario, la misma arquitectura de tablones y lonas del organizador, pero desde el escalón más alto. Al lado, en el segundo, Ríos tenía la expresión de quien ha corrido bien y no ha podido más y lo sabe.
 

@@ -5,22 +5,22 @@
 ---
 
 *Clásico RCN Juvenil 2016 — Etapa 4 (reina). Neira → Alto de Minas, vertiente de Caldas.*
-*41 km de ascenso puro. Pendiente media 4,2%; cambio de carácter en el km 30 (sube al 6-7%, pico del 9% en un tramo de 200 m); últimos 11 km entre el 7% y el 7,5%. Altitud en cima: 2.352 m.*
+*99 km de aproximación hasta La Pintada y 41 km de ascenso puro. Pendiente media 4,2%; cambio de carácter en el km 30 (sube al 6-7%, pico del 9% en un tramo de 200 m); últimos 11 km entre el 7% y el 7,5%. Altitud en cima: 2.352 m.*
 *140 km totales de etapa. Salida de Neira: 8:45 a.m.*
 
 ---
 
-Cuarenta y un kilómetros desde Neira hasta la cima.
+Cuarenta y un kilómetros desde la orilla del Cauca hasta la cima.
 
-La carretera sale del pueblo por el norte, pasa por el matadero municipal donde a las nueve de la mañana todavía había camiones estacionados, cruza la quebrada por un puente de cemento con la barandilla pintada de amarillo, y empieza a subir. Despacio al principio —el cuatro por ciento honesto, casi cómodo, la clase de pendiente que en las piernas se siente como andar en llano pero que va sumando metros sobre el mar y va cambiando el aire y va cambiando, muy lentamente, el tipo de hombre que hay que ser para seguir pedaleando.
+Antes había otros noventa y nueve, pero esos eran solo el camino. La etapa de verdad empezaba en La Pintada, donde el río va ancho y color de ladrillo entre los mangos y el calor se pega a la cara como un trapo húmedo. La carretera cruza el puente, pasa frente a los puestos de fruta, y empieza a subir. Despacio al principio —el cuatro por ciento honesto, casi cómodo, la clase de pendiente que en las piernas se siente como andar en llano pero que va sumando metros sobre el mar y va cambiando el aire y va cambiando, muy lentamente, el tipo de hombre que hay que ser para seguir pedaleando.
 
-Santi salió de Neira a las ocho con cuarenta y cinco de la mañana con la camiseta azul del Manzana Postobón sub-23 y el dorsal 14 pegado con dos ganchos al pecho. Sus compañeros de equipo iban posicionados en el pelotón según el plan de Arenas: Torres y Ríos Patiño en la delantera para controlar el ritmo las primeras dos horas, Mejía Vargas al lado de Santi en el grupo de cabeza, listo para darle la rueda si la necesitaba.
+Santi salió de Neira a las ocho con cuarenta y cinco de la mañana con la camiseta azul del Manzana Postobón sub-23 y el dorsal 14 pegado con dos ganchos al pecho. Sus compañeros de equipo iban posicionados en el pelotón según el plan de Arenas: Cifuentes y Patiño en la delantera para controlar el ritmo las primeras dos horas, Vargas al lado de Santi en el grupo de cabeza, listo para darle la rueda si la necesitaba.
 
 Ferney Ríos estaba a veintidós metros hacia la derecha, en la camiseta azul de Cundinamarca, con la misma cara tranquila de los tres días anteriores. No había nervios visibles en él. Eso también era información.
 
-El pelotón rodó los primeros veinte kilómetros sin rupturas mayores. La pendiente era suficientemente suave para que el grupo se mantuviera compacto, lo suficientemente exigente para que a las dos horas de pedalear ya se sintiera el peso del esfuerzo acumulado en los muslos. A los lados de la carretera, fincas cafeteras con los cafetos en hileras perfectas, algunas vacas con la indiferencia majestuosa de los animales que han visto pasar muchas cosas sin que ninguna les parezca urgente.
+Hasta el río no pasó nada que valiera la pena anotar: una fuga de tres, la cordillera bajando hacia el calor, los bidones que se vaciaban más rápido de lo previsto. Cruzaron el puente de La Pintada pasadas las once. Y el pelotón rodó los primeros veinte kilómetros de la subida sin rupturas mayores: la pendiente era lo bastante suave para que el grupo se mantuviera compacto y lo bastante exigente para que nadie volviera a hablar. A los lados de la carretera, fincas cafeteras con los cafetos en hileras perfectas, algunas vacas con la indiferencia majestuosa de los animales que han visto pasar muchas cosas sin que ninguna les parezca urgente.
 
-A los veintinueve kilometros, uno de los corredores del Indeportes atacó.
+En el kilómetro veintisiete de la subida, uno de los corredores del Indeportes atacó.
 
 Un ataque de exploración —eso era lo que parecía— para medir cómo respondía el pelotón. El grupo respondió sin esfuerzo. El corredor volvió al grupo.
 
@@ -76,7 +76,7 @@ La curva doble.
 
 Santi atacó.
 
-No con el esfuerzo de quien da todo de golpe —eso era para los sprints finales, para los últimos doscientos metros— sino con el esfuerzo de quien acelera hasta un nivel diferente y lo sostiene. Un escalón: de ciento ochenta vatios a doscientos cuarenta, y ahí. Sostenido. La cadencia subiendo diez rpm, la bicicleta respondiendo, el asfalto pasando más rápido debajo de las ruedas.
+No con el esfuerzo de quien da todo de golpe —eso era para los sprints finales, para los últimos doscientos metros— sino con el esfuerzo de quien acelera hasta un nivel diferente y lo sostiene. Un escalón: de doscientos sesenta vatios a trescientos veinte, y ahí. Sostenido. La cadencia subiendo diez rpm, la bicicleta respondiendo, el asfalto pasando más rápido debajo de las ruedas.
 
 Ríos respondió.
 
@@ -108,7 +108,7 @@ Santi había creado seis metros.
 
 Ríos los cerró pero tardó más.
 
-Ahí estaba: el detalle que la carretera de Neira tardó treinta y siete kilómetros en mostrar.
+Ahí estaba: el detalle que la subida tardó treinta y siete kilómetros en mostrar.
 
 ---
 
@@ -146,13 +146,13 @@ Luego la pendiente hizo lo que hace siempre: negocia con los dos por igual, sin 
 
 Santi tenía un poco más.
 
-La cima del Alto de Minas por la vertiente de Caldas —dos mil trescientos cincuenta y dos metros de altitud, el viento que venía de Antioquia encontrándose con el viento que venía de Caldas en ese punto exacto donde la cordillera decide en qué dirección va el agua— apareció en una recta de cien metros, y Santi la cruzó solo, con un minuto y doce segundos sobre Ferney Ríos.
+La cima del Alto de Minas por la vertiente de Caldas —dos mil trescientos cincuenta y dos metros de altitud, el viento que venía de Antioquia encontrándose con el viento que venía de Caldas en ese punto exacto donde la cordillera decide en qué dirección va el agua— apareció en una recta de cien metros, y Santi la cruzó solo, con doce segundos sobre Ferney Ríos.
 
 Se detuvo. Sacó un pie del pedal.
 
 Respiró.
 
-Abajo, la ladera que bajaba hacia Neira. Arriba, el cielo despejado de julio sobre Antioquia y Caldas y todo lo que estaba entre los dos departamentos.
+Abajo, la ladera que bajaba hacia el Cauca, con el calor quedándose en el fondo como agua estancada. Arriba, el cielo despejado de julio sobre Antioquia y Caldas y todo lo que estaba entre los dos departamentos.
 
 La radio de Arenas:
 
@@ -172,6 +172,6 @@ Ríos llegó a la cima, se detuvo junto a él —el pecho subiendo y bajando rá
 
 —Bien hecho —dijo después, todavía sin aliento.
 
-—Tu también —dijo Santi, y se la estrechó.
+—Tú también —dijo Santi, y se la estrechó.
 
 El viento que se cruzaba en la cima les enfriaba el sudor de la cara mientras los dos seguían ahí, sin soltarse del todo la mano, sin nada más que decirse por ahora.

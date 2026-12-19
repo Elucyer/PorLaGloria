@@ -12,7 +12,7 @@ Las carreras reales se narran con las rutas, etapas, ciudades, puertos y resulta
 ### Clásico RCN Juvenil (versión ficticia)
 - **Estatus**: Ficticio. La carrera real del Clásico RCN es profesional (9-10 etapas). La novela usa una "versión juvenil" como evento institucional departamental.
 - **Regla**: Los detalles internos (4 etapas, ruta Antioquia–Caldas, Alto de Minas por Caldas como etapa reina) son coherentes dentro de la ficción. No deben cambiarse.
-- **Puerto clave**: Alto de Minas por la vertiente de Caldas desde Neira — 41 km, pendiente media 4,2%, tramo final (km 30–41) al 7–8%.
+- **Puerto clave**: Alto de Minas por la vertiente de Caldas desde La Pintada — 41 km, pendiente media 4,2%, tramo final (km 30–41) al 7–8%.
 
 ### Vuelta del Porvenir de Colombia
 - **Año en la novela**: 2017
@@ -75,11 +75,11 @@ Las carreras reales se narran con las rutas, etapas, ciudades, puertos y resulta
 
 | Puerto | Longitud | Altitud cima | Pendiente media | Variante narrativa |
 |--------|----------|--------------|-----------------|---------------------|
-| Alto de Minas por Caldas (desde Neira) | 41 km | 2.352 m | 4,2% (tramo final 7–8%) | Etapa reina Clásico RCN juvenil 2016. NO existe un "Alto de Minas" cercano a Medellín — ver `REFERENCIA_Puertos_Colombia_Medellin.md`. El entrenamiento habitual de Santi es Santa Elena, Boquerón o Las Palmas. |
+| Alto de Minas por Caldas (desde La Pintada) | 41 km | 2.352 m | 4,2% (tramo final 7–8%) | Etapa reina Clásico RCN juvenil 2016. La etapa sale de Neira, con 99 km de aproximación. Es el mismo puerto que Santi sube por la vertiente de Antioquia (salida a Caldas) en salidas largas; su entrenamiento diario es Santa Elena, Boquerón o Las Palmas. |
 | Alto de Palmas (Medellín–Rionegro) | 18 km desde CC San Diego | 2.486 m | 5,7% | Entrenamiento; etapa reina Porvenir Antioqueño |
 | Santa Elena (vía Buenos Aires) | 14 km | 2.550 m | 6,8% | Entrenamiento semanal de Santi |
 | Boquerón (vía Caldas–Amagá) | 9,7 km (punto partida: km 33 vía Caldas) | 2.560 m | 9,2% promedio, tramo máx. 14% | Récord sub-17 de Santi en dic. 2015 |
-| Puerto de Boyacá (desde Muzo) | ~32 km | ~2.800 m | ~7% media | Etapa reina Vuelta del Porvenir 2017 |
+| Puerto de Boyacá (desde Muzo) | 32 km desde los 980 m | 3.280 m | 7,2% media | Etapa reina Vuelta del Porvenir 2017 |
 | Puig Major (Mallorca) | 12,3 km desde Sóller | 1.443 m | 6,1% media | Campo de entrenamiento Élan, marzo 2018 |
 | Passo dello Stelvio | 24 km desde Bormio | 2.758 m | 7,1% media, máx. 14% | Etapa 14 Giro 2018 — punto cumbre del Arco II |
 | Sainte-Foy-Tarentaise | 4,9 km | ~1.550 m | 8,7% media | Final etapa reina Tour de l'Avenir 2017 |

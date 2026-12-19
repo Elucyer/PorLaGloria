@@ -54,7 +54,7 @@ Más tarde esa misma tarde, mientras el pueblo empezaba a desarmar las sillas y 
 
 David Arroyave, que corría ya su quinta temporada como profesional en un equipo europeo de categoría continental, le había escrito esa misma mañana, antes de la recepción en la plaza, un mensaje que Santi leyó recién esa noche, ya de vuelta en Laureles.
 
-*David Arroyave: Te vi ganar el Tour desde un hotel en Bélgica, con el resto de mi equipo. Pensé en el Porvenir 2017, en esos cuatro segundos que me ganaste entonces. Quién hubiera dicho que ibas a llegar tan lejos.*
+*David Arroyave: Te vi ganar el Tour desde un hotel en Bélgica, con el resto de mi equipo. Pensé en el Porvenir 2017, en esos cuatro segundos que te saqué entonces. Quién hubiera dicho que ibas a llegar tan lejos.*
 
 *Santi: Esos cuatro segundos del Porvenir me enseñaron más que cualquier otra carrera de esa época. En parte, te los debo a vos.*
 

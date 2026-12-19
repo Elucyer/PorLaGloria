@@ -41,7 +41,7 @@ La cronología real de Santi, confirmada por lo ya escrito, es:
 | 2017 | ROG-Ljubljana | Amateur. Sin victorias UCI. |
 | 2018 | Ljubljana Gusto Xaurum | Tour del Porvenir (U23). Giro del Friuli 2.2. |
 | 2019 | UAE Team Emirates | Volta ao Algarve (general), Tour de California (general), **Vuelta a España 3.º**, Jeux de la Jeunesse. Debut WorldTour. |
-| 2020 | UAE Team Emirates | Tour de France 1.º real (primero en ganar en debut absoluto desde Laurent Fignon 1983). **En la novela: 2.º, +45" — SANTI gana el Tour 2020** (cap. 118-133; Roglič 3.º). Strade Bianche 3.º. |
+| 2020 | UAE Team Emirates | Tour de France 1.º real (primero en ganar en debut absoluto desde Laurent Fignon 1983). **En la novela: 3.º, +50" — SANTI gana el Tour 2020** (cap. 118-133; Roglič 2.º, +14"). Strade Bianche 3.º. |
 | 2021 | UAE Team Emirates | **Tour de France 1.º** (2 etapas + jóvenes). **Il Lombardia 1.º**. **Liège-Bastogne-Liège 1.º**. Tirreno-Adriatico (general). Flèche Wallonne 1.º. |
 | 2022 | UAE Team Emirates | **Tour de France 2.º** (Vingegaard gana). **Il Lombardia 1.º** (2.º consecutivo). **Strade Bianche 1.º**. Tour des Émirats (general). UAE Tour (general). |
 | 2023 | UAE Team Emirates | **Tour de France 2.º** (Vingegaard gana de nuevo). **Il Lombardia 1.º** (3.º consecutivo). **Tour of Flanders 1.º** (su primer Monumento de clásicas). **Liège-Bastogne-Liège 2.º**. Strade Bianche 2.º. |

@@ -120,7 +120,7 @@ Los tiempos oficiales confirmaron la nueva clasificación general: Pogačar líd
 
 *Cabina de RTVE, análisis post-etapa.*
 
-*— Veintinueve segundos entre Pogačar y Reyes, el hueco más grande de todo el Tour entre estos dos corredores. Pero no nos olvidemos de Evenepoel, que se llevó la crono y recortó terreno a los dos: a cuatro minutos y medio del amarillo, lejos ya de la pelea por el podio, pero todavía corriendo el Tour más sólido de su carrera reciente.*
+*— Veintinueve segundos entre Pogačar y Reyes, el hueco más grande de todo el Tour entre estos dos corredores. Pero no nos olvidemos de Evenepoel, que se llevó la crono y recortó terreno a los dos: a cuatro minutos y medio del amarillo, lejos ya de la pelea por la victoria, pero todavía corriendo el Tour más sólido de su carrera reciente.*
 
 *— Pero hay que ser justos con la lectura: esto no fue una crisis de forma. Fue el costo físico de una lesión conocida, gestionada con una inteligencia que merece reconocimiento, más allá del resultado numérico.*
 

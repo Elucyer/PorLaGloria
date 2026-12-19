@@ -8,7 +8,7 @@
 
 ---
 
-Santi ya conocía la rutina de un túnel de viento —dos semanas en Sion, en enero de 2022, afinando la posición que terminaría perdiendo el Tour por apenas catorce segundos— pero la instalación de Ginebra, contratada esta vez por Rusconi con un presupuesto ampliado tras el cambio de nombre del equipo a MercadoLibre-FCV y la renovación de patrocinio, no se parecía a aquella en casi nada salvo el principio físico que medía: una sala blanca, más grande, con el zumbido constante de ventiladores industriales más potentes que los de Sion, y una bicicleta montada sobre un rodillo conectado a una balanza de fuerza que medía, en tiempo real, cada watt que el aire le robaba al cuerpo. El cambio no era solo de lugar. Rusconi había reservado el doble de horas que en 2022, repartidas en sesiones más largas y más exhaustivas que cualquiera de las de Sion.
+Santi ya conocía la rutina de un túnel de viento —dos semanas en Sion, en enero de 2022, afinando la posición que el año anterior le había costado catorce segundos en la crono de Libourne, y con ellos el Tour— pero la instalación de Ginebra, contratada esta vez por Rusconi con un presupuesto ampliado tras el cambio de nombre del equipo a MercadoLibre-FCV y la renovación de patrocinio, no se parecía a aquella en casi nada salvo el principio físico que medía: una sala blanca, más grande, con el zumbido constante de ventiladores industriales más potentes que los de Sion, y una bicicleta montada sobre un rodillo conectado a una balanza de fuerza que medía, en tiempo real, cada watt que el aire le robaba al cuerpo. El cambio no era solo de lugar. Rusconi había reservado el doble de horas que en 2022, repartidas en sesiones más largas y más exhaustivas que cualquiera de las de Sion.
 
 Rusconi y dos ingenieros de aerodinámica observaban desde una cabina de vidrio, rodeados de monitores con curvas que subían y bajaban según los ajustes de posición.
 
@@ -88,7 +88,7 @@ A la mañana siguiente, antes de la segunda sesión, Rusconi le mostró una grá
 
 — ¿Eso alcanza para no perder otra vez como en 2021?
 
-— En 2021 perdiste por catorce segundos en una crono de treinta y tres kilómetros contra Pogačar —dijo Rusconi—. Con esta mejora de aerodinámica, sumada al trabajo de potencia que vamos a hacer en Sierra Nevada en mayo, en esa misma crono no la perderías. La ganarías por unos seis segundos, según nuestras proyecciones actuales.
+— En 2021 perdiste por catorce segundos en una crono de treinta kilómetros contra Pogačar —dijo Rusconi—. Con esta mejora de aerodinámica, sumada al trabajo de potencia que vamos a hacer en Sierra Nevada en mayo, en esa misma crono no la perderías. La ganarías por unos seis segundos, según nuestras proyecciones actuales.
 
 Santi miró el número un momento largo, sin decir nada, sintiendo algo parecido a un peso aliviado en el pecho —la confirmación, todavía teórica, de que el plan que había aceptado en enero tenía sentido más allá de la fe.
 

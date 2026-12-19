@@ -12,7 +12,7 @@ Los Monumentos no son carreras.
 
 Son otra categoría de cosa que tiene la forma de una carrera — la salida, el pelotón, los kilómetros, la meta — pero que funciona bajo reglas distintas. Un Gran Tour se gana con la consistencia de veintiún días y la capacidad de gestionar el dolor durante tres semanas. Un Monumento se gana con un momento. Un solo momento bien elegido, bien ejecutado, en el kilómetro correcto de la ascensión correcta.
 
-Ferretti lo había dicho la noche anterior, en el hotel de Como con el lago afuera y la luz del octubre lombardo que era la luz específica de las tardes de otoño del norte de Italia — más horizontal que en verano, más larga en las sombras, la calidad de la luz que aparece en los libros de fotografía de ciclismo.
+Ferretti lo había dicho la noche anterior, en el hotel de Bérgamo, con la ciudad vieja encendida arriba en la colina y la luz del octubre lombardo que era la luz específica de las tardes de otoño del norte de Italia — más horizontal que en verano, más larga en las sombras, la calidad de la luz que aparece en los libros de fotografía de ciclismo.
 
 — *Il Lombardia è una gara di intelligenza* — había dicho. El Lombardia es una carrera de inteligencia —. No de fuerza. No de resistencia. De inteligencia. El corredor que gana este Monumento no es necesariamente el más fuerte — es el que entiende cuándo el momento existe y actúa antes de que desaparezca.
 
@@ -36,7 +36,7 @@ La salida fue en Bérgamo a las diez de la mañana del trece de octubre.
 
 Doscientos cincuenta y tres kilómetros.
 
-El pelotón en el primer sector — la Via Veneto de Bérgamo Alta con los arcos del siglo XVI y el adoquín oscuro bajo las ruedas — iba lento, como iban los pelotones en los primeros cuarenta kilómetros de los Monumentos de otoño: con la conciencia de que la carrera real empezaba a ciento cincuenta kilómetros de la salida y que todo lo anterior era el prólogo de lo que importaba.
+El pelotón en el primer sector — la Via Colleoni de la Città Alta con los arcos del siglo XVI y el adoquín oscuro bajo las ruedas — iba lento, como iban los pelotones en los primeros cuarenta kilómetros de los Monumentos de otoño: con la conciencia de que la carrera real empezaba a ciento cincuenta kilómetros de la salida y que todo lo anterior era el prólogo de lo que importaba.
 
 Santi había estudiado el recorrido en la tablet. Conocía cada puerto: la Colma di Sormano con sus rampas del veinticinco por ciento, el Civiglio con sus curvas cerradas, el San Fermo della Battaglia que controlaba el descenso hacia Como. Conocía los kilómetros y los porcentajes y la altitud de cada punto. Lo que no conocía — lo que no se podía conocer desde una tablet — era cómo se sentía estar en ese momento de la carrera con las piernas de ese día.
 
@@ -84,15 +84,15 @@ En el Civiglio iban a importar.
 
 ---
 
-**TELEVISIÓN COLOMBIA — SEÑAL COLOMBIA — 10:23 HORA COLOMBIANA**
+**TELEVISIÓN COLOMBIA — SEÑAL COLOMBIA — 6:52 HORA COLOMBIANA**
 
 *Narrador: "¡Y ahí está nuestro Santi Reyes, en el grupo de los doce, su primer gran Monumento en Europa, el Giro de Lombardia, y está con Nibali, el más grande en estos puertos, está con el campeón del Mundo, está entre los mejores en este octubre lombardo...!"*
 
 Hernando no estaba viendo la televisión.
 
-Era la mañana del trece de octubre en Laureles y Hernando tenía el control semestral el lunes siguiente. No lo dijo. No hizo nada diferente de lo que habría hecho cualquier otra mañana de octubre. Pero Carmen lo conocía demasiado bien para no saber que cuando Hernando estaba quieto de esa manera específica — la quietud del hombre que está procesando algo sin nombrarlo — había algo que no estaba nombrando.
+Era la mañana del trece de octubre en Laureles y Hernando tenía los análisis de sangre del trimestre el lunes siguiente. No lo dijo. No hizo nada diferente de lo que habría hecho cualquier otra mañana de octubre. Pero Carmen lo conocía demasiado bien para no saber que cuando Hernando estaba quieto de esa manera específica — la quietud del hombre que está procesando algo sin nombrarlo — había algo que no estaba nombrando.
 
-Cuando la cobertura del Lombardia apareció en el canal de deportes a las diez, Hernando fue al sofá y la miró.
+Cuando la cobertura del Lombardia apareció en el canal de deportes a las siete, Hernando fue al sofá y la miró.
 
 Carmen le llevó el café.
 
@@ -108,17 +108,17 @@ La rampa salía del pueblo en una curva cerrada a la derecha que ocultaba al cic
 
 Nibali atacó a ochocientos metros del alto.
 
-Atacó de la manera en que atacaba Nibali en los Monumentos: sin anuncio, con la aceleración progresiva del que lleva veinte años corriendo esta carrera y sabe exactamente en qué metro del Civiglio el grupo está más vulnerable.
+Atacó de la manera en que atacaba Nibali en los Monumentos: sin anuncio, con la aceleración progresiva del que lleva quince años corriendo esta carrera y sabe exactamente en qué metro del Civiglio el grupo está más vulnerable.
 
 Tres corredores respondieron.
 
 Santi respondió.
 
-Aguantó cuatrocientos metros. En esos cuatrocientos metros estuvo con los cuatro de adelante, a rueda, con la cadencia que le quedaba disponible: ochenta y uno, luego setenta y nueve, luego la señal del umbral en el cuadro que le dijo que estaba en el borde.
+Aguantó quinientos metros. En esos quinientos metros estuvo con los cuatro de adelante, a rueda, con la cadencia que le quedaba disponible: ochenta y uno, luego setenta y nueve, luego la señal del umbral en el cuadro que le dijo que estaba en el borde.
 
 En el borde, no más allá.
 
-Nibali aceleró de nuevo en el quinientos.
+Nibali aceleró de nuevo.
 
 Santi no pudo responder.
 
@@ -146,17 +146,17 @@ Miró el lago.
 
 Era la primera vez que lo veía desde la bicicleta en movimiento con esas piernas y ese cielo y ese olor a octubre. Lo había visto en videos. Lo había visto en fotos. Pero la diferencia entre ver el lago de Como en una pantalla y verlo desde la bicicleta después de un Monumento con el cuerpo en ese estado específico de los finales de los Monumentos — más definitivo que los finales de etapa, más sin-vuelta-atrás — era la diferencia entre saber que algo existe y conocerlo.
 
-En la zona de firma de autógrafos, mientras los mecánicos guardaban las bicicletas en los furgones, Nibali se acercó. Llevaba la chaqueta del equipo sobre los hombros y esa manera de caminar que tenían los corredores sicilianos después de un Monumento ganado — sin prisa, como si las doscientas treinta kilómetros no le hubieran costado nada, aunque Santi sabía, por haberlo seguido seiscientos metros, que sí le habían costado.
+En la zona de firma de autógrafos, mientras los mecánicos guardaban las bicicletas en los furgones, Nibali se acercó. Llevaba la chaqueta del equipo sobre los hombros y esa manera de caminar que tenían los corredores sicilianos después de un Monumento ganado — sin prisa, como si los doscientos cincuenta y tres kilómetros no le hubieran costado nada, aunque Santi sabía, por haberlo seguido quinientos metros, que sí le habían costado.
 
 — *Diciotto anni* — dijo Nibali. No era una pregunta.
 
 — Sí.
 
-— *Cinquecento metri dietro me al Civiglio.* — Nibali sonrió, apenas, con la comisura izquierda — . A los dieciocho años. Yo a los dieciocho todavía estaba en Mesina pensando si el ciclismo me iba a dar de comer. — Hizo una pausa breve, midiendo las palabras como medía las rampas — . El Civiglio no se aprende en un año. Yo lo subí mal las primeras cinco veces. Vos lo subiste bien la primera.
+— *Cinquecento metri dietro me al Civiglio.* — Nibali sonrió, apenas, con la comisura izquierda — . A los dieciocho años. Yo a los dieciocho todavía estaba en Messina pensando si el ciclismo me iba a dar de comer. — Hizo una pausa breve, midiendo las palabras como medía las rampas — . El Civiglio no se aprende en un año. Yo lo subí mal las primeras cinco veces. Vos lo subiste bien la primera.
 
 — Quinto no es bien.
 
-— *Quinto è cazzate.* — Nibali se rio, un sonido corto, casi privado — . Quinto es el número. Lo que vi fue otra cosa: seiscientos metros a mi rueda en el último puerto de un Monumento, sin haber corrido nunca este Monumento. Eso no es cazzate. Eso es lo que hay debajo del número. — Le puso la mano en el hombro, el mismo gesto que un minuto después iba a repetir Ferretti, como si los dos hombres que más sabían de montañas en esa carretera hubieran llegado, sin hablarlo, a la misma conclusión — . El año que viene, en el Giro, no me vas a ver a seiscientos metros. Me vas a ver a la rueda.
+— *Quinto è una cazzata.* — Nibali se rio, un sonido corto, casi privado — . Quinto es el número. Lo que vi fue otra cosa: quinientos metros a mi rueda en el puerto que decide un Monumento, sin haber corrido nunca este Monumento. Eso no es una cazzata. Eso es lo que hay debajo del número. — Le puso la mano en el hombro, el mismo gesto que un minuto después iba a repetir Ferretti, como si los dos hombres que más sabían de montañas en esa carretera hubieran llegado, sin hablarlo, a la misma conclusión — . El año que viene, en el Giro, no van a ser quinientos metros. Van a ser tres semanas.
 
 Se fue antes de que Santi pudiera responder. Era, Santi entendería más tarde, exactamente el tipo de cosa que decía un corredor que ya no necesitaba demostrar nada y que reconocía, sin envidia, cuándo estaba mirando al que iba a venir después.
 
@@ -184,7 +184,7 @@ El año que viene sabés dónde atacar.
 
 Santi miró el lago de nuevo.
 
-El Civiglio tenía seiscientos metros de respuesta. El año que viene iba a ser el Giro. Y el Civiglio iba a quedar para el siguiente.
+El Civiglio le había dado quinientos metros de respuesta. El año que viene iba a ser el Giro. Y el Civiglio iba a quedar para el siguiente.
 
 ---
 

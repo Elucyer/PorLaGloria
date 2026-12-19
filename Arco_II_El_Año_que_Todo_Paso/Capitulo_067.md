@@ -4,11 +4,13 @@
 
 ---
 
+Tres noches antes del consultorio y de los tres tintos, cuando ninguno de los tres decía en voz alta qué había el jueves, fue Nochebuena.
+
 La víspera de Navidad en Laureles empezaba con el olor.
 
-Llegaba desde la tarde — el natilla que Carmen ponía a hervir a las cuatro con el punto de canela y el papelón que le daba el color oscuro. Llegaba desde los pisos de arriba del edificio y desde las ventanas del vecino de enfrente y desde la panadería de la esquina que en el veinticuatro abría hasta las ocho de la noche vendiendo buñuelos que olían a aceite caliente y queso fresco.
+Llegaba desde la tarde — la natilla que Carmen ponía a hervir a las cuatro con el punto de canela y la panela que le daba el color oscuro. Llegaba desde los otros pisos del edificio y desde las ventanas del vecino de enfrente y desde la panadería de la esquina que en el veinticuatro abría hasta las ocho de la noche vendiendo buñuelos que olían a aceite caliente y queso fresco.
 
-Santi llegó del entrenamiento matinal a las nueve — había salido a las seis y media, sin cronómetro, sin cuadro de datos, por las calles de Laureles subiendo hacia el Alto de Las Palmas por la carretera que conocía desde los doce años. No era el Alto de Minas ni el Boquerón. Era la subida del barrio, la que hacían los aficionados medellinenses los domingos con las bicicletas del rango medio y los grupos de amigos que paraban en el mirador a tomarse la foto con Medellín de fondo.
+Santi había vuelto del entrenamiento a las nueve de la mañana — había salido a las seis y media, sin cronómetro, sin cuadro de datos, por las calles de Laureles subiendo hacia el Alto de Las Palmas por la carretera que conocía desde los doce años. No era el Alto de Minas ni el Boquerón. Era la subida del barrio, la que hacían los aficionados medellinenses los domingos con las bicicletas del rango medio y los grupos de amigos que paraban en el mirador a tomarse la foto con Medellín de fondo.
 
 Santi subió solo. Sin grupos. Sin fotos.
 
@@ -16,7 +18,7 @@ Tardó en reconocerlo un aficionado que bajaba cuando Santi subía — lo recono
 
 Bien.
 
-En la cima, el Valle de Aburrá abajo con Medellín extendida en el fondo del valle — los barrios en las laderas, las torres del centro, el río que cruzaba de norte a sur, el aeropuerto de Olaya Herrera visible como un rectángulo en el centro de la ciudad. El sol de la mañana ya arriba, el fresco de la altitud que en Las Palmas a mil ochocientos metros era el fresco que Santi llevaba en el cuerpo desde San José de la Montaña y que nunca había dejado de reconocer.
+En la cima, el Valle de Aburrá abajo con Medellín extendida en el fondo del valle — los barrios en las laderas, las torres del centro, el río que cruzaba de norte a sur, el aeropuerto de Olaya Herrera visible como un rectángulo en el centro de la ciudad. El sol de la mañana ya arriba, el fresco de la altitud que en Las Palmas, por encima de los dos mil metros, era el fresco que Santi llevaba en el cuerpo desde San José de la Montaña y que nunca había dejado de reconocer.
 
 Se quedó cinco minutos.
 
@@ -26,7 +28,7 @@ Luego bajó.
 
 El veinticuatro a las seis de la tarde el barrio tenía las luces encendidas — las fachadas con las guirnaldas, las ventanas con los pesebres, el ruido de los globos que los niños quemaban en la calle antes de que oscureciera del todo. Desde el apartamento de Laureles se escuchaba la novena del edificio de enfrente — la voz del que leía y las voces del coro respondiendo, con el aguinaldo que Santi conocía desde antes de saber que lo conocía.
 
-Carmen tenía la mesa puesta: el natilla en el centro, los buñuelos en el plato, el aguardiente de una vez al año en los dos vasos — uno para Hernando, uno para Santi, aunque Santi no tomara.
+Carmen tenía la mesa puesta: la natilla en el centro, los buñuelos en el plato, el aguardiente de una vez al año en los dos vasos — uno para Hernando, uno para Santi, aunque Santi no tomara.
 
 — Uno — dijo Hernando, mirando el vaso de Santi.
 
@@ -44,7 +46,7 @@ Lo sostuvo.
 
 Hernando lo pensó.
 
-— La primera Navidad en San José — dijo —. Tenía dieciséis. El papá me dio el vaso y dijo que era tradición.
+— Una Navidad en San José — dijo —. Tenía dieciséis. Mi papá me dio el vaso y dijo que era tradición.
 
 — ¿Y lo era?
 
@@ -52,25 +54,25 @@ Hernando lo pensó.
 
 Santi tomó el aguardiente.
 
-Ardió. Siempre ardía — el ardor específico del aguardiente del Valle, el anisado que subía por el esófago con el calor que en Medellín se sentía como calor añadido al calor y en Waregem en octubre se habría sentido de otra manera.
+Ardió. Siempre ardía — el ardor específico del aguardiente antioqueño, el anisado que subía por el esófago con el calor que en Medellín se sentía como calor añadido al calor y en Waregem en octubre se habría sentido de otra manera.
 
-Carmen trajo el natilla.
+Carmen trajo la natilla.
 
 Se sentaron los tres.
 
-El apartamento olía a canela y a vela de pino y al exterior llegaba el ruido de los globos y la novena del edificio de enfrente y el bus de la ruta 155 en la esquina de la 65 con la 30.
+El apartamento olía a canela y a vela de pino y desde afuera llegaba el ruido de los globos y la novena del edificio de enfrente y el bus de la ruta 155 en la esquina de la 65 con la 30.
 
-Hernando comió el natilla en silencio.
+Hernando comió la natilla en silencio.
 
-Santi comió el natilla en silencio.
+Santi comió la natilla en silencio.
 
-Carmen habló — sobre el vecino del tercer piso que había remodeló el baño, sobre la prima de Hernando que vivía en Bogotá y que había llamado esa tarde, sobre el mercado de Las Palmas que había subido el precio de la fruta en diciembre y que era un abuso pero que qué le hacías.
+Carmen habló — sobre el vecino del tercer piso que había remodelado el baño, sobre la prima de Hernando que vivía en Bogotá y que había llamado esa tarde, sobre la plaza de mercado de La América que había subido el precio de la fruta en diciembre y que era un abuso pero que qué le hacías.
 
 Hernando escuchaba con la atención moderada con que escuchaba las noticias del apartamento — suficiente para responder si hacía falta, insuficiente para dejar de pensar en otras cosas.
 
 Santi escuchaba y miraba el arbolito de plástico.
 
-El arbolito tenía diecisiete años ahora — habían llegado con él desde San José cuando Santi tenía dos, aunque él no lo recordaba porque a los dos años uno no recuerda los arbolitos. Pero Hernando lo había traído envuelto en periódico en el camión de la mudanza y Carmen lo había desenvuelto en el apartamento de Bello y desde entonces había aparecido cada primero de diciembre en el rincón del salón con las mismas decoraciones y las mismas luces y el mismo ángel de plástico dorado en la punta que tenía el ala derecha rota desde cuando Santi tenía nueve años y que nunca habían reparado ni reemplazado.
+El arbolito tenía dieciséis años: lo habían comprado en San José cuando Santi tenía dos, aunque él no lo recordaba porque a los dos años uno no recuerda los arbolitos. Hernando lo había bajado a Bello envuelto en periódico, entre los corotos de la mudanza, y Carmen lo había desenvuelto en la casa del primo, y después en Floresta, y ahora por primera vez en Laureles. Cada primero de diciembre aparecía en el rincón de la sala que tocara, con las mismas decoraciones y las mismas luces y el mismo ángel de plástico dorado en la punta, que tenía el ala derecha rota desde que Santi tenía nueve años y que nunca habían reparado ni reemplazado.
 
 — El ángel — dijo Santi.
 
@@ -88,7 +90,7 @@ Carmen lo miró.
 
 Santi miró el ángel.
 
-Con el ala rota. Diecisiete años en el rincón del salón.
+Con el ala rota. Dieciséis años, cuatro salas.
 
 Hernando vio que lo miraba.
 

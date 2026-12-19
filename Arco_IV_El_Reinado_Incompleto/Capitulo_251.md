@@ -10,7 +10,7 @@
 
 Mariana, Hernando y Carmen llegaron a Tarbes la tarde anterior a la etapa del Tourmalet, después de un vuelo desde Bogotá con escala en Madrid que Carmen había soportado, según su propia confesión, "rezando todo el trayecto, como si eso ayudara con las turbulencias". Era la primera vez que los tres viajaban juntos a Europa para ver correr a Santi en persona, algo que él había prometido el año anterior en París y que, esta vez, finalmente se había concretado.
 
-— No puedo creer que estemos acá —dijo Carmen, abrazando a Santi en el hotel del equipo, con una emoción que llevaba contenida desde el aeropuerto—. Treinta años viéndote por televisión, y esta es la primera vez que te veo correr con mis propios ojos en una carrera así de grande.
+— No puedo creer que estemos acá —dijo Carmen, abrazando a Santi en el hotel del equipo, con una emoción que llevaba contenida desde el aeropuerto—. Siete años viéndote por televisión, y esta es la primera vez que te veo correr con mis propios ojos en una carrera así de grande.
 
 — Espero que valga la pena el viaje —dijo Santi, sonriendo, todavía sintiendo el peso de la responsabilidad de tenerlos ahí, en persona, justo para la etapa más exigente de todo el Tour.
 
@@ -131,7 +131,7 @@ Carmen sonrió, apoyando la cabeza en el hombro de su esposo, mientras afuera la
 
 — Va a buscarnos, seguro —dijo Hernando—. Aunque sea un segundo, en medio del esfuerzo. Lo conozco. Siempre busca a la gente que quiere, en cualquier multitud.
 
-— Estoy nerviosa, Hernando —admitió Carmen—. Más de lo que pensé que iba a estar. Treinta años viéndolo correr por televisión y ahora que lo tengo a un cerro de distancia no sé ni qué hacer con las manos.
+— Estoy nerviosa, Hernando —admitió Carmen—. Más de lo que pensé que iba a estar. Siete años viéndolo correr por televisión y ahora que lo tengo a un cerro de distancia no sé ni qué hacer con las manos.
 
 — Es normal —dijo Hernando, tomándole la mano—. A mí también me tiemblan un poco, si te soy sincero. Es distinto cuando los ves de cerca. El cuerpo no se acostumbra tan fácil.
 
@@ -141,7 +141,7 @@ Hernando se rio bajito y la abrazó un momento más, antes de que ambos, vencido
 
 Sacó el cuaderno de la chaqueta antes de que el sueño lo alcanzara del todo, y escribió una última línea, apenas legible por el cansancio.
 
-*19 de julio de 2024. Tarbes. Mañana, el Tourmalet, en persona, después de treinta años de verlo solo por televisión. Cinco segundos de ventaja. Carmen, nerviosa como en la primera carrera de Santi. Yo también, aunque no lo diga tanto.*
+*19 de julio de 2024. Tarbes. Mañana, el Tourmalet, en persona, después de siete años de verlo solo por televisión. Cinco segundos de ventaja. Carmen, nerviosa como en la primera carrera de Santi. Yo también, aunque no lo diga tanto.*
 
 Cerró el cuaderno, lo guardó de vuelta en el bolsillo, y se quedó mirando el techo de la habitación durante un rato más, antes de que el cansancio del viaje finalmente lo alcanzara.
 

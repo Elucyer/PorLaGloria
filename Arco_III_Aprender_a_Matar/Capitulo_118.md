@@ -68,7 +68,7 @@ El decimocuarto: Jumbo-Visma.
 
 Primož Roglič salió al escenario.
 
-El esloveno de treinta años con la cara del corredor que ha ganado tres Vueltas a España consecutivas y que en el Tour de France ha terminado cuarto y sabe exactamente qué le falta para no terminar cuarto — la misma cara de siempre, la economía de gestos del especialista del cronómetro que en las presentaciones protocolares guarda la energía que otros gastan en el espectáculo.
+El esloveno de treinta años con la cara del corredor que ha ganado la última Vuelta a España y que en el Tour de France ha terminado cuarto y sabe exactamente qué le falta para no terminar cuarto — la misma cara de siempre, la economía de gestos del especialista del cronómetro que en las presentaciones protocolares guarda la energía que otros gastan en el espectáculo.
 
 El público de cinco mil lo reconoció.
 

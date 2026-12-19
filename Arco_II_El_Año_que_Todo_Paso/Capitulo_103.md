@@ -38,11 +38,11 @@ La tercera pregunta: el periodista de *El Colombiano*.
 
 Era la pregunta que sí tenía respuesta.
 
-— Colombia ha tenido siempre los mejores escaladores del mundo — dijo Santi. — Lucho Herrera, Fabio Parra, Nairo. Egan. Bernal ganó el Tour este año. Yo gané el Giro. Y hoy Colombia ganó el Campeonato del Mundo. — Pausa. — Lo que significa para Colombia lo decide Colombia. Yo solo corrí.
+— Colombia ha tenido siempre los mejores escaladores del mundo — dijo Santi. — Lucho Herrera, Fabio Parra, Nairo. Egan ganó el Tour este año. Yo gané el Giro. Y hoy Colombia ganó el Campeonato del Mundo. — Pausa. — Lo que significa para Colombia lo decide Colombia. Yo solo corrí.
 
 ---
 
-La rueda de prensa terminó a las diez de la noche.
+La rueda de prensa terminó a las ocho de la noche.
 
 Víctor Hugo Peña esperaba afuera con el equipo.
 
@@ -94,7 +94,7 @@ Lo miró.
 
 El blanco del maillot con las cinco bandas del arcoíris — azul, rojo, negro, amarillo, verde — que en el jersey del campeón del mundo eran las cinco bandas de los anillos olímpicos adaptados para el ciclismo por el UCI en los años veinte, en el primer campeonato del mundo de la historia del deporte de la bicicleta. Un siglo de esta prenda. Un siglo de corredores que la habían usado durante un año.
 
-Binda. Coppi. Merckx. Hinault. Indurain. Cipollini. Freire. Gilbert.
+Binda. Coppi. Van Steenbergen. Merckx. Hinault. LeMond. Cipollini. Freire. Gilbert.
 
 Y ahora él.
 
@@ -122,7 +122,7 @@ Puso el cuaderno boca abajo.
 
 Carmen entró a la habitación y vio a Hernando durmiendo.
 
-Había dormido desde las nueve — el cuerpo del cuarto ciclo que en las noches después de los días de televisión y café y esfuerzo sostenido necesitaba el descanso que la quimioterapia había aprendido a exigir. Carmen apagó la lámpara de la mesita que Hernando había dejado encendida.
+Había dormido desde las nueve — el cuerpo del cuarto ciclo que en las noches después de los días que empezaban a las cuatro de la mañana necesitaba el descanso que la quimioterapia había aprendido a exigir. Carmen apagó la lámpara de la mesita que Hernando había dejado encendida.
 
 Sobre la mesita: el libro del ferrocarril antioqueño abierto en la página ciento cuarenta y cuatro — la página donde el nombre de Aurelio Reyes aparecía en la lista de trabajadores de la cuadrilla del tramo Girardota-Barbosa del año mil novecientos treinta y uno.
 
@@ -138,7 +138,7 @@ Cerró el libro con cuidado — sin marcar la página, porque Hernando ya sabía
 
 Apagó la luz y se acostó.
 
-En algún punto de la madrugada de Yorkshire, a ocho mil kilómetros de este apartamento, su hijo dormía con el jersey arcoíris del Campeonato del Mundo en la silla de su habitación de hotel.
+En el amanecer de Yorkshire, a ocho mil kilómetros de este apartamento, su hijo dormía con el jersey arcoíris del Campeonato del Mundo en la silla de su habitación de hotel.
 
 Con eso, Carmen también podía dormir.
 
@@ -151,10 +151,10 @@ Era exactamente suficiente.
 *Santiago Reyes Cardona — Campeón del Mundo de Ciclismo en Ruta.*
 *Maillot arcoíris UCI: Santiago Reyes, Colombia.*
 
-*El presidente de Colombia llamó al hotel de Harrogate a las seis de la mañana, hora de Bogotá.*
+*El presidente de Colombia llamó al hotel de Harrogate a las siete de la noche, hora de Bogotá.*
 *El alcalde de Medellín emitió un comunicado.*
-*El alcalde de San José de la Montaña declaró feriado municipal.*
+*El alcalde de San José de la Montaña decretó otro día cívico.*
 
-*Santi Reyes respondió a ninguno de los tres. Estaba durmiendo.*
+*Santi Reyes no respondió a ninguno de los tres. Tenía el teléfono apagado y el jersey en la silla, donde pudiera verlo.*
 
 ---

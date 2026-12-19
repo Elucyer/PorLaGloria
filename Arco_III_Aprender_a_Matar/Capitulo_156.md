@@ -92,7 +92,7 @@ Pero Santi, desde la puerta, vio lo que Hernando hizo cuando llegó al centro de
 
 Carmen siguió de largo. Cruzó la sala hacia el fondo, hacia un comedor con piso de madera vieja y una claraboya pequeña que dejaba caer un cuadro de luz justo sobre donde habría de ir la mesa. Después la cocina —amplia, con una ventana sobre el lavaplatos que daba al patio trasero— y Carmen se detuvo ahí más tiempo que en cualquier otro cuarto, con la mano apoyada en el borde de la encimera, mirando hacia afuera.
 
-El patio era pequeño pero real: tierra, no baldosa. Un muro bajo de ladrillo al fondo, una manguera enrollada que el dueño anterior había dejado olvidada en una esquina, espacio de sobra para las matas que Carmen llevaba treinta años cultivando en materas de plástico sobre la baranda de un balcón que nunca había sido suficiente.
+El patio era pequeño pero real: tierra, no baldosa. Un muro bajo de ladrillo al fondo, una manguera enrollada que el dueño anterior había dejado olvidada en una esquina, espacio de sobra para las matas que Carmen llevaba treinta años cultivando en materas de plástico en patios ajenos y balcones que nunca habían sido suficientes.
 
 — Aquí —dijo Carmen, casi para sí misma—. Aquí sí caben.
 
@@ -134,7 +134,7 @@ El Valle de Aburrá abajo, las luces de los cerros, el bus de la 104 doblando la
 
 — Vos no sabés de matas. Vos las tenés.
 
-— Las tengo vivas hace quince años en ese balcón donde no entra el sol sino media hora al día. Decime que eso no es saber de matas.
+— Las tengo vivas hace quince años, y los últimos tres en ese balcón donde no entra el sol sino media hora al día. Decime que eso no es saber de matas.
 
 Santi, sin decir nada, sintió algo parecido a lo que sentía en la línea de salida de una etapa de montaña: la certeza tranquila de que lo más difícil ya había pasado y que lo que seguía —el resto de la conversación, el resto de la noche, el resto de los próximos veinte años en una casa con patio— iba a resolverse solo, con el ritmo de siempre, con las discusiones de siempre sobre las matas y el aguacate y el perro del quinto piso.
 
@@ -186,4 +186,4 @@ Esto era de ella sola, por esta noche, antes de dormirse.
 
 Carmen cerró los ojos.
 
-Pensó en el patio de tierra, no baldosa, y en dónde iba a quedar la primera mata que llevara —no la más bonita, sino la más vieja, la que había sobrevivido quince años de balcón sin sol— y se durmió pensando en eso, en la tierra, en lo que por fin iba a poder sembrar en lugar de solo cuidar.
+Pensó en el patio de tierra, no baldosa, y en dónde iba a quedar la primera mata que llevara —no la más bonita, sino la más vieja, la que había sobrevivido quince años de materas y un balcón sin sol— y se durmió pensando en eso, en la tierra, en lo que por fin iba a poder sembrar en lugar de solo cuidar.

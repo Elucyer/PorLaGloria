@@ -126,21 +126,21 @@ No el umbral aeróbico de los treinta kilómetros — el anaeróbico. El nivel q
 
 Los splits de los rivales llegaban por el pinganillo.
 
-Rusconi: — Roglič en La Planche, km 2: 6,1 vatios por kilogramo. Fuerte. — Pausa. — Pogačar en La Planche, km 2: 7,2 vatios por kilogramo. Señores... Pogačar está subiendo La Planche al nivel del Col de la Loze.
+Rusconi: — Roglič en La Planche, km 2: 7,4 vatios por kilogramo. El mejor de la subida hasta ahora. — Pausa. — Pogačar en La Planche, km 2: 7,2 vatios por kilogramo. Señores... Pogačar está subiendo La Planche al nivel del Col de la Loze.
 
 7,2 vatios por kilogramo.
 
 El nivel de Pogačar en La Planche des Belles Filles era el nivel del corredor que en el Col de la Loze había respondido en 1,6 segundos los primeros ataques — el corredor que en la crono de la montaña encontraba lo que en la crono del llano no tenía: el escalador puro que en el 8,5% volvía a ser él mismo.
 
-Rusconi: — Santi. Pogačar en la GC virtual: +41 segundos sobre vos. Roglič en la GC virtual: +58 segundos sobre vos. — Pausa. — La ventaja actual de vos en el Tour es de +41" sobre Pogačar y +58" sobre Roglič.
+Rusconi: — Santi. Tu ventaja en la GC virtual: +54 segundos sobre Pogačar. — Pausa. — Sobre Roglič, +22.
 
-Cuarenta y un segundos sobre Pogačar.
+Veintidós segundos sobre Roglič.
 
-El número exacto del modelo.
+Diecinueve menos que el modelo.
 
 Santi subía.
 
-Su propio 7,1 vatios por kilogramo en La Planche — un décimo menos que Pogačar, el décimo que en 5,9 kilómetros era la diferencia que definía si Pogačar ganaba la etapa o no. No el Tour — la etapa.
+Su propio 7,1 vatios por kilogramo en La Planche — una décima menos que Pogačar, tres menos que Roglič, las décimas que en 5,9 kilómetros definían quién ganaba la etapa. No el Tour — la etapa.
 
 ---
 
@@ -150,9 +150,9 @@ Rusconi por el pinganillo, con la voz cambiada: — Santi. Pogačar cruzó la l�
 
 Cincuenta segundos.
 
-Pogačar había terminado — había salido cinco minutos antes y había terminado mientras Santi todavía subía. Había ganado la etapa. Había hecho los treinta kilómetros de llano más rápido de lo proyectado y los seis kilómetros de La Planche a 7,3 vatios por kilogramo. Y aun así: cincuenta segundos.
+Pogačar había terminado — había salido cinco minutos antes y había terminado mientras Santi todavía subía. Tenía el mejor tiempo del día, y solo faltaban por llegar Roglič y Santi. Había hecho los treinta kilómetros de llano más rápido de lo proyectado y los seis kilómetros de La Planche a 7,3 vatios por kilogramo. Y aun así: cincuenta segundos.
 
-En la zona de meta, todavía sin aire, Pogačar miró hacia la pantalla gigante que proyectaba el tiempo provisional de Santi en el kilómetro cuatro. No apartó la vista. La sonrisa del que acababa de ganar la etapa más importante de su carrera se le borró sin que nadie le preguntara nada — el gesto que en él era el opuesto exacto de la victoria, el cálculo silencioso de cuánto le faltaba todavía.
+En la zona de meta, todavía sin aire, Pogačar miró hacia la pantalla gigante que proyectaba el tiempo provisional de Santi en el kilómetro cuatro. No apartó la vista. La sonrisa del que acababa de hacer la mejor crono de su vida se le borró sin que nadie le preguntara nada — el gesto que en él era el opuesto exacto de la victoria, el cálculo silencioso de cuánto le faltaba todavía.
 
 El rango del escenario que Hernando había calculado en el balcón de Laureles — entre once y cuarenta y un segundos, cualquier punto del rango era ganar el Tour. Cincuenta estaba por encima del rango.
 
@@ -164,9 +164,9 @@ No calculó. Pedaleó.
 
 El kilómetro cinco.
 
-En la zona de meta, Roglič había cruzado la línea minutos antes que Pogačar y se había quitado el casco sin esperar el resultado de Santi en la pantalla — el esloveno que en treinta años de carrera había aprendido que mirar el marcador antes de que el rival termine no cambia el número que va a aparecer. Se sentó en el borde del autobús del Jumbo, el sudor todavía cayendo, los ojos en el suelo del asfalto y no en la pantalla gigante. Cuando alguien del equipo le dijo el tiempo provisional de Santi, Roglič solo asintió una vez, sin palabras, y se quedó esperando el número definitivo con la misma cara con la que había esperado los catorce segundos del Col de la Loze.
+En la zona de meta, Roglič cruzó la línea dos minutos y medio después que Pogačar y se quitó el casco sin esperar el resultado de Santi en la pantalla — el esloveno que en treinta años de carrera había aprendido que mirar el marcador antes de que el rival termine no cambia el número que va a aparecer. Se sentó en el borde del autobús del Jumbo, el sudor todavía cayendo, los ojos en el suelo del asfalto y no en la pantalla gigante. Cuando alguien del equipo le dijo el tiempo provisional de Santi, Roglič solo asintió una vez, sin palabras, y se quedó esperando el número definitivo con la misma cara con la que había esperado los catorce segundos del Col de la Loze.
 
-Rusconi: — Roglič cruzó. Tiempo final: 55 minutos y 11 segundos. — Pausa. — Cuarenta y siete segundos más rápido que tu proyección. Tu ventaja sobre Roglič en el Tour: de 1:01 a 14 segundos.
+Rusconi: — Roglič cruzó. Tiempo final: 55 minutos y 11 segundos. Veintiuno mejor que Pogačar. — Pausa. — Cuarenta y siete segundos más rápido que tu proyección. Tu ventaja sobre Roglič en el Tour: de 1:01 a 14 segundos.
 
 Catorce segundos.
 
@@ -253,7 +253,7 @@ Un mensaje.
 
 Una sola palabra.
 
-La misma del Stelvio. La misma del podio de Milán del primer Giro, del podio del segundo Giro.
+La misma del Stelvio. La misma del podio de Roma del primer Giro, del podio de Verona del segundo.
 
 Pero esta vez:
 

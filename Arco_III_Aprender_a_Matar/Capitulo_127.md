@@ -133,7 +133,7 @@ Cuando Santi salía del comedor del hotel con la botella en la mano, Clarke lo a
 
 Santi se detuvo.
 
-— En Waregem — dijo Clarke — en el dos mil dieciocho, te dije que cuando llegaras al Stelvio en tercera semana te acordaras de que era solo una subida.
+— En Waregem — dijo Clarke — en el dos mil dieciocho, te dije que el Stelvio también era solo una subida.
 
 — Me acordé — dijo Santi.
 

@@ -6,11 +6,11 @@
 
 La camioneta llegó un martes.
 
-No era lo que Santi había imaginado cuando su padre le dijo que se mudaban —había imaginado algo más grande, más definitivo, un camión de trasteo con las letras de alguna empresa pintadas en los costados y hombres de overol que cargaban los muebles con esa eficiencia inexpresiva de quienes han vaciado cien casas sin preguntar nada. En cambio llegó una camioneta Nissan prestada por un primo de su madre, con la cabina para tres personas y la platina descubierta donde cargaron lo que cabía: los colchones enrollados y amarrados con cabuya, las cajas de cartón con la ropa y los libros y los pocillos, el televisor envuelto en cobijas, la nevera de pie asegurada con cuerdas al lado derecho para que no cayera en las curvas.
+No era lo que Santi había imaginado cuando su padre le dijo que se mudaban —había imaginado algo más grande, más definitivo, un camión de trasteo con las letras de alguna empresa pintadas en los costados y hombres de overol que cargaban los muebles con esa eficiencia inexpresiva de quienes han vaciado cien casas sin preguntar nada. En cambio llegó una camioneta Nissan prestada por un primo de su madre, con cabina doble y la platina descubierta donde cargaron lo que cabía: los colchones enrollados y amarrados con cabuya, las cajas de cartón con la ropa y los libros y los pocillos, el televisor envuelto en cobijas, la nevera de pie asegurada con cuerdas al lado derecho para que no cayera en las curvas.
 
-La bicicleta de su padre iba sobre todo lo demás, envuelta en plástico.
+Las dos bicicletas iban encima de todo lo demás, envueltas en plástico: la de su padre y la que el vecino nunca había pedido de vuelta.
 
-Santi la miraba desde el andén, con las manos en los bolsillos del buzo, mientras su madre daba instrucciones y su padre cargaba cosas y el primo del que nadie hablaba mucho manejaba fuerte la camioneta para acomodar los últimos espacios. El cielo ese martes era del color que tiene el cielo en San José cuando va a llover pero todavía no ha empezado: un gris suave, casi blanco, con las nubes tan bajas que parecían poder tocarse si uno subía a un árbol.
+Santi las miraba desde el andén, con las manos en los bolsillos del buzo, mientras su madre daba instrucciones y su padre cargaba cosas y el primo, del que nadie hablaba mucho, empujaba con el hombro lo que no quería caber. El cielo ese martes era del color que tiene el cielo en San José cuando va a llover pero todavía no ha empezado: un gris suave, casi blanco, con las nubes tan bajas que parecían poder tocarse si uno subía a un árbol.
 
 Tenía doce años. Era la primera vez en su vida que iba a dejar San José de la Montaña por algo que no fuera un fin de semana.
 
@@ -68,7 +68,7 @@ No dijeron más. Terminaron las gaseosas mirando la calle, donde doña Petra bar
 
 La camioneta salió a las siete de la mañana.
 
-Santi iba en el puesto de la ventana, con la frente apoyada en el vidrio frío. Su madre miraba hacia adelante. Su padre manejaba. El primo dormía con la boca abierta en el centro. Las calles de San José pasaron lentas —la plaza, la iglesia, la tienda de don Elkin donde compraban el pan los domingos— y luego la carretera que sale del pueblo se abrió hacia las montañas y San José quedó atrás.
+Santi iba atrás, contra la ventana, con la frente apoyada en el vidrio frío. Su madre miraba hacia adelante. Su padre manejaba. El primo dormía al lado de Santi con la boca abierta. Las calles de San José pasaron lentas —la plaza, la iglesia, la tienda de don Elkin donde compraban el pan los domingos— y luego la carretera que sale del pueblo se abrió hacia las montañas y San José quedó atrás.
 
 Santi no giró a mirarlo.
 
@@ -76,7 +76,7 @@ No porque no quisiera. Sino porque sabía, con esa sabiduría instintiva que a v
 
 La carretera bajaba entre potreros verdes, con las vacas indiferentes a cada lado, y la niebla de la mañana enredada en los árboles de los bordes. Santi lo fue mirando todo con una atención que no era normal en él —la quebrada que cruzaban por el puente de cemento, el caserío de tres casas y una tienda a mitad de la bajada, la curva donde siempre había una mata de heliconias que florecía rojo intenso contra el verde de todo lo demás. Lo miraba todo como quien hace un inventario. Como quien sabe que esto es lo último.
 
-Ochenta kilómetros después, cuando la autopista empezó a llenarse de señales de Medellín y los apartamentos comenzaron a aparecer a los lados de la vía como dientes apretados, Santi apartó la frente del vidrio.
+Casi tres horas después, cuando la autopista empezó a llenarse de señales de Medellín y los apartamentos comenzaron a aparecer a los lados de la vía como dientes apretados, Santi apartó la frente del vidrio.
 
 Ya estaban en otro mundo.
 
@@ -98,7 +98,7 @@ No era nada parecido a San José.
 
 Pero su padre había dicho que había puertos de montaña cerca. Santa Elena. El Boquerón. Y Santi decidió, en esa cama del cuarto de depósito que olía a cajas viejas, que eso era lo único que necesitaba saber por ahora. La situación en casa del primo era temporal —su padre ya estaba buscando apartamento propio, en pocas semanas estarían instalados de verdad. El resto —el colegio nuevo, los compañeros que no lo conocían, la ciudad que no tenía ninguna de sus geografías familiares— era ruido de fondo.
 
-Lo que importaba estaba afuera de la ciudad, en esas montañas que desde ninguna ventana del apartamento podía ver pero que sabía que estaban ahí, esperándolo, indiferentes y perfectas como todas las montañas que valen la pena.
+Lo que importaba estaba afuera de la ciudad, en esas montañas que desde ninguna ventana de esa casa podía ver pero que sabía que estaban ahí, esperándolo, indiferentes y perfectas como todas las montañas que valen la pena.
 
 Afuera, el perro seguía ladrándole a lo que fuera. Santi cerró los ojos y, antes de dormirse, ya estaba calculando cuántas cuadras habría entre el apartamento nuevo y la primera subida de verdad.
 

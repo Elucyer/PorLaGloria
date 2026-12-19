@@ -244,7 +244,7 @@ Y en los últimos doce minutos: el Stelvio del Giro 2019.
 
 Egan había hablado del Stelvio desde afuera — él no había corrido ese Giro, pero conocía la historia. En el momento en que Egan describió el ataque de Santi en el Stelvio con el padre en la UCI de Medellín, en el apartamento de Girona había un silencio que Julián había tenido la inteligencia de no llenar. Y en ese silencio, Santi había dicho una sola frase:
 
-*Hernando no contestó el teléfono en el podio de Milán porque estaba durmiendo la sedación del hospital. Cuando contestó al día siguiente, lo primero que me preguntó fue por qué había atacado en el kilómetro cuatro del Stelvio en lugar del tres.*
+*Hernando no contestó el teléfono en el podio de Verona porque estaba durmiendo la sedación del hospital. Cuando por fin hablamos, lo primero que me preguntó fue por qué había atacado en el kilómetro dieciséis del Stelvio en lugar del quince.*
 
 El episodio había terminado ahí.
 
@@ -256,7 +256,7 @@ Santi tardó un momento.
 
 *¿Y?*
 
-Hernando: *Egan tiene razón en lo del Stelvio. Pero la pregunta de por qué atacaste en el cuatro y no en el tres sigue sin respuesta.*
+Hernando: *Egan tiene razón en lo del Stelvio. Pero la pregunta de por qué atacaste en el dieciséis y no en el quince sigue sin respuesta.*
 
 Santi cerró el teléfono.
 
@@ -266,7 +266,7 @@ Afuera, la catedral de Santa María marcó las once.
 
 El sonido de la campana sobre los tejados de piedra de Girona, la ciudad vacía del confinamiento, el apartamento de setenta metros cuadrados con el rodillo y el micrófono y el cuaderno y el silencio del mundo que se había parado.
 
-Atacó en el kilómetro cuatro y no en el tres porque en el tres todavía había un corredor belga del Deceuninck a su rueda que en el cuatro había cedido dos metros — dos metros que en el Stelvio al nueve por ciento eran dos metros que no se iban a cerrar si el ataque era el ataque correcto.
+Atacó en el kilómetro dieciséis y no en el quince porque en el quince Roglič todavía colgaba de la rueda de Nibali y en el dieciséis ya había cedido diez metros — diez metros que en el Stelvio al doce por ciento eran dos metros que no se iban a cerrar si el ataque era el ataque correcto.
 
 Pero Hernando ya lo sabía.
 

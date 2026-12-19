@@ -44,7 +44,7 @@ Treinta y cuatro segundos.
 
 El Ézaro había dicho treinta y uno.
 
-La Planche había dicho que el déficit de Santi en el plano antes de la subida final era de cuarenta segundos sobre Roglič.
+La Planche había dicho que el déficit de Santi en el plano antes de la subida final era de treinta y tres segundos con Roglič.
 
 Los números concordaban.
 

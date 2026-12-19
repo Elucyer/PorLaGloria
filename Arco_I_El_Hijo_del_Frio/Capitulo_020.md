@@ -6,7 +6,7 @@
 
 La reunión de planificación del tres de enero duró dos horas y media.
 
-Arenas, Mejía, Ospina, Santi. La oficina del norte de Medellín con el tablero nuevo —alguien había limpiado el del año anterior y empezado uno desde cero, los meses del año escritos en marcador azul, los espacios vacíos que esperaban ser llenados. Mejía había traído impresa la periodización del año completo: una tabla de dieciséis semanas divididas en bloques de cuatro, con colores que indicaban la intensidad de carga, los picos de forma previstos, los períodos de recuperación, el calendario de competencias.
+Arenas, Mejía, Ospina, Santi. La oficina del norte de Medellín con el tablero nuevo —alguien había limpiado el del año anterior y empezado uno desde cero, los meses del año escritos en marcador azul, los espacios vacíos que esperaban ser llenados. Mejía había traído impresa la periodización completa hasta la carrera: una tabla de treinta semanas divididas en bloques, con colores que indicaban la intensidad de carga, los picos de forma previstos, los períodos de recuperación, el calendario de competencias.
 
 El calendario de competencias tenía un círculo rojo en agosto.
 
@@ -26,7 +26,7 @@ El círculo rojo.
 
 —¿Arroyave corre la Porvenir este año? —preguntó.
 
-—Arroyave tiene veinte años. Es su último año en la categoría. —Arenas tomó el bolígrafo—. Y sí. Corre.
+—Corre. Cumple veinte este año y ya dijo que es la última. —Arenas tomó el bolígrafo—. Se va a Europa, con contrato o sin contrato.
 
 —¿Qué más sabemos de él?
 
@@ -88,9 +88,9 @@ Santi no contestó enseguida. Se quedó mirando la pantalla de la tablet, donde 
 
 El catorce de febrero cumplió diecisiete años.
 
-No hubo celebración grande —nunca la había habido en los cumpleaños de Santi, que en Medellín caía en el período lluvioso de febrero, y que su padre siempre marcaba con una cena en la casa, pollo y arroz con coco que era lo que Hernando sabía cocinar bien, y el intento de conversación que tenían los dos cuando estaban solos y el tema era personal.
+No hubo celebración grande —nunca la había habido en los cumpleaños de Santi, que en Medellín caía en el período lluvioso de febrero, y que su padre siempre marcaba con una cena en la casa. Esa noche Carmen salía tarde del turno y les había dejado la receta pegada en la nevera: pollo y arroz con coco, lo único de ella que Hernando se atrevía a cocinar solo. Y mientras la esperaban, el intento de conversación que tenían los dos cuando el tema era personal.
 
-Ese año la cena fue igual. Pero la conversación fue diferente.
+La cena fue la de siempre. La conversación no.
 
 Hernando sirvió los platos. Se sentaron. Afuera llovía.
 
@@ -116,9 +116,9 @@ Hernando comió un momento en silencio.
 
 —¿Lo sentiste en alguna carrera? ¿Ese momento donde ya no tenés lo que necesitás porque lo usaste antes?
 
-Santi pensó en el Línea, en la Vuelta de la Juventud, en los últimos cinco kilómetros donde Arroyave había acelerado y él solo había podido responder durante dos minutos.
+Santi pensó en La Línea, en la Vuelta de la Juventud, en los últimos cinco kilómetros donde Arroyave había acelerado y él solo había podido responder durante dos minutos.
 
-—En el Línea. Los últimos cinco kilómetros del Línea. Le respondí y no aguanté.
+—En La Línea. Los últimos cinco kilómetros. Le respondí y no aguanté.
 
 —¿Por qué crees que no aguantaste?
 
@@ -126,7 +126,7 @@ Santi pensó en el Línea, en la Vuelta de la Juventud, en los últimos cinco ki
 
 —Entonces ya sabés lo que te cuesta no tener paciencia —dijo Hernando—. No tenés que aprenderlo de nuevo. Solo tenés que acordarte de que ya lo sabés.
 
-El ruido de la lluvia en las ventanas del apartamento. El apartamento de Floresta que a esas horas tenía ese olor a comida caliente y lluvia fría que era, sin que Santi lo nombrara, uno de los olores de la infancia.
+El ruido de la lluvia en las ventanas del apartamento. El apartamento de Floresta que a esas horas tenía ese olor a comida caliente y lluvia fría que era, sin que Santi lo nombrara, el olor de la casa.
 
 —Gracias —dijo Santi.
 

@@ -30,7 +30,7 @@ Ferretti y Rusconi llegaron al hospital poco después, habiendo dejado al resto 
 
 Hernando lo miró un momento más, reconociendo algo en la forma en que lo había dicho, antes de extenderle la mano.
 
-— Sos Arroyave, ¿no? —dijo Hernando—. Santi me habló de vos, hace meses. Del Porvenir, de catorce años atrás.
+— Sos Arroyave, ¿no? —dijo Hernando—. Santi me habló de vos, hace meses. Del Porvenir, de hace siete años.
 
 — El mismo —confirmó Arroyave, con una mezcla extraña de orgullo y vergüenza por estar siendo reconocido en esas circunstancias—. Hoy aprendí que cuatro segundos en una carrera de juveniles no es nada, comparado con lo que se siente bajar corriendo un terraplén sin saber si vas a encontrar a alguien con vida.
 

@@ -10,7 +10,7 @@ Lo había subido catorce veces en el año, o quince si contaba el intento de ago
 
 Lo conocía. Y sin embargo el Boquerón no era suyo todavía.
 
-—El récord del club sub-17 es cuarenta y cuatro con quince —había dicho Ospina en octubre, después de que Santi registrara cuarenta y dos minutos y dieciséis segundos en la primera subida cronometrada formal del año—. El récord absoluto lo tiene Mauricio Díaz, de la promoción del noventa y tres. Cuarenta y un minutos exactos.
+—El récord del club sub-17 es cuarenta y dos con cinco —había dicho Ospina en octubre, después de que Santi registrara cuarenta y dos minutos y dieciséis segundos en la primera subida cronometrada formal del año—. El récord absoluto lo tiene Mauricio Díaz, de la promoción del noventa y tres. Cuarenta y un minutos exactos.
 
 —¿Díaz llegó a ser profesional?
 
@@ -92,7 +92,7 @@ El cuerpo respondió como responden los cuerpos bien preparados para el momento 
 
 En el kilómetro seis pasó frente al árbol que usaba como referencia desde hacía meses: un nogal torcido hacia el barranco, con las raíces visibles donde la erosión había descubierto la tierra. Cronómetro: veintitrés minutos y doce segundos.
 
-Para bajar el récord absoluto, necesitaba llegar arriba en cuarenta y uno. Tenía quince kilómetros por hacer —los más duros— y le quedaban diecisiete minutos y cuarenta y ocho segundos para hacerlos.
+Para bajar el récord absoluto, necesitaba llegar arriba en cuarenta y uno. Tenía cinco kilómetros por hacer —los más duros— y le quedaban diecisiete minutos y cuarenta y ocho segundos para hacerlos.
 
 La matemática era clara. La matemática era posible.
 
@@ -132,7 +132,7 @@ Se quedó en la bicicleta, con un pie apoyado en el suelo, mirando el número. L
 
 No era el récord absoluto. El récord absoluto era 41:00. Le faltaban treinta y ocho segundos.
 
-Treinta y ocho segundos en cuarenta y uno minutos de subida es una diferencia pequeña sobre el papel. Sobre el asfalto, esos treinta y ocho segundos representaban todo lo que él no había dado todavía —o todo lo que el Boquerón todavía no le había concedido.
+Treinta y ocho segundos en cuarenta y un minutos de subida es una diferencia pequeña sobre el papel. Sobre el asfalto, esos treinta y ocho segundos representaban todo lo que él no había dado todavía —o todo lo que el Boquerón todavía no le había concedido.
 
 Ospina llegó dos minutos después en el carro.
 

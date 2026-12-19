@@ -10,7 +10,7 @@
 
 A las siete de la mañana del domingo 20 de mayo, cuando Santi bajó a desayunar en el hotel de Tolmezzo, los otros corredores del pelotón que estaban en el mismo comedor lo miraron de una manera diferente.
 
-No era hostilidad. Era reconocimiento — la mirada específica que los ciclistas profesionales dirigen a alguien que hasta hace cuarenta y ocho horas era invisible para ellos y que de repente ha demostrado ser algo que no estaba en el cálculo de nadie. Una mirada que dice: *ya sé quién sos y ya sé que tengo que prestarte atención.*
+No era hostilidad. Era reconocimiento — la mirada específica que los ciclistas profesionales dirigen a alguien que hasta hace diez días era invisible para ellos y que de repente ha demostrado ser algo que no estaba en el cálculo de nadie. Una mirada que dice: *ya sé quién sos y ya sé que tengo que prestarte atención.*
 
 Santi tomó café, comió huevos, dos tostadas con aceite, una pieza de fruta. Lo mismo que cualquier otra mañana. Se sentó solo porque Clarke todavía no había bajado y porque prefería el rincón — ese rincón específico del comedor del hotel donde la luz entraba de costado y no había tráfico de camareros y podía comer sin que nadie pasara detrás de la silla.
 
@@ -24,11 +24,11 @@ Clarke llegó cinco minutos después. Se sentó enfrente. Pidió café, se lo to
 
 —Poco.
 
-—Yo tampoco. —Una pausa—. Cuando veo las bonificaciones de la general en el teléfono antes de dormir me resulta difícil apagar el cerebro.
+—Yo tampoco. —Una pausa—. Cuando miro las diferencias de la general en el teléfono antes de dormir me resulta difícil apagar el cerebro.
 
-—¿Qué decían las bonificaciones?
+—¿Qué decían las diferencias?
 
-—Que estás a dos diez de Yates. Que Froome está a uno cuarenta y cinco. —Clarke lo miró con esa expresión suya de quien dice cosas importantes en el mismo tono que las cosas triviales—. Que si mañana ganas la CRI vas segundo en el Giro.
+—Que estás a uno cincuenta y cuatro de Yates. Que Froome está a trece segundos de vos. —Clarke lo miró con esa expresión suya de quien dice cosas importantes en el mismo tono que las cosas triviales—. Que si el martes ganás la CRI, esto deja de ser una anécdota.
 
 —No voy a ganar la CRI.
 
@@ -92,7 +92,7 @@ Y el pelotón lo rodó a él.
 
 No era paranoia. Era observable y concreto: cuando se movía hacia la derecha, había ruedas que se movían con él. Cuando intentaba avanzar posiciones en las secciones llanas, encontraba corredores que pedaleaban exactamente al ritmo necesario para que no pudiera pasar. En el kilómetro cuarenta, cuando intentó subir hacia la cabeza del grupo en una zona técnica de curvas, dos gregarios de LottoNL-Jumbo se materializaron delante como si hubieran recibido la instrucción tres kilómetros antes.
 
-—Ferretti —dijo por el pinganillo—. Me están marcando desde el cuatro equipos.
+—Ferretti —dijo por el pinganillo—. Me están marcando desde cuatro equipos.
 
 —Lo sé —dijo Ferretti—. Subí por la izquierda en la próxima zona técnica y esperá a que el pelotón se reorganice en el descenso.
 
@@ -124,7 +124,7 @@ Santi pensó en eso un segundo. La diferencia entre los dos tipos de bien era re
 
 Clarke no dijo nada más. Pero Santi lo vio apretar ligeramente el ritmo durante tres pedaladas antes de volver al ritmo de grupo — el equivalente clarke-iano de un gesto de aprobación.
 
-En el kilómetro doce del Mauria, con seis kilómetros para la cima del paso, los gregarios de Sky pusieron el tren al frente. Era una movida táctica — no para romper el grupo en el Mauria, que no era el terreno, sino para agotar a los corredores que venían siguiendo a rueda sin trabajar y que llegaban al pie del Mauria frescos como si no llevaran ciento veinticinco kilómetros en las piernas.
+En el kilómetro doce del Mauria, con seis kilómetros para la cima del paso, los gregarios de Sky pusieron el tren al frente. Era una movida táctica — no para romper el grupo en el Mauria, que no era el terreno, sino para gastarles las piernas a los que venían a rueda sin trabajar, como si no llevaran ya ciento treinta kilómetros encima.
 
 Santi absorbió el ritmo.
 
@@ -132,7 +132,7 @@ Lo absorbió durante cuatro kilómetros — los cuatro kilómetros más duros de
 
 Santi no soltó.
 
-Llegó a la cima del Mauria con el grupo de favoritos — reducido ahora a catorce corredores, con diez más solados en algún punto del ascenso detrás. El descenso fue técnico: dieciséis kilómetros de curvas cerradas y asfalto mojado por la sombra de los picos que el sol de mayo todavía no alcanzaba. Santi descendió en posición, sin tomar riesgos, sin intentar ganar tiempo en el descenso porque el tiempo no se gana en los descensos cuando se puede ganar en la subida siguiente.
+Llegó a la cima del Mauria con el grupo de favoritos — reducido ahora a catorce corredores, con diez más sueltos en algún punto del ascenso detrás. El descenso fue técnico: dieciséis kilómetros de curvas cerradas y asfalto mojado por la sombra de los picos que el sol de mayo todavía no alcanzaba. Santi descendió en posición, sin tomar riesgos, sin intentar ganar tiempo en el descenso porque el tiempo no se gana en los descensos cuando se puede ganar en la subida siguiente.
 
 El valle de Sappada apareció al final del descenso.
 
@@ -140,7 +140,7 @@ Estrecho, montañoso, con el pueblo de Sappada al fondo y la carretera que subí
 
 ---
 
-El grupetto de favoritos que llegó al pie de la subida a Sappada tenía catorce corredores y la tensión específica de los grupos que saben que alguien va a atacar pero no saben cuándo. Yates tenía dos gregarios. Froome tenía uno. Santi no tenía ninguno — Clarke había cedido en el kilómetro quince del Mauria, que era lo esperado y lo correcto.
+El grupo de favoritos que llegó al pie de la subida a Sappada tenía catorce corredores y la tensión específica de los grupos que saben que alguien va a atacar pero no saben cuándo. Yates tenía dos gregarios. Froome tenía uno. Santi no tenía ninguno — Clarke había cedido en el kilómetro quince del Mauria, que era lo esperado y lo correcto.
 
 Estaba solo.
 
@@ -160,7 +160,7 @@ Santi hizo su inventario.
 
 El sistema cardiovascular: alto, en la zona cuatro, sostenible para cuatro kilómetros. La respuesta muscular: clara, sin el retraso que precede al vaciamiento. El glucógeno: estaba ahí, o lo suficiente de él. Las piernas del Zoncolan no habían desaparecido — habían descansado parcialmente en los kilómetros llanos y en el descenso del Mauria y estaban disponibles para ser usadas una vez más.
 
-Eran piernas de dos victorias consecutivas en etapas de montaña.
+Eran las piernas que veinticuatro horas antes habían ganado en el Zoncolan.
 
 Eran también piernas que llevaban dos semanas de Grand Tour. Ese era el cálculo que nadie podía hacer desde fuera y que Santi hacía en tiempo real: ¿cuánto de lo que está disponible es lo que realmente está disponible, y cuánto es lo que el cuerpo presenta como disponible antes de cobrar la factura a tres kilómetros de la meta?
 
@@ -172,7 +172,7 @@ En el kilómetro siete exacto, Santi fue.
 
 ---
 
-No hubo señal. No hubo movimiento previo visible, no hubo el cambio de posición que a veces anuncia el ataque antes de que el ataque ocurra. Simplemente subió la cadencia — dos platos, tres rpm, la diferencia entre seguir y liderar que en los números es pequeña y en la carretera es la diferencia que lo cambia todo.
+No hubo señal. No hubo movimiento previo visible, no hubo el cambio de posición que a veces anuncia el ataque antes de que el ataque ocurra. Simplemente subió la cadencia — un diente menos atrás, tres rpm más, la diferencia entre seguir y liderar que en los números es pequeña y en la carretera es la diferencia que lo cambia todo.
 
 El grupo tardó cuatro segundos en reaccionar.
 
@@ -182,7 +182,7 @@ En los diez segundos siguientes, mientras Yates y Froome intercambiaban la mirad
 
 Nadie fue.
 
-Froome no tenía gregarios. Yates tenía el jersey rosa que defender y la certeza de que si aceleraba ahora para cerrar los veinticinco metros iba a llegar a la cima sin las reservas que podía necesitar mañana en la CRI de Trento. Por una vez, el inglés calculó: era trece etapas de Giro liderando la carrera por instinto puro, atacando cada vez que el cuerpo le pedía atacar, y en algún rincón de la cabeza —el rincón que normalmente perdía la discusión— Yates sabía que ese instinto era exactamente lo que lo había puesto en rosa y exactamente lo que algún día le iba a costar la carrera entera. Hoy ganó el cálculo. Mañana, en otra montaña, no lo iba a hacer. Pinot no era de los que cerraban brechas — era de los que esperaban a que los demás se desgastaran y luego juntaba. Y Santi seguía subiendo.
+Froome no tenía gregarios. Yates tenía el jersey rosa que defender y la certeza de que si aceleraba ahora para cerrar los veinticinco metros iba a llegar a la cima sin las reservas que iba a necesitar el martes en la CRI de Trento. Por una vez, el inglés calculó: llevaba nueve días liderando la carrera por instinto puro, atacando cada vez que el cuerpo le pedía atacar, y en algún rincón de la cabeza —el rincón que normalmente perdía la discusión— Yates sabía que ese instinto era exactamente lo que lo había puesto en rosa y exactamente lo que algún día le iba a costar la carrera entera. Hoy ganó el cálculo. Mañana, en otra montaña, no lo iba a hacer. Pinot no era de los que cerraban brechas — era de los que esperaban a que los demás se desgastaran y luego juntaba. Y Santi seguía subiendo.
 
 Ferretti por el pinganillo:
 
@@ -284,11 +284,11 @@ Carmen sí — un grito corto y agudo que ella misma pareció sorprenderse de ha
 
 Hernando la miraba.
 
-—Dos —dijo Carmen.
+—Tres —dijo Carmen.
 
-—Dos —confirmó Hernando.
+—Tres —confirmó Hernando.
 
-Alguien puso música — vallenato, que era lo que se ponía en San José en las ocasiones que requerían música — y alguien else pidió cervezas aunque eran las diez de la mañana, y el dueño del bar dijo que esas cervezas eran de la casa porque *ese muchacho es de aquí, carajo*, y en el bullicio del bar de San José de la Montaña, Hernando Reyes se quedó mirando la pantalla donde la imagen volvía a reproducir el cruce de línea de su hijo — los dos brazos, el cielo, el sol de los Dolomitas — con esa expresión que los que lo conocían bien habrían reconocido como la de los momentos en que estaba más adentro de sí mismo que hacia afuera.
+Alguien puso música — vallenato, que era lo que se ponía en San José en las ocasiones que requerían música — y alguien más pidió cervezas aunque eran las diez de la mañana, y el dueño del bar dijo que esas cervezas eran de la casa porque *ese muchacho es de aquí, carajo*, y en el bullicio del bar de San José de la Montaña, Hernando Reyes se quedó mirando la pantalla donde la imagen volvía a reproducir el cruce de línea de su hijo — los dos brazos, el cielo, el sol de los Dolomitas — con esa expresión que los que lo conocían bien habrían reconocido como la de los momentos en que estaba más adentro de sí mismo que hacia afuera.
 
 —¿En qué pensás? —dijo Carmen.
 
@@ -306,21 +306,21 @@ La zona mixta de Sappada estaba montada en la explanada de llegada, con el bosqu
 
 Era más pequeña que la del Etna. Más pequeña que la del Zoncolan. Pero había más periodistas.
 
-Eso era lo que había cambiado en dos semanas — la cantidad de periodistas. En el Etna, el interés italiano había sido el de una curiosidad: *il piccolo colombiano*, el chico que ganó una etapa bonita en el volcán. En el Zoncolan, había empezado el reconocimiento: *un talento, quizás*. En Sappada, después del segundo triunfo consecutivo y con el segundo puesto en la general a un minuto veintidós del líder, los periodistas llegaron con otra cosa completamente — llegaron con la pregunta que todo el mundo tenía en la boca y que nadie había formulado todavía directamente.
+Eso era lo que había cambiado en diez días — la cantidad de periodistas. En el Etna, el interés italiano había sido el de una curiosidad: *il piccolo colombiano*, el chico que ganó una etapa bonita en el volcán. En el Zoncolan, había empezado el reconocimiento: *un talento, quizás*. En Sappada, después del segundo triunfo consecutivo y con el segundo puesto en la general a un minuto veintidós del líder, los periodistas llegaron con otra cosa completamente — llegaron con la pregunta que todo el mundo tenía en la boca y que nadie había formulado todavía directamente.
 
 El de la Gazzetta dello Sport llegó primero. No tenía traductora — hablaba un español aprendido con el tiempo suficiente para preguntar lo que necesitaba preguntar.
 
-—Santiago. Dos etapas. Dos victorias. Secondo in classifica. ¿Tú piensas ganar el Giro?
+—Santiago. Dos días. Dos victorias. Secondo in classifica. ¿Tú piensas ganar el Giro?
 
 Santi lo miró.
 
 Era la misma pregunta del Zoncolan. O casi — en el Zoncolan le habían preguntado si creía que *podía* ganar. Ahora le preguntaban si *pensaba* ganar. La diferencia entre las dos preguntas era la distancia entre la posibilidad y la intención.
 
-—Quedan siete etapas —dijo Santi.
+—Quedan seis etapas —dijo Santi.
 
 —Sí, pero—
 
-—Yates es el mejor corredor de esta carrera. Y hay una contrarreloj mañana donde voy a perder tiempo.
+—Yates es el mejor corredor de esta carrera. Y hay una contrarreloj el martes donde voy a perder tiempo.
 
 —¿Cuánto tiempo?
 
@@ -360,7 +360,7 @@ El de Caracol fue el tercero — el mismo periodista del Etna y del Zoncolan, qu
 
 El periodista esperó.
 
-—Mañana hay contrarreloj —dijo Santi—. Voy a perder tiempo. Hay que pensar en eso.
+—El martes hay contrarreloj —dijo Santi—. Voy a perder tiempo. Hay que pensar en eso.
 
 —¿Pero no te permitís disfrutar esto?
 
@@ -374,7 +374,7 @@ Luego sonrió.
 
 —Una última pregunta. ¿Dedicás estas victorias a alguien?
 
-Santi pensó en su padre en el bar de San José de la Montaña. Pensó en su madre con la mano sobre la de Hernando. Pensó en el examen del jueves que todavía no sabía qué iba a decir.
+Santi pensó en su padre frente a un televisor. Pensó en su madre al lado. Pensó en el examen del jueves que todavía no sabía qué iba a decir.
 
 —A las personas que lo saben —dijo. La misma respuesta del Etna.
 
@@ -392,7 +392,7 @@ Los fotógrafos dispararon.
 
 Santi miró.
 
-En algún lugar detrás de esos objetivos — en Medellín, en San José de la Montaña, en el cuarto detrás del taller de La América — había personas que iban a ver esa foto mañana en los medios deportivos. Esa foto ya existía independientemente de todo lo que viniera después.
+En algún lugar detrás de esos objetivos — en Medellín, en San José, en el cuarto detrás del taller de La América — había personas que iban a ver esa foto mañana en los medios deportivos. Esa foto ya existía independientemente de todo lo que viniera después.
 
 Bajó de la tarima.
 
@@ -442,25 +442,29 @@ Silencio de Ospina al otro lado. El silencio de quien está procesando un dato q
 
 —En el cuatro. Cuando el tren de Mitchelton todavía tiraba fuerte y yo no estaba gastando más del setenta por ciento.
 
-—Bien. —Una pausa—. La CRI mañana. Vas a perder tiempo.
+—Bien. —Una pausa—. El martes, la CRI. Vas a perder tiempo.
 
 —Lo sé. ¿Cuánto calculás?
 
-—Treinta y cuatro kilómetros, terreno ondulado, Rovereto — Dennis va a hacer el mejor tiempo, Froome el segundo. Vos... un minuto y algo sobre Froome. Quizás un minuto doce.
+—Treinta y cuatro kilómetros, terreno ondulado. Dennis va a hacer el mejor tiempo, Froome va a andar cerca. Vos... un minuto largo sobre Froome.
 
-—Entonces quedo a un cinco de Yates.
+—Entonces Froome me queda encima.
 
-—Aproximadamente. Y Froome a uno catorce — a nueve segundos de vos en la general.
+—Respirándote en la nuca. Segundos.
 
 Santi escuchó.
 
-—Los Alpes — dijo.
+—Y después los Alpes —dijo.
 
-—Los Alpes —confirmó Ospina—. Prato Nevoso el jueves. El Finestre el viernes.
+—Y después los Alpes —confirmó Ospina—. Prato Nevoso el jueves. El Finestre el viernes.
 
 —Lo sé.
 
-—Dormí bien esta noche, Santi. Los próximos cuatro días van a ser los cuatro días más importantes de tu vida hasta ahora.
+—Mañana descansás. De verdad: las piernas arriba y el teléfono apagado. —Una pausa, distinta de las otras—. Tu papá se fue hoy al pueblo a verte. En el bar de la plaza, con todo el mundo. Me mandó una foto. No se ve nada, se ve la nuca de un señor.
+
+Santi no dijo nada durante un momento.
+
+—Gracias —dijo.
 
 Colgó.
 
@@ -476,4 +480,4 @@ Lo cerró.
 
 Apagó la luz.
 
-El norte de Italia afuera, oscuro, los Alpes en algún lugar al oeste que mañana eran solo una promesa y en cuatro días iban a ser otra cosa completamente.
+El norte de Italia afuera, oscuro, los Alpes en algún lugar al oeste que esa noche eran solo una promesa y en cuatro días iban a ser otra cosa completamente.

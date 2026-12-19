@@ -14,7 +14,7 @@ El cuerpo tenía esa costumbre en los días de etapa de montaña — despertar a
 
 Se despertó y lo supo de inmediato.
 
-No hizo falta levantarse. No hizo falta dar los primeros pasos del día hacia el baño ni bajar las escaleras ni montar en la bicicleta. Bastó con quedarse quieto en la cama de la habitación del hotel de Abbiategrasso, con el techo blanco arriba y la luz gris del amanecer piamontés entrando por la persiana entreabierta, y escuchar lo que los músculos estaban diciendo en ese estado de silencio previo al movimiento en que el cuerpo es más honesto que en cualquier otro momento.
+No hizo falta levantarse. No hizo falta dar los primeros pasos del día hacia el baño ni bajar las escaleras ni montar en la bicicleta. Bastó con quedarse quieto en la cama de la habitación del hotel de Abbiategrasso, con el techo blanco arriba y la luz gris del amanecer lombardo entrando por la persiana entreabierta, y escuchar lo que los músculos estaban diciendo en ese estado de silencio previo al movimiento en que el cuerpo es más honesto que en cualquier otro momento.
 
 Lo que los músculos decían era esto: *seguimos, pero ya no somos los de antes.*
 
@@ -52,7 +52,7 @@ Clarke estudió eso.
 
 —Seguimos —dijo Santi.
 
-Clarke lo miró un momento más. Tenía esa manera — que Santi había aprendido a reconocer en dos semanas de convivencia — de mirar a los corredores como si estuviera leyendo algo que no estaba en la cara sino detrás de ella. Era la manera de mirar de alguien que llevaba trece años en el pelotón y había visto cómo lucía el desgaste antes de que el desgaste se volviera visible para los demás.
+Clarke lo miró un momento más. Tenía esa manera — que Santi había aprendido a reconocer en cinco meses de convivencia — de mirar a los corredores como si estuviera leyendo algo que no estaba en la cara sino detrás de ella. Era la manera de mirar de alguien que llevaba quince años en el pelotón y había visto cómo lucía el desgaste antes de que el desgaste se volviera visible para los demás.
 
 —Prato Nevoso —dijo Clarke.
 
@@ -90,15 +90,15 @@ Se fue.
 
 ---
 
-La reunión del autobús fue a las ocho y cuarto en el parking del hotel de Abbiategrasso, con la llanura piamontesa afuera y el sol ya alto sobre los campos de arroz del Po que se extendían hacia el sur — verde y plano y húmedo, el paisaje más alejado imaginable de los Dolomitas o los Alpes donde esta carrera iba a decidirse.
+La reunión del autobús fue a las ocho y cuarto en el parking del hotel de Abbiategrasso, con la llanura lombarda afuera y el sol ya alto sobre los campos de arroz del Po que se extendían hacia el sur — verde y plano y húmedo, el paisaje más alejado imaginable de los Dolomitas o los Alpes donde esta carrera iba a decidirse.
 
 Duchêne primero.
 
-—Ciento noventa y seis kilómetros. El tramo más largo que queda en la carrera. Los primeros ciento treinta kilómetros son llano piamontés — sin complicaciones de terreno, pero el calor puede ser factor: están anunciando veintiocho grados en el valle para el mediodía, y el Giro en mayo en el Piamonte tiene esa humedad específica que hace que el calor cueste más de lo que cuestan veintiocho grados en condiciones normales. El Col d'Esischie en el kilómetro ciento cuarenta: dieciséis kilómetros al siete por ciento. Es el puerto donde la carrera va a romperse por primera vez — donde van a quedarse los que no llegan al pie de Prato Nevoso. —Pausa—. Prato Nevoso: quince kilómetros al seis y medio. Perfil relativamente regular con dos rampas al diez en los kilómetros once y doce. La llegada está a mil cuatrocientos ochenta metros.
+—Ciento noventa y seis kilómetros. Los primeros ciento treinta kilómetros son llano piamontés — sin complicaciones de terreno, pero el calor puede ser factor: están anunciando veintiocho grados en el valle para el mediodía, y el Giro en mayo en el Piamonte tiene esa humedad específica que hace que el calor cueste más de lo que cuestan veintiocho grados en condiciones normales. El Col d'Esischie en el kilómetro ciento cuarenta: dieciséis kilómetros al siete por ciento. Es el puerto donde la carrera va a romperse por primera vez — donde van a quedarse los que no llegan al pie de Prato Nevoso. —Pausa—. Prato Nevoso: quince kilómetros al seis y medio. Perfil relativamente regular con dos rampas al diez en los kilómetros once y doce. La llegada está a mil cuatrocientos ochenta metros.
 
 Se sentó.
 
-Ferretti se puso de pie. Esta vez no tenía hojas. Estaba de pie con las manos en los bolsillos del pantalón y miraba al grupo con esa calma específica de los directores que han visto suficientes Girod'Italia para saber que el exceso de información antes de los días grandes es ruido.
+Ferretti se puso de pie. Esta vez no tenía hojas. Estaba de pie con las manos en los bolsillos del pantalón y miraba al grupo con esa calma específica de los directores que han visto suficientes Giros para saber que el exceso de información antes de los días grandes es ruido.
 
 —Santi —dijo.
 
@@ -128,9 +128,9 @@ El autobús arrancó en silencio.
 
 ---
 
-*Eurosport España — 8:53 a.m., hora Colombia*
+*Eurosport España — 8:04 a.m., hora Colombia*
 
-En el apartamento de Laureles, Carmen Cardona encendió el televisor a las nueve menos diez porque Hernando le había dicho que hoy empezaban a emitir la cobertura antes de lo habitual — ciento noventa y seis kilómetros y la organización había adelantado la neutralización para terminar con luz.
+En el apartamento de Laureles, Carmen Cardona encendió el televisor a las ocho en punto porque Hernando le había dicho que a esa hora la carrera iba a estar llegando por fin a las montañas.
 
 Hernando tardó en salir del cuarto.
 
@@ -144,13 +144,13 @@ Carmen lo miró.
 
 —¿Y?
 
-Hernando se sentó en el sofá. Miró la pantalla donde la señal ya mostraba el pelotón neutralizado saliendo de Abbiategrasso con los coches de escolta.
+Hernando se sentó en el sofá. Miró la pantalla donde la señal ya mostraba el pelotón cruzando la llanura en un solo bloque, con los coches detrás.
 
-—Esta noche le cuento a Santi —dijo.
+—Cuando allá sea de noche le cuento a Santi —dijo.
 
 —Hernando—
 
-—Esta noche. Después de la etapa.
+—De noche. Después de la etapa.
 
 Carmen lo miró durante un momento. Luego se sentó a su lado. No dijo nada más. Puso el café sobre la mesita y miró la pantalla donde, en algún punto del pelotón de ciento sesenta y dos corredores que rodaban por la llanura piamontesa, estaba su hijo.
 
@@ -166,7 +166,7 @@ Esa era la palabra — gestionar. No correr. No competir. Gestionar la cuenta qu
 
 Era el tipo de cálculo que los ciclistas jóvenes hacen mal durante años.
 
-Lo habían hecho mal Santi mismo en las primeras temporadas en La América — habían salido demasiado fuerte en la primera hora de los entrenos largos y habían llegado al Alto de Minas con piernas de kilómetro setenta en vez de piernas de kilómetro uno, y Ospina había estado en el pie del alto con el cronómetro y la misma frase: *el problema no fue el alto, fue los cincuenta kilómetros antes del alto.*
+Santi mismo lo había hecho mal en las primeras temporadas en La América — había salido demasiado fuerte en la primera hora de los entrenos largos y había llegado al Alto de Minas con piernas de kilómetro setenta en vez de piernas de kilómetro uno, y Ospina había estado en el pie del alto con el cronómetro y la misma frase: *el problema no fue el alto, fue los cincuenta kilómetros antes del alto.*
 
 Hoy no eran cincuenta kilómetros antes del alto.
 
@@ -202,7 +202,7 @@ Clarke asintió. Pedaló en silencio durante un kilómetro.
 
 ---
 
-El Col d'Esischie apareció en el kilómetro ciento cuarenta con la puntualidad de un aviso que llevaba dos horas siendo una promesa en el horizonte: las cimas de los Alpes Ligures al sur, primero difuminadas en la neblina de calor del mediodía y luego más precisas, más presentes, con la carretera que comenzaba a subir desde el pueblo de Murazzano con esa inclinación inicial suave que engaña durante los primeros dos kilómetros antes de mostrarse en su carácter real.
+El Col d'Esischie apareció en el kilómetro ciento cuarenta con la puntualidad de un aviso que llevaba dos horas siendo una promesa en el horizonte: las cimas de los Alpes al oeste, primero difuminadas en la neblina de calor del mediodía y luego más precisas, más presentes, con la carretera que comenzaba a subir desde el pueblo de Pradleves con esa inclinación inicial suave que engaña durante los primeros dos kilómetros antes de mostrarse en su carácter real.
 
 Dieciséis kilómetros al siete por ciento.
 
@@ -222,7 +222,7 @@ En el kilómetro siete, cuando la inclinación subió al nueve en una rampa larg
 
 Yates estaba en el grupo.
 
-Santi lo miró desde atrás — la posición de Yates, la manera en que tenía los hombros. Era un observación que había hecho inconscientemente en las últimas dos semanas: cada vez que pasaba a cierta distancia de Yates en una subida, miraba los hombros. No las piernas — las piernas de un ciclista profesional son difíciles de leer desde fuera. Pero los hombros dicen cosas. Cuando un corredor empieza a acusar el esfuerzo, los hombros suben ligeramente, los trapecios se activan como apoyo, el torso pierde la quietud característica del escalador que va bien.
+Santi lo miró desde atrás — la posición de Yates, la manera en que tenía los hombros. Era una observación que había hecho inconscientemente en las últimas dos semanas: cada vez que pasaba a cierta distancia de Yates en una subida, miraba los hombros. No las piernas — las piernas de un ciclista profesional son difíciles de leer desde fuera. Pero los hombros dicen cosas. Cuando un corredor empieza a acusar el esfuerzo, los hombros suben ligeramente, los trapecios se activan como apoyo, el torso pierde la quietud característica del escalador que va bien.
 
 Los hombros de Yates estaban ligeramente altos.
 
@@ -252,7 +252,7 @@ Llegaron al pie de Prato Nevoso.
 
 ---
 
-*Señal internacional — Eurosport España, 3:41 de la tarde (hora Colombia)*
+*Señal internacional — Eurosport España, 9:32 de la mañana (hora Colombia)*
 
 —El grupo de favoritos llega al pie de Prato Nevoso con nueve corredores, Riccardo. Yates con el jersey rosa. Froome con dos gregarios. Y Santiago Reyes, que en esta segunda semana del Giro se ha convertido en el hombre del que todos hablan.
 
@@ -260,7 +260,7 @@ Llegaron al pie de Prato Nevoso.
 
 En el sofá de Laureles, Carmen miró a Hernando.
 
-Hernando tenía los ojos fijos en la pantalla. No había dicho nada desde la mención del médico esa mañana. Carmen había aprendido — en los años que llevaba conociendo a Hernando Reyes — que había momentos en que la mejor manera de acompañar a un hombre así era exactamente esto: estar al lado sin exigirle palabras que todavía no tenían forma.
+Hernando tenía los ojos fijos en la pantalla. No había dicho nada desde la llamada del médico. Carmen había aprendido — en los años que llevaba conociendo a Hernando Reyes — que había momentos en que la mejor manera de acompañar a un hombre así era exactamente esto: estar al lado sin exigirle palabras que todavía no tenían forma.
 
 Le puso la mano en el brazo.
 
@@ -320,7 +320,7 @@ Pinot respondió. Tardó dos segundos y respondió.
 
 Santi respondió.
 
-Tardó menos que Pinot — no porque estuviera más fresco sino porque sabía, con la certeza de quien lleva dos semanas leyendo el ritmo de Froome en todas las subidas del Giro, que el ventana para responder era de tres segundos y no de cinco.
+Tardó menos que Pinot — no porque estuviera más fresco sino porque sabía, con la certeza de quien lleva dos semanas leyendo el ritmo de Froome en todas las subidas del Giro, que la ventana para responder era de tres segundos y no de cinco.
 
 Yates no respondió.
 
@@ -344,7 +344,7 @@ Siguió a Froome.
 
 Los últimos tres kilómetros de Prato Nevoso con Froome fueron los tres kilómetros más difíciles que Santi había corrido hasta ese momento en su vida.
 
-No por el porcentaje — el diez del kilómetro once era manejable en frío, era un número que Santi había subido cien veces en el Alto de Minas sin pensarlo. Era manejable en el kilómetro uno. En el kilómetro trece de una Grand Tour con el cuerpo al sesenta y cuatro por ciento de lo que había sido dos semanas antes, el diez por ciento era algo completamente diferente.
+No por el porcentaje — el diez del kilómetro once era manejable en frío, era un número que Santi había subido cien veces en el Alto de Minas sin pensarlo. Era manejable en el kilómetro uno. En el kilómetro trece de Prato Nevoso, después de dieciocho días, con el cuerpo al sesenta y cuatro por ciento de lo que había sido dos semanas antes, el diez por ciento era algo completamente diferente.
 
 Froome pedaleaba.
 
@@ -384,7 +384,7 @@ Siguió pedaleando.
 
 ---
 
-Froome cruzó la línea primero.
+La etapa la había ganado hacía rato un fugado que a nadie en ese grupo le importaba. De los que corrían el Giro, Froome cruzó la línea primero.
 
 Santi cruzó cuatro segundos después.
 
@@ -414,15 +414,15 @@ Ferretti tardó un segundo.
 
 Santi no dijo nada.
 
-Esos números — primero, cinco segundos, treinta y ocho — eran los números que decían que a cuarenta y ocho horas del final de los Alpes, con el Colle delle Finestre mañana y el Jafferau al final, Santiago Reyes Cardona, de San José de la Montaña, Antioquia, Colombia, era el virtual portador de la maglia rosa del Giro d'Italia 2018.
+Esos números — primero, cinco segundos, treinta y ocho — eran los números que decían que a cuarenta y ocho horas del final de los Alpes, con el Colle delle Finestre mañana y el Jafferau al final, Santiago Reyes Cardona, de San José de la Montaña, Antioquia, Colombia, era el nuevo portador de la maglia rosa del Giro d'Italia 2018.
 
 ---
 
-*Transmisión Eurosport, 5:12 p.m., etapa 18*
+*Transmisión Eurosport, 10:12 a.m., hora Colombia*
 
-—¡¡REYES LIDERA EL GIRO!! ¡¡Con cinco segundos sobre Froome y treinta y ocho sobre el colapsado Yates, el colombiano de dieciocho años es el virtual líder de la clasificación general del Giro d'Italia 2018!! Riccardo, ¿estamos viendo lo que creemos que estamos viendo?
+—¡¡REYES LIDERA EL GIRO!! ¡¡Con cinco segundos sobre Froome y treinta y ocho sobre el colapsado Yates, el colombiano de dieciocho años es el líder de la clasificación general del Giro d'Italia 2018!! Riccardo, ¿estamos viendo lo que creemos que estamos viendo?
 
-—Lo estamos viendo, Fernando. Y lo que hace más extraordinario esto — si cabe algo más extraordinario — es que este corredor lleva diciséis días de Giro, ha ganado tres etapas de montaña, y hoy no ha atacado en solitario sino que ha seguido a Froome durante tres kilómetros con el cuerpo que ya muestra el desgaste de una Gran Vuelta. No era el Reyes del Zoncolan. Era algo diferente. Era el Reyes que sigue cuando ya no tiene el mismo filo. Eso, en cierto modo, dice más.
+—Lo estamos viendo, Fernando. Y lo que hace más extraordinario esto — si cabe algo más extraordinario — es que este corredor lleva dieciocho etapas de Giro, ha ganado tres etapas de montaña, y hoy no ha atacado en solitario sino que ha seguido a Froome durante tres kilómetros con el cuerpo que ya muestra el desgaste de una Gran Vuelta. No era el Reyes del Zoncolan. Era algo diferente. Era el Reyes que sigue cuando ya no tiene el mismo filo. Eso, en cierto modo, dice más.
 
 En el apartamento de Laureles, Carmen Cardona lloraba en silencio.
 
@@ -436,25 +436,25 @@ Hernando tenía la mandíbula apretada y los ojos secos y la mano de Carmen cubi
 
 —Sí —dijo Hernando.
 
-—¿Cuándo le contás?
+—¿Y lo otro?
 
-—Esta noche —dijo Hernando—. Después de que descanse.
+—Más tarde —dijo Hernando—. Dejalo tener esto unas horas.
 
 ---
 
-La ceremonia de la maglia rosa fue esa noche, en el comedor del hotel de Mondovì donde el equipo cenó pasta y pollo y ensalada en el silencio tranquilo de los grupos que han tenido un día muy grande y no necesitan hablar sobre él porque ya ocurrió.
+En el podio de Prato Nevoso se la habían puesto deprisa, con el frío entrando por la cremallera abierta y los fotógrafos pidiéndole que mirara a la izquierda. Santi no recordaba casi nada. La ceremonia de verdad fue esa noche, en el comedor del hotel de Mondovì donde el equipo cenó pasta y pollo y ensalada en el silencio tranquilo de los grupos que han tenido un día muy grande y no necesitan hablar sobre él porque ya ocurrió.
 
 Al final de la cena, cuando los platos estaban retirados y quedaba solo el agua y el café, Ferretti hizo una señal al mecánico que estaba de pie en la puerta del comedor. El mecánico fue al pasillo y volvió con algo doblado sobre el brazo.
 
 Lo puso sobre la mesa frente a Santi.
 
-Era el jersey rosa.
+Era el jersey rosa. No el de las fotos: el de correr. El del día siguiente, con su número ya puesto.
 
 *Maglia rosa.* La tela del Giro d'Italia — el rosa Gazzetta que lleva ese nombre porque era el color del papel donde se imprimía el periódico deportivo que fundó la carrera en 1909, el mismo rosa que había cubierto los hombros de Coppi y de Merckx y de Induráin y de Pantani.
 
 Santi lo miró un momento.
 
-Lo tomó con las dos manos — ese peso ligero de la tela técnica, el rosa más vivo de cerca que en la pantalla del televisor, el logo del Giro en el pecho y la publicidad del sponsor en las mangas y el cuello con el cierre que era exactamente igual al del maillot blanco que había llevado durante dieciocho días.
+Lo tomó con las dos manos — ese peso ligero de la tela técnica, el rosa más vivo de cerca que en la pantalla del televisor, el logo del Giro en el pecho y la publicidad del sponsor en las mangas y el cuello con el cierre que era exactamente igual al de todos los maillots que había llevado en dieciocho días.
 
 Lo sostuvo.
 
@@ -488,7 +488,7 @@ Luego sonó el teléfono.
 
 Era Hernando.
 
-No era la hora habitual. Pero Santi sabía por qué llamaba — sabía desde las siete de la mañana, desde que había calculado que el examen era el jueves y el jueves era hoy, que esta llamada iba a llegar.
+Era la hora habitual. No era una llamada habitual. Santi sabía por qué llamaba — sabía desde las siete de la mañana, desde que había calculado que el examen era el jueves y el jueves era hoy, que esta llamada iba a llegar.
 
 Respondió.
 
@@ -516,7 +516,7 @@ Hernando tardó dos segundos. El tipo de dos segundos que no son duda sino prepa
 
 Santi escuchó.
 
-El jersey rosa en la silla. El jersey rosa y la voz de su padre diciendo *cáncer* y *operar* y *pronóstico razonable* en la misma llamada, en la misma noche, en el mismo universo donde a mil metros de altura en los Alpes Ligures un corredor de dieciocho años era el virtual líder del Giro d'Italia.
+El jersey rosa en la silla. El jersey rosa y la voz de su padre diciendo *cáncer* y *operar* y *pronóstico razonable* en la misma llamada, en la misma noche, en el mismo universo donde, al pie de los Alpes, un corredor de dieciocho años era el líder del Giro d'Italia.
 
 —¿Cuándo es la operación? —dijo Santi.
 
@@ -532,7 +532,7 @@ El jersey rosa en la silla. El jersey rosa y la voz de su padre diciendo *cánce
 
 —¿Vos estás bien?
 
-El silencio del otro lado tenía esa textura que Santi había aprendido a leer en dos años de llamadas desde Europa — el silencio de Hernando cuando le hacían una pregunta cuya respuesta requería más que una sola palabra.
+El silencio del otro lado tenía esa textura que Santi había aprendido a leer en cinco meses de llamadas desde Europa — el silencio de Hernando cuando le hacían una pregunta cuya respuesta requería más que una sola palabra.
 
 —Estoy —dijo Hernando. No *estoy bien*. Solo *estoy*.
 
@@ -576,7 +576,7 @@ Cerró la aplicación.
 
 Abrió el cuaderno.
 
-*Etapa 18. Prato Nevoso. 2º (con Froome). +1:43 sobre Yates. GC: 1º. Froome 2º +0:05. Yates 3º +0:38.*
+*Etapa 18. Prato Nevoso. Con Froome, a 4 segundos. +1:43 sobre Yates. GC: 1º. Froome 2º +0:05. Yates 3º +0:38.*
 
 *Piernas: al sesenta y cuatro. Cuerpo: acumulando.*
 

@@ -44,7 +44,7 @@ Sin atacar. Sin intentar nada. El corredor de GC que en las etapas de sprint cus
 
 Pero observó.
 
-Pogačar estaba en la carrera con cuatro corredores del UAE — el gregario italiano, el asistente de montaña eslovaco, el rodador belga que en el llano ponía el tren. El equipo completo del subcampeón del Tour para una carrera de preparación. Lo que eso decía sobre cómo Pogačar tomaba el Tirreno-Adriatico: no como preparación, sino como objetivo.
+Pogačar estaba en la carrera con cuatro corredores del UAE — el gregario italiano, el asistente de montaña eslovaco, el rodador belga que en el llano ponía el tren. El equipo completo del tercero del Tour para una carrera de preparación. Lo que eso decía sobre cómo Pogačar tomaba el Tirreno-Adriatico: no como preparación, sino como objetivo.
 
 Santi lo registró.
 
@@ -244,7 +244,7 @@ Pogačar siguió incrementando.
 
 Santi lo medía por el tiempo, no por la distancia: el hueco hacía que la rueda de Pogačar tardara ya casi un segundo entero en aparecer en el borde de su visión, en el metro doscientos del tramo al once.
 
-El esloveno que en el Prati di Tivo en el metro doscientos de los últimos tres kilómetros abría sobre Santi con el tipo de incremento que en el Tour de Francia había usado para ganar la contrarreloj de La Planche des Belles Filles en el último día y que aquí, en un puerto de los Apeninos en marzo, usaba para abrirse en la montaña porque la estrategia de Pogačar para el ciclismo de 2021 era simple y demoledora: ganar en la montaña y ganar en la crono, no dar el margen que Santi necesitaba para remontar.
+El esloveno que en el Prati di Tivo en el metro doscientos de los últimos tres kilómetros abría sobre Santi con el tipo de incremento que en el Tour de Francia había usado en la subida de la contrarreloj de La Planche des Belles Filles y que aquí, en un puerto de los Apeninos en marzo, usaba para abrirse en la montaña porque la estrategia de Pogačar para el ciclismo de 2021 era simple y demoledora: ganar en la montaña y ganar en la crono, no dar el margen que Santi necesitaba para remontar.
 
 El segundo se había vuelto segundo y medio.
 
@@ -384,7 +384,7 @@ GC final del Tirreno-Adriatico 2021: Pogačar 1.º, Santi 2.º a seis segundos y
 
 En el podio de San Benedetto del Tronto, los dos juntos en el primer y segundo escalón — Pogačar con el trofeo, Santi con el ramo.
 
-La fotografía que los diarios del ciclismo iban a usar: los dos, el esloveno y el colombiano, el subcampeón del Tour con maillot del UAE y el campeón con el maillot del MercadoLibre-FCV, mirando al fotógrafo desde el podio de una carrera de preparación de marzo.
+La fotografía que los diarios del ciclismo iban a usar: los dos, el esloveno y el colombiano, el tercero del Tour con maillot del UAE y el campeón con el maillot del MercadoLibre-FCV, mirando al fotógrafo desde el podio de una carrera de preparación de marzo.
 
 Debajo de la fotografía, los titulares iban a decir lo que los titulares decían cuando Santi y Pogačar aparecían juntos en el resultado de una carrera: que el Tour de France del verano iba a ser entre ellos dos, que el resto del pelotón era fondo, que la guerra había empezado.
 

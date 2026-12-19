@@ -168,7 +168,7 @@ Pero en el consultorio del Pablo Tobón de noviembre de dos mil diecinueve, con 
 
 La noche del treinta y uno de diciembre.
 
-El balcón de Laureles — el apartamento al que se habían mudado hacía dos años y medio, cuando el primer contrato del FCV trajo el dinero suficiente para salir del apartamento de Floresta donde habían vivido los primeros años desde San José — con la ciudad abajo. Los fuegos artificiales del Valle de Aburrá que en Medellín empezaban a las once de la noche — el sonido de los cohetes sobre los cerros, la luz que estallaba sobre los barrios, el olor a pólvora que llegaba suave hasta el piso cuatro del edificio.
+El balcón de Laureles — el apartamento al que se habían mudado hacía año y medio, cuando el primer contrato del FCV trajo el dinero suficiente para salir del apartamento de Floresta donde habían vivido los primeros años desde San José — con la ciudad abajo. Los fuegos artificiales del Valle de Aburrá que en Medellín empezaban a las once de la noche — el sonido de los cohetes sobre los cerros, la luz que estallaba sobre los barrios, el olor a pólvora que llegaba suave hasta el piso cuatro del edificio.
 
 Los tres en el balcón: Hernando, Carmen, Santi.
 
@@ -216,7 +216,7 @@ Santi no frenó.
 
 Siguió.
 
-El camino hacia Laureles, los semáforos del occidente, el barrio al que habían llegado cuando el padre todavía era gregario de los equipos regionales y que en los años que siguieron se había convertido en el barrio de los Reyes — el apartamento del cuarto piso, el balcón sobre el parque, el café de las mañanas.
+El camino hacia Laureles, los semáforos del occidente, el barrio al que habían llegado hacía apenas año y medio y que ya se había convertido en el barrio de los Reyes — el apartamento del cuarto piso, el balcón sobre el parque, el café de las mañanas.
 
 No escribió esa noche. Dejó el cuaderno cerrado sobre la mesa del comedor, al lado de la maleta ya hecha para el vuelo de la madrugada, y se quedó un momento de pie frente a la ventana del cuarto piso — las luces de Laureles, el parque vacío a esa hora, el ruido distante de un bus que subía la loma.
 

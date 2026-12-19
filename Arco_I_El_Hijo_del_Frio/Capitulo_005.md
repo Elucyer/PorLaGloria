@@ -34,7 +34,7 @@ Cuando salió a la cocina a buscar agua, su padre estaba colgando el teléfono c
 
 Su padre lo miró.
 
-—¿Te acuerdas de Édgar Murillo?
+—¿Te acuerdas de Germán Murillo?
 
 Santi no se acordaba.
 
@@ -42,7 +42,7 @@ Santi no se acordaba.
 
 —¿Y?
 
-—Tiene una bicicleta de ruta que quiere vender. Una Colnago de aluminio —dijo su padre—. Era de uno de los italianos del equipo. Un corredor profesional que la usó dos temporadas y la vendió cuando cambió a patrocinador. Murillo la compró para entrenar cuando ya había dejado la competencia, pero dice que hace dos años no la ha tocado. La tiene guardada.
+—Tiene una bicicleta de ruta que quiere vender. Una Colnago de aluminio —dijo su padre—. Era de uno de los italianos del equipo. Un corredor profesional que la usó dos temporadas y la vendió cuando cambió de patrocinador. Murillo la compró para entrenar cuando ya había dejado la competencia, pero dice que hace dos años no la ha tocado. La tiene guardada.
 
 Santi dejó el vaso de agua en el mesón.
 
@@ -56,7 +56,7 @@ Hernando tardó un momento.
 
 Fueron a buscarla el sábado.
 
-La casa de Édgar Murillo quedaba en Itagüí, al sur del valle, en un barrio de casas pareadas con los garajes convertidos en depósitos o en pequeños negocios. Murillo los recibió en la puerta —un hombre de unos cuarenta años, con el cuerpo de alguien que alguna vez fue ciclista y cuyos músculos habían migrado levemente con los años pero no desaparecido del todo— y los llevó directamente al garaje sin preámbulos.
+La casa de Germán Murillo quedaba en Itagüí, al sur del valle, en un barrio de casas pareadas con los garajes convertidos en depósitos o en pequeños negocios. Murillo los recibió en la puerta —un hombre de unos cuarenta años, con el cuerpo de alguien que alguna vez fue ciclista y cuyos músculos habían migrado levemente con los años pero no desaparecido del todo— y los llevó directamente al garaje sin preámbulos.
 
 La bicicleta estaba colgada de dos ganchos en la pared, debajo de una lona de plástico que Murillo retiró con el cuidado de quien revela algo que sabe que vale.
 
@@ -80,7 +80,7 @@ Murillo lo contó sin prisa, asintió, y le extendió la mano.
 
 ---
 
-Bajaron la bicicleta al carro con más cuidado del que habían bajado casi cualquier otra cosa que Santi recordara, y en el camino de vuelta a Floresta él iba en el asiento trasero con la Colnago recostada sobre él —el cuadro frío contra las manos, los neumáticos delgados que se sentían frágiles comparados con los de montaña, el olor a lubricante y a metal y a algo más que no supo identificar hasta mucho después, cuando leyó en algún lugar que el aluminio tiene un olor propio que la nariz humana puede detectar aunque la mente no siempre sepa nombrarlo.
+Subieron la bicicleta al carro que el primo les había prestado con más cuidado del que habían puesto en casi cualquier otra cosa que Santi recordara, y en el camino de vuelta a Floresta él iba en el asiento trasero con la Colnago recostada sobre él —el cuadro frío contra las manos, los neumáticos delgados que se sentían frágiles comparados con los de montaña, el olor a lubricante y a metal y a algo más que no supo identificar hasta mucho después, cuando leyó en algún lugar que el aluminio tiene un olor propio que la nariz humana puede detectar aunque la mente no siempre sepa nombrarlo.
 
 Su padre no dijo nada en todo el camino.
 

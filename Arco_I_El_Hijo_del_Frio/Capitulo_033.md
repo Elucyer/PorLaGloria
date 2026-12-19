@@ -8,7 +8,7 @@ Bélgica en enero era el antónimo de Medellín.
 
 No solo en temperatura —aunque nueve grados bajo cero en la primera mañana en Waregem eran una proposición física que el cuerpo de Santi procesó con algo parecido al desconcierto— sino en luz, en color, en la manera en que el paisaje se relacionaba con el cielo. En Medellín el cielo era un elemento activo: cambiaba, tenía nubes con carácter propio, producía aguaceros dramáticos que duraban veinte minutos y dejaban el asfalto brillante. El cielo de Bélgica en enero era una losa gris-blanca permanente, sin gradaciones, sin la intención de hacer nada diferente. Simplemente estaba ahí, bajo, pesado, como si el país hubiera decidido siglos atrás que el clima era un asunto zanjado y no merecía más discusión.
 
-El equipo Élan Cycliste tenía su cuartel general en Waregem, un municipio del oeste de Flandes que Santi no habría podido ubicar en un mapa dos semanas antes. Era una ciudad pequeña de treinta mil habitantes, conocida por una prueba clásica de pavés —el Waregem Koerse— que se corría en el otoño y que en los libros de ciclismo belga tenía unas cuantas páginas. El edificio del equipo era funcional y sin glamour: cuatro oficinas, dos talleres mecánicos, una sala de reuniones con un proyector que parpadeaba, y un cuarto de pesas que olía al mismo desinfectante que todas las salas de pesas del mundo.
+El equipo Élan Cycliste tenía su cuartel general en Waregem, un municipio del oeste de Flandes que Santi no habría podido ubicar en un mapa dos semanas antes. Era una ciudad pequeña de treinta mil habitantes, conocida por una prueba clásica de pavés —el Waregem Koerse— que se corría en septiembre y que en los libros de ciclismo belga tenía unas cuantas páginas. El edificio del equipo era funcional y sin glamour: cuatro oficinas, dos talleres mecánicos, una sala de reuniones con un proyector que parpadeaba, y un cuarto de pesas que olía al mismo desinfectante que todas las salas de pesas del mundo.
 
 Santi llegó un martes por la tarde con la maleta y la caja de la bicicleta. Lo recibió un joven belga llamado Jonas que hablaba un inglés con acento flamenco y que lo llevó al apartamento que el equipo había alquilado para los corredores extranjeros: un piso en el tercer piso de un bloque de apartamentos a cuatro minutos del cuartel general, con dos habitaciones, una cocina pequeña y una ventana que daba a la calle donde los adoquines brillaban mojados bajo las farolas.
 
@@ -20,7 +20,7 @@ Santi llegó un martes por la tarde con la maleta y la caja de la bicicleta. Lo 
 
 —¿Y el resto del equipo?
 
-—Belgas y un holandés. Todos hablan inglés. La reunión del equipo es en francés pero te van a mandar los resúmenes traducidos.
+—Belgas, un holandés y Clarke, que también es australiano pero lleva tantos años aquí que ya nadie lo cuenta como extranjero. Todos hablan inglés. La reunión del equipo es en francés pero te van a mandar los resúmenes traducidos.
 
 Santi puso la maleta en el cuarto. La cama era más larga que la de Medellín, las paredes eran blancas y no tenían nada colgado, y la ventana no daba a ninguna montaña. La ventana daba a otro bloque de apartamentos idéntico al que él estaba, con ventanas que a esa hora tenían las luces encendidas y detrás de las cuales vivían personas que no sabían que un chico de diecisiete años de un municipio del norte de Antioquia acababa de llegar al tercer piso de enfrente dispuesto a correr el Giro de Italia en cuatro meses.
 
@@ -40,7 +40,7 @@ El miércoles por la mañana, antes de la reunión con Duchêne, Jonas lo llevó
 
 El taller mecánico del Élan Cycliste ocupaba la mitad del primer piso del edificio del equipo: una nave de doce metros por ocho con el suelo de hormigón epoxidado, iluminación de tubos LED que no proyectaba sombras, y a lo largo de la pared izquierda doce soportes de bicicleta de aluminio donde las máquinas del equipo colgaban alineadas con la geometría precisa de quien sabe que el orden es parte del trabajo. Olía a lubricante de cadena —un olor particular, entre metálico y mineral, que Santi asociaría siempre a partir de ese día con el ciclismo profesional— y a algo más difícil de nombrar: el calor seco de los equipos electrónicos encendidos, el acetona que los mecánicos usaban para limpiar las superficies de carbono, el café que alguien había puesto a calentar en la esquina del banco de trabajo.
 
-El jefe de mecánicos se llamaba Ludo Thijs. Tenía cincuenta y seis años, era de Brujas, y llevaba dieciséis temporadas trabajando en el pelotón profesional europeo —doce con equipos WorldTour y cuatro con el Élan desde su fundación. Era un hombre de pocas palabras en la vida, pero que hablaba con precisión sobre las máquinas: cuando describía una bicicleta lo hacía con la exactitud de quien ha armado y desarmado el mismo modelo ciento cincuenta veces y conoce cada tornillo por su torque específico.
+El jefe de mecánicos se llamaba Ludo Thijs. Tenía cincuenta y seis años, era de Brujas, y llevaba dieciséis temporadas trabajando en el pelotón profesional europeo —doce con equipos WorldTour y cuatro con el Élan. Era un hombre de pocas palabras en la vida, pero que hablaba con precisión sobre las máquinas: cuando describía una bicicleta lo hacía con la exactitud de quien ha armado y desarmado el mismo modelo ciento cincuenta veces y conoce cada tornillo por su torque específico.
 
 —Santi —dijo Jonas, presentándolos.
 
@@ -56,11 +56,11 @@ Era una Ridley Helium SL.
 
 El nombre estaba en la vaina trasera izquierda en letras muy pequeñas y sin decoración — *Helium SL* —, como si la marca supiera que el nombre no necesitaba anunciarse porque quien tiene que saber ya sabe. El cuadro era negro en su mayor parte, con una franja diagonal que iba del tubo inferior al tubo superior en el azul marino oscuro del equipo y detalles dorados en la transición —los colores del Élan Cycliste, sobrios y precisos como la ropa de un funcionario belga. Sin estridencias. Sin concesiones al espectáculo.
 
-—El cuadro —dijo Ludo— es carbono unidireccional T1000 de Toray. El más rígido de la gama Ridley. Construcción monocasco: el cuadro y la horquilla no tienen uniones —son una sola pieza en la parte del tubo de dirección. —Se agachó al nivel de los engranajes—. Peso del cuadro solo: setecientos ochenta y dos gramos, en talla M. El tuyo. Total de la bicicleta con pedales: seis kilos ochocientos noventa. —Una pausa—. El mínimo UCI es seis ochocientos. Estamos ochenta y seis gramos encima para tener margen con las cadenas de montaña.
+—El cuadro —dijo Ludo— es carbono unidireccional T1000 de Toray. El más rígido de la gama Ridley. Construcción monocasco: el cuadro y la horquilla no tienen uniones —son una sola pieza en la parte del tubo de dirección. —Se agachó al nivel de los engranajes—. Peso del cuadro solo: setecientos ochenta y dos gramos, en talla M. El tuyo. Total de la bicicleta con pedales: seis kilos ochocientos noventa. —Una pausa—. El mínimo UCI es seis ochocientos. Estamos noventa gramos encima para tener margen con las cadenas de montaña.
 
 Santi miraba. No decía nada. El taller olía a aceite y a frío de afuera que se filtraba por la puerta entreabierta, y las manos, metidas en los bolsillos de la chaqueta, todavía no se habían calentado del todo. Había aprendido de Ospina que cuando alguien que sabe está hablando, la boca se cierra.
 
-—La geometría está ajustada a tu análisis biomecánico. —Ludo sacó una hoja del bolsillo de la bata— . Longitud de biela: ciento setenta y dos y medio milímetros. Longitud de potencia: cien milímetros. Altura de sillines: setecientos cuarenta y ocho milímetros desde el eje del pedalier. Caída del manillar desde la silla: cuatro centímetros. —Dobló la hoja—. El departamento de biomecánica hizo el análisis en agosto cuando firmaste el contrato, con los datos que mandaste de Medellín. Lo ajustamos en los primeros tres entrenamientos si hay que ajustar.
+—La geometría está ajustada a tu análisis biomecánico. —Ludo sacó una hoja del bolsillo de la bata— . Longitud de biela: ciento setenta y dos y medio milímetros. Longitud de potencia: cien milímetros. Altura del sillín: setecientos cuarenta y ocho milímetros desde el eje del pedalier. Caída del manillar desde la silla: cuatro centímetros. —Dobló la hoja—. El departamento de biomecánica hizo el análisis en octubre, cuando firmaste el contrato, con los datos que mandaste de Medellín. Lo ajustamos en los primeros tres entrenamientos si hay que ajustar.
 
 —¿Con qué datos?
 
@@ -76,7 +76,7 @@ Santi pensó en Ospina mandando un video sin decírselo. Ospina era así.
 
 —¿Y si se queda sin batería?
 
-—La batería dura mil kilómetros. —Una pausa—. En el Giro vais a hacer tres mil. Tenés dos bicicletas de competencia y una de entrenamiento. La batería se carga por la noche en el hotel. Si alguna vez llegás con menos del treinta por ciento, me avisás antes de la etapa siguiente y la cambio en diez minutos.
+—La batería dura mil kilómetros. —Una pausa—. En el Giro van a hacer tres mil quinientos. Tenés dos bicicletas de competencia y una de entrenamiento. La batería se carga por la noche en el hotel. Si alguna vez llegás con menos del treinta por ciento, me avisás antes de la etapa siguiente y la cambio en diez minutos.
 
 Santi asintió.
 
@@ -86,7 +86,7 @@ Santi asintió.
 
 Ludo rodó la bicicleta hacia el banco de trabajo y la dejó horizontal sobre dos soportes acolchados. Se agachó junto al grupo.
 
-—Las bielas. —Señaló el conjunto del pedalier—. FC-R9100-P. El *P* significa medidor de potencia integrado: el sensor está en el eje de la biela izquierda, mide la potencia en los dos lados independientemente y envía la suma al computador. —Señaló el plato mayor—. Plato exterior cincuenta y dos dientes. Plato interior treinta y seis. Es la relación estándar de etapa. Para los puertos largos del Giro —el Stelvio, el Zoncolan si llegamos— tenés disponible un juego de platos cincuenta por treinta y cuatro, que es la relación compacta. El cambio lo hacemos nosotros antes de la etapa, te toma quince minutos.
+—Las bielas. —Señaló el conjunto del pedalier—. FC-R9100-P. El *P* significa medidor de potencia integrado: el sensor está en el eje de la biela izquierda, mide la potencia en los dos lados independientemente y envía la suma al computador. —Señaló el plato mayor—. Plato exterior cincuenta y dos dientes. Plato interior treinta y seis. Es la relación estándar de etapa. Para los puertos largos del Giro —el Zoncolan, el Finestre si llegamos— tenés disponible un juego de platos cincuenta por treinta y cuatro, que es la relación compacta. El cambio lo hacemos nosotros antes de la etapa, te toma quince minutos.
 
 Giró la rueda trasera con la mano. La cadena se movió suavemente, silenciosa.
 
@@ -94,13 +94,13 @@ Giró la rueda trasera con la mano. La cadena se movió suavemente, silenciosa.
 
 Señaló el casete.
 
-—El casete. Aquí es donde la bicicleta y el puerto hablan. Este es el CS-R9100 once-veintiocho: once piñones, desde el once hasta el veintiocho. —Señaló uno a uno los piñones de más pequeño a más grande—. Once, doce, trece, catorce, quince, diecisiete, diecinueve, veintiuno, veintitrés, veinticinco, veintiocho. —Se enderezó—. El once es la relación dura: para los llanos rápidos y los descensos donde querés velocidad máxima. El veintiocho es la más leve: para las rampas duras, el Stelvio, el final de los puertos donde las piernas ya están quemadas.
+—El casete. Aquí es donde la bicicleta y el puerto hablan. Este es el CS-R9100 once-veintiocho: once piñones, desde el once hasta el veintiocho. —Señaló uno a uno los piñones de más pequeño a más grande—. Once, doce, trece, catorce, quince, diecisiete, diecinueve, veintiuno, veintitrés, veinticinco, veintiocho. —Se enderezó—. El once es la relación dura: para los llanos rápidos y los descensos donde querés velocidad máxima. El veintiocho es la más leve: para las rampas duras, el Zoncolan, el final de los puertos donde las piernas ya están quemadas.
 
 —¿No hay un treinta?
 
 Ludo lo miró.
 
-—Hay un once-treinta: once, doce, trece, catorce, quince, diecisiete, diecinueve, veintiuno, veinticuatro, veintisiete, treinta. Lo tenés disponible para etapas donde Duchêne diga que se necesita. —Pausa—. Para los puertos de Colombia con lo que mandaste de datos, el veintiocho te sobraba. Aquí los puertos son más largos. El Stelvio tiene veintiocho tornantes a más del siete por ciento. Para eso probablemente querés el treinta en la bolsa trasera del carro.
+—Hay un once-treinta: once, doce, trece, catorce, quince, diecisiete, diecinueve, veintiuno, veinticuatro, veintisiete, treinta. Lo tenés disponible para etapas donde Duchêne diga que se necesita. —Pausa—. Para los puertos de Colombia con lo que mandaste de datos, el veintiocho te sobraba. Aquí los puertos son más largos. Y el Zoncolan tiene seis kilómetros seguidos al quince por ciento. Para eso vas a querer el treinta.
 
 —¿Cuándo se decide?
 
@@ -108,17 +108,17 @@ Ludo lo miró.
 
 Santi miró el casete. Once piñones alineados en el buje de la rueda trasera, desde el dentado pequeño y brillante del once hasta el dentado amplio del veintiocho. Los dientes del once eran agudos y precisos como los de una herramienta. Los del veintiocho eran más gruesos, con ese perfil redondeado que los piñones grandes necesitan para que la cadena no salte en los cambios bruscos.
 
-Toda la diferencia entre escalar cómodo y escalar sufriendo estaba ahí, en esos once centímetros de aluminio. Santi pasó el dedo por los dientes del veintiocho y sintió el filo redondeado, frío todavía del almacén.
+Toda la diferencia entre escalar cómodo y escalar sufriendo estaba ahí, en esos cuatro centímetros de metal. Santi pasó el dedo por los dientes del veintiocho y sintió el filo redondeado, frío todavía del almacén.
 
 ---
 
 Ludo rodó la bicicleta de vuelta al soporte y señaló las ruedas.
 
-—Dos juegos de ruedas de montaña y dos de llano en el almacén. —Señaló las que estaban montadas—. Estas son las Shimano Dura-Ace C24 para montaña: perfil de veinticuatro milímetros, llanta de aluminio con paredes de carbono en la zona de freno. Peso: mil trescientos noventa gramos el par. —Señaló el almacén con la cabeza—. Para los llanos y las etapas con final al esprint tenés las C40: perfil cuarenta milímetros, íntegramente de carbono, mil seiscientos ochenta gramos el par. La diferencia de peso es trescientos noventa gramos —casi cuatro décimas de kilo— y en la montaña eso se siente. Para los contrarrelojes tenés las C60 de perfil sesenta: más velocidad en plano, más peso, más sensibles al viento cruzado. Duchêne decide qué ruedas antes de cada etapa en función del perfil y el parte meteorológico.
+—Dos juegos de ruedas de montaña y dos de llano en el almacén. —Señaló las que estaban montadas—. Estas son las Shimano Dura-Ace C24 para montaña: perfil de veinticuatro milímetros, llanta de aluminio con paredes de carbono en la zona de freno. Peso: mil trescientos noventa gramos el par. —Señaló el almacén con la cabeza—. Para los llanos y las etapas con final al esprint tenés las C40: perfil cuarenta milímetros, íntegramente de carbono, mil seiscientos ochenta gramos el par. La diferencia de peso es doscientos noventa gramos —casi tres décimas de kilo— y en la montaña eso se siente. Para las contrarrelojes tenés las C60 de perfil sesenta: más velocidad en plano, más peso, más sensibles al viento cruzado. Duchêne decide qué ruedas antes de cada etapa en función del perfil y el parte meteorológico.
 
 —¿Y los neumáticos?
 
-—Continental GP5000 veinticinco milímetros. —Ludo señaló la cubierta delantera—. La versión nueva, la de este año. Mejor resistencia al rodamiento que la GP4000, peor perfil de lluvia que la Four Seasons. Para el Giro en mayo el tiempo en Italia puede ser cualquier cosa, así que llevamos de los dos tipos. La presión la decidís el corredor y yo: para tu peso —setenta kilos— en montaña trabajo con noventa y cinco psi delante y noventa y ocho atrás. En llano subimos cinco por lado. En adoquines bajamos diez. —Una pausa—. Nunca inflás vos las cubiertas antes de una etapa. Siempre yo.
+—Continental GP4000 de veinticinco milímetros. —Ludo señaló la cubierta delantera—. La de siempre. Rueda mejor que la Four Seasons y agarra peor en lluvia. Para el Giro en mayo el tiempo en Italia puede ser cualquier cosa, así que llevamos de los dos tipos. La presión la decidimos el corredor y yo: para tu peso —sesenta y dos kilos— en montaña trabajo con noventa psi delante y noventa y tres atrás. En llano subimos cinco por lado. En adoquines bajamos diez. —Una pausa—. Nunca inflás vos las cubiertas antes de una etapa. Siempre yo.
 
 —¿Por qué?
 
@@ -162,13 +162,13 @@ Ludo asintió —la pregunta correcta del corredor que ya está pensando en usar
 
 Ludo tomó la bicicleta del soporte, la giró hacia Santi, y la bajó hasta que los pedales tocaron el suelo.
 
-—La tuyá —dijo.
+—Es tuya —dijo.
 
 No fue ceremonia. Fue la entrega directa de un mecánico que hace ese gesto una vez por temporada con cada corredor nuevo y que sabe que en ese gesto hay todo lo que no dice: el trabajo de las semanas de preparación, la medición biomecánica, los tornillos apretados al torque correcto, la cadena lubricada, los neumáticos a la presión correcta. Un mecánico no habla de esas cosas. Las hace. Y cuando el corredor gana una etapa o llega a la cima de un puerto del que nadie esperaba que llegara, el mecánico no dice nada tampoco.
 
 Santi puso la mano en el manillar.
 
-El carbono era frío y liso. La cinta Lizard Skins tenía esa textura de grano muy fino que el tacto percibe antes que la mente la nombra. El sillín, a esa altura, era un centímetro más alto que el de la bicicleta de Colombia —lo que él y Ludo habían determinado en el análisis de agosto— y ese centímetro, cuando montó en el rodillo esa tarde y empezó a pedalear, cambió la posición del torso dos grados hacia adelante de una manera que al principio era extraña y que en la primera semana se convertiría en natural.
+El carbono era frío y liso. La cinta Lizard Skins tenía esa textura de grano muy fino que el tacto percibe antes que la mente la nombra. El sillín, a esa altura, era un centímetro más alto que el de la bicicleta de Colombia —lo que habían determinado en octubre, a nueve mil kilómetros de distancia, unos belgas con un video de la Porvenir— y ese centímetro, cuando montó en el rodillo esa tarde y empezó a pedalear, cambió la posición del torso dos grados hacia adelante de una manera que al principio era extraña y que en la primera semana se convertiría en natural.
 
 ---
 
@@ -184,7 +184,7 @@ Un chaleco de lluvia ultraligero —ciento veintiocho gramos— que se doblaba e
 
 Manguitos y musleras de lycra térmica para los días fríos. Guantes de invierno para Flandes — los que había comprado en Medellín eran decorativos comparados con estos, que tenían membrana impermeable y aislamiento de fibra de polietileno multicapa.
 
-Calzado: Shimano S-Phyre RC9, placa de carbono índice de rigidez nueve sobre diez, cierre BOA con dos diales de ajuste que permitían modificar la presión en la parte del antepié y el talón independientemente. El tamaño lo había mandado Ospina en agosto junto con el análisis biomecánico: cuarenta y uno europeo. Las zapatillas estaban grabadas con su nombre en el talón derecho, *S. REYES*, en letras doradas del mismo color que los detalles del jersey.
+Calzado: Shimano S-Phyre RC9, placa de carbono índice de rigidez nueve sobre diez, cierre BOA con dos diales de ajuste que permitían modificar la presión en la parte del antepié y el talón independientemente. El tamaño lo había mandado Ospina en octubre junto con el análisis biomecánico: cuarenta y uno europeo. Las zapatillas estaban grabadas con su nombre en el talón derecho, *S. REYES*, en letras doradas del mismo color que los detalles del jersey.
 
 Casco: Kask Protone, blanco con la franja azul marina del equipo en el lateral. Ventilación máxima —doce entradas de aire en la parte frontal— que en los puertos del Giro iba a ser necesaria y en los días de frío de Flandes iba a ser un problema que resolverían con el forro térmico interior que Ludo puso al lado.
 
@@ -208,7 +208,7 @@ Ludo apagó las luces del vestuario cuando Santi salió.
 
 ---
 
-El director deportivo del equipo Élan Cycliste se llamaba Philippe Duchêne. Tenía cincuenta y dos años, era de Lieja, había sido gregario de montaña en los noventa con un equipo menor —lo suficientemente bueno para conocer el Giro y el Tour desde adentro, lo suficientemente realista como para nunca haber tenido ilusiones sobre llegar a ser líder— y tenía la manera de hablar de los hombres que saben lo que saben y no necesitan pretender más.
+El director deportivo del equipo Élan Cycliste se llamaba Philippe Duchêne. Tenía cincuenta y seis años, era de Lieja, había sido gregario de montaña en los noventa con un equipo menor —lo suficientemente bueno para conocer el Giro y el Tour desde adentro, lo suficientemente realista como para nunca haber tenido ilusiones sobre llegar a ser líder— y tenía la manera de hablar de los hombres que saben lo que saben y no necesitan pretender más.
 
 La primera reunión fue el miércoles por la mañana.
 
@@ -224,7 +224,7 @@ Pausa.
 
 Santi escuchó. En el margen de la libreta que tenía en la rodilla escribió: *Reconocer la oportunidad cuando llega.*
 
-Duchêne continuó con la estructura de la temporada: enero y febrero de concentración y rodaje en Bélgica, alguna prueba menor de preparación en Mallorca o en el sur de Francia en marzo, y luego el Giro en mayo. La primera semana del Giro por el sur de Italia —terreno plano, llegadas al esprint, supervivencia—. La segunda semana las montañas empezaban. La tercera semana los Alpes.
+Duchêne continuó con la estructura de la temporada: enero y febrero de concentración y rodaje en Bélgica, alguna prueba menor de preparación en Mallorca o en el sur de Francia en marzo, y luego el Giro en mayo. La primera semana del Giro: tres días en Israel, que a nadie en esa sala le sonaban todavía a verdad, y después Sicilia y el sur —supervivencia—. La segunda semana las montañas empezaban. La tercera semana los Alpes.
 
 —¿Alguna pregunta? —dijo Duchêne.
 
@@ -318,11 +318,11 @@ Tom asintió con el gesto de alguien procesando una combinación de palabras que
 
 —Es lo mejor que he comido en mi vida —dijo Santi—. Pero no voy a encontrarlo en Waregem.
 
-Había buscado. O algo parecido a ello: un mercado con cilantro, con panela, con arepas de las que se doran en el fogón y huelen a nixtamal. En el supermercado grande de Waregem había encontrado arroz, frijoles enlatados, y una sección de productos *exóticos* donde vendían algo llamado *arepa* que era una versión plana e insípida de lo que conocía, fabricada en Países Bajos, que tenía la forma correcta pero no el olor y no el sabor y no el peso específico de lo que recordaba.
+Había buscado. O algo parecido a ello: un mercado con cilantro, con panela, con arepas de las que se doran en el fogón y huelen a maíz tostado. En el supermercado grande de Waregem había encontrado arroz, frijoles enlatados, y una sección de productos *exóticos* donde vendían algo llamado *arepa* que era una versión plana e insípida de lo que conocía, fabricada en Países Bajos, que tenía la forma correcta pero no el olor y no el sabor y no el peso específico de lo que recordaba.
 
 La compró de todas formas.
 
-La comió a las once de la noche, calentada en la sartén, sin nada encima porque no había hogao ni mantequilla de verdad. Era comestible. No era un arepa.
+La comió a las once de la noche, calentada en la sartén, sin nada encima porque no había hogao ni mantequilla de verdad. Era comestible. No era una arepa.
 
 Santi la terminó, lavó el plato, y anotó en la libreta: *Traer ingredientes de Colombia en el próximo viaje.*
 
@@ -346,11 +346,11 @@ Rodrigo respondió al tercer timbre.
 
 Rodrigo procesó eso.
 
-—El señor Torres está bien —dijo, sin que Santi lo hubiera preguntado todavía.
+—Mi papá está bien —dijo, sin que Santi lo hubiera preguntado todavía.
 
 —¿Bien bien?
 
-—Bien bien. Volvió a la cooperativa en agosto. Flaco todavía, pero trabaja completo. El médico dijo que la quimio quedó limpia.
+—Bien bien. Volvió a la cooperativa en agosto. Flaco todavía, pero trabaja completo. El médico dijo que quedó limpio.
 
 —Qué bueno.
 
@@ -358,9 +358,9 @@ Rodrigo procesó eso.
 
 —Bien. Empezando a conocer esto. —Una pausa—. ¿Vos qué estás haciendo?
 
-—Trabajando con mi tío. Abrió una ferretería en el pueblo.
+—En la ferretería. Mi tío ya me deja cerrar solo.
 
-Rodrigo no dijo nada de estudiar. Santi no preguntó.
+De la carrera por internet Rodrigo no dijo nada. Santi no preguntó.
 
 Hablaron diez minutos más. Nada importante. En San José las sillas del kiosco eran naranjas otra vez. El perro de los Montoya había muerto de viejo. El cura nuevo era más joven que el anterior y hablaba muy rápido en las misas.
 
@@ -382,7 +382,7 @@ Cerró la libreta y se quedó un momento con la mano encima, como si necesitara 
 
 Los desayunos del cuartel empezaban a las siete y media.
 
-La mesa del comedor del equipo era larga y de madera clara, con seis sillas a cada lado y dos en las cabeceras, y en ella el cocinero del equipo —un hombre de cuarenta años de Gante que se llamaba Pieter, igual que el corredor del Limburg pero diferente en todo lo demás— ponía cada mañana la misma arquitectura de comida: arroz blanco en una fuente grande, pasta hervida en otra, huevos revueltos en una sartén de hierro fundido, pan integral en una canasta, mantequilla de almendras en tarros pequeños, plátanos y peras y manzanas en un frutero central, y dos termos de café negro que se vaciaban dos veces antes de las ocho y cuarto.
+La mesa del comedor del equipo era larga y de madera clara, con seis sillas a cada lado y dos en las cabeceras, y en ella el cocinero del equipo —un hombre de cuarenta años de Gante que se llamaba Wim y que no probaba nunca lo que servía— ponía cada mañana la misma arquitectura de comida: arroz blanco en una fuente grande, pasta hervida en otra, huevos revueltos en una sartén de hierro fundido, pan integral en una canasta, mantequilla de almendras en tarros pequeños, plátanos y peras y manzanas en un frutero central, y dos termos de café negro que se vaciaban dos veces antes de las ocho y cuarto.
 
 Los ciclistas belgas del equipo llegaban y comían con la eficiencia de quien conoce el ritual de memoria: plato de arroz, huevo encima, fruta, café, cinco minutos y al vestuario. Clarke llegaba siempre el último de los veteranos, se sentaba en la misma silla de la cabecera derecha, y comía despacio —no con lentitud sino con la concentración de quien sabe que lo que come en las próximas dos horas es el combustible de las próximas cinco.
 
@@ -410,13 +410,13 @@ Santi extrañaba el caldo de costilla. Tom extrañaba no-Vegemite de Queensland.
 
 ---
 
-El primer salario llegó el veintiocho de enero.
+El primer salario llegó el treinta de enero.
 
 Una transferencia bancaria —Santi la vio en la aplicación del banco belga que el equipo le había ayudado a abrir la primera semana, con el número de cuenta que nunca había tenido antes y con el nombre impreso en la tarjeta de débito que guardaba en el compartimento más interno del morral.
 
 La cifra era dos mil trescientos euros.
 
-Lo miró durante un momento en la pantalla del teléfono. En Colombia —en el equipo Postobón, que era uno de los mejores del país— había ganado el equivalente a cuatrocientos dólares mensuales. Aquí era casi seis veces eso.
+Lo miró durante un momento en la pantalla del teléfono. En Colombia —en el equipo Postobón, que era uno de los mejores del país— había ganado el equivalente a cuatrocientos dólares mensuales. Aquí era siete veces eso.
 
 Lo primero que hizo fue calcular cuánto enviar a su madre. Cuarenta por ciento —la proporción que habían acordado antes del viaje. Le mandó novecientos veinte euros por transferencia internacional, pagó doce euros de comisión, y le escribió un mensaje: *Te mandé la plata. El código llega en veinte minutos.*
 
@@ -472,23 +472,23 @@ La segunda mitad.
 
 La que todavía no se había formado.
 
-Ese día no hubo entrenamiento —Duchêne había dado el día libre por ser domingo— y Santi se quedó en el apartamento la mañana entera mirando por la ventana la calle de Waregem con sus adoquines y su cielo gris inmutable. Pensó en su padre. En Ospina. En Santa Elena a las cinco de la mañana. En el tejado de zinc de San José de la Montaña.
+Ese día no hubo entrenamiento —era miércoles, y Duchêne nunca daba libre un miércoles, y cuando Santi lo miró para agradecérselo Duchêne ya estaba hablando de otra cosa— y Santi se quedó en el apartamento la mañana entera mirando por la ventana la calle de Waregem con sus adoquines y su cielo gris inmutable. Pensó en su padre. En Ospina. En Santa Elena a las cinco de la mañana. En el tejado de zinc de San José de la Montaña.
 
-Pensó en la distancia —esa distancia incalculable y real al mismo tiempo— entre todo eso y el apartamento de Waregem y el Giro de Italia que empezaba en ochenta y cuatro días.
+Pensó en la distancia —esa distancia incalculable y real al mismo tiempo— entre todo eso y el apartamento de Waregem y el Giro de Italia que empezaba en ochenta días.
 
 Luego salió a caminar.
 
-Caminó por Waregem durante una hora, con el abrigo y los guantes, mirando los escaparates de las tiendas cerradas del domingo, el canal que cruzaba el centro con sus botes amarrados y quietos, los ciclistas dominicales que salían igual a como salía él en Medellín —con ese propósito del que entrena porque necesita y no porque toca— y que lo miraban de reojo con la curiosidad de quien ve a alguien que no es de aquí.
+Caminó por Waregem durante una hora, con el abrigo y los guantes, mirando los escaparates a media luz, el canal que cruzaba el centro con sus botes amarrados y quietos, los ciclistas jubilados que salían igual que salía él en Medellín —con ese propósito del que entrena porque necesita y no porque toca— y que lo miraban de reojo con la curiosidad de quien ve a alguien que no es de aquí.
 
 No era de aquí.
 
 Todavía.
 
-Pero iba a conocer estas carreteras. Los iba a conocer todos: este asfalto oscuro, estos pavés que se intuían en algunas esquinas, este cielo que no cambiaba. Los iba a conocer porque la única manera de que un lugar deje de ser extraño es pasarle suficientes horas encima.
+Pero iba a conocer estas carreteras. Las iba a conocer todas, con su asfalto oscuro y sus pavés que se intuían en algunas esquinas y este cielo que no cambiaba. Las iba a conocer porque la única manera de que un lugar deje de ser extraño es pasarle suficientes horas encima.
 
 Volvió al apartamento. Comió la torta de supermercado que había sobrado de la mañana —demasiado dulce, como predijo la primera vez, pero la terminó de todos modos— y abrió la libreta.
 
-*14 de febrero de 2018. Dieciocho años. Waregem, Bélgica. 84 días para el Giro.*
+*14 de febrero de 2018. Dieciocho años. Waregem, Bélgica. 80 días para el Giro.*
 
 Debajo escribió lo que Ospina había dicho: *Ahora empieza la segunda mitad.*
 

@@ -16,7 +16,9 @@ Este repositorio no contiene código — es una novela en proceso de escritura. 
 
 - **`BIBLIA_PorLaGloria.md`** — Documento definitivo. Contiene logline, protagonista, cronología oficial, estructura de arcos, personajes secundarios, romance, los dos picos narrativos, tono/estilo e influencias literarias. Leer siempre antes de escribir o corregir un capítulo.
 - **`MAPA_Capitulos_Arco_I.md`** — Estado actual de cada capítulo del Arco I (escrito / corregido / pendiente) y lista de correcciones pendientes específicas.
-- **`MAPA_Capitulos_Arco_III.md`** — Eje narrativo del Arco III, cambios al plan original de la Biblia (resultados reales vs. ficticios, expansión de bloques, estado de Hernando), y planificación detallada de capítulos 105–225. **Leer antes de escribir cualquier capítulo del Arco III.**
+- **`MAPA_Capitulos_Arco_III.md`** — Eje narrativo del Arco III, cambios al plan original de la Biblia (resultados reales vs. ficticios, expansión de bloques, estado de Hernando), y detalle de los capítulos 105–200. **Leer antes de escribir o corregir cualquier capítulo del Arco III.**
+- **`MAPA_Capitulos_Arco_IV.md`** — Estado y contenido de los capítulos 201–265, calendario 2023–2025 y canon del accidente y el regreso.
+- **`MAPA_Capitulos_Arco_V.md`** — Canon vigente del Arco V, Tour 2026 etapa por etapa y plan de los capítulos 303 en adelante. **Leer antes de escribir cualquier capítulo del Arco V.**
 
 ### Archivos de referencia técnica
 
@@ -25,7 +27,7 @@ Este repositorio no contiene código — es una novela en proceso de escritura. 
 - **`REFERENCIA_Ciclistas_Contemporaneos.md`** — Fichas de corredores reales del pelotón (rivales de Santi en el Arco II).
 - **`PERFILES_Corredores.md`** — Perfiles detallados de personajes ciclistas.
 - **`GIRO_2018_Referencia.md`** — Datos del Giro de Italia 2018 (primer Giro de Santi).
-- **`GIRO_2019_Referencia.md`** — Datos del Giro de Italia 2019 (segundo Giro, donde muere Hernando).
+- **`GIRO_2019_Referencia.md`** — Datos del Giro de Italia 2019 (segundo Giro; Hernando entra en la UCI la víspera del Stelvio y sobrevive).
 - **`REGLAS_Geografia.md`** — Reglas de consistencia geográfica para no inventar datos.
 
 ---
@@ -36,12 +38,12 @@ Este repositorio no contiene código — es una novela en proceso de escritura. 
 |------|---------|-----------|--------|
 | I — El Hijo del Frío | 2000–2018 | 1–39 | Completo (pendientes correcciones menores) |
 | II — El Año que Todo Pasó | 2018–2019 | 40–104 | Completo (caps. 40–104 escritos en `Arco_II_El_Año_que_Todo_Paso/`) |
-| III — Aprender a Matar | 2020–2022 | 105–225 | En curso (caps. 105–155 escritos en `Arco_III_Aprender_a_Matar/`, ver MAPA_Capitulos_Arco_III.md) |
-| IV — El Reinado Incompleto | 2022–2025 | 226–(por definir) | No iniciado |
-| V — La Cosecha | 2025–2028 | 195–256 | No iniciado |
-| VI — El Cóndor y el Silencio | 2029–2033 | 257–300 | No iniciado |
+| III — Aprender a Matar | 2019–2022 | 105–200 | Completo |
+| IV — El Reinado Incompleto | 2023–2025 | 201–265 | Completo |
+| V — La Cosecha | 2026–2028 | 266–~330 | En curso (caps. 266–302 escritos, hasta el final del Tour 2026) |
+| VI — El Cóndor y el Silencio | 2029–2033 | por definir | No iniciado |
 
-**Nota:** El `README.md` tiene una estructura de arcos desactualizada. `BIBLIA_PorLaGloria.md` es la fuente de verdad.
+**Nota:** Si hay contradicción entre documentos, mandan los capítulos escritos, después los mapas de arco y por último `BIBLIA_PorLaGloria.md`.
 
 ---
 
@@ -58,9 +60,9 @@ Este repositorio no contiene código — es una novela en proceso de escritura. 
 ## Personajes principales
 
 - **Santiago "Santi" Reyes Cardona** — Protagonista. Nacido 14/02/2000, San José de la Montaña. Reservado, feroz, leal. Nunca dice más de lo necesario.
-- **Hernando Reyes** — El padre. Exgregario. Muere en el Arco II (Giro 2019, Stelvio). Presente en flashbacks durante toda la novela.
+- **Hernando Reyes** — El padre. Exgregario. Entra en la UCI en el Arco II (Giro 2019, víspera del Stelvio) y **sobrevive**; remisión completa en noviembre de 2020. Vivo y presente en toda la novela, con su cuaderno.
 - **Mariana Castañeda** — La fotógrafa bogotana. Entra en el Arco III (nov. 2022). No sabe de ciclismo — eso es exactamente lo que Santi necesita.
-- **Maurizio Ferretti** — Director deportivo italiano. Figura paterna real. Muere de enfermedad en el Arco V.
+- **Maurizio Ferretti** — Director deportivo italiano. Figura paterna real. **No muere en el Arco V** (plan viejo descartado).
 
 ---
 
@@ -68,10 +70,10 @@ Este repositorio no contiene código — es una novela en proceso de escritura. 
 
 Extraído de `MAPA_Capitulos_Arco_I.md`. Verificar antes de escribir o corregir capítulos que involucren estos personajes:
 
-- **Rodrigo Torres** (caps. 3, 4, 16, 22): operado de cáncer de pulmón en mayo 2017 (operable). Pendiente: llamada de Santi desde Bélgica (entre caps. 33–34).
+- **Rodrigo Torres** (caps. 3, 4, 16, 22): su padre (no él) fue operado de cáncer de pulmón en mayo 2017. Llamada desde Bélgica resuelta en el cap. 33.
 - **Julián Estrada** (caps. 6, 7, 16, 24): parte a Bogotá, periodismo deportivo en la Javeriana. Reaparece en Arco II.
-- **Carmen (madre)** (caps. 3, 5, 11, 28): pendiente escena antes del vuelo de Santi a Europa.
-- **David Arroyave** (caps. 17, 21, 23, 26, 27): gana Porvenir 2017 por 4 segundos. Rival definitivo del Arco I. Reaparece en Arco II como profesional.
+- **Carmen (madre)** (caps. 3, 5, 11, 16, 28): despedida antes del vuelo a Europa resuelta al final del cap. 32.
+- **David Arroyave** (caps. 17, 21, 23, 26, 27): gana Porvenir 2017 por 4 segundos. Rival definitivo del Arco I. Gregario de Santi desde 2024.
 
 ---
 

@@ -22,7 +22,7 @@ Julián estaba en el cuarto con tres maletas abiertas en el piso, intentando res
 
 Santi se sentó en la silla del escritorio, que era el único espacio disponible porque el resto del cuarto era maletas.
 
-El cuarto de Julián era exactamente como siempre: el afiche de Nairo en el Tour de 2014 —puño en alto, camiseta de puntos rojos, el grito que se había visto en toda Colombia— pegado sobre el escritorio. Las fotos del Salesiano en el tablero de corcho. La colección de revistas de ciclismo apiladas en el rincón, revistas que Julián había guardado desde los doce años y que ahora miraba con la expresión de quien considera por primera vez si llevárselas o dejarlas.
+El cuarto de Julián era exactamente como siempre: el afiche de Nairo en el Tour de 2013 —puño en alto, camiseta de puntos rojos, el grito que se había visto en toda Colombia— pegado sobre el escritorio. Las fotos del Salesiano en el tablero de corcho. La colección de revistas de ciclismo apiladas en el rincón, revistas que Julián había guardado desde los doce años y que ahora miraba con la expresión de quien considera por primera vez si llevárselas o dejarlas.
 
 —¿Qué vas a hacer con el afiche? —preguntó Santi.
 
@@ -52,7 +52,7 @@ Una hamburguesería del barrio que habían frecuentado durante los años del Sal
 
 —¿Cómo vas con el Porvenir? —preguntó Julián, mientras esperaban.
 
-—Bien. La altitud fue buena. Quedan tres semanas de ajuste.
+—Bien. La altitud fue buena. Queda una semana.
 
 —¿Y Arroyave?
 
@@ -78,7 +78,7 @@ Julián lo miró durante un segundo.
 
 —Eso lo tenés que escribir vos. Yo no tengo las palabras para cubrirte bien si vos mismo sos mejor periodista que yo.
 
-—No voy a escribir nada. Me dedicó a pedalear.
+—No voy a escribir nada. Me dedico a pedalear.
 
 —Y yo a escribir sobre los que pedalean. División del trabajo.
 

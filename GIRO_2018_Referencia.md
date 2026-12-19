@@ -6,7 +6,7 @@
 ## CONTEXTO GENERAL
 
 - **Edición:** 101.ª edición del Giro de Italia
-- **Fechas:** 4 de mayo – 27 de mayo de 2018
+- **Fechas:** 5 de mayo – 27 de mayo de 2018
 - **Gran Salida:** Jerusalén, Israel (primero en la historia fuera de Europa)
 - **Final:** Roma, Italia
 - **Etapas:** 21
@@ -175,7 +175,7 @@
   2. Fernando Gaviria (Quick-Step Floors)
   3. Jakub Mareczko (Wilier Triestina)
 - **Maglia Rosa:** Simon Yates
-- **🎯 Santi (ficción):** Día de recuperación. Ayuda con bidones. Habla con Clarke en el bus — primera conversación larga con el irlandés desde Mallorca.
+- **🎯 Santi (ficción):** Día de recuperación. Ayuda con bidones. Habla con Clarke en el bus — primera conversación larga con el australiano desde Mallorca.
 
 ---
 
@@ -277,7 +277,7 @@
   4. Chris Froome — +1:22
 - **Maglia Rosa:** Simon Yates (retiene — su ventaja acumulada en GC es suficiente, pero Santi sube al top 5 de la general)
 - **Clasificación GC tras etapa 14 (ficción):**
-  - Yates 1º, Froome 2º +1:45, **Santi 3º +2:10**, Pozzovivo 4º +3:20, Pinot 5º +3:45
+  - Yates 1º, **Santi 2º +1:54**, Froome 3º +2:07, Pozzovivo 4º +3:20, Pinot 5º +3:45
 - **Notas técnicas:** El Zoncolan desde Ovaro — la subida más dura del Giro 2018 y una de las más duras de la historia (pendientes de hasta 22%). La subida desde Ovaro: 10,1 km al 11,9% de media, máximo 22%.
 - **🎯 Santi (ficción):** ⭐⭐ EL DÍA DE LA LIBERACIÓN. Verstraeten abandona en el pie del Zoncolan — rodilla hinchada desde hace tres días, fiebre esa mañana. En el autobús, antes de salir, le da la mano a Santi y le dice en flamenco algo que uno de los mecánicos traduce después: "Ahora es tuyo." Ferretti dice una sola cosa por el pinganillo cuando empieza la subida: "Santi. Santi está libre." A 8 km de la cima Santi ataca. Solo. Nadie lo sigue — ni Yates, ni Froome. Sube el Zoncolan a un ritmo que los comentaristas de la RAI comparan con Pantani. En la meta, con las manos levantadas, llora. No lo puede evitar. Es la primera y última vez que llora en una meta del Giro.
 
@@ -494,7 +494,7 @@
 
 3. **La maglia bianca** — en el Giro real la ganó López (23 años). Santi la gana a 18, siendo además 2º en la general. Perfectamente consistente — López sigue en el podio como 3º, pero Santi, más joven, se lleva la clasificación de jóvenes.
 
-4. **El padre de Santi muere en el Giro 2019 (Stelvio)** — este Giro de 2018, el primero, debe quedar impregnado de su presencia. Las llamadas nocturnas al padre son el contrapeso emocional a la exigencia deportiva.
+4. **El padre de Santi entra en la UCI durante el Giro 2019 (Stelvio) y sobrevive** — este Giro de 2018, el primero, debe quedar impregnado de su presencia. Las llamadas nocturnas al padre son el contrapeso emocional a la exigencia deportiva.
 
 5. **Froome gana el Giro 2018** — esto es historia real. La ficción no altera el ganador. Santi ocupa el 2º lugar (sustituyendo a Dumoulin), y López permanece en el 3er lugar real. Dumoulin queda fuera del podio ficticio (4º).
 

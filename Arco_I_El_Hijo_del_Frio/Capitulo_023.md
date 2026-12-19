@@ -20,11 +20,11 @@ Ospina le enseñó la segunda.
 
 Mejía tomó la palabra.
 
-—Los resultados de la Vuelta del Futuro de Venezuela están publicados. Arroyave ganó la clasificación de montaña. Sus tiempos en los puertos de categoría uno los podemos comparar con los vuestros en puertos similares. No es perfecto —la altitud de Venezuela es diferente, el pelotón es diferente— pero son datos.
+—Los resultados de la Vuelta del Futuro de Venezuela están publicados. Arroyave ganó la clasificación de montaña. Sus tiempos en los puertos de categoría uno los podemos comparar con los tuyos en puertos similares. No es perfecto —la altitud de Venezuela es diferente, el pelotón es diferente— pero son datos.
 
 —¿Y los videos?
 
-—Tres. La etapa reina de la Vuelta del Futuro de Venezuela, la que te acabo de mencionar. La etapa cinco de la Juventud 2016, la que ganó él. Y un video de una clásica de Cundinamarca de este año que subió el equipo de Indeportes.
+—Tres. La etapa reina de la Vuelta del Futuro de Venezuela, la que te acabo de mencionar. La etapa cuatro de la Juventud 2016, la de La Línea. Y un video de una clásica de Cundinamarca de este año que subió el equipo de Indeportes.
 
 Santi los conocía —los había buscado por su cuenta en los meses anteriores. Pero los había mirado como espectador, no como analista.
 
@@ -40,11 +40,11 @@ Santi los conocía —los había buscado por su cuenta en los meses anteriores. 
 
 Santi estudió los tres videos durante una semana.
 
-Los vio más de una vez. Los vio despacio, parando la imagen en los momentos clave. Los vio con Ospina, que señalaba cosas en la pantalla del computador con el bolígrafo y hacía preguntas: *¿Ves la posición del torso ahí? ¿Ves cómo baja la cabeza antes de accelerar? ¿Ves que siempre mira atrás antes del ataque final?*
+Los vio más de una vez. Los vio despacio, parando la imagen en los momentos clave. Los vio con Ospina, que señalaba cosas en la pantalla del computador con el bolígrafo y hacía preguntas: *¿Ves la posición del torso ahí? ¿Ves cómo baja la cabeza antes de acelerar? ¿Ves que siempre mira atrás antes del ataque final?*
 
 Lo que emergió del análisis no era simple.
 
-Arroyave no era un tipo de atacante. Era los tres a la vez: atacaba cuando estaba bien, sí, pero también cuando detectaba fragilidad en el rival, y también en puntos específicos del perfil que parecía haber estudiado de antemano. Era un corredor que combinaba información del cuerpo propio, información del rival y información del terreno, y tomaba decisiones en tiempo real integrando las tres fuentes.
+Arroyave no era un tipo de atacante. Era los tres a la vez: atacaba cuando estaba bien, sí, pero también cuando detectaba fragilidad en el rival, y también en puntos específicos del perfil que parecía haber estudiado de antemano. Era un corredor que combinaba información del cuerpo propio, del rival y del terreno, y tomaba decisiones en tiempo real integrando las tres fuentes.
 
 Eso lo hacía impredecible.
 
@@ -102,9 +102,9 @@ Pensó en Arroyave.
 
 No en los videos ni en los datos. En el hombre. En los veinte años que tenía y los dos años de ventaja que llevaba en el ciclismo sub-23 y la manera en que se había acercado en la presentación de equipos de la Juventud 2016 con la comodidad de quien ya sabe que lo van a fotografiar. Había algo en Arroyave que Santi reconocía porque lo tenía en alguna versión propia: la certeza tranquila de quien sabe exactamente qué hace y por qué.
 
-Pero Arroyave tenía veintiún años y él diecisiete.
+Pero Arroyave tenía veinte años y él diecisiete.
 
-Cuatro años que en el ciclismo son cuatro carreras, cuatro temporadas, cuatro veces que el cuerpo aprendió cosas que el cuerpo de Santi todavía estaba aprendiendo.
+Tres años que en el ciclismo son tres temporadas, tres pretemporadas de base, tres veces que el cuerpo aprendió cosas que el cuerpo de Santi todavía estaba aprendiendo.
 
 La pregunta no era si podía ganarle.
 
@@ -134,7 +134,7 @@ Mejía tardó un segundo.
 
 —¿Tenés una estimación?
 
-—Tengo una estimación. —Mejía cerró la tablet—. La estimación dice que llegáis parejos.
+—Tengo una estimación. —Mejía cerró la tablet—. La estimación dice que llegan parejos.
 
 Santi lo miró.
 

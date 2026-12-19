@@ -116,7 +116,7 @@ Fuglsang y Alaphilippe fueron.
 
 Fueron y no llegaron.
 
-No fue que les faltara el cuerpo — fue que el cuerpo de Santi en el Ghisallo a los cuatro kilómetros del inicio de la subida era el cuerpo del corredor que lleva tres semanas descansando desde Yorkshire y que tiene las piernas del atleta que ha almacenado durante catorce días exactamente la energía que necesita para este momento. La brecha no creció como crece la brecha del corredor que explota en el arranque y luego se aquieta. Creció como crece la brecha del corredor que tiene más y que lo sabe.
+No fue que les faltara el cuerpo — fue que el cuerpo de Santi en el Ghisallo a los cuatro kilómetros del inicio de la subida era el cuerpo del corredor que lleva dos semanas descansando desde Yorkshire y que tiene las piernas del atleta que ha almacenado durante esos días exactamente la energía que necesita para este momento. La brecha no creció como crece la brecha del corredor que explota en el arranque y luego se aquieta. Creció como crece la brecha del corredor que tiene más y que lo sabe.
 
 A los cinco kilómetros del Ghisallo: diez segundos sobre Fuglsang. Quince sobre el grupo.
 

@@ -3,17 +3,17 @@
 ### Capítulo 59 — Burgos III: La primera
 
 *Vuelta a Burgos 2018 — Etapa 5 (final). Burgos → Alto de la Muela. 140 km.*
-*Alto de la Muela: últimos 17 km al 9,5% de media, tramo de 2 km al 13% en la parte central, cima a 1.800 m. Viento de poniente en contra en los kilómetros finales.*
+*Alto de la Muela: últimos 17 km al 5,5% de media, con rampas al 9,5% y un tramo de 2 km al 13% en la parte central, cima a 1.800 m. Viento de poniente en contra en los kilómetros finales.*
 
 ---
 
 La etapa cinco salió del centro de Burgos.
 
-La catedral a la izquierda, el río Arlanzón a la derecha, el pelotón de sesenta y ocho corredores — cuatro habían abandonado en las etapas anteriores — en la calzada con el público de la mañana en las vallas. Era la primera vez que Santi salía de una etapa como líder de una carrera europea y el maillot azul noche con el borde dorado de la Vuelta a Burgos tenía un peso diferente al maillot de su equipo. No físico. El otro peso — el que se siente en la manera en que los otros corredores te miran en la línea de salida y en la manera en que los comisarios te colocan en la primera posición del grupo de salida aunque eso no tenga ningún efecto práctico en una carrera por etapas.
+La catedral a la izquierda, el río Arlanzón a la derecha, el pelotón de sesenta y ocho corredores — cuatro habían abandonado en las etapas anteriores — en la calzada con el público de la mañana en las vallas. Era la primera vez que Santi salía de una etapa como líder de una carrera europea y el maillot morado de la Vuelta a Burgos tenía un peso diferente al maillot de su equipo. No físico. El otro peso — el que se siente en la manera en que los otros corredores te miran en la línea de salida y en la manera en que los comisarios te colocan en la primera posición del grupo de salida aunque eso no tenga ningún efecto práctico en una carrera por etapas.
 
 Ferretti le había dado las instrucciones en el desayuno.
 
-— La etapa tiene ciento cuarenta kilómetros. Los últimos diecisiete son el Alto de la Muela — subida al nueve y medio de media con dos kilómetros al trece en la parte central. La cima está a mil ochocientos metros. El viento en la cima en agosto suele ser de poniente, lo que significa que los últimos kilómetros van a tener viento en contra.
+— La etapa tiene ciento cuarenta kilómetros. Los últimos diecisiete son el Alto de la Muela — cinco y medio de media, que no asusta a nadie. Es mentira. Tiene rampas al nueve y medio y dos kilómetros al trece en la parte central. La cima está a mil ochocientos metros. El viento en la cima en agosto suele ser de poniente, lo que significa que los últimos kilómetros van a tener viento en contra.
 
 — ¿El español va a atacar antes del alto?
 
@@ -37,7 +37,7 @@ Seis corredores escaparon en el kilómetro quince con el permiso tácito del pel
 
 El calor de la mañana castellana era ya el calor de las diez — seco, alto, sin la humedad del norte. El asfalto refractaba el calor desde abajo y el sol lo mandaba desde arriba y entre los dos el cuerpo perdía líquido más rápido de lo que registraba la sed.
 
-Santi bebió en el kilómetro treinta, en el cuarenta y cinco, en el sesenta. El bidon de isotónico que el mecánico le pasaba en la zona de avituallamiento tenía la temperatura del maletero del coche de apoyo — tibio, no frío — y el sabor a limón artificial que Santi había aprendido a ignorar en dieciséis meses de carrera profesional.
+Santi bebió en el kilómetro treinta, en el cuarenta y cinco, en el sesenta. El bidón de isotónico que el mecánico le pasaba en la zona de avituallamiento tenía la temperatura del maletero del coche de apoyo — tibio, no frío — y el sabor a limón artificial que Santi había aprendido a ignorar en siete meses de carrera profesional.
 
 En el kilómetro ochenta, el español del Movistar se acercó a la rueda de Santi.
 
@@ -71,7 +71,7 @@ La ventaja del español creció hasta cuarenta metros. Luego se detuvo. Luego em
 
 En el pie del Alto de la Muela, el español tenía veintidós segundos.
 
-Veintidós segundos más diecisiete del CG = treinta y nueve segundos que Santi tenía que recuperar en diecisiete kilómetros de subida al nueve y medio.
+Veintidós segundos contra los diecisiete del CG. En ese momento, sobre el asfalto, el líder de la Vuelta a Burgos era el español, por cinco segundos. Quedaban diecisiete kilómetros de subida para que dejara de serlo.
 
 Ferretti: — *La matemática es posible.*
 
@@ -95,11 +95,11 @@ La matemática cerraba.
 
 Si la cerraba, ganaba la etapa y el CG.
 
-Si no la cerraba, dependía de los segundos que llegaran a la meta.
+Si no la cerraba del todo, dependía de que los diecisiete alcanzaran.
 
 ---
 
-**TELEVISIÓN COLOMBIA — CARACOL — 16:38 HORA COLOMBIANA**
+**TELEVISIÓN COLOMBIA — CARACOL — 9:38 HORA COLOMBIANA**
 
 *Narrador: "¡El español Álvarez del Movistar todavía adelante! ¡Catorce segundos, doce kilómetros, y Santi Reyes en el grupo de cinco perseguidores subiendo el Alto de la Muela! ¡Esto es lo que queremos ver, esto es el ciclismo colombiano en Europa, esto es un muchacho de dieciocho años defendiendo el maillot de líder en Burgos!"*
 
@@ -119,7 +119,7 @@ Hernando contó los kilómetros que faltaban.
 
 —Va a cerrarlo — dijo.
 
-No lo dijo como predicción. Lo dijo como el exgregario que conocía los tiempos y los porcentajes y la manera en que un escalador que ha esperado dos etapas para atacar tiene en los últimos kilómetros de una subida de nueve kilómetros más de lo que ha mostrado hasta ahora.
+No lo dijo como predicción. Lo dijo como el exgregario que conocía los tiempos y los porcentajes y la manera en que un escalador que ha esperado dos etapas para atacar tiene en los últimos kilómetros de una subida de diecisiete kilómetros más de lo que ha mostrado hasta ahora.
 
 Carmen no dijo nada.
 
@@ -129,7 +129,7 @@ En pantalla: la diferencia cayó a siete segundos.
 
 Santi cerró al español en el kilómetro trece.
 
-No fue dramático — fue la aritmética. La brecha se había reducido de forma continua durante once kilómetros y en el kilómetro trece el español giró la cabeza y vio el maillot azul noche y supo lo que significaba.
+No fue dramático — fue la aritmética. La brecha se había reducido de forma continua durante once kilómetros y en el kilómetro trece el español giró la cabeza y vio el maillot morado y supo lo que significaba.
 
 Pasó sin mirar.
 
@@ -236,6 +236,6 @@ Armand golpeó su hombro con el puño.
 *Etapa 5: 1º (Alto de la Muela).*
 *CG Vuelta a Burgos: 1º. Primera carrera europea ganada.*
 *2 etapas + CG.*
-*Álvarez (Movistar): +0:22. Svendsen (Trek): +0:31.*
+*CG final: Álvarez (Movistar) +0:39. Svendsen (Trek) +1:02.*
 
 *Primera. No la última.*

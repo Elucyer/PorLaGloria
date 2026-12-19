@@ -20,9 +20,9 @@ No los miró con envidia. Los miró con el reconocimiento del que ha terminado l
 
 ---
 
-La evaluación de temporada con Ferretti fue el martes veinte de octubre, en la sala de reuniones del complejo del equipo.
+La evaluación de temporada con Ferretti fue el martes veintitrés de octubre, en la sala de reuniones del complejo del equipo.
 
-Ferretti tenía el portafolios y el café de siempre y una hoja de datos que era el resumen estadístico de la temporada de Santi: kilómetros recorridos, carreras disputadas, posiciones, datos de potencia comparados con la temporada anterior.
+Ferretti tenía el portafolios y el café de siempre y una hoja de datos que era el resumen estadístico de la temporada de Santi: kilómetros recorridos, carreras disputadas, posiciones, datos de potencia comparados mes a mes.
 
 — Burgos — dijo Ferretti —. Dos etapas, CG. Primer triunfo en carrera europea.
 
@@ -42,7 +42,7 @@ Ferretti dejó la hoja.
 
 Santi lo pensó.
 
-No era una pregunta retórica — Ferretti hacía esa pregunta al final de cada temporada y esperaba una respuesta real, no el resumen de los datos que ya tenía en la hoja.
+No era una pregunta retórica — Ferretti les hacía esa pregunta a todos sus corredores al final de cada temporada y esperaba una respuesta real, no el resumen de los datos que ya tenía en la hoja.
 
 — Aprendí que el marcaje cambia cuando ganás — dijo Santi —. En el Burgos el pelotón sabía quién era yo. En el Giro del año que viene también van a saberlo.
 
@@ -70,7 +70,7 @@ Ferretti sonrió. Fue la sonrisa rápida de los hombres que han entrenado a much
 
 — Clarke tiene una oferta de otro equipo. Todavía no sabemos.
 
-Santi procesó eso. Clarke. El hombre que lo había enseñado el pavé en enero del año anterior, el que bebía la cerveza belga en el balcón y le hablaba del Civiglio con la honestidad de alguien que no tenía nada que ganar siendo impreciso.
+Santi procesó eso. Clarke. El hombre que le había enseñado el pavé en enero, el que bebía la cerveza belga en el balcón y le hablaba del Civiglio con la honestidad de alguien que no tenía nada que ganar siendo impreciso.
 
 — Espero que se quede — dijo.
 
@@ -84,7 +84,7 @@ Sin carreras. Sin objetivos inmediatos. El tipo de semana que en los ciclos de e
 
 Hizo un sancocho.
 
-Era la primera vez que lo hacía en Bélgica — había intentado hacerlo el año anterior y el resultado había sido un caldo con verduras que Carmen habría reconocido como el intento de alguien que no sabe hacer sancocho. Este año tenía más tiempo y más paciencia y el número de una tienda colombiana en Bruselas que vendía los ingredientes que en el supermercado de Waregem no existían: el plátano verde, el ñame, la mazorca.
+Era la primera vez que lo hacía en Bélgica — había intentado hacerlo en febrero y el resultado había sido un caldo con verduras que Carmen habría reconocido como el intento de alguien que no sabe hacer sancocho. Ahora tenía más tiempo y más paciencia y el número de una tienda colombiana en Bruselas que vendía los ingredientes que en el supermercado de Waregem no existían: el plátano verde, el ñame, la mazorca.
 
 El resultado no era el sancocho de Carmen. Pero era reconociblemente un sancocho.
 
@@ -136,9 +136,9 @@ Comieron en silencio — Santi en Waregem, Hernando en Laureles — con la líne
 
 — ¿Y el control de diciembre?
 
-— El veintisiete. Ya tenés la cita.
+— El veintisiete. Ya está la cita.
 
-— Sí.
+— Ese día ya estoy allá.
 
 Silencio.
 
@@ -156,17 +156,17 @@ Era el tipo de evaluación que Hernando hacía de los resultados de su hijo: esp
 
 Santi lo pensó.
 
-— ¿Cuántas veces corriste el Lombardia?
+— ¿Vos alguna vez quisiste correrlo?
 
-— Dos. Nunca pasé de decimocuarto.
+— Mijo, yo no salí nunca de correr en Colombia. — Una pausa —. Pero había un compañero del equipo que llevaba en la maleta una revista italiana, la misma, de carrera en carrera. Tenía una foto del descenso de la Colma. A doble página. Me la sé de memoria.
 
-— ¿Por qué dos?
+— ¿Por qué esa?
 
-— Porque en el segundo me caí en el descenso de la Colma y perdí la temporada de noviembre. Después de eso el equipo no me volvió a llevar.
+— Porque no es del que va ganando. Es del que va de cuarto, mirando la rueda del de adelante. — El ruido de un cubierto contra el plato, en Laureles —. Yo sabía exactamente qué iba pensando ese.
 
 Santi no respondió de inmediato.
 
-Hernando en el descenso de la Colma. Hernando perdiendo la temporada de noviembre. Hernando al que el equipo no llevó de vuelta. Esa era la otra cara del Lombardia — la cara que no estaba en los datos de potencia ni en el resumen estadístico de Ferretti.
+Hernando en una pensión de Duitama o de Pasto, con una revista ajena en las manos. Hernando aprendiéndose un descenso al que nadie lo iba a llevar. Esa era la otra cara del Lombardia — la cara que no estaba en los datos de potencia ni en el resumen estadístico de Ferretti.
 
 — El año que viene — dijo Santi.
 
@@ -176,7 +176,7 @@ Hernando en el descenso de la Colma. Hernando perdiendo la temporada de noviembr
 
 ---
 
-*20 octubre 2018. Waregem.*
+*30 octubre 2018. Waregem.*
 
 *Evaluación de temporada con Ferretti: completa.*
 *Armand y Hoffmann: renovados para 2019.*

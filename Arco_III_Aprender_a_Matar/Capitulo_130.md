@@ -37,7 +37,7 @@ Duchêne: — ¿El objetivo?
 
 Santi asintió.
 
-Era la certeza que en la reunión de la noche anterior Ferretti había dicho sin decirla: que el líder que pierde veinticuatro segundos en el Loze no llega a la etapa siguiente y se sienta a esperar la crono. El líder que ha ganado tres Vueltas a España consecutivas llega a la etapa siguiente y ataca para demostrar que el Loze fue un momento y no un síntoma.
+Era la certeza que en la reunión de la noche anterior Ferretti había dicho sin decirla: que el líder que pierde veinticuatro segundos en el Loze no llega a la etapa siguiente y se sienta a esperar la crono. El líder que ha ganado una Vuelta a España llega a la etapa siguiente y ataca para demostrar que el Loze fue un momento y no un síntoma.
 
 Afuera, el autobús del equipo ya tenía el motor encendido. Roglič lo iba a atacar; de eso no había duda en la mesa.
 

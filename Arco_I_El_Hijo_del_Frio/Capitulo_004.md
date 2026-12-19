@@ -122,7 +122,7 @@ Comieron la manzana en silencio.
 
 —¿Más qué?
 
-—Más puertos. El Boquerón está allá. —Señaló vagamente hacia el norte—. Las Palmas por otro lado. El Alto de Minas por la salida a Caldas. —Pausa—. Son todos distintos. Cada uno tiene su carácter.
+—Más puertos. El Boquerón está allá. —Señaló hacia el occidente, al otro lado del valle—. Las Palmas, más al sur. El Alto de Minas por la salida a Caldas. —Pausa—. Son todos distintos. Cada uno tiene su carácter.
 
 Santi miró hacia donde su padre señalaba, aunque desde aquí no podía ver nada que no fuera montaña sobre montaña, la cordillera interminable doblándose sobre sí misma en todas las direcciones.
 

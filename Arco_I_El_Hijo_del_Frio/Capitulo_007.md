@@ -4,7 +4,7 @@
 
 ---
 
-La primera caída real de Santi Reyes —no la del patio de San José a los ocho años, que era de niño, sino la primera caída de ciclista— fue en la bajada del Alto de Palmas un martes de noviembre de 2013.
+La primera caída real de Santi Reyes —no la de la carretera de San José a los ocho años, que era de niño, sino la primera caída de ciclista— fue en la bajada del Alto de Palmas un martes de noviembre de 2013.
 
 El Alto de Palmas empieza en la bomba de gasolina a los pies del Centro Comercial San Diego, después de bajar toda la Avenida El Poblado —la Treinta, como la llaman— desde el centro hacia el sur. Desde ahí la carretera sube durante quince kilómetros hacia el oriente, ganando altura con una constancia que no da respiro, con tramos al catorce y al dieciséis por ciento que a Santi le habían costado cuatro domingos enteros antes de que las piernas aprendieran a tratarlos sin entrar en pánico.
 

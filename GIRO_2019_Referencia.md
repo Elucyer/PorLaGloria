@@ -28,7 +28,7 @@
 
 La BIBLIA menciona "Stelvio, Etapa 20 (penúltima)." Los datos reales desmienten esto: el Stelvio está en la **Etapa 16** (Lovere → Ponte di Legno, 194 km), junto con la Gavia. La etapa 20 real es Feltre → Croce d'Aune/Monte Avena, sin el Stelvio.
 
-**Decisión narrativa:** Se adapta la BIBLIA. El Stelvio es la Etapa 16 (no la 20). La noche antes de la Etapa 16 es cuando Hernando entra en la UCI. Santi no lo sabe. Santi gana la etapa del Stelvio. En el podio de Verona (E21), el teléfono no contesta.
+**Decisión narrativa:** Se adapta la BIBLIA. El Stelvio es la Etapa 16 (no la 20). La noche antes de la Etapa 16 es cuando Hernando entra en la UCI. Santi no lo sabe. Santi es 2º en el Stelvio (gana Ciccone) y sentencia la GC; la única etapa que gana en este Giro es Courmayeur (E14). La meta de la E16 de la novela es la cima del Stelvio, no Ponte di Legno. En el podio de Verona (E21), el teléfono no contesta.
 
 La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 
@@ -65,8 +65,8 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 
 - Ganador real: Primož Roglič (Jumbo-Visma) — 10'02"
 - 2º: Tom Dumoulin +0:04 | 3º: Víctor Campenaerts +0:07
-- **Santi en la novela:** ~10º, +0:22 de Roglič. Pérdida aceptable para un escalador.
-- **GC tras E1 (novela):** Roglič 1º. Nibali +0:18. Santi +0:22.
+- **Santi en la novela:** 10º, 9:44, a +0:23 de Roglič. Pérdida aceptable para un escalador.
+- **GC tras E1 (novela):** Roglič 1º. Nibali +0:23. Santi +0:23.
 - **Nota:** Roglič viste la primera Maglia Rosa. El peor escenario para Santi es el CRI — lo que viene después es su terreno.
 
 ---
@@ -98,7 +98,7 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 
 - Ganador real: Richard Carapaz (Movistar) — primer plano del ecuatoriano.
 - **Tom Dumoulin abandona en esta etapa** (caída real: rodilla derecha, temporada terminada).
-- **GC tras E4:** Roglič 1º. Yates 2º +0:35. Nibali 3º +0:39. Santi: ~+0:45.
+- **GC tras E4 (novela):** Roglič 1º. Nibali 2º +0:23. Santi 3º +0:23. Carapaz 4º +0:44.
 - Nota narrativa: La caída de Dumoulin es un momento de la carrera que el pelotón recuerda. Santi la ve desde atrás.
 
 ---
@@ -109,7 +109,7 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 
 - Ganador real: Pascal Ackermann
 - **GC sin cambios.**
-- GC tras E5 (novela): Roglič 1º. Yates 2º +0:35. Nibali 3º +0:39. Santi: ~+0:45.
+- GC tras E5 (novela): sin cambios. En la E6 Conti toma la rosa desde la fuga.
 
 ---
 
@@ -148,9 +148,9 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 
 - Ganador real: Primož Roglič — 51'52"
 - 2º: Campenaerts +0:11 | 3º: Mollema +1:00 | 4º: Nibali +1:05
-- **Santi en la novela:** ~+1:38 de Roglič. Pierde 1:16 a Nibali, 33 segundos a Mollema.
+- **Santi en la novela:** 10º, 52:48, a +1:15 de Roglič (51:33) y a 0:33 de Nibali. Con los 0:23 de Bolonia, +1:38 en la GC.
 - **GC general real tras E9:** Conti 1º (escapada). Roglič 2º +1:50 (diferencia real con Conti). Los favoritos siguen a distancia de la escapada-GC.
-- **GC de favoritos tras E9 (lo que importa):** Roglič el mejor de los candidatos GC. Nibali a +1:05 de Roglič. Santi a ~+1:38 de Roglič.
+- **GC de favoritos tras E9 (lo que importa):** Roglič el mejor de los candidatos GC. Nibali a +1:05 de Roglič. Santi a +1:38. Carapaz a +2:05. Conti, de rosa, le lleva 5:08 a Santi.
 - **Maglia Rosa:** Valerio Conti (UAE). Roglič está 2º en la real, a 1:50 de Conti.
 - Nota: El CRI de San Marino es el momento donde Santi confirma que va a perder tiempo respecto a Roglič en contrarreloj, y que la carrera se va a decidir en montaña.
 
@@ -202,13 +202,13 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 - Lago Serrù / Ceresole Reale (llegada en alto, ~2.240m, 12 km al 5,6%)
 
 - Ganador real: Ilnur Zakarin (Katusha-Alpecin) — ataque desde lejos.
-- **En la novela: Santi gana la etapa.** Zakarin ataca a 40 km de la cima. Santi lo alcanza en el último kilómetro y lo gana en el sprint de dos.
-- **GC tras E13 (novela adaptada):**
-  - Santi: sube al 4º lugar neto en la clasificación de favoritos
-  - Roglič: mantiene ventaja en GC real por el CRI. Santi a ~+2:00 de Roglič.
-  - Nibali a ~+3:00 de Roglič.
-  - Carapaz a ~+3:30 de Roglič.
-  - Nota: Polanc (UAE) sigue liderando la GC con los minutos de escapada; Roglič está a +2:25 de Polanc.
+- **En la novela: gana Zakarin.** Santi llega 2º, solo, a 0:57, primero de los candidatos. Carapaz a 0:20 de Santi, Nibali a 0:25, Roglič a 1:28.
+- **GC tras E13 (favoritos, novela):**
+  - Roglič 1º
+  - Nibali 2º, +0:02
+  - Santi 3º, +0:10
+  - Carapaz 4º, +0:57
+  - Conti sigue de rosa, 3:40 por delante de Santi.
 
 ---
 
@@ -226,10 +226,9 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 - **En la novela:** Carapaz ataca en los últimos 4 km. Santi responde y lo pasa en el último kilómetro. Santi gana la etapa y toma la Maglia Rosa.
 - **GC tras E14 (novela):**
   1. Santi 1º (Maglia Rosa)
-  2. Roglič 2º, +0:12
-  3. Carapaz 3º, +0:45
-  4. Nibali 4º, +1:20
-  5. Landa 5º, +2:15
+  2. Roglič 2º, +0:45
+  3. Nibali 3º, +0:56
+  4. Carapaz 4º, +1:30
 - **Nota narrativa:** Este es el momento donde la carrera cambia de cara. El pelotón ve la Maglia Rosa en los hombros de un colombiano de diecinueve años al pie del Mont Blanc.
 
 ---
@@ -244,10 +243,10 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 - **GC sin cambios significativos.** Santi defiende con Broeckx y Hoffmann.
 - GC tras E15 (novela):
   1. Santi 1º
-  2. Roglič 2º, +0:12
-  3. Carapaz 3º, +0:45
-  4. Nibali 4º, +1:20
-- Nota: En la carrera real, Roglič crashed en esta etapa y perdió tiempo. En la novela, podemos mantener ese incidente — Roglič cae en el descenso del Ghisallo y pierde unos segundos, aumentando el gap con Santi a +0:28.
+  2. Nibali 2º, +0:56
+  3. Roglič 3º, +1:01
+  4. Carapaz 4º, +1:30
+- Nota: Roglič cae en el descenso hacia Como y pierde 16 segundos.
 
 ---
 
@@ -278,7 +277,7 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 - **GC tras E16 (novela):**
   1. Santi 1º (Maglia Rosa)
   2. Nibali 2º, +1:42
-  3. Roglič 3º, +2:15
+  3. Roglič 3º, +2:11 (cede 4 s más en la E17 y queda en +2:15)
   4. Carapaz 4º, +3:10
   5. Landa 5º, +4:00
 - **Nota narrativa CRÍTICA:** La noche del lunes 27 (noche de descanso, la noche ANTES de esta etapa), Hernando Reyes entra en la UCI del Hospital Pablo Tobón Uribe por complicaciones del segundo ciclo de quimioterapia. Carmen lo sabe. Santi está durmiendo en Lovere.
@@ -335,10 +334,10 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 - Monte Avena (llegada en alto, 1.453m, 13 km al 6%)
 
 - Ganador real: Pello Bilbao (Astana) con Landa s.t.
-- **En la novela:** Nibali ataca en los últimos 5 km intentando remontar. Santi lo neutraliza con el último esfuerzo. Nibali gana los segundos necesarios para reducir a +1:24, pero no es suficiente.
+- **En la novela:** Nibali ataca en los últimos 5 km intentando remontar. Santi lo neutraliza con el último esfuerzo. Nibali gana los segundos necesarios para reducir a +1:08, pero no es suficiente.
 - GC tras E20:
   1. Santi 1º
-  2. Nibali 2º, +1:24
+  2. Nibali 2º, +1:08
   3. Roglič 3º, +2:10
 
 ---
@@ -350,13 +349,13 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 - Ganador real: Chad Haga (Sunweb) — 22'07"
 - 9º: Nibali +0:23 | 10º: Roglič +0:26
 - **Santi en la novela:** pierde ~45 segundos respecto a Haga. Roglič le gana ~20 segundos en el crono. Nibali le gana ~12 segundos.
-- **GC final (novela):**
+- **GC final (novela, cap. 91):**
   1. **Santi 1º — CAMPEÓN DEL GIRO 2019**
   2. Nibali 2º, +0:56
-  3. Roglič 3º, +1:50
+  3. Roglič 3º, +1:55
   4. Carapaz 4º, +3:00 aprox.
   5. Landa 5º, +4:00 aprox.
-- **Nota narrativa CRÍTICA:** En el podio de la Arena de Verona, el teléfono de Santi no contesta. Cuatro horas después, en el autobús de vuelta al hotel, llega el mensaje de Carmen: *"Papá está en el hospital. Está estable. Llámame cuando puedas."*
+- **Nota narrativa CRÍTICA:** En el podio de la Arena de Verona, el teléfono de casa no contesta. Esa noche, a las 22:07, llama Carmen y Santi se entera de todo (cap. 91).
 
 ---
 
@@ -364,14 +363,14 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 
 | Etapa | Líder | Santi (posición) | Diferencia con líder |
 |-------|-------|-------------------|---------------------|
-| E1 CRI Bologna | Roglič | ~10º | +0:22 |
-| E9 CRI San Marino | Roglič (virt.) | ~6º entre favoritos | +1:38 de Roglič |
-| E13 Lago Serrù | Polanc (escapada) | 1ª etapa ganada | Santi gana la etapa |
-| E14 Courmayeur | **Santi** | **1º — Maglia Rosa** | +0:12 sobre Roglič |
-| E15 Como | Santi | 1º | +0:28 sobre Roglič (crash) |
-| E16 Stelvio | **Santi** | **1º** | **+1:42 Nibali / +2:15 Roglič** |
-| E20 Monte Avena | Santi | 1º | +1:24 Nibali / +2:10 Roglič |
-| **E21 Verona** | **Santi** | **1º — GANADOR** | **+0:56 Nibali / +1:50 Roglič** |
+| E1 CRI Bologna | Roglič | 10º | +0:23 |
+| E9 CRI San Marino | Roglič (virt.) | 3º entre favoritos | +1:38 de Roglič |
+| E13 Lago Serrù | Roglič (virt.) | 3º entre favoritos | +0:10 de Roglič |
+| E14 Courmayeur | **Santi** | **1º — Maglia Rosa** | +0:45 sobre Roglič |
+| E15 Como | Santi | 1º | +0:56 sobre Nibali / +1:01 sobre Roglič (caída) |
+| E16 Stelvio | **Santi** | **1º** | **+1:42 Nibali / +2:11 Roglič / +3:10 Carapaz** |
+| E20 Monte Avena | Santi | 1º | +1:08 Nibali / +2:10 Roglič |
+| **E21 Verona** | **Santi** | **1º — GANADOR** | **+0:56 Nibali / +1:55 Roglič / +3:00 Carapaz** |
 
 ---
 
@@ -416,7 +415,7 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 | E1 | Roglič | Roglič |
 | E2–E5 | Roglič | Roglič |
 | E6–E12 | Valerio Conti (escapada) | Valerio Conti (escapada) |
-| E13 | Valerio Conti | Valerio Conti (Santi gana etapa) |
+| E13 | Valerio Conti | Valerio Conti (Zakarin gana la etapa) |
 | E14 | **Carapaz** | **Santi** |
 | E15–E21 | **Carapaz** | **Santi** |
 
@@ -428,7 +427,7 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 |-------|-----------|------|-------------------|
 | E13 | Pinerolo → Ceresole Reale | Alta montaña, llegada en alto | Sprint de dos sobre Zakarin |
 | E14 | Saint-Vincent → Courmayeur | Media montaña, final en alto | +0:45 sobre Carapaz / Roglič |
-| E16 | Lovere → Ponte di Legno (Stelvio) | Alta montaña, el Stelvio | 2º a +1:08 de Ciccone (escapada); primero en GC |
+| E16 | Lovere → Stelvio (en la novela, meta en la cima) | Alta montaña, el Stelvio | 2º a +1:08 de Ciccone (escapada); primero en GC |
 
 **Total etapas ganadas: 3. Maglia Rosa: desde E14 hasta el final.**
 
@@ -453,29 +452,29 @@ La BIBLIA y el CLAUDE.md deben actualizarse con esta corrección.
 | Corredor | Etapa | Causa | Importancia narrativa |
 |----------|-------|-------|----------------------|
 | Tom Dumoulin | E4 | Caída, rodilla | El mayor favorito eliminado. El pelotón recalcula. |
-| Primož Roglič | E15 | Caída en descenso (real) | Pierde ~15 segundos. Gap Santi-Roglič aumenta a +0:28. |
+| Primož Roglič | E15 | Caída en descenso (real) | Pierde ~15 segundos. Gap Santi-Roglič aumenta a +1:01. |
 
 ---
 
 ## NOTAS NARRATIVAS POR ETAPA
 
-**E1 (Bologna CRI):** Primera imagen de Santi en el Giro. El año anterior llegó tercero. Este año viene con la Maglia Rosa en la cabeza desde hace doce meses. El pelotón lo sabe.
+**E1 (Bologna CRI):** Primera imagen de Santi en el Giro. El año anterior llegó segundo. Este año viene con la Maglia Rosa en la cabeza desde hace doce meses. El pelotón lo sabe.
 
 **E4 (Orbetello-Frascati):** Dumoulin cae. El favorito más grande de la carrera queda fuera. El pelotón se reorganiza en tiempo real. Primera vez que Carapaz aparece como nombre con volumen propio.
 
-**E9 (CRI San Marino):** Roglič destruye el crono. Santi pierde 1:38. En el autobús, Ferretti dice: *"La carrera empieza en la trece."* Nadie discute.
+**E9 (CRI San Marino):** Roglič destruye el crono. Santi pierde 1:15 (1:38 en la general). En el autobús, Ferretti dice: *"La carrera empieza en la trece."* Nadie discute.
 
-**E13 (Lago Serrù):** Primera llegada en alto del Giro. El Colle dell'Agnello — el puerto más alto de la carrera. Zakarin ataca desde lejos. Santi lo caza. La Maglia Rosa virtual de Conti está a 4+ minutos — todavía no importa. Lo que importa es que Santi llegó primero entre los candidatos GC.
+**E13 (Lago Serrù):** Primera llegada en alto del Giro. El Colle dell'Agnello — el puerto más alto de la carrera. Zakarin ataca desde lejos. Santi no lo alcanza, pero llega primero de los candidatos. Conti queda a 3:40. Lo que importa es que Santi llegó primero entre los candidatos GC.
 
-**E14 (Courmayeur):** Carapaz ataca a 4 km de la meta. El pelotón de GC lo sigue menos. Santi responde. En los últimos 800 metros, Santi pasa a Carapaz. El Mont Blanc detrás. Primera Maglia Rosa. Primera vez que suena el himno de Colombia en un Giro.
+**E14 (Courmayeur):** Carapaz ataca a 4 km de la meta. El pelotón de GC lo sigue menos. Santi responde. En los últimos 800 metros, Santi pasa a Carapaz. El Mont Blanc detrás. Santi vuelve a vestir la Maglia Rosa, un año después de Prato Nevoso.
 
-**E15 (Ivrea-Como):** La etapa larga. Roglič cae en el descenso del Ghisallo. No abandona pero pierde segundos. El gap sube a +0:28. Santi gestiona con calma.
+**E15 (Ivrea-Como):** La etapa larga. Roglič cae en el descenso del Ghisallo. No abandona pero pierde segundos. El gap sube a +1:01 y Nibali pasa a segundo. Santi gestiona con calma.
 
 **E16 (Stelvio) — LA ETAPA:** Ver sección de adaptación central. Ferretti no duerme. Santi tampoco, aunque dice que sí. La noche en Lovere. El desayuno antes de que salga el sol. Las 194 km. El Mortirolo. La Gavia. Y luego el Stelvio.
 
 **E17-E19:** Santi defiende. Nibali intenta en cada puerto. No puede. La diferencia es real.
 
-**E20 (Monte Avena):** Nibali lo intenta por última vez. Reduce a +1:24. No es suficiente.
+**E20 (Monte Avena):** Nibali lo intenta por última vez. Reduce a +1:08. No es suficiente.
 
 **E21 (CRI Verona):** El crono final. La Arena. El podio. El teléfono que no contesta.
 
@@ -489,9 +488,9 @@ Referencia para la escena del ataque:
 - KM 9-13 (curvas 32-20): Los rampa se endurecen. Gradiente aumenta al 8-9%. Empieza la selección.
 - **KM 14-16 (curvas 20-12): Las curvas cerradas. Las más famosas. El 10-12%.** Aquí el grupo de GC se rompe. Carapaz pierde rueda. Roglič aguanta pero al límite.
 - **KM 16 (curva 12): SANTI ATACA.** A 5,5 km de la cima.
-- KM 16-21 (curvas 12-0): Santi solo hacia la cima. Roglič a 45 segundos. Nibali a 1:10.
+- KM 16-21 (curvas 12-0): Santi solo hacia la cima. Nibali llega a 0:46. Roglič a 1:10. Carapaz a 1:40.
 - **Cima:** 2.758 m. Temperatura: 3°C. Nieve en los bordes. Ciccone cruzó 68 segundos antes.
-- Descenso a Ponte di Legno: 20 km, técnico, peligroso con la temperatura. Santi lo baja con cuidado — no puede arriesgar la GC en el descenso.
+- En la novela no hay descenso final: la meta es la cima.
 
 ---
 

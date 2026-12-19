@@ -10,7 +10,7 @@ Siempre es así. Antes de que los pulmones protesten, antes de que los muslos em
 
 Santi pedalea.
 
-El clic suave de la cadena saltando de piñón en piñón. Su respiración, que empieza a volverse trabajo. El susurro de los neumáticos contra el asfalto mojado por el rocío de la madrugada. Nada más. Tiene quince años. La bicicleta es una Colnago de segunda mano que su padre consiguió hace tres años a través de un conocido del Clásico RCN —una bicicleta que en su momento fue de un ciclista profesional, y que ahora, con la pintura descascarada en el tubo superior y el sillín remendado con cinta negra, todavía guarda algo de esa memoria, como si los kilómetros que alguien más sufrió sobre ella hubieran quedado impregnados en el metal.
+El clic suave de la cadena saltando de piñón en piñón. Su respiración, que empieza a volverse trabajo. El susurro de los neumáticos contra el asfalto mojado por el rocío de la madrugada. Nada más. Tiene quince años. La bicicleta es una Colnago de segunda mano que su padre consiguió hace poco más de dos años a través de un conocido del Clásico RCN —una bicicleta que en su momento fue de un ciclista profesional, y que ahora, con la pintura descascarada en el tubo superior y el sillín remendado con cinta negra, todavía guarda algo de esa memoria, como si los kilómetros que alguien más sufrió sobre ella hubieran quedado impregnados en el metal.
 
 El primer kilómetro de Santa Elena es mentira. Sube suave, casi amable, con una pendiente que cualquiera podría confundir con una invitación. Santi conoce la mentira de memoria. Sabe que después de la curva donde está el letrero oxidado de una finca que nadie visita, la carretera se empina de verdad con las rampas que en Antioquia llaman las mellizas, y ya no hay negociación posible: o uno tiene las piernas para esto o no las tiene.
 
@@ -34,7 +34,7 @@ Su padre lo miró un momento antes de responder, como si la pregunta mereciera p
 
 —Porque de todas formas es lo más cerca que estuve de algo grande.
 
-Santi no entendió eso entonces. Ahora, dos años después de haberse mudado a Medellín, con las piernas atacando la pendiente más dura de Santa Elena y los pulmones empezando a negociar con él, algo de eso empieza a abrirse paso. No el conformismo —eso nunca lo va a entender— sino la otra parte: que la cercanía con algo grande deja una marca que no se va. Que su padre pasó el resto de su vida llevando esos puertos adentro, esos puertos donde fue invisible y donde sin embargo sintió algo que ningún trabajo de oficina, ninguna conversación de sábado, ninguna tarde de televisión le volvió a dar.
+Santi no entendió eso entonces. Ahora, tres años después de haberse mudado a Medellín, con las piernas atacando la pendiente más dura de Santa Elena y los pulmones empezando a negociar con él, algo de eso empieza a abrirse paso. No el conformismo —eso nunca lo va a entender— sino la otra parte: que la cercanía con algo grande deja una marca que no se va. Que su padre pasó el resto de su vida llevando esos puertos adentro, esos puertos donde fue invisible y donde sin embargo sintió algo que ningún trabajo de oficina, ninguna conversación de sábado, ninguna tarde de televisión le volvió a dar.
 
 Santi no quiere ser gregario.
 
@@ -60,11 +60,11 @@ Su padre no lo llama de ninguna manera. Lo mira subir una montaña y ya está di
 
 El tramo sostenido que viene después de las mellizas no tiene nombre en ningún mapa, pero la gente del mundo del ciclismo en Antioquia lo conoce, y Santi lo sabe porque se lo dijo Édgar Ospina, que tiene cincuenta y dos años y fue el primero en verlo subir de verdad —no como niño, sino como lo que Santi está empezando a entender que es.
 
-Ospina dirige la liga juvenil del club Ciclismo Rionegro. Lo encontró a Santi hace cuatro meses, en una prueba del circuito juvenil antioqueño donde Santi compitió por primera vez con categoría oficial, prestado por un equipo pequeño de Bello que necesitaba completar nómina. Santi terminó segundo en la clasificación general, perdió la etapa reina por un pinchazo en el peor momento posible, y llegó a la meta del último día con un minuto sobre el tercero. Ospina lo esperaba al pie del podio.
+Ospina dirige la liga juvenil del club Ciclismo Rionegro. Llevaba más de un año oyendo hablar de un muchacho sin equipo que subía los puertos solo, de madrugada, y no lo tuvo enfrente hasta hace cinco meses, en una prueba del circuito juvenil antioqueño donde Santi compitió por primera vez con categoría oficial, prestado por un equipo pequeño de Bello que necesitaba completar nómina. Santi terminó segundo en la clasificación general, perdió la etapa reina por un pinchazo en el peor momento posible, y llegó a la meta del último día con un minuto sobre el tercero. Ospina lo esperaba al pie del podio.
 
 —¿Cuántos años tienes? —le preguntó.
 
-—Quince.
+—Catorce.
 
 —¿Dónde entrenas?
 
@@ -84,19 +84,19 @@ La cumbre de Santa Elena aparece sin avisar, como siempre: uno está sufriendo, 
 
 Respira.
 
-El aire aquí arriba tiene otro sabor. Más delgado, más limpio, con ese olor a tierra fría y eucalipto que Santi asocia con San José de la Montaña y que en Medellín no existe en ningún lado, por eso lo busca aquí, a cinco y cuarenta de la mañana, cuando el resto de la ciudad todavía duerme. El cielo empieza a abrirse por el oriente: no hay sol todavía, solo una línea gris que separa las montañas del cielo y que en los próximos veinte minutos va a ir tomando color, del gris al violeta, del violeta al naranja, del naranja a ese amarillo que en los mejores días parece que alguien encendió el mundo desde adentro.
+El aire aquí arriba tiene otro sabor. Más delgado, más limpio, con ese olor a tierra fría y eucalipto que Santi asocia con San José de la Montaña y que en Medellín no existe en ningún lado, por eso lo busca aquí, pasadas las seis de la mañana, cuando media ciudad todavía duerme. El cielo empieza a abrirse por el oriente: no hay sol todavía, solo una línea gris que separa las montañas del cielo y que en los próximos veinte minutos va a ir tomando color, del gris al violeta, del violeta al naranja, del naranja a ese amarillo que en los mejores días parece que alguien encendió el mundo desde adentro.
 
 Santi mira hacia abajo, hacia el valle donde está Medellín, que a esta hora es solo un mar de luces naranjas y blancas, millones de puntos luminosos que desde aquí se ven quietos y perfectos, sin el ruido y el humo y el desorden que tienen de cerca.
 
 Piensa en su padre.
 
-No como un acto voluntario —su padre aparece, simplemente, como aparece siempre cuando Santi llega a un punto alto y se detiene y el mundo queda en silencio. Hernando Reyes nunca subió este Santa Elena. Nunca estuvo en este punto exacto, mirando estas luces exactas. Pero algo en el cuerpo de Santi —en el frío de los nudillos, en el temblor que todavía no se le va de las piernas— le dice que su padre conoció esta misma sensación en algún puerto de alguna carrera olvidada, hace veinte años: el frío, el silencio, el cuerpo que todavía tiembla del esfuerzo y que al mismo tiempo está completamente vivo, más vivo que en ningún otro lugar del mundo.
+No como un acto voluntario —su padre aparece, simplemente, como aparece siempre cuando Santi llega a un punto alto y se detiene y el mundo queda en silencio. Hernando Reyes ha subido Santa Elena con él muchos domingos, a plena luz, con el banano en el bolsillo y la bajada por delante. Nunca a esta hora. Nunca ha visto estas luces desde aquí. Pero algo en el cuerpo de Santi —en el frío de los nudillos, en el temblor que todavía no se le va de las piernas— le dice que su padre conoció esta misma sensación en algún puerto de alguna carrera olvidada, hace veinte años: el frío, el silencio, el cuerpo que todavía tiembla del esfuerzo y que al mismo tiempo está completamente vivo, más vivo que en ningún otro lugar del mundo.
 
 El cielo se abre un poco más. Una luz pálida empieza a trepar por la ladera de enfrente, y por un momento las copas de los árboles más cercanos se recortan como recortadas a tijera contra ese fondo gris violeta.
 
 Santi vuelve a calzar el pie en el pedal.
 
-Todavía tiene que bajar, y bajar también es una ciencia, y después tiene que ducharse y desayunar y llegar al colegio antes de las siete. Toda la mañana de vuelta a ser un chico normal de quince años. Pero eso es después. Ahora mismo, con las mejillas ardiendo del frío y los pulmones llenos de este aire que no existe en ningún otro lado, es solo esto: un muchacho en la cima de una montaña, con las manos todavía entumecidas y el corazón golpeando despacio contra el pecho.
+Todavía tiene que bajar, y bajar también es una ciencia, y después tiene que ducharse en dos minutos y desayunar de pie y entrar al colegio con el timbre encima. Toda la mañana de vuelta a ser un chico normal de quince años. Pero eso es después. Ahora mismo, con las mejillas ardiendo del frío y los pulmones llenos de este aire que no existe en ningún otro lado, es solo esto: un muchacho en la cima de una montaña, con las manos todavía entumecidas y el corazón golpeando despacio contra el pecho.
 
 Empieza a bajar.
 

@@ -87,9 +87,9 @@ Las hojas del Ghisallo — las hojas de los castaños que en octubre caían sobr
 
 Escribió en el margen: *Hojas en el Ghisallo. Precaución descenso.*
 
-El quinto ciclo de quimioterapia había terminado hace diez días.
+El cuarto ciclo de quimioterapia había terminado hace diez días.
 
-El cuerpo de Hernando en el miércoles de octubre tenía el peso específico del cuerpo que ha pasado por cinco ciclos de quimioterapia y que está en la fase de recuperación post-tratamiento: más ligero que en agosto, con más energía que en septiembre, pero todavía con la fatiga residual que el oncólogo llamaba *síndrome post-quimio* y que en el vocabulario de Hernando se llamaba *el cuerpo que todavía procesa*. Se cansaba antes. Las mañanas eran lentas. Pero a las cuatro de la tarde, con el café y el cuaderno y la Clásica de Lombardía a dieciséis horas, estaba presente.
+El cuerpo de Hernando en el miércoles de octubre tenía el peso específico del cuerpo que ha pasado por cuatro ciclos de quimioterapia y que está en la fase de recuperación post-tratamiento: más ligero que en agosto, con más energía que en septiembre, pero todavía con la fatiga residual que el oncólogo llamaba *síndrome post-quimio* y que en el vocabulario de Hernando se llamaba *el cuerpo que todavía procesa*. Se cansaba antes. Las mañanas eran lentas. Pero a las cuatro de la tarde, con el café y el cuaderno y la Clásica de Lombardía a dieciséis horas, estaba presente.
 
 Completamente presente.
 

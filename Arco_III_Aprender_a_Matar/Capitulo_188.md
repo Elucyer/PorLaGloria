@@ -80,7 +80,7 @@ Vingegaard a veintidós segundos. Roglic, que había recuperado en el llano del 
 
 *Pogačar descendía rápido. Más rápido que Santi en las rectas — el esloveno tenía un estilo de descenso diferente, más agresivo en las curvas abiertas, más dispuesto a tomar líneas interiores que en el límite de la adherencia eran más velosas pero menos seguras.*
 
-*Santi los seguía, un metro atrás, en las mismas curvas, con el estilo más conservador que Ferretti le había trabajado desde que en el descenso del Stelvio de 2019, en la niebla, había entendido que el riesgo de descender al límite en una carrera individual nunca compensaba lo que se ganaba.*
+*Santi los seguía, un metro atrás, en las mismas curvas, con el estilo más conservador que Ferretti le había trabajado desde que en el descenso de la Gavia de 2019, camino del Stelvio, había entendido que el riesgo de descender al límite en una carrera individual nunca compensaba lo que se ganaba.*
 
 *Al pie del descenso, Pogačar llevaba cuatro metros.*
 

@@ -68,7 +68,7 @@ La organización del espacio de trabajo era la misma de siempre: el televisor pa
 
 El narrador colombiano del canal de deportes — el mismo que había narrado los tres Giros y el Mundial y el Lombardia — empezaba la transmisión cada mañana con el mismo tipo de introducción: el estado de la carrera, los favoritos, el perfil de la etapa, la temperatura en el lugar de llegada. Era el narrador que en veinte años había desarrollado el vocabulario específico del ciclismo colombiano en el Tour — la mezcla del idioma técnico del ciclismo europeo con el calor del relato colombiano que en los momentos importantes tenía la temperatura de la cancha y no del estadio, la proximidad del deporte que se vive en los puertos y no en las tribunas.
 
-El narrador conocía a Hernando. No de verlo — de los años de narraciones donde el padre del corredor era parte del relato. Lo había mencionado dos veces durante el Giro 2019 — la primera cuando supo que Hernando estaba en el Pablo Tobón, la segunda en la narración del podio de Milán cuando explicó al público colombiano por qué Santi miraba el teléfono en silencio.
+El narrador conocía a Hernando. No de verlo — de los años de narraciones donde el padre del corredor era parte del relato. Lo había mencionado dos veces después del Giro 2019 — la primera cuando se supo que Hernando había visto el final de la carrera desde una cama del Pablo Tobón, la segunda al repetir las imágenes del podio de Verona, cuando le explicó al público colombiano que el muchacho que levantaba el trofeo todavía no lo sabía.
 
 El narrador en la segunda etapa del Tour, cuando el pelotón tomaba el Col de la Colmiane:
 
@@ -172,7 +172,7 @@ Ferretti quiso un número, no una sensación.
 
 Pogačar era otra historia, y Rusconi lo dijo sin que nadie preguntara: el esloveno del UAE tenía, en pendiente sostenida, la potencia relativa más alta del pelotón activo — por encima incluso de la de Santi en un siete por ciento. La ventaja se invertía recién pasado el nueve. Entre el siete y el ocho, Pogačar mandaba.
 
-Rusconi tenía también el dato de Roglič de las tres Vueltas a España consecutivas — el archivo que en treinta años no había necesitado de declaraciones para confirmarse. Treinta años, tres Grand Tours ganados, el corredor que en las zonas mixtas de media Europa decía siempre la misma frase con palabras distintas y nunca una palabra más. Era el mismo patrón que el cuerpo de Roglič mostraba en la carretera: ningún gesto sobrante, ninguna explicación regalada.
+Rusconi tenía también el dato de Roglič en la Vuelta a España del año anterior — el archivo que en treinta años no había necesitado de declaraciones para confirmarse. Treinta años, un Grand Tour ganado, el corredor que en las zonas mixtas de media Europa decía siempre la misma frase con palabras distintas y nunca una palabra más. Era el mismo patrón que el cuerpo de Roglič mostraba en la carretera: ningún gesto sobrante, ninguna explicación regalada.
 
 Santi escuchó.
 

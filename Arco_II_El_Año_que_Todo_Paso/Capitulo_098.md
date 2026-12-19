@@ -12,9 +12,9 @@ Santi había dicho que sí.
 
 ---
 
-El laboratorio de fisiología del Instituto de Alta Montaña estaba en el campus de la Universidad de Antioquia, en El Volador — el campus universitario de Medellín construido sobre el cerro del mismo nombre, con la vista del Valle de Aburrá desde las facultades de ciencias y con el olor específico del eucalipto de los senderos de la montaña universitaria mezclado con el humo de las frituras del corredor de comidas de la entrada.
+El laboratorio de fisiología del Instituto de Alta Montaña estaba en el campus de Robledo de la Universidad de Antioquia — el campus de la ladera occidental de Medellín, con el cerro El Volador enfrente y la vista del Valle de Aburrá desde las canchas, y con el olor del eucalipto de los senderos mezclado con el humo de las frituras de la entrada.
 
-El doctor Alejandro Vargas era el fisiólogo del Instituto — cuarenta y dos años, delgado, con los lentes de vidrio que en un laboratorio de fisiología del deporte tenían algo de anacrónico. Había hecho su doctorado en la Universidad de Lausana con un estudio sobre los patrones de consumo de oxígeno en los ciclistas de altitud, y en los últimos doce años había vuelto a Medellín para trabajar con la Universidad de Antioquia y con la FCI en la evaluación de los corredores colombianos.
+El doctor Alejandro Vargas era el fisiólogo del Instituto — cuarenta y dos años, delgado, con los lentes de vidrio que en un laboratorio de fisiología del deporte tenían algo de anacrónico. Había hecho su doctorado en la Universidad de Lausana con un estudio sobre los patrones de consumo de oxígeno en los ciclistas de altitud, y en los últimos doce años había vuelto a Medellín para trabajar con la Universidad de Antioquia y con la Federación en la evaluación de los corredores colombianos.
 
 Conocía a Santi de dos años atrás — la evaluación de 2017, cuando Santi tenía diecisiete años y los valores del test habían sido ya notables pero no extraordinarios.
 
@@ -36,7 +36,7 @@ Conocía el protocolo. Lo había hecho cuatro veces en la vida — la primera a 
 
 — ¿Cuánto tiempo tengo antes del esfuerzo máximo? — dijo.
 
-— Doce, trece minutos de rampa. Dependiendo de hasta dónde llegués.
+— Quince, dieciséis minutos de rampa. Dependiendo de hasta dónde llegués.
 
 ---
 
@@ -60,29 +60,29 @@ El cuerpo en esas potencias no estaba en esfuerzo máximo — estaba en el rango
 
 Vargas miraba la pantalla donde el VO2 en tiempo real se dibujaba como una curva ascendente.
 
-— Doscientos treinta — dijo Camilo. — Lactato dos coma uno.
+— Doscientos treinta — dijo Camilo. — Lactato uno coma uno.
 
-Dos coma uno en doscientos treinta vatios. Era bajo para la intensidad — el signo del cuerpo que en el umbral de doscientos treinta vatios todavía no estaba produciendo lactato a una tasa que superara su capacidad de eliminación. El umbral aeróbico de Santi era, proyectando, superior a trescientos vatios.
+Uno coma uno en doscientos treinta vatios. Era casi el lactato de un hombre sentado — el signo de un cuerpo que a esa intensidad todavía no había empezado a trabajar. El umbral de Santi era, proyectando, superior a trescientos cincuenta vatios.
 
 Vargas anotó.
 
 ---
 
-El kilómetro nueve del test — doscientos setenta vatios.
+El minuto siete del test — doscientos setenta vatios.
 
 Santi pedaleaba con la cadencia controlada de los esfuerzos progresivos: no la cadencia del sprint ni la cadencia de la montaña larga sino la cadencia del laboratorio donde el protocolo exige que el corredor no anticipe el esfuerzo sino que simplemente responda a la rampa.
 
-— Treinta y cuatro coma dos de VO2 — dijo Camilo, en voz baja, al oído de Vargas.
+— Cincuenta y tres coma dos de VO2 — dijo Camilo, en voz baja, al oído de Vargas.
 
-Era el valor instantáneo, no el máximo. En doscientos setenta vatios, Santi consumía 34,2 mililitros de oxígeno por kilogramo de masa corporal por minuto. Era el consumo de los corredores de altitud en esfuerzo moderado alto.
+Era el valor instantáneo, no el máximo. En doscientos setenta vatios, Santi consumía 53,2 mililitros de oxígeno por kilogramo de masa corporal por minuto. Era el consumo de los corredores de altitud en esfuerzo moderado alto.
 
 — Doscientos noventa — dijo Camilo.
 
 Santi subió la cadencia dos revoluciones por minuto.
 
-— Lactato tres coma cuatro.
+— Lactato uno coma nueve.
 
-Umbral de lactato en trescientos vatios era lo que Vargas proyectaba internamente — el nivel donde el lactato empezaba a acumularse a una tasa que la eliminación no podía seguir. Tres coma cuatro en doscientos noventa era el umbral en los corredores de elite del mundo — el valor donde el mejor ciclista del mundo en ese momento podía sostener el esfuerzo durante horas.
+Vargas había proyectado para sí mismo, antes de empezar, un umbral de trescientos cuarenta vatios. Trescientos cincuenta con suerte. Uno coma nueve en doscientos noventa le decía que se había quedado corto — y que no sabía por cuánto.
 
 Vargas empezó a sentir algo que en doce años de laboratorio había aprendido a reconocer como la señal de que algo diferente estaba pasando.
 
@@ -94,17 +94,17 @@ Santi seguía.
 
 La respiración había cambiado — el patrón del esfuerzo intenso donde la frecuencia respiratoria sube y el volumen de aire por respiración aumenta para satisfacer la demanda del músculo. La mascarilla registraba cada exhalación. En la pantalla: la curva del VO2 siguiendo subiendo.
 
-— Cuarenta y siete coma ocho — dijo Camilo.
+— Sesenta y uno coma siete — dijo Camilo.
 
-Cuarenta y siete coma ocho de VO2 en tiempo real en trescientos diez vatios.
+Sesenta y uno coma siete de VO2 en tiempo real en trescientos diez vatios.
 
 Vargas hizo un cálculo rápido mentalmente.
 
 Si el VO2 seguía subiendo a este ritmo, el máximo — el punto donde el consumo de oxígeno dejaba de responder al incremento de potencia — iba a estar en un valor que Vargas no había medido nunca en un ciclista de carretera.
 
-— Trescientos treinta — dijo Camilo. — Lactato cinco coma uno.
+— Trescientos treinta — dijo Camilo. — Lactato dos coma ocho.
 
-El umbral anaeróbico. Santi había cruzado el umbral de lactato. Esto era el esfuerzo máximo sostenible a corto plazo — los cuatro o cinco minutos que el atleta de élite podía dar al cien por ciento antes de que el lactato acumulado lo obligara a reducir.
+El umbral todavía no había llegado. A esa potencia, la mitad de los corredores que pasaban por el laboratorio ya estaba mirando el reloj de la pared.
 
 Santi pedaleó.
 
@@ -118,21 +118,21 @@ En la pantalla del analizador de gases: la curva del VO2 seguía subiendo.
 
 Santi asintió. No podía hablar con la mascarilla — solo el gesto de la cabeza, la señal del atleta que sigue.
 
-— Sesenta y dos coma tres — dijo Camilo. La voz de Camilo había cambiado de timbre — no el tono neutro del asistente de doctorado que registra datos sino el tono de alguien que acaba de ver un número que no esperaba ver.
+— Setenta coma tres — dijo Camilo. La voz de Camilo había cambiado de timbre — no el tono neutro del asistente de doctorado que registra datos sino el tono de alguien que acaba de ver un número que no esperaba ver.
 
-Sesenta y dos coma tres en trescientos cincuenta vatios.
+Setenta coma tres en trescientos cincuenta vatios.
 
-— Trescientos setenta — dijo Camilo. — Cuatro minutos en el test.
+— Trescientos setenta — dijo Camilo. — Lactato cuatro coma uno.
 
-Cuatro minutos desde el umbral. El corredor promedio del WorldTour cedía entre el minuto dos y el minuto cuatro del esfuerzo supramáximo. Santi seguía.
+El umbral. Santi acababa de cruzarlo. A partir de ahí el cuerpo gastaba más de lo que podía limpiar, y todo lo que quedaba era cuestión de minutos: el corredor promedio del WorldTour cedía entre el segundo y el cuarto. Santi seguía.
 
-— Setenta y uno coma siete.
+— Setenta y seis coma uno.
 
 Vargas dejó de anotar y miró la pantalla.
 
 ---
 
-El minuto cinco.
+El minuto trece.
 
 Trescientos noventa vatios.
 
@@ -144,17 +144,17 @@ Ochenta y dos coma uno de VO2 en tiempo real. El valor del corredor de elite del
 
 Cuatrocientos diez vatios.
 
-— Ochenta y nueve coma cuatro.
+— Ochenta y siete coma ocho.
 
-El umbral de lo que Vargas había medido en todos sus años de laboratorio — el umbral de los mejores ciclistas de su experiencia. Indurain había medido ochenta y ocho en los años noventa. Froome ochenta y cuatro. Los escaladores colombianos que Vargas había medido — Nairo, Uran, Chaves — rondaban el ochenta y cinco, el ochenta y siete.
+El umbral de lo que Vargas había medido en todos sus años de laboratorio — el techo de los mejores ciclistas de su experiencia. Indurain había medido ochenta y ocho en los años noventa. Froome ochenta y cuatro. Los escaladores colombianos que Vargas había medido — Nairo, Urán, Chaves — rondaban el ochenta y cinco, el ochenta y siete.
 
-Ochenta y nueve coma cuatro y Santi seguía.
+Ochenta y siete coma ocho y Santi seguía.
 
 Cuatrocientos treinta vatios.
 
 La respiración en la mascarilla — el sonido del cuerpo en el límite real, la respiración que ya no es controlada sino la respiración del organismo que usa todo lo que tiene disponible. Ciento noventa y siete pulsaciones.
 
-— Noventa y dos coma seis.
+— Noventa y uno coma seis.
 
 Vargas puso la mano sobre el hombro de Camilo. No dijo nada. Los dos miraban la pantalla.
 
@@ -164,7 +164,7 @@ La curva del VO2 en la pantalla seguía subiendo pero más lenta — la señal d
 
 — Noventa y tres coma ocho.
 
-Y entonces — en algún punto del minuto seis y medio del esfuerzo supramáximo, a cuatrocientos sesenta vatios — la cadencia cayó. No de golpe. Con la dignidad del corredor que ha dado todo lo que tenía y que en el último giro de pedal deja de poder seguir el protocolo.
+Y entonces — en algún punto del minuto dieciséis, a cuatrocientos sesenta vatios — la cadencia cayó. No de golpe. Con la dignidad del corredor que ha dado todo lo que tenía y que en el último giro de pedal deja de poder seguir el protocolo.
 
 Santi soltó la presión.
 
@@ -254,11 +254,11 @@ Santi supo el contexto completo esa tarde — Vargas se lo explicó en el consul
 
 El fisiólogo fue metódico y claro: el valor, el contexto histórico, las comparaciones, lo que significaba fisiológicamente y lo que no significaba.
 
-— El VO2 máximo alto no garantiza victorias — dijo Vargas. — Miguel Indurain tenía ochenta y ocho y ganó cinco Tours. Lance Armstrong tenía ochenta y tres coma ocho y ganó siete. El VO2 alto es una condición necesaria pero no suficiente. Lo que determina el rendimiento es cómo el atleta usa ese potencial.
+— El VO2 máximo alto no garantiza victorias — dijo Vargas. — Miguel Indurain tenía ochenta y ocho y ganó cinco Tours. Lance Armstrong tenía ochenta y tres coma ocho y ganó siete, y ya sabemos en qué quedaron los siete. El VO2 alto es una condición necesaria pero no suficiente. Lo que determina el rendimiento es cómo el atleta usa ese potencial.
 
 — Lo sé — dijo Santi.
 
-— Pero — continuó Vargas — lo que vuestro número nos dice es que el techo fisiológico es inusualmente alto. La capacidad de captación de oxígeno de tu sistema cardiorrespiratorio es equiparable a la de los mejores esquiadores de fondo del mundo. En un ciclista de ruta con el entrenamiento específico que tenés, eso es — Vargas buscó la palabra — una ventaja estructural.
+— Pero — continuó Vargas — lo que tu número nos dice es que el techo fisiológico es inusualmente alto. La capacidad de captación de oxígeno de tu sistema cardiorrespiratorio es equiparable a la de los mejores esquiadores de fondo del mundo. En un ciclista de ruta con el entrenamiento específico que tenés, eso es — Vargas buscó la palabra — una ventaja estructural.
 
 — ¿Cuánto más puede subir?
 
@@ -288,7 +288,7 @@ Hernando escuchó. El café en la mano. El parque abajo. La luz de septiembre de
 
 — ¿Cuánto tiene Nairo? — dijo Hernando.
 
-— Vargas dice que ronda el ochenta y ocho.
+— Vargas dice que ronda el ochenta y seis.
 
 Hernando asintió.
 
@@ -316,11 +316,11 @@ Que había sabido desde el primer puerto.
 
 *Valores de la prueba de esfuerzo — Santiago Reyes Cardona, 17 de septiembre de 2019:*
 *VO2 máximo: 94,2 ml/kg/min (confirmado 94,0 en repetición del 18/09/2019)*
-*Umbral de lactato: 315 vatios (corresponde al 88% del VO2 máximo)*
+*Umbral de lactato: 372 vatios (corresponde al 88% del VO2 máximo)*
 *Potencia pico: 461 vatios*
 *Frecuencia cardíaca máxima: 197 lpm*
 *Peso corporal: 62,4 kg*
 
-*Nota del doctor Vargas: "Valor de VO2 máximo sin precedente documentado en la literatura científica para ciclismo de ruta profesional. Reproducible en dos mediciones en días consecutivos con equipo calibrado certificado. El atleta presenta un perfil fisiológico equiparable al de los esquiadores de fondo de elite nórdica con un historial de entrenamiento específico de ciclismo de ruta. La combinación de VO2 máximo, umbral de lactato elevado y peso corporal resulta en un índice de potencia relativa de 7,4 W/kg al umbral — índice distinto al VO2 máximo: se refiere a la potencia sostenible por kilogramo de peso corporal, valor que solo cuatro ciclistas de ruta profesionales han alcanzado en condiciones de test verificadas en la literatura disponible."*
+*Nota del doctor Vargas: "Valor de VO2 máximo sin precedente documentado en la literatura científica para ciclismo de ruta profesional. Reproducible en dos mediciones en días consecutivos con equipo calibrado certificado. El atleta presenta un perfil fisiológico equiparable al de los esquiadores de fondo de elite nórdica con un historial de entrenamiento específico de ciclismo de ruta. La combinación de VO2 máximo, umbral de lactato elevado y peso corporal resulta en una potencia relativa de 5,96 W/kg al umbral. No conozco otro caso documentado a los diecinueve años."*
 
 ---

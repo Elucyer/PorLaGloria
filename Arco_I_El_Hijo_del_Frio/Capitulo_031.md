@@ -12,7 +12,7 @@
 
 El desayuno del último día de carrera tiene una luz diferente.
 
-No es más tranquilo —los corredores siguen cargando carbohidratos con la concentración metódica de quien sabe que el cuerpo lo va a necesitar en las próximas cuatro horas— sino distinto en temperatura. La tensión de los días anteriores, que se había acumulado silenciosa bajo cada gesto y cada conversación del comedor del hotel, se había transformado en algo menos urgente. No paz —tampoco sería correcto llamarlo eso, porque Pavel Sivakov del equipo Sky Development seguía ahí con el hambre de quien todavía no ha ganado ninguna etapa y Lambrecht todavía estaba segundo en la general y los dos iban a poner lo que les quedara en la carretera. Pero diferente. El tipo de diferencia entre el miedo antes de la batalla y la concentración durante la batalla.
+No es más tranquilo —los corredores siguen cargando carbohidratos con la concentración metódica de quien sabe que el cuerpo lo va a necesitar en las próximas cuatro horas— sino distinto en temperatura. La tensión de los días anteriores, que se había acumulado silenciosa bajo cada gesto y cada conversación del comedor del hotel, se había transformado en algo menos urgente. No paz —tampoco sería correcto llamarlo eso, porque Pavel Sivakov, el ruso, seguía ahí con el hambre de quien todavía no ha ganado ninguna etapa y Lambrecht todavía estaba segundo en la general y los dos iban a poner lo que les quedara en la carretera. Pero diferente. El tipo de diferencia entre el miedo antes de la batalla y la concentración durante la batalla.
 
 Bernal desayunó con la tranquilidad de quien ya ha ganado. No con arrogancia —no era un corredor de arrogancia— sino con esa quietud específica de quien tiene los cálculos cerrados y sabe que lo que queda es ejecutar. Llevaba el maillot de líder del Tour de l'Avenir desde hacía seis días. Hoy iba a llegar a Albiez-Montrond con ese maillot y eso ya era un hecho, no una posibilidad.
 
@@ -36,7 +36,7 @@ Cardona asintió. Era su rol: el gregario que compra tiempo con el cuerpo y lo r
 
 —Santi. En el Madeleine, a la rueda de Egan. En Albiez, tu carrera.
 
-*Tu carrera.* Las mismas dos palabras que Patiño le había dicho la noche antes de la etapa reina. Pero ahora sonaban diferente —como si el director ya hubiera decidido que Santi tenía derecho a ellas y no necesitaba justificarlas.
+*Tu carrera.* La antevíspera, Patiño había dicho *libertad de carrera*, mirando la pantalla, como quien concede un permiso. Esto era más corto y lo había dicho mirándolo a él.
 
 ---
 
@@ -44,7 +44,7 @@ El Col de la Madeleine desde Bourg-Saint-Maurice.
 
 La carretera empieza con una pendiente engañosa: los primeros ocho kilómetros al cuatro y medio, el tipo de ascenso que parece sostenible y que el pelotón acepta sin cuestionarse. El umbral mental donde la gente deja de fingir que está bien llega a los diez kilómetros, cuando la pendiente sube al siete y las deudas del Tour de l'Avenir se cobran todas al mismo tiempo.
 
-Santi había estado en doscientas treinta kilómetros de carrera durante los últimos ocho días. Había subido cuatro kilómetros novecientos al ocho coma siete al final del día anterior. Sus piernas tenían esa cualidad que los ciclistas describen como *estar cargadas* —no rotas, no lesionadas, sino llenas de algo que se acumula con los días de esfuerzo continuo y que solo el tiempo y el descanso disuelven completamente.
+Santi llevaba más de mil cien kilómetros de carrera en los últimos nueve días. Había subido cuatro kilómetros novecientos al ocho coma siete al final del día anterior. Sus piernas tenían esa cualidad que los ciclistas describen como *estar cargadas* —no rotas, no lesionadas, sino llenas de algo que se acumula con los días de esfuerzo continuo y que solo el tiempo y el descanso disuelven completamente.
 
 Tenía todo eso encima.
 
@@ -56,11 +56,11 @@ No dieciocho —diecisiete, porque en el kilómetro diecisiete la carretera gira
 
 —Gracias —dijo Santi en voz baja, hacia nadie, o hacia Cardona que ya no podía oírlo.
 
-El grupo de cabeza en ese momento: doce corredores. Bernal al frente con ese ritmo continuo suyo, Sivakov del equipo Sky Development a su rueda, Lambrecht en posición tres, Santi en posición cuatro. El danés Eg en posición siete. Los otros cinco: corredores que habían llegado a esa semana con reservas que los demás no tenían y que en el Madeleine todavía seguían ahí.
+El grupo de cabeza en ese momento: doce corredores. Bernal al frente con ese ritmo continuo suyo, Sivakov a su rueda, Lambrecht en posición tres, Santi en posición cuatro. El danés Eg en posición siete. Los otros siete: corredores que habían llegado a esa semana con reservas que los demás no tenían y que en el Madeleine todavía seguían ahí.
 
 En el kilómetro veinte del Madeleine, Eg cedió.
 
-En el kilómetro veintidós, dos más.
+En el kilómetro veintidós, tres más.
 
 En la cima, el grupo de cabeza era de ocho. Bernal, Sivakov, Lambrecht, Santi, dos franceses, el suizo Haas y el polaco Grabowski. Ocho corredores después de veinticuatro kilómetros al seis coma dos. Los otros cuatro que habían empezado la etapa entre Santi y el tercero de la general estaban en algún punto del puerto, perdiendo tiempo.
 
@@ -94,7 +94,7 @@ La subida a Albiez-Montrond empieza donde el asfalto de la carretera principal g
 
 Sivakov fue quien decidió.
 
-En el kilómetro uno con cuatrocientos metros de la subida, Pavel Sivakov —veintiún años, hijo de Serguéi Sivakov y Natalya Boyarskaya, dos ciclistas profesionales que le habían dado una biomecánica y una inteligencia táctica que en ocho días de carrera no había usado hasta ese momento— aceleró.
+En el kilómetro uno con cuatrocientos metros de la subida, Pavel Sivakov —veinte años, hijo de Serguéi Sivakov y Natalya Boyarskaya, dos ciclistas profesionales que le habían dado una biomecánica y una inteligencia táctica que en ocho días de carrera no había usado hasta ese momento— aceleró.
 
 No fue la aceleración de quien está atacando desde el nerviosismo. Fue la aceleración de quien ha esperado exactamente el momento en que todos los demás tienen suficiente carga encima como para no poder responder de inmediato, y lo ha elegido con precisión. Cuatro pedaladas de más, mantenidas. El grupo de ocho tardó en reaccionar tres segundos —suficiente para que Sivakov abriera cinco metros.
 
@@ -104,7 +104,7 @@ Lambrecht respondió.
 
 Santi respondió.
 
-Los tres franceses y el suizo Haas no respondieron —o respondieron pero no fue suficiente, que es la versión ciclística de no responder.
+Los dos franceses y el suizo Haas no respondieron —o respondieron pero no fue suficiente, que es la versión ciclística de no responder.
 
 En el kilómetro dos, eran cuatro: Sivakov, Bernal, Lambrecht, Santi. Grabowski a veinte metros. Los demás más atrás.
 
@@ -148,17 +148,17 @@ La brecha entre él y Bernal-Lambrecht se abrió a doce metros. A veinte. Santi 
 
 Sivakov, solo adelante, estaba fuera de su vista.
 
-Los dos metros del rectilíneo, los cuatro metros de la curva cerrada del kilómetro cinco y medio, el punto donde la carretera se abre y el pueblo de Albiez-Montrond aparece al fondo con su arquitectura de madera y piedra de Saboya y las banderas del Tour de l'Avenir en los balcones: Santi llegó a ese punto con Bernal y Lambrecht a veinticinco metros, con Sivakov ya en la recta final hacia la línea, con el público de los últimos quinientos metros gritando en francés los nombres que no eran el suyo pero para quienes el pedaleo de un colombiano de diecisiete años en la última etapa de una carrera de nueve días era algo que valía la pena reconocer.
+Hay un punto donde la carretera se abre y el pueblo de Albiez-Montrond aparece al fondo, con su madera y su piedra de Saboya y las banderas del Tour de l'Avenir en los balcones. Santi llegó ahí con Bernal y Lambrecht a veinticinco metros y Sivakov ya en la recta final. El público de los últimos quinientos metros gritaba en francés nombres que no eran el suyo. Después lo vieron a él, tan flaco, tan solo, con la bandera en la manga, y le gritaron igual. Sin nombre, porque no se lo sabían.
 
 Cruzó la línea de llegada cuarto en la etapa, con la boca seca y el pulso todavía repicando en los oídos como si la carrera no hubiera terminado del todo.
 
 Sivakov primero. Bernal segundo y Lambrecht tercero, a once segundos. Santi cuarto, a dieciséis.
 
-Cuarto en la etapa. Y tercero en la clasificación general —que Patiño le confirmó dos minutos después desde el coche del equipo— ponía a Santi Reyes Cardona, diecisiete años y nueve meses, en el tercer lugar del Tour de l'Avenir 2017.
+Cuarto en la etapa. Y en la general, Patiño se lo confirmó dos minutos después desde el coche, con tres dedos por la ventanilla: Santiago Reyes Cardona, diecisiete años y seis meses, tercero del Tour de l'Avenir 2017.
 
 ---
 
-El podio fue al día siguiente en Albiez-Montrond.
+El podio fue esa misma tarde en Albiez-Montrond.
 
 Tres corredores en el escenario: Bernal en el centro con el maillot de campeón y la mirada de siempre —sin euforia, sin desbordamiento, con esa calma que en él no era pose sino geografía interior. Lambrecht a la izquierda, segundo, con la expresión de quien llegó exactamente donde había calculado llegar y no siente la necesidad de celebrarlo. Y Santi a la derecha, en el tercer escalón, con el maillot de la selección Colombia y sin saber exactamente qué hacer con las manos cuando los organizadores los empujaron hacia adelante para las fotos.
 
@@ -186,7 +186,7 @@ El fotógrafo del organizador pidió que se miraran a la cámara. Los tres se mi
 
 El obturador disparó.
 
-En esa foto —que Santi vería años después en distintos contextos, en artículos y en retrospectivas y en las pantallas de los estadios cuando los presentadores repasaban las trayectorias— se ve a tres corredores de veintiún, veinte y diecisiete años, respectivamente, en la primera de varias veces que sus nombres van a aparecer juntos en un resultado. El mayor de los tres tiene una calma que no es de esta edad. El del medio tiene la expresión de quien ya está planeando el año siguiente. El menor tiene las manos en las caderas y mira a la cámara con los ojos de quien acaba de entender algo que no estaba en ningún manual.
+En esa foto —que Santi vería años después en distintos contextos, en artículos y en retrospectivas y en las pantallas de los estadios cuando los presentadores repasaban las trayectorias— se ve a tres corredores de veinte, veinte y diecisiete años en la primera de varias veces que sus nombres van a aparecer juntos en un resultado. El mayor de los tres tiene una calma que no es de esta edad. El del medio tiene la expresión de quien ya está planeando el año siguiente. El menor tiene las manos en las caderas y mira a la cámara con los ojos de quien acaba de entender algo que no estaba en ningún manual.
 
 ---
 
@@ -198,7 +198,7 @@ En el vuelo de Lyon a París —cuarenta minutos, el tiempo justo para que no va
 
 Santi tenía los mismos mensajes, multiplicados. Su teléfono había estado en modo avión desde la llegada de la etapa y no lo había encendido todavía.
 
-Lo encendió en el vuelo de París a Bogotá.
+Lo encendió en París, en la puerta de embarque del vuelo a Bogotá.
 
 Ciento cuarenta y tres mensajes de WhatsApp. Veintisiete llamadas perdidas. Tres de su padre, dos de Ospina, doce de números que no tenía agendados, el resto de familiares y conocidos de San José y Medellín que se enteraron por la transmisión por internet o por los que sí vieron la transmisión.
 
@@ -218,7 +218,7 @@ Se quedaron los dos callados un momento, sin colgar, como si ninguno quisiera se
 
 Colgaron.
 
-Santi apoyó la cabeza contra la ventanilla del avión. Debajo, el Atlántico. Diez horas para Bogotá.
+Dos horas después, Santi apoyó la cabeza contra la ventanilla del avión. Debajo, el Atlántico. Diez horas para Bogotá.
 
 Durmió.
 
@@ -284,7 +284,7 @@ Afuera el aeropuerto El Dorado seguía siendo el aeropuerto El Dorado: el ruido 
 
 Lo que sí había cambiado era él.
 
-No de manera visible —caminaba igual, hablaba igual, llevaba la misma mochila que había llevado a Francia un mes antes. Pero en algún punto del Col de la Madeleine, o en los últimos cuatro kilómetros de Albiez-Montrond, o quizás en el aeropuerto de Lyon antes de embarcar, o quizás en el momento exacto en que el avión despegó sobre los Alpes y las cimas eran visibles desde la ventanilla por última vez este año —en algún punto de todo eso había cruzado una línea que no tenía nombre pero que se sentía.
+No de manera visible —caminaba igual, hablaba igual, llevaba la misma mochila que había llevado a Francia dos semanas antes. Pero en algún punto del Col de la Madeleine, o en los últimos cuatro kilómetros de Albiez-Montrond, o quizás en el aeropuerto de Lyon antes de embarcar, o quizás en el momento exacto en que el avión despegó sobre los Alpes y las cimas eran visibles desde la ventanilla por última vez este año —en algún punto de todo eso había cruzado una línea que no tenía nombre pero que se sentía.
 
 Ospina lo sabía. Por eso había venido.
 

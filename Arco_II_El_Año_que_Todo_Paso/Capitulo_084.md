@@ -64,13 +64,13 @@ El kilómetro cero de la subida final.
 
 ---
 
-*En el apartamento de Laureles, a las tres y cuarenta de la tarde:*
+*En el apartamento de Laureles, a las ocho y cuarenta de la mañana:*
 
-Hernando tenía el televisor encendido desde las dos.
+Hernando tenía el televisor encendido desde las cinco.
 
-El canal deportivo había retransmitido la etapa desde el mediodía — los primeros ochenta kilómetros del Valle de Aosta en imagen aérea de helicóptero, el río abajo, los Alpes a los lados, el pelotón como un gusano de colores sobre la carretera gris. Hernando lo había visto todo sentado en el sofá de siempre, con el té que el oncólogo Urquijo había recomendado para las tardes del segundo ciclo y con el cuaderno abierto donde había anotado los tiempos y las posiciones de Santi en cada referencia que el comentarista daba.
+El canal deportivo había retransmitido la etapa desde la madrugada — los primeros ochenta kilómetros del Valle de Aosta en imagen aérea de helicóptero, el río abajo, los Alpes a los lados, el pelotón como un gusano de colores sobre la carretera gris. Hernando lo había visto todo sentado en el sofá de siempre, con el té que el oncólogo Urquijo había recomendado para las mañanas del segundo ciclo y con el cuaderno abierto donde había anotado los tiempos y las posiciones de Santi en cada referencia que el comentarista daba.
 
-Carmen había entrado al salón a la una y media sin preguntar si podía quedarse.
+Carmen había entrado al salón a las siete y media sin preguntar si podía quedarse.
 
 Se había sentado en la silla del rincón — no en el sofá, no al lado de Hernando, que en los partidos y en las carreras necesitaba el sofá completo para calcular sin que nadie lo interrumpiera. La silla del rincón desde donde podía ver la televisión y también ver a Hernando sin que Hernando lo notara.
 
@@ -108,19 +108,19 @@ Cinco corredores.
 
 Ferretti, por el pinganillo:
 
-— Cinco kilómetros. Carapaz va a atacar pronto.
+— Kilómetro cinco. Carapaz va a atacar pronto.
 
 El kilómetro seis. La carretera hacía una curva a la derecha y la pendiente cambiaba de carácter.
 
 *Il muro.*
 
-Cuatrocientos metros al catorce por ciento — el tramo que la organización del Giro pone en la etapa con la misma lógica que el boxeador que guarda el golpe más duro para cuando el rival ya lleva doce rounds. No avisa. La carretera llana durante cien metros y luego el muro, de golpe, con la pendiente que sube del nueve al catorce en el espacio de una curva y que en el cuerpo de un corredor que lleva seis horas sobre la bicicleta y trece etapas de Giro en las piernas se siente como una pared física, como si alguien hubiera levantado el asfalto frente a la rueda delantera.
+Cuatrocientos metros al catorce por ciento — el tramo que la organización del Giro pone en la etapa con la misma lógica que el boxeador que guarda el golpe más duro para cuando el rival ya lleva doce rounds. No avisa. La carretera llana durante cien metros y luego el muro, de golpe, con la pendiente que sube del nueve al catorce en el espacio de una curva y que en el cuerpo de un corredor que lleva cuatro horas sobre la bicicleta y trece etapas de Giro en las piernas se siente como una pared física, como si alguien hubiera levantado el asfalto frente a la rueda delantera.
 
 Carapaz atacó en el muro.
 
 ---
 
-*En Laureles, a las cuatro y dos:*
+*En Laureles, a las nueve y dos:*
 
 *— ¡Carapaz ataca! ¡El ecuatoriano ataca en el muro de Courmayeur! ¡Miren eso, señoras y señores — cincuenta metros en diez segundos! ¡Ochenta metros! ¡Roglič no responde! ¡Nibali no responde! ¡Y Santi Reyes...*
 
@@ -130,7 +130,7 @@ Una pausa del comentarista. La pausa de los que saben que el silencio también n
 
 Carmen se incorporó en la silla.
 
-*— ¡El colombiano no se mueve! ¡Carapaz lleva cien metros de ventaja y Santi Reyes está quieto! ¡Esperando! ¡En el muro de Courmayeur a seis kilómetros del Mont Blanc, Santi Reyes está esperando!*
+*— ¡El colombiano no se mueve! ¡Carapaz lleva cien metros de ventaja y Santi Reyes está quieto! ¡Esperando! ¡En el muro de Courmayeur a dos kilómetros y medio del Mont Blanc, Santi Reyes está esperando!*
 
 Hernando anotó: *km 6 - muro 14% - Carapaz ataca - 100m - S espera.*
 
@@ -146,7 +146,7 @@ Hernando cerró el bolígrafo.
 
 ---
 
-Veinte segundos de espera. Veinte segundos en los que Roglič había gastado lo que tenía para responder a Carapaz, y Carapaz lo que tenía para sostener la ventaja, y Santi no había gastado nada porque Ferretti había dicho esperar y Santi había esperado.
+Veinte segundos de espera. Veinte segundos en los que Roglič había mirado a Santi esperando que alguien decidiera por él, y en los que Carapaz había gastado lo que tenía para abrir la ventaja, y Santi no había gastado nada porque Ferretti había dicho esperar y Santi había esperado.
 
 Ahora salió.
 
@@ -156,7 +156,7 @@ Detrás: Roglič intentó responder.
 
 Tarde.
 
-Quince segundos tarde — la diferencia exacta que Ferretti había calculado entre el esloveno que reacciona al ataque de Carapaz y el esloveno que reacciona al ataque de Santi cuando ya lleva quince segundos de ventaja en el muro. El quince de retraso se convirtió en veinte. En veinticinco. Roglič tenía las piernas del especialista del crono — poderoso en el esfuerzo sostenido, menos elástico en los cambios de ritmo de la montaña corta. Los veinticinco segundos no se cerraron.
+Quince segundos tarde — la diferencia exacta que Ferretti había calculado entre el esloveno que ve venir un ataque y el esloveno que reacciona al ataque de Santi cuando Santi ya lleva quince segundos de ventaja en el muro. El quince de retraso se convirtió en veinte. En veinticinco. Roglič tenía las piernas del especialista del crono — poderoso en el esfuerzo sostenido, menos elástico en los cambios de ritmo de la montaña corta. Los veinticinco segundos no se cerraron.
 
 La brecha con Carapaz: cien metros, ochenta, sesenta, cuarenta.
 
@@ -168,11 +168,11 @@ Carmen tenía la mano sobre la boca.
 
 Hernando había dejado el cuaderno en la mesita.
 
-*— ¡Kilómetro ocho! ¡Santi Reyes alcanza a Carapaz! ¡Están juntos! ¡El colombiano y el ecuatoriano a dos kilómetros y medio del Mont Blanc, juntos en el muro final de Courmayeur!*
+*— ¡Kilómetro siete! ¡Santi Reyes alcanza a Carapaz! ¡Están juntos! ¡El colombiano y el ecuatoriano a kilómetro y medio del Mont Blanc, juntos en el muro final de Courmayeur!*
 
 Hernando miró la pantalla con la expresión de siempre — la que Carmen llevaba veinte años aprendiendo a leer, la expresión que no era sorpresa ni orgullo ni alivio sino las tres cosas al mismo tiempo procesadas de la manera en que Hernando Reyes procesaba todo: hacia adentro, en silencio, con la economía de palabras del hombre que no necesita decir lo que siente para sentirlo completamente.
 
-*— ¡Trescientos metros juntos! ¡Doscientos metros! ¡Santi Reyes sube el ritmo! ¡Carapaz no puede seguirlo! ¡No puede! ¡El ecuatoriano se queda! ¡Santi Reyes está solo! ¡Solo en Courmayeur con el Mont Blanc detrás!*
+*— ¡Trescientos metros juntos! ¡Cuatrocientos! ¡Santi Reyes sube el ritmo! ¡Carapaz no puede seguirlo! ¡No puede! ¡El ecuatoriano se queda! ¡Santi Reyes está solo! ¡Solo en Courmayeur con el Mont Blanc detrás!*
 
 *— ¡Ochocientos metros, señoras y señores! ¡Ochocientos metros entre Santiago Reyes Cardona y la Maglia Rosa del Giro de Italia! ¡El colombiano no mira atrás, gente — sube, sube como si la montaña le perteneciera! ¡Así sube Colombia! ¡Así sube Antioquia! ¡Roglič a cuarenta y cinco segundos — demasiado, demasiado tarde — esta Maglia Rosa es de Colombia!*
 
@@ -202,11 +202,11 @@ Santi cruzó.
 
 No con los brazos abiertos — con el gesto del que ha llegado al límite real y que en el límite real no tiene energía para el gesto grande. Un puño brevemente levantado, cerrado, la muñeca hacia arriba. Solo eso.
 
-Cuarenta y tres segundos después llegó Carapaz. Cruzó la línea sin mirar el reloj, sin la mueca de frustración que casi cualquier otro corredor habría dejado ver después de perder un ataque que había llevado solo durante seis kilómetros. Se quitó las gafas, se pasó el dorso de la mano por la cara, y buscó con la mirada el bus de Movistar —no el podio, no la pantalla con los tiempos, solo el bus, como quien ya ha archivado la etapa y está pensando en la siguiente. Cincuenta y cinco después, Roglič. Un minuto y cuatro segundos después, Nibali.
+Cuarenta y tres segundos después llegó Carapaz. Cruzó la línea sin mirar el reloj, sin la mueca de frustración que casi cualquier otro corredor habría dejado ver después de perder un ataque que había preparado durante toda la tarde. Se quitó las gafas, se pasó el dorso de la mano por la cara, y buscó con la mirada el bus de Movistar —no el podio, no la pantalla con los tiempos, solo el bus, como quien ya ha archivado la etapa y está pensando en la siguiente. Cincuenta y cinco después, Roglič. Un minuto y cuatro segundos después, Nibali.
 
 La Maglia Rosa virtual pasó de Valerio Conti — que había cruzado la línea ocho minutos atrás — a Santiago Reyes.
 
-Por primera vez en el Giro de Italia de 2019, un colombiano de diecinueve años llevaba la Maglia Rosa.
+Un año y un día después de Prato Nevoso, Santi volvía a llevar la Maglia Rosa.
 
 ---
 
@@ -230,11 +230,11 @@ La ceremonia del podio de etapa fue bajo el arco del Skyway con el Mont Blanc de
 
 Le pusieron la Maglia Rosa.
 
-Era la segunda vez que Santi llevaba una maglia de líder en una carrera grande. La primera había sido la Maglia Bianca del Giro del año anterior, que tenía el peso simbólico del joven pero no el peso verdadero del líder.
+No era la primera. El año anterior la había llevado un solo día, de Prato Nevoso al Jafferau, y la noche de por medio la había colgado en el respaldo de una silla del hotel y se había despertado dos veces a comprobar que seguía ahí, como se cuida algo prestado.
 
 Esta era diferente.
 
-No en el tejido — el tejido era el mismo, ese rosa específico del Giro que en la terminología del equipo de prensa se llama *ciclamino* y que en la carretera significa que sos el primero. En el peso. En lo que significa para los otros ciento cuarenta corredores que al día siguiente van a salir de Ivrea sabiendo que tienen que buscar ese rosa para ganarte el Giro.
+No en el tejido — el tejido era el mismo, ese rosa específico del papel de la *Gazzetta* que en la carretera significa que sos el primero. En el peso. En lo que significa para los otros ciento cuarenta corredores que al día siguiente van a salir de Ivrea sabiendo que tienen que buscar ese rosa para ganarte el Giro.
 
 Foto. Trofeo. El micrófono del locutor.
 
@@ -282,13 +282,13 @@ Y colgaron.
 
 ---
 
-*La noche del veinticinco de mayo, en Laureles:*
+*La mañana del veinticinco de mayo, en Laureles:*
 
 Carmen esperó a que Santi colgara antes de llorar.
 
-No delante de Hernando — fue a la cocina con el pretexto del té y lloró allí, de pie frente a la estufa, con la mano sobre la boca para que el sonido no llegara al salón donde Hernando seguía sentado con el teléfono en la mano mirando la pantalla apagada.
+No delante de Hernando — fue a la cocina con el pretexto del té y lloró allí, de pie frente a la estufa, con la mano sobre la boca para que el sonido no llegara al salón donde Hernando seguía sentado con el teléfono en la mano mirando la pantalla sin volumen.
 
-Era un llanto de varias cosas al mismo tiempo. De orgullo — el niño en la cima del Mont Blanc con la camiseta rosa de la carrera más grande del mundo. De miedo — el hombre en el salón de Laureles con el segundo ciclo de quimioterapia en el cuerpo y el tercer control en dos días. De rabia, también, aunque esa era la más difícil de nombrar: la rabia de saber y no poder decir, de ver a Santi en el podio del Mont Blanc sin poder decirle que su padre está enfermo, que está peleando su propia carrera desde el sofá de Laureles con la televisión y la economía de palabras que es todo lo que Hernando Reyes sabe hacer con las cosas que importan.
+Era un llanto de varias cosas al mismo tiempo. De orgullo — el niño al pie del Mont Blanc con la camiseta rosa de la carrera más grande del mundo. De miedo — el hombre en el salón de Laureles con el segundo ciclo de quimioterapia en el cuerpo y el control en dos días. De rabia, también, aunque esa era la más difícil de nombrar: la rabia de saber y no poder decir, de ver a Santi en el podio del Mont Blanc sin poder decirle que su padre está enfermo, que está peleando su propia carrera desde el sofá de Laureles con la televisión y la economía de palabras que es todo lo que Hernando Reyes sabe hacer con las cosas que importan.
 
 El agua hirvió.
 
@@ -320,7 +320,7 @@ Le estaba hablando a Santi.
 *GC tras E14:*
 *1º Santi (COL / FCV-Procycling) — Maglia Rosa*
 *2º Roglič (SLO / Jumbo-Visma) +0:45*
-*3º Nibali (ITA / Bahrain-Merida) +1:50*
-*4º Carapaz (ECU / Movistar) +2:59*
+*3º Nibali (ITA / Bahrain-Merida) +0:56*
+*4º Carapaz (ECU / Movistar) +1:30*
 
 ---

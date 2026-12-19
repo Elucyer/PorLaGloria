@@ -7,15 +7,15 @@
 
 ---
 
-Los cinco días entre Frascati y la contrarreloj de San Marino fueron los cinco días que existían para ser olvidados.
+Los cuatro días entre Frascati y la contrarreloj de San Marino fueron los cuatro días que existían para ser olvidados.
 
 No porque no pasara nada — en una carrera de tres semanas siempre pasa algo, siempre hay una caída en el kilómetro ochenta, siempre hay un corredor que ataca cuando nadie lo espera y que el pelotón absorbe veinte kilómetros después con la indiferencia del organismo que neutraliza lo que no representa amenaza real. El ciclismo tiene una capacidad infinita para generar eventos que no importan. La habilidad del corredor de GC en la primera semana es saber cuáles importan y cuáles no, y actuar en consecuencia.
 
 Santi actuó en consecuencia.
 
-Ciento cuarenta kilómetros de plano a Terracina. Doscientos treinta y ocho hacia el Adriático por la carretera que bordea el Parque Nacional del Circeo con la vista del mar a la derecha y el calor seco del interior a la izquierda. Doscientos treinta y nueve de esprint masivo en Pesaro, donde Ewan ganó su segunda etapa con ese sprint de cien metros que en la recta final parecía injusto — como si los últimos cien metros fueran de otra carrera, más rápida, que solo él podía correr.
+Ciento cuarenta kilómetros de plano a Terracina. Doscientos treinta y ocho hacia el Adriático, los primeros por la carretera que bordea el Parque Nacional del Circeo con el mar a la derecha y el calor seco del interior a la izquierda. Ciento ochenta y cinco por los Abruzos, hasta L'Aquila. Doscientos treinta y nueve de esprint masivo en Pesaro, donde Ewan ganó por fin su primera etapa con ese sprint de cien metros que en la recta final parecía injusto — como si los últimos cien metros fueran de otra carrera, más rápida, que solo él podía correr.
 
-Santi llegó en el pelotón. En el grupo de GC. Sin incidentes.
+En la sexta, una fuga de trece corredores llegó con siete minutos y Valerio Conti se vistió de rosa, exactamente como Ferretti había dicho en Bolonia que iba a pasar. El Jumbo lo dejó ir con algo parecido al alivio: la maglia en otros hombros era trabajo en otros hombros. Santi llegó en el pelotón. En el grupo de GC. Las cuatro tardes, sin incidentes.
 
 Eso era todo lo que había que hacer.
 
@@ -27,7 +27,7 @@ No había análisis. No había correcciones. El análisis y las correcciones era
 
 ---
 
-Lo que sí pasó en esos cinco días fue Carapaz.
+Lo que sí pasó en esos cuatro días fue Carapaz.
 
 El ecuatoriano no volvió a ganar una etapa, pero aparecía. En el kilómetro cien de la quinta etapa, en el momento en que el pelotón se aflojó después del primer puerto de tercera categoría del día, Carapaz se movió al frente. No atacó — simplemente subió la cadencia veinte revoluciones y abrió una brecha de diez metros que el equipo Movistar no cubrió. El gesto duró cuarenta segundos antes de que el Jumbo de Roglič lo neutralizara, pero el gesto existió y Santi lo vio.
 
@@ -61,6 +61,6 @@ Broeckx no dijo nada más. Era, Santi pensó, la diferencia entre el primer Giro
 
 ---
 
-El sábado llegó la contrarreloj de San Marino — la etapa que Ferretti había marcado en rojo desde enero, la que de verdad iba a mover la GC por primera vez en este Giro.
+El domingo llegó la contrarreloj de San Marino — la etapa que Ferretti había marcado en rojo desde enero, la que de verdad iba a mover la GC por primera vez en este Giro.
 
 Esa, Santi lo sabía, no era una etapa para correr. Era una etapa para resolver.

@@ -26,7 +26,7 @@ Ventaja actual: diecinueve segundos sobre Thomas. Si el galés recuperaba diecis
 
 — ¿Y Roglič?
 
-— El esloveno es otro problema — dijo Duchêne —. Roglič viene del salto de esquí — tiene la posición aerodinámica más eficiente del pelotón. En este crono puede ganar. Pero lleva cincuenta y tantos segundos de desventaja en GC. No cambia la GC para nosotros aunque gane la etapa.
+— El esloveno es otro problema — dijo Duchêne —. Roglič viene del salto de esquí — tiene la posición aerodinámica más eficiente del pelotón. En este crono puede ganar. Pero ayer se dejó un minuto y medio en Thyon. No cambia la GC para nosotros aunque gane la etapa.
 
 — ¿Y Gaudu?
 
@@ -34,7 +34,7 @@ Ventaja actual: diecinueve segundos sobre Thomas. Si el galés recuperaba diecis
 
 Ferretti, desde el fondo:
 
-— Hoy no ganás el Romandia. Lo ganaste ayer. Hoy lo que hacés es no perderlo. — Se levantó —. Salís el penúltimo. Cuando llegués al arco, el tiempo de referencia de Thomas ya va a estar puesto. Duchêne te va a decir en el kilómetro ocho cómo va la diferencia. Desde ahí, decidís vos.
+— Hoy no ganás el Romandia. Lo ganaste ayer. Hoy lo que hacés es no perderlo. — Se levantó —. Salís el último. Duchêne te va a decir en el kilómetro ocho cómo va la diferencia. Desde ahí, decidís vos.
 
 ---
 
@@ -42,15 +42,15 @@ El orden de salida en la contrarreloj final era el orden inverso de la GC: el l�
 
 Santi esperó en el área de calentamiento — los rodillos detrás del arco de salida, el sol de la mañana suiza sobre el lago Lemán, las carpas blancas de los equipos y el sonido de los demás corredores que ya habían salido y que en los monitores del área de calentamiento aparecían como puntos en el circuito de la rive droite con sus tiempos parciales actualizándose cada treinta segundos.
 
-Thomas salió cuatro minutos antes que Santi. Roglič había salido antes que Thomas.
+Thomas salió seis minutos antes que Santi. Roglič había salido antes que Thomas.
 
-En el monitor: Thomas al kilómetro cuatro. Tiempo parcial: cuatro minutos y cincuenta y dos segundos. El referencial de los especialistas en ese punto era cuatro cuarenta y dos — el tiempo que Roglič había marcado en el mismo punto, porque Roglič en el crono plano era otra categoría.
+En el monitor: Thomas al kilómetro cuatro. Tiempo parcial: cuatro minutos y cuarenta y cinco segundos. El referencial de los especialistas en ese punto era cuatro cuarenta y dos — el tiempo que Roglič había marcado en el mismo punto, porque Roglič en el crono plano era otra categoría.
 
-Diez segundos por detrás del ritmo de Roglič. Eso significaba que Thomas iba a perder en el crono final unos veinte segundos sobre el esloveno del Jumbo.
+Tres segundos por detrás del ritmo de Roglič. Eso significaba que Thomas estaba haciendo el mejor de los cronos que Duchêne le había calculado.
 
 Duchêne, por el pinganillo del área de calentamiento:
 
-— Thomas está a ritmo de perder diecinueve segundos sobre el ganador. A ese ritmo, te recupera nueve. Mantenés diez de ventaja final.
+— Thomas está a ritmo de perder siete u ocho segundos sobre Roglič. Si vos hacés lo tuyo, te recupera nueve. Mantenés diez de ventaja final.
 
 Diez segundos.
 
@@ -70,13 +70,13 @@ Duchêne, kilómetro cuatro:
 
 — Cuatro minutos y cuarenta y nueve. Vas bien.
 
-Cuatro cuarenta y nueve sobre el referencial de Roglič en ese punto: cuatro cuarenta y dos. Siete segundos de retraso respecto al ganador — pero Roglič no era el rival de la GC. El rival de la GC era Thomas, que en ese mismo punto había pasado en cuatro cincuenta y dos. Tres segundos por delante de Santi. Manejable.
+Cuatro cuarenta y nueve sobre el referencial de Roglič en ese punto: cuatro cuarenta y dos. Siete segundos de retraso respecto al ganador — pero Roglič no era el rival de la GC. El rival de la GC era Thomas, que en ese mismo punto había pasado en cuatro cuarenta y cinco. Cuatro segundos por delante de Santi. Manejable.
 
-La segunda mitad — el retorno por el otro lado del lago, la Promenade des Anglais en sentido contrario, la recta final hacia el Palais des Nations — fue el crono del corredor que ya no ejecuta sino que sostiene. La diferencia entre las dos mitades era la diferencia entre el principio y el final del esfuerzo: en el principio el cuerpo responde a las instrucciones de la mente, en el final la mente responde al estado del cuerpo y las instrucciones se vuelven más simples, más directas, sin espacio para la matización.
+La segunda mitad — el retorno por el otro lado del lago, los muelles en sentido contrario, la recta final hacia el Palais des Nations — fue el crono del corredor que ya no ejecuta sino que sostiene. La diferencia entre las dos mitades era la diferencia entre el principio y el final del esfuerzo: en el principio el cuerpo responde a las instrucciones de la mente, en el final la mente responde al estado del cuerpo y las instrucciones se vuelven más simples, más directas, sin espacio para la matización.
 
 Kilómetro ocho:
 
-— Thomas terminó — dijo Duchêne —. Diecinueve segundos sobre Roglič. Te lleva nueve sobre el referencial de Thomas. Diez de margen si mantenés esto.
+— Thomas terminó — dijo Duchêne —. A siete segundos de Roglič. Vas para perder nueve con él. Diez de margen si mantenés esto.
 
 Nueve segundos recuperados por Thomas sobre los diecinueve de ventaja.
 
@@ -98,9 +98,9 @@ Línea de llegada.
 
 Catorce minutos y cincuenta y dos segundos.
 
-Dieciséis segundos por detrás del ganador — Primož Roglič del Jumbo-Visma, que había ganado la contrarreloj con una eficiencia que venía de sus años de saltador de esquí: la posición aerodinámica que no era aprendida en el viento túnel sino que era parte del cuerpo desde antes de que el cuerpo supiera qué era un velódromo. Roglič había ganado la etapa. La GC era otro asunto.
+Dieciséis segundos por detrás del ganador — Primož Roglič del Jumbo-Visma, que había ganado la contrarreloj con una eficiencia que venía de sus años de saltador de esquí: la posición aerodinámica que no era aprendida en el túnel de viento sino que era parte del cuerpo desde antes de que el cuerpo supiera qué era un velódromo. Roglič había ganado la etapa. La GC era otro asunto.
 
-Thomas: catorce minutos y cuarenta y tres segundos. Nueve segundos por detrás de Roglič — y nueve segundos por delante de Santi en la etapa.
+Thomas: catorce minutos y cuarenta y tres segundos. Siete segundos por detrás de Roglič — y nueve segundos por delante de Santi en la etapa.
 
 GC final del Tour de Romandia:
 
@@ -171,7 +171,7 @@ Y colgaron.
 
 Del lado de Hernando:
 
-El apartamento de Laureles a las ocho y media de la noche. Carmen sentada en el sillón frente a la televisión apagada — no la había encendido en los días del primer ciclo porque el ruido de la televisión en los días de la quimioterapia era un ruido que no cuadraba con el silencio que el cuerpo pedía. El suero ya no estaba — la primera sesión había sido el veintinueve de abril y la segunda vendría el siete de mayo y entre sesión y sesión el cuerpo vivía en ese estado intermedio de la quimioterapia que no era el malestar agudo del día del tratamiento ni la normalidad plena de los días anteriores sino algo entre las dos cosas, un estado de cansancio latente que en los buenos momentos se sentía como la gripe leve del que está mejorando y en los malos momentos se sentía como algo que no tenía nombre exactamente pero que el oncólogo llamaba *la carga acumulada* y que Hernando manejaba con la misma disciplina con que había manejado el frío del páramo cuando era gregario joven.
+El apartamento de Laureles a las dos y media de la tarde. Carmen sentada en el sillón frente a la televisión apagada — no la había encendido en los días del primer ciclo porque el ruido de la televisión en los días de la quimioterapia era un ruido que no cuadraba con el silencio que el cuerpo pedía. El suero ya no estaba — la primera sesión había sido el veintinueve de abril y la segunda vendría el siete de mayo y entre sesión y sesión el cuerpo vivía en ese estado intermedio de la quimioterapia que no era el malestar agudo del día del tratamiento ni la normalidad plena de los días anteriores sino algo entre las dos cosas, un estado de cansancio latente que en los buenos momentos se sentía como la gripe leve del que está mejorando y en los malos momentos se sentía como algo que no tenía nombre exactamente pero que el oncólogo llamaba *la carga acumulada* y que Hernando manejaba con la misma disciplina con que había manejado el frío del páramo cuando era gregario joven.
 
 Hernando colgó el teléfono.
 
@@ -187,13 +187,13 @@ Carmen lo miró.
 
 Carmen asintió.
 
-El apartamento de Laureles. El ruido del bus de la 30 en la calle. Las palomas del vecino del cuarto piso ya quietas.
+El apartamento de Laureles. El ruido del bus de la 30 en la calle. Las palomas del vecino del tercer piso en la baranda.
 
-— ¿Cuándo le decimos? — dijo Carmen. No era la primera vez que hacía la pregunta. Era la versión nueva de la misma pregunta que llevaban dieciséis días haciendo en versiones distintas.
+— ¿Cuándo le decimos? — dijo Carmen. No era la primera vez que hacía la pregunta. Era la versión nueva de la misma pregunta que llevaban diecisiete días haciendo en versiones distintas.
 
 — Después del Giro — dijo Hernando. Con la misma calma de siempre.
 
-— Hernando. Son tres semanas y media.
+— Hernando. Son cuatro semanas.
 
 — Lo sé.
 
@@ -213,19 +213,19 @@ Carmen estuvo en silencio durante un momento.
 
 Luego asintió.
 
-Y fue a la cocina a calentar la sopa que el médico había recomendado para las noches del primer ciclo — algo liviano, sin grasa, sin ácido — con el sonido de las palomas quietas afuera y el bus de la 30 pasando por la esquina y el cuatro de mayo entrando por la ventana con el frío de la noche de Medellín que en esta época del año era un frío suave, el frío de la ciudad que en la noche de mayo tiene siete grados en el termómetro pero que en la piel se siente como cinco porque la humedad del Valle de Aburrá convierte cada grado en un grado y medio.
+Y fue a la cocina a calentar la sopa que el médico había recomendado para los días del primer ciclo — algo liviano, sin grasa, sin ácido — con las palomas afuera y el bus de la 30 pasando por la esquina y el cuatro de mayo entrando por la ventana con el bochorno que en Medellín viene antes del aguacero, cuando la luz se pone amarilla sobre los cerros y las vecinas empiezan a entrar la ropa.
 
 En la cocina, con la sopa todavía fría en la olla y el fósforo del fogón sin encender, Carmen se permitió un minuto.
 
-No de llanto — el llanto lo guardaba para los baños con la ducha abierta, donde el ruido del agua se llevaba el sonido antes de que llegara a ninguna parte. Esto era otra cosa: la cuenta que llevaba sola, sin que Hernando la viera hacerla, porque hacerla delante de él era darle un peso que él ya cargaba solo. Dieciséis días de saber y no decir. Tres semanas y media de Giro por delante. Un hijo que en este momento, a ocho mil kilómetros, estaba descorchando una botella de agua con gas en un hotel de Ginebra sin saber que su padre tenía dos manchas nuevas en un pulmón que ya le habían quitado un trozo en junio.
+No de llanto — el llanto lo guardaba para los baños con la ducha abierta, donde el ruido del agua se llevaba el sonido antes de que llegara a ninguna parte. Esto era otra cosa: la cuenta que llevaba sola, sin que Hernando la viera hacerla, porque hacerla delante de él era darle un peso que él ya cargaba solo. Diecisiete días de saber y no decir. Cuatro semanas por delante, contando el Giro. Un hijo que en este momento, a nueve mil kilómetros, estaba descorchando una botella de agua con gas en un hotel de Ginebra sin saber que su padre tenía dos manchas nuevas en un pulmón que ya le habían quitado un trozo en junio.
 
-Carmen no había elegido este lugar —el lugar de saber por los dos, de cargar la mitad de Hernando además de la suya— pero tampoco había elegido no estar ahí cuando Hernando se lo contó, sentada en la misma silla donde ahora no estaba sentada, hacía dieciséis días, con el oncólogo Urquijo hablando de estadios y de protocolos con la voz que los médicos reservan para las noticias que no se pueden dulcificar.
+Carmen no había elegido este lugar —el lugar de saber por los dos, de cargar la mitad de Hernando además de la suya— pero tampoco había elegido no estar ahí cuando Hernando se lo contó, sentada en la misma silla donde ahora no estaba sentada, hacía diecisiete días, con el oncólogo Urquijo hablando de estadios y de protocolos con la voz que los médicos reservan para las noticias que no se pueden dulcificar.
 
 Había una pregunta que se hacía todas las noches, sola, en esta cocina o en el baño con la ducha abierta, y que nunca le había hecho a Hernando porque sabía que él no tenía una respuesta mejor que la suya: *¿y si me equivoco guardando este silencio con él?*
 
 No tenía respuesta.
 
-Lo que tenía era la sopa, y el fósforo, y las manos que sabían encender el fogón aunque la cabeza estuviera en otra parte. Encendió el fogón. Puso la olla. Esperó a que el agua empezara a moverse, y mientras esperaba miró por la ventana de la cocina hacia el mismo parque que se veía desde el balcón, las mismas palomas quietas, la misma ciudad indiferente a lo que pasaba quince pisos más abajo de su propia vida.
+Lo que tenía era la sopa, y el fósforo, y las manos que sabían encender el fogón aunque la cabeza estuviera en otra parte. Encendió el fogón. Puso la olla. Esperó a que el agua empezara a moverse, y mientras esperaba miró por la ventana de la cocina hacia el mismo parque que se veía desde el balcón, las mismas palomas quietas, la misma ciudad indiferente a lo que pasaba cuatro pisos más abajo de su propia vida.
 
 Cuando la sopa estuvo lista, se secó la cara con el paño de cocina —aunque no había llorado, el gesto era el mismo, una costumbre del cuerpo más que una necesidad— y volvió al salón con el plato en las manos, con la cara que Hernando conocía, la cara de siempre.
 
@@ -247,7 +247,7 @@ La segunda parte de la frase era:
 
 ---
 
-*Tour de Romandia, 28 de abril–4 de mayo de 2019.*
+*Tour de Romandia, 29 de abril–4 de mayo de 2019.*
 
 *GC: 1º. Etapa ganada: Thyon 2000 (E4).*
 *+0:10 sobre Thomas (WAL/INE). +0:17 sobre Rui Costa (POR/UAE). +0:59 sobre Gaudu (FRA/GRP).*
@@ -256,7 +256,7 @@ La segunda parte de la frase era:
 
 *Laureles, 17 de abril de 2019.*
 
-*Hernando: metástasis pulmón derecho. Estadio IIIb.*
+*Hernando: recaída, pulmón derecho. Dos manchas. Estadio IIIb.*
 *Primer ciclo de quimioterapia: 29 de abril.*
 *Carmen sabe. Santi no sabe.*
 

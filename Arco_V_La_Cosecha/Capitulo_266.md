@@ -20,9 +20,9 @@ David Arroyave, dos años ya dentro del equipo pero todavía sin acostumbrarse d
 
 — Che nos duplicó el idioma en la sala de masajes —le dijo Arroyave a Santi esa misma tarde, entre risas—. Italiano, inglés, francés, y ahora encima esloveno de Christen. Vos y yo somos los únicos que seguimos hablando español ahí adentro sin que nadie más entienda.
 
-— Menos mal que sos vos el que quedó de este lado —dijo Santi—. Me acuerdo de cuando te ganaba por cuatro segundos en el Porvenir y jurabas que algún día me la ibas a cobrar.
+— Menos mal que sos vos el que quedó de este lado —dijo Santi—. Me acuerdo de cuando me ganaste por cuatro segundos en el Porvenir. Todavía me los debés.
 
-— Todavía la tengo pendiente —dijo Arroyave, sonriendo—. Pero ahora prefiero cobrártela ayudándote a ganar el Tour. Es una revancha más larga, pero más rica.
+— Te los estoy pagando a plazos —dijo Arroyave, sonriendo—. Botella por botella, hasta que ganés otro Tour. Es una deuda más larga, pero más rica.
 
 Filippo Ganna, con el uno noventa y cuatro de altura obligándolo a inclinar la cabeza para el ángulo de las cámaras, saludó desde el otro extremo del escenario con la mano abierta, ese gesto italiano de "acá estoy, qué vamos a hacerle". Sepp Kuss, dos puestos más allá, hizo lo contrario: un movimiento mínimo de cabeza, casi tímido, la costumbre de años de ser el segundo nombre en los comunicados de prensa de otro equipo. Marc Soler, todavía con el logo de UAE fantasma en la memoria muscular de ocho temporadas, se rió solo cuando un fotógrafo le pidió que mirara "hacia donde miraba antes" y él señaló, en broma, hacia el propio escenario.
 
@@ -40,7 +40,7 @@ La rueda de prensa posterior duró cuarenta minutos, con el jefe de prensa del e
 
 — Significa que vamos a competir por todo lo que salga al calendario, con la profundidad de plantilla para hacerlo en serio —dijo Ferretti—. Pero sí. Si me preguntan cuál es la fecha subrayada en rojo en esta sala, todos ya la conocen.
 
-— ¿Y usted, Santiago? —insistió el mismo periodista—. ¿Se siente capaz de pelearle el Tour a Pogačar, catorce meses después de una fractura vertebral y con el pogacar mas fuerte que ha existido hasta ahora?
+— ¿Y usted, Santiago? —insistió el mismo periodista—. ¿Se siente capaz de pelearle el Tour a Pogačar, dieciocho meses después de una fractura vertebral y con el pogacar mas fuerte que ha existido hasta ahora?
 
 Santi dejó pasar un segundo antes de contestar, el mismo segundo que llevaba usando desde niño para elegir entre la respuesta fácil y la verdadera.
 

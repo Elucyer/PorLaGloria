@@ -102,7 +102,7 @@ No los lunes —ese era el horario habitual— sino un miércoles, a las cuatro 
 
 Santi se sentó.
 
-—Gustavo Arenas me llamó ayer —dijo Ospina—. El equipo quiere saber si estás disponible para dos pruebas más antes del cierre de año. Una vuelta de tres etapas en octubre y la Clásica de Antioquia sub-23 en noviembre.
+—Gustavo Arenas me llamó ayer —dijo Ospina—. El equipo quiere saber si estás disponible para dos pruebas más antes del cierre de año. Una vuelta por etapas en octubre y la Clásica Antioqueña sub-23, a final de ese mismo mes.
 
 —¿Qué implicaciones tiene?
 

@@ -5,7 +5,7 @@
 ---
 
 *Tour de l'Avenir 2017 — Etapa 8 (reina). Albertville → Sainte-Foy-Tarentaise.*
-*120,5 km. Beaufortain: 70 km ondulados con varios puertos de 2.ª y 3.ª categoría sin nombre destacado, antes del ascenso final.*
+*120,5 km. Beaufortain: Cormet de Roselend (18 km al 5,5%, 1.ª categoría, alt. 1.968 m) y repechos sin nombre, antes del ascenso final.*
 *Ascenso final: 4,9 km al 8,7% de media, rampas al 12%. Llegada en alto, 1.500 m de altitud.*
 *26 de agosto de 2017.*
 
@@ -17,7 +17,7 @@ La imagen en la pared era el perfil de altimetría de la etapa 8.
 
 Ciento veinte kilómetros y quinientos metros. Albertville como punto de partida —la ciudad de los Juegos Olímpicos de invierno de 1992, pegada al río Isère en el fondo de un valle de Saboya. El final: Sainte-Foy-Tarentaise, una estación de montaña a mil quinientos metros de altitud, cuatro kilómetros novecientos metros de ascenso al ocho coma siete por ciento de pendiente media. Tramos que llegaban al doce.
 
-La etapa no tenía un solo puerto fuera de categoría. Era más tramposa que eso: tenía setenta kilómetros de carretera ondulada por el Beaufortain —el territorio del queso y del silencio, de las vacas con cencerros en los prados de montaña— con varios puertos de segunda y tercera categoría que acumularían carga sin que nadie los llamara por su nombre, y al final, cuando las piernas ya hubieran pagado ese precio invisible, la rampa final a Sainte-Foy.
+La etapa no tenía un solo puerto fuera de categoría. Era más tramposa que eso: tenía setenta kilómetros de carretera ondulada por el Beaufortain —el territorio del queso y del silencio, de las vacas con cencerros en los prados de montaña— con un puerto largo en el medio, el Cormet de Roselend, que en el papel no asustaba a nadie, y al final, cuando las piernas ya hubieran pagado ese precio invisible, la rampa final a Sainte-Foy.
 
 —Esta es la etapa que decide el Tour de l'Avenir —dijo Patiño, con la voz seca de quien ha repetido esa frase, con otros nombres y otras montañas, durante veinte años.
 
@@ -111,7 +111,7 @@ No es un puerto asesino. No tiene rampas de catorce que destruyan las piernas en
 
 Lambrecht atacó en el kilómetro once.
 
-No fue una sorpresa. Bernal lo había predicho. Pero la manera en que lo hizo sí fue information: aceleró sin anuncio, sin el cambio de cadencia previo que suelen tener los ataques planeados, como si el momento hubiera llegado exactamente cuando él lo había calculado y solo hubiera tenido que soltar el freno.
+No fue una sorpresa. Bernal lo había predicho. Pero la manera en que lo hizo sí fue información: aceleró sin anuncio, sin el cambio de cadencia previo que suelen tener los ataques planeados, como si el momento hubiera llegado exactamente cuando él lo había calculado y solo hubiera tenido que soltar el freno.
 
 El pelotón de cabeza —quince corredores, entre ellos Bernal, Santi, el danés Eg, el polaco Grabowski, el suizo Haas y Lambrecht— respondió de manera diferencial. Bernal no movió un músculo: siguió al mismo ritmo, mirando el número de la espalda de Lambrecht abrirse en dos metros, en cuatro, en ocho.
 
@@ -129,7 +129,7 @@ Cinco segundos de silencio.
 
 —Dejadlo —repitió Patiño desde el coche.
 
-El pelotón de once corredores dejó crecer la ventaja de Lambrecht. Veinte metros. Treinta. A los seis kilómetros del ataque, cuando la ventaja era de cincuenta metros, Lambrecht miró hacia atrás por primera vez. Santi vio ese movimiento: la mirada del corredor que chequea si lo persiguen y calibra cuánto puede guardar para el final.
+El pelotón de once corredores dejó crecer la ventaja de Lambrecht. Veinte metros. Cincuenta. A los tres kilómetros del ataque, cuando la ventaja era ya de medio minuto, Lambrecht miró hacia atrás por primera vez. Santi vio ese movimiento: la mirada del corredor que chequea si lo persiguen y calibra cuánto puede guardar para el final.
 
 Bernal no lo miraba. Bernal miraba la carretera.
 
@@ -139,7 +139,7 @@ El Cormet de Roselend tiene un tramo entre el kilómetro quince y la cima donde 
 
 Lambrecht llegó a ese tramo con cuarenta y cinco segundos de ventaja sobre el grupo de Bernal.
 
-Santi lo vio perder ritmo. No dramáticamente —era un corredor demasiado inteligente para eso. Pero la cadencia bajó dos pedaladas por minuto en el kilómetro quince y cuatro más en el dieciséis, y eso era información que el ojo entrenado podía leer desde cincuenta metros.
+Santi lo vio perder ritmo. No dramáticamente —era un corredor demasiado inteligente para eso. Pero la cadencia bajó dos pedaladas por minuto en el kilómetro quince y cuatro más en el dieciséis, y eso era información que el ojo entrenado podía leer a doscientos metros, en las rectas.
 
 —Está pagando —dijo en voz baja, para nadie.
 
@@ -147,17 +147,17 @@ Bernal, a su lado, aceleró dos pedaladas.
 
 Solo dos. Sin que pareciera aceleración.
 
-El grupo subió esas dos pedaladas con él —era la inercia del pelotón, la manera en que el ritmo del líder arrastra— y en el kilómetro dieciséis la ventaja de Lambrecht era de treinta segundos. En la cima, cuarenta y dos.
+El grupo subió esas dos pedaladas con él —era la inercia del pelotón, la manera en que el ritmo del líder arrastra— y en el kilómetro dieciséis la ventaja de Lambrecht dejó de crecer. En la cima, cuarenta y dos segundos.
 
-Cuarenta y dos segundos en la cima del Roselend. Con el descenso de veintidós kilómetros a Bourg-Saint-Maurice todavía por delante.
+Cuarenta y dos. Con el descenso de veintidós kilómetros a Bourg-Saint-Maurice todavía por delante.
 
 Patiño desde el coche: —El descenso lo controlamos. Que nadie se rompa.
 
 ---
 
-El descenso del Cormet de Roselend hacia Bourg-Saint-Maurice son veintidós kilómetros de curvas que en condiciones secas son manejables y en condiciones húmedas son peligrosas. El asfalto estaba seco. El sol había roto las nubes a las once y media.
+El descenso del Cormet de Roselend hacia Bourg-Saint-Maurice son veintidós kilómetros de curvas que en condiciones secas son manejables y en condiciones húmedas son peligrosas. El asfalto estaba seco. El sol había roto las nubes hacia el mediodía.
 
-Santi bajó en el grupo de cabeza, detrás de Bernal, que descendía con una fluidez que en cuatro días de carrera en los Alpes Santi había aprendido a reconocer como la cosa más cercana a la gracia que él había visto en una bicicleta: cero movimiento innecesario, cero resistencia al asfalto, la bicicleta siguiendo la física de la curva sin que el cuerpo la contradijeran nunca.
+Santi bajó en el grupo de cabeza, detrás de Bernal, que descendía con una fluidez que en dos días de carrera en los Alpes Santi había aprendido a reconocer como la cosa más cercana a la gracia que él había visto en una bicicleta: cero movimiento innecesario, cero resistencia al asfalto, la bicicleta siguiendo la física de la curva sin que el cuerpo la contradijera nunca.
 
 Santi era buen descendedor. No tan bueno como eso.
 
@@ -177,7 +177,7 @@ Los primeros quince kilómetros desde Bourg hasta el inicio de la subida final d
 
 Patiño por radio: —Seis kilómetros para el inicio de la subida. Mantened el ritmo. No aceleréis todavía.
 
-El grupo de nueve —dos habían cedido en el Roselend— pedaleo esos quince kilómetros a un ritmo que era el equivalente ciclístico de apretar el paso sin correr. La diferencia con Lambrecht fue cerrándose: cuarenta segundos en el fondo del descenso, treinta y cinco en el kilómetro cinco de la carretera hacia Sainte-Foy, veintiocho en el kilómetro diez.
+El grupo de nueve —dos habían cedido en el Roselend— pedaleó esos quince kilómetros a un ritmo que era el equivalente ciclístico de apretar el paso sin correr. La diferencia con Lambrecht fue cerrándose: cuarenta segundos en el fondo del descenso, treinta y cinco en el kilómetro cinco de la carretera hacia Sainte-Foy, veintiocho en el kilómetro diez.
 
 Lambrecht miraba hacia atrás cada dos minutos.
 
@@ -203,7 +203,7 @@ Los cuatro kilómetros novecientos metros de Sainte-Foy-Tarentaise.
 
 El primero.
 
-Bernal salió al frente del grupo con una aceleración que no fue explosiva sino sostenida: cinco vatios más por kilo que el ritmo de la carretera hacia Bourg, mantenidos. El tipo de aceleración que no te destruye en el primer kilómetro sino que aplica presión constante y espera a que los que no pueden mantenerla abandonen por cansancio propio más que por el ataque ajeno.
+Bernal salió al frente del grupo con una aceleración que no fue explosiva sino sostenida: medio vatio más por kilo que el ritmo de la carretera desde Bourg, mantenido. El tipo de aceleración que no te destruye en el primer kilómetro sino que aplica presión constante y espera a que los que no pueden mantenerla abandonen por cansancio propio más que por el ataque ajeno.
 
 El suizo Haas cedió en los primeros trescientos metros.
 
@@ -233,7 +233,7 @@ Eran tres.
 
 El kilómetro dos de Sainte-Foy-Tarentaise.
 
-Bernal al frente. Lambrecht a su derecha. Santi a la rueda de Lambrecht, tres metros más atrás, en la posición que en el ciclismo se llama de observación: lejos enough para no pagar la estela del viento, cerca enough para responder en tres segundos si algo cambia.
+Bernal al frente. Lambrecht a su derecha. Santi a la rueda de Lambrecht, tres metros más atrás, en la posición que en el ciclismo se llama de observación: lo bastante lejos para ver a los dos a la vez, lo bastante cerca para responder en tres segundos si algo cambia.
 
 La pendiente en ese kilómetro era del nueve por ciento.
 
@@ -311,7 +311,7 @@ Y aceleró.
 
 ---
 
-La aceleración fue de siete vatios por kilo a ocho coma cinco.
+La aceleración fue de seis vatios por kilo a siete.
 
 Santi no pensó en vatios. Santi pensó en una única cosa: que la subida tenía un kilómetro novecientos por delante y que podía mantener ese ritmo durante un kilómetro novecientos si no añadía ni un grado de esfuerzo más al que ya llevaba.
 
@@ -335,7 +335,7 @@ El kilómetro tres y cuatrocientos.
 
 El kilómetro tres y seiscientos.
 
-El espacio entre Santi y los otros dos creció hasta diez metros. Los diez metros en una subida de alta montaña, al ritmo que llevaban, significaban entre veinte y veinticinco segundos de tiempo real en la meta. No eran una victoria todavía. Eran una posibilidad.
+El espacio entre Santi y los otros dos creció hasta diez metros. Diez metros, al ritmo que llevaban, no eran ni dos segundos. No eran una victoria. Eran una posibilidad.
 
 Lambrecht respondió en el kilómetro tres y setecientos.
 
@@ -413,11 +413,11 @@ Santi la tomó.
 
 —Quince segundos —repitió Santi.
 
-No era consolación. Era diagnóstico, dicho con el aire todavía entrecortado, las manos apoyadas en el manillar porque las piernas aún no confiaban en sostenerlo solas. La misma manera en que Santi había anotado los cuarenta y tres segundos del Línea cuando Arroyave lo había dejado en el año anterior: como una distancia que tiene nombre y los nombres se trabajan.
+No era consolación. Era diagnóstico, dicho con el aire todavía entrecortado, las manos apoyadas en el manillar porque las piernas aún no confiaban en sostenerlo solas. La misma manera en que Santi había anotado los cuarenta y tres segundos de La Línea, cuando Arroyave lo había dejado el año anterior: como una distancia que tiene nombre y los nombres se trabajan.
 
 —El año que viene —dijo Bernal.
 
-—El año que viene vos vais a estar en el WorldTour —dijo Santi.
+—El año que viene vos vas a estar en el WorldTour —dijo Santi.
 
 —Y vos también, si aceptás lo que te van a ofrecer esta noche.
 
@@ -435,7 +435,7 @@ Era el viento de las altitudes serias, el que no tiene temperatura intermedia si
 
 Tercero en la etapa. Seis posiciones ganadas en la general, ahora octavo.
 
-Y la cosa que no estaba en ningún resultado oficial: la certeza de que había subido los últimos cuatro kilómetros novecientos de una etapa reina del Tour de l'Avenir, solo, contra Bernal y Lambrecht, con diecisiete años y nueve meses de vida, y los había tenido a ocho metros durante quinientos metros antes de que el límite dijera basta.
+Y la cosa que no estaba en ningún resultado oficial: la certeza de que había subido los últimos cuatro kilómetros novecientos de una etapa reina del Tour de l'Avenir, solo, contra Bernal y Lambrecht, con diecisiete años y seis meses de vida, y los había tenido a ocho metros durante quinientos metros antes de que el límite dijera basta.
 
 Ocho metros.
 
@@ -443,13 +443,13 @@ La misma lógica de siempre: la distancia tiene nombre. Los nombres se trabajan.
 
 ---
 
-La noche de la última etapa, Patiño lo llamó a su habitación.
+Esa noche, Patiño lo llamó a su habitación.
 
 —Siéntate —dijo.
 
 Santi se sentó.
 
-—Buena carrera —dijo el director—. Para ser la primera vez en Europa y los más joven del pelotón, muy buena carrera.
+—Buena carrera —dijo el director—. Para ser la primera vez en Europa y el más joven del pelotón, muy buena carrera.
 
 —Gracias.
 
@@ -481,7 +481,7 @@ Santi hizo la conversión mental. Dos mil doscientos euros era casi nueve millon
 
 —¿Por qué yo? —dijo—. Hay sub-23 europeos con más experiencia en carretera.
 
-—Sí. Pero los europeos cuestan el doble. Y vos subiste cuatro kilómetros y medio en solitario contra Bernal y Lambrecht con diecisiete años. —Pausa—. Élan Cycliste sabe hacer las cuentas.
+—Sí. Pero los europeos cuestan el doble. Y vos subiste esa pared con Bernal y Lambrecht a la espalda, con diecisiete años. —Pausa—. Élan Cycliste sabe hacer las cuentas.
 
 —¿Cuándo necesitan respuesta?
 
@@ -497,11 +497,11 @@ Un equipo continental con wild card para el Giro.
 
 Un debut en una Grand Tour.
 
-Tenía diecisiete años y nueve meses, menos de dos kilómetros de crono buenos, y más hambre de la que cualquier contrato podía justificar.
+Tenía diecisiete años y seis meses, ninguna contrarreloj buena, y más hambre de la que cualquier contrato podía justificar.
 
 Sacó el teléfono. Llamó a su padre.
 
-Eran las dos de la mañana en Colombia. Hernando respondió al segundo timbre.
+Eran las tres de la tarde en Colombia. Hernando respondió al segundo timbre.
 
 —¿Cómo estás? —dijo.
 

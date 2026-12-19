@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco II — El Año que Todo Pasó
-### Capítulo 55 — Colombia (6–20 de junio de 2018)
+### Capítulo 55 — Colombia (6–22 de junio de 2018)
 
 ---
 
@@ -8,7 +8,7 @@ El avión aterrizó en el Aeropuerto Internacional José María Córdova a las t
 
 Santi lo vio desde el asiento 14C.
 
-Cinco meses y veinte días desde la última vez. Desde el vuelo a Madrid en diciembre con la maleta de setenta kilos y el cuaderno en la mochila de mano y Hernando y Carmen en el aeropuerto que habían dicho lo que los padres dicen en esos casos sin que ninguno de los tres supiera exactamente lo que venía después.
+Cinco meses desde la última vez. Desde el vuelo de las seis y cuarenta de una mañana de enero, con la maleta grande y el cuaderno en la mochila de mano y Hernando y Carmen en el aeropuerto que habían dicho lo que los padres dicen en esos casos sin que ninguno de los tres supiera exactamente lo que venía después.
 
 Ahora lo sabían. Todo lo que había venido.
 
@@ -18,7 +18,7 @@ Había llegado.
 
 ---
 
-El edificio de llegadas del José María Córdova tenía el olor que Santi recordaba de cada regreso desde los años en que Hernando volvía de las carreras fuera de Colombia y él lo esperaba con Carmen en la sala de espera de llegadas internacionales: café de máquina, plástico de las correas del equipaje, el aroma tibio de la multitud de los jueves por la tarde cuando los vuelos de Europa aterrizaban seguidos.
+El edificio de llegadas del José María Córdova tenía el olor que Santi recordaba de su único regreso anterior, el de Francia, nueve meses antes: café de máquina, plástico de las correas del equipaje, el aroma tibio de la multitud de las tardes cuando los vuelos de Europa aterrizaban seguidos.
 
 Los vio antes de salir por las puertas.
 
@@ -28,7 +28,7 @@ Santi pasó por las puertas con la maleta de ruedas y la mochila.
 
 Los vio.
 
-Fueron tres pasos — Santi hacia ellos, Carmen dando el primer paso porque Carmen siempre daba el primer paso en estas cosas — y luego el abrazo que no tenía nombre en los diccionarios del ciclismo pero que existía: el abrazo de la madre cuando el hijo vuelve de algo que no tiene precedente familiar, que no estaba en el mapa de los posibles cuando él salió en diciembre con la maleta de setenta kilos.
+Fueron tres pasos — Santi hacia ellos, Carmen dando el primer paso porque Carmen siempre daba el primer paso en estas cosas — y luego el abrazo que no tenía nombre en los diccionarios del ciclismo pero que existía: el abrazo de la madre cuando el hijo vuelve de algo que no tiene precedente familiar, que no estaba en el mapa de los posibles cuando él salió en enero con la maleta grande.
 
 Carmen lo sostuvo durante un rato que fue más largo de lo habitual.
 
@@ -56,11 +56,11 @@ Casa.
 
 ---
 
-El apartamento de Laureles en el segundo piso era diferente al de Floresta de dos maneras que Santi notó en los primeros diez minutos: era más grande, y tenía el balcón que Hernando había mencionado en la llamada de mayo — el balcón que daba al sur, con la vista de las antenas en el cerro de Las Palmas y el cielo de Medellín de tarde que era un cielo diferente al de Waregem o al de Roma, más cercano, más propio.
+Santi no conocía el apartamento de Laureles. Sus padres se habían mudado en mayo, mientras él corría, y la casa a la que volvía era un cuarto piso sin ascensor en la calle 34 donde no había dormido nunca. Era diferente al de Floresta de dos maneras que notó en los primeros diez minutos: era más grande, y tenía el balcón que Hernando había mencionado en la llamada de mayo — el balcón que daba al parque y, por encima de los árboles, al sur, con la vista de las antenas en el cerro de Las Palmas y el cielo de Medellín de tarde que era un cielo diferente al de Waregem o al de Roma, más cercano, más propio.
 
 Su cuarto era el de la derecha.
 
-Tenía una cama, un escritorio, la ventana. Las cosas de él que habían llegado antes de su vuelo de diciembre estaban todavía en las cajas que Carmen había puesto en el armario sin abrir — los pocos libros, el material de entrenamiento del último año en La América, la caja con las fotos de los hermanos Reyes en San José que Hernando sacaba cada vez que venía visita y que en el piso de Floresta había estado en la sala y que ahora estaba en el armario del cuarto de Santi porque en el nuevo piso el salón era más pequeño.
+Tenía una cama, un escritorio, la ventana. Las cosas de él que habían quedado en Floresta estaban todavía en las cajas que Carmen había puesto en el armario sin abrir — los pocos libros, el material de entrenamiento del último año en La América, la caja con las fotos de los hermanos Reyes en San José que Hernando sacaba cada vez que venía visita y que en el piso de Floresta había estado en la sala y que ahora estaba en el armario del cuarto de Santi porque en la sala nueva Carmen todavía no había decidido qué iba en cada pared.
 
 Santi desempacó en cuarenta minutos.
 
@@ -162,7 +162,7 @@ Corría cuarenta minutos. Sin cronómetro. Sin datos de potencia. Solo el ritmo 
 
 Volvía, desayunaba con sus padres — el café, la arepa de choclo, el jugo de mandarina que Carmen preparaba desde que Santi era pequeño porque Hernando decía que la vitamina C era lo único que valía la pena tomar antes de subir un puerto — y luego el día sin estructura de los días de vacaciones de un ciclista profesional que son vacaciones del cuerpo pero no del todo de la mente.
 
-Ospina vino el primer martes.
+Ospina vino al día siguiente.
 
 Llegó en el mismo carro desvencijado de siempre — el Chevrolet Spark del color de lo que fuera que hubiera sido en algún momento y que ahora era simplemente un gris descolorido — y tocó el timbre del apartamento a las nueve de la mañana con el portafolios que siempre llevaba y que contenía, Santi lo sabía, la libreta de evaluación y los impresos con los datos de potencia del último período.
 
@@ -234,7 +234,7 @@ Se fue antes del mediodía.
 
 ---
 
-El viernes 8 de junio, la noche antes de la operación, comieron arroz con pollo y ensalada en el comedor del apartamento y luego pusieron la televisión sin hablar mucho — un partido de la Copa del Mundo de Rusia que había empezado esa misma tarde, Argentina contra Islandia, y que Hernando siguió con la misma atención que seguía el ciclismo y que Carmen siguió con la atención de quien está mirando el partido para no pensar en lo que pasa mañana a las siete de la mañana.
+El viernes 8 de junio, la noche antes de la operación, comieron arroz con pollo y ensalada en el comedor del apartamento y luego pusieron la televisión sin hablar mucho — la repetición de un amistoso de preparación para el Mundial de Rusia, que empezaba en seis días, dos selecciones que a ninguno de los tres le importaban, y que Hernando siguió con la misma atención que seguía el ciclismo y que Carmen siguió con la atención de quien está mirando el partido para no pensar en lo que pasa mañana a las siete de la mañana.
 
 A las diez, Hernando apagó el televisor.
 
@@ -286,7 +286,7 @@ Apagaron las luces a las diez y cuarto.
 
 ---
 
-La Clínica Las Américas en El Poblado tenía la sala de espera quirúrgica en el tercer piso — una sala rectangular con sillas de plástico azul y una pantalla donde aparecían los nombres de los pacientes y el estado del procedimiento: *EN ESPERA, EN PREPARACIÓN, EN QUIRÓFANO, EN RECUPERACIÓN.* El nombre de Hernando Reyes Cano apareció en la pantalla a las seis cincuenta y cinco, cuando el anestesista terminó la valoración preoperatoria y lo llevaron a la preparación.
+La Clínica Las Américas, en el occidente de la ciudad, tenía la sala de espera quirúrgica en el tercer piso — una sala rectangular con sillas de plástico azul y una pantalla donde aparecían los nombres de los pacientes y el estado del procedimiento: *EN ESPERA, EN PREPARACIÓN, EN QUIRÓFANO, EN RECUPERACIÓN.* El nombre de Hernando Reyes Montoya apareció en la pantalla a las seis cincuenta y cinco, cuando el anestesista terminó la valoración preoperatoria y lo llevaron a la preparación.
 
 Santi y Carmen se quedaron en la sala de espera.
 
@@ -318,7 +318,7 @@ Carmen lo pensó.
 
 Santi asintió.
 
-A las diez y veintitrés, el nombre de Hernando Reyes Cano en la pantalla pasó de *EN QUIRÓFANO* a *EN RECUPERACIÓN.*
+A las diez y veintitrés, el nombre de Hernando Reyes Montoya en la pantalla pasó de *EN QUIRÓFANO* a *EN RECUPERACIÓN.*
 
 Carmen exhaló.
 
@@ -340,7 +340,7 @@ Era un hombre de unos cincuenta años con el pijama de cirugía y las gafas toda
 
 —¿Y mientras tanto?
 
-—Mientras tanto, el paciente va a estar en recuperación en UCI las primeras veinticuatro horas. Después, si evoluciona bien, habitación regular. El alta probable es entre cinco y siete días. La recuperación en casa son cuatro a seis semanas mínimo — no actividad física significativa, ejercicios de respiración, control cada semana.
+—Mientras tanto, el paciente va a estar las primeras horas en recuperación, con monitoreo. Después, si evoluciona bien, habitación regular. El alta probable es entre cuatro y siete días. La recuperación en casa son cuatro a seis semanas mínimo — no actividad física significativa, ejercicios de respiración, control cada semana.
 
 —¿Puede subir escaleras? —dijo Santi.
 
@@ -348,13 +348,13 @@ El médico lo miró.
 
 —¿Cuántas escaleras?
 
-—Las del apartamento. Segundo piso, sin ascensor.
+—Las del apartamento. Cuarto piso, sin ascensor.
 
-—Con asistencia en la primera semana. Solo después de la segunda.
+—Las de la llegada, con asistencia y parando en cada piso. Después, las menos posibles. Solo, a partir de la segunda semana.
 
 —Bien. —Santi anotó mentalmente—. ¿Cuándo podemos verlo?
 
-—Esta tarde, cuando salga de UCI a habitación regular. Probablemente después de las tres.
+—Esta tarde, cuando lo pasemos a habitación regular. Probablemente después de las tres.
 
 El médico se levantó. Les estrechó la mano a los dos y se fue.
 
@@ -366,7 +366,7 @@ Carmen y Santi se quedaron en la sala de espera.
 
 —Voy a buscar algo en la cafetería.
 
-Fue a la cafetería del primer piso y compró dos sánduches de queso y dos jugos de mora y volvió a la sala de espera y se los comió con Carmen sin hablar, mirando la pantalla donde el nombre de Hernando Reyes Cano seguía en *EN RECUPERACIÓN*, y afuera el sol de las once de la mañana de junio en Medellín que entraba por los ventanales de la sala de espera con esa luz de temporada de lluvias que en el Valle de Aburrá no es lluvia constante sino lluvia a deshora — una hora de aguacero y tres de sol y luego otro aguacero y así.
+Fue a la cafetería del primer piso y compró dos sánduches de queso y dos jugos de mora y volvió a la sala de espera y se los comió con Carmen sin hablar, mirando la pantalla donde el nombre de Hernando Reyes Montoya seguía en *EN RECUPERACIÓN*, y afuera el sol de las once de la mañana de junio en Medellín que entraba por los ventanales de la sala de espera con esa luz de temporada de lluvias que en el Valle de Aburrá no es lluvia constante sino lluvia a deshora — una hora de aguacero y tres de sol y luego otro aguacero y así.
 
 A las tres y cuarto los dejaron subir.
 
@@ -396,7 +396,7 @@ Vio a Santi al fondo de la habitación.
 
 —¿Cuánto tiempo vas a estar?
 
-—Hasta el veinte.
+—Hasta el veintidós.
 
 Hernando asintió despacio.
 
@@ -416,7 +416,7 @@ En los ratos de espera en la habitación leyó dos libros que había comprado en
 
 Hernando dormía mucho en los primeros días. Cuando estaba despierto hablaba poco — no porque no tuviera cosas que decir sino porque hablar con el tubo de drenaje en el pecho cuesta más de lo que debería, y Hernando era un hombre que no gastaba energía en cosas innecesarias.
 
-El cuarto día, cuando ya no tenía el tubo, habló más.
+El tercer día, cuando ya no tenía el tubo, habló más.
 
 —¿Cómo está el equipo? —dijo.
 
@@ -534,13 +534,13 @@ Ospina asintió. No preguntó más sobre eso.
 
 —Lo sé.
 
-—Y el voltaje en las bajadas. En el Jafferau perdiste un segundo en el kilómetro cuatro cuando Froome aceleró porque la cadencia bajó dos antes de que respondiera la potencia.
+—Y el cambio de ritmo. En el Jafferau perdiste un segundo en el kilómetro cinco, cuando Froome volvió a acelerar, porque la cadencia bajó dos antes de que respondiera la potencia.
 
 —Lo vi en los datos.
 
 —Ese segundo te cuesta la rosa.
 
-—Ese segundo y los cuatro años de diferencia de experiencia con Froome.
+—Ese segundo y los quince años que me lleva Froome.
 
 Ospina lo miró.
 
@@ -622,7 +622,7 @@ Las calles de La América al mediodía de junio — el sol tropical ya arriba, l
 
 Santi caminó.
 
-Sin destino específico. Ospina tenía razón — los días que quedan antes del veintitrés eran días para caminar. Para tomar café. Para estar en el barrio sin cronómetro ni pinganillo ni datos de potencia.
+Sin destino específico. Hernando tenía razón — los días que quedan antes del veintitrés eran días para caminar. Para tomar café. Para estar en el barrio sin cronómetro ni pinganillo ni datos de potencia.
 
 Entró a la panadería de la esquina.
 
@@ -638,7 +638,7 @@ Tomó el tinto.
 
 No pensó en el Giro del año que viene. No pensó en los cuatrocientos cuarenta mil euros. No pensó en el sterrato del Finestre ni en los kilómetros que Ospina iba a pedirle en el bloque de julio.
 
-Pensó en Hernando mañana llegando al apartamento por las escaleras del segundo piso — con asistencia, por lo que había dicho el médico, hasta la segunda semana. Pensó en Carmen con los platos del almuerzo y la bandeja con el jugo de mandarina. Pensó en las tardes en el balcón mirando el cerro de Las Palmas.
+Pensó en Hernando mañana llegando al apartamento por las escaleras, cuatro pisos, parando en cada rellano como había dicho el médico y haciendo como que paraba por otra cosa. Pensó en Carmen con los platos del almuerzo y la bandeja con el jugo de mandarina. Pensó en las tardes en el balcón mirando el cerro de Las Palmas.
 
 Pensó en el chico del taller de Ospina con la bicicleta de aluminio plateada.
 
@@ -650,7 +650,7 @@ Pagó.
 
 Salió a la calle.
 
-El sol de Medellín de junio, la brisa del Valle de Aburrá, las calles de La América que eran las mismas calles de siempre y que dentro de cuatro días iban a quedar atrás otra vez.
+El sol de Medellín de junio, la brisa del Valle de Aburrá, las calles de La América que eran las mismas calles de siempre y que dentro de diez días iban a quedar atrás otra vez.
 
 Caminó hacia el metro.
 
@@ -658,7 +658,7 @@ Caminó hacia el metro.
 
 El alta hospitalaria llegó el miércoles 13 de junio.
 
-Hernando llegó al apartamento de Laureles caminando despacio, con la mano de Carmen en el brazo en el tramo de las escaleras, y se sentó en el sofá con el cuidado específico de los operados del tórax para quienes cada movimiento tiene un precio en presión intercostal.
+Hernando llegó al apartamento de Laureles caminando despacio, con la mano de Carmen en el brazo en el tramo de las escaleras. Tardó once minutos en los cuatro pisos. En el tercero se detuvo a mirar por la ventana del rellano una calle en la que no pasaba nada. Entró, y se sentó en el sofá con el cuidado específico de los operados del tórax para quienes cada movimiento tiene un precio en presión intercostal.
 
 —¿Cómo está? —dijo Santi desde la cocina.
 
@@ -710,11 +710,11 @@ Hernando consideró eso durante un momento.
 
 Carmen puso el televisor.
 
-El Mundial en Rusia. Uruguay contra Egipto. Hernando lo miró desde el sofá con ese interés moderado que tenía por los deportes que no eran ciclismo — suficiente para seguir el marcador, insuficiente para cambiar lo que estaba haciendo por ver el partido.
+El Mundial empezaba al día siguiente en Moscú y los noticieros llevaban una semana sin hablar de otra cosa: la selección entrenando en Kazán, los estadios, los hinchas con sombrero vueltiao en la Plaza Roja. Hernando lo miró desde el sofá con ese interés moderado que tenía por los deportes que no eran ciclismo — suficiente para saber quién jugaba, insuficiente para cambiar lo que estaba haciendo por ver un partido.
 
 Santi se sentó a su lado.
 
-Los dos miraron el partido.
+Los dos miraron la pantalla.
 
 ---
 
@@ -824,9 +824,9 @@ Pidieron otro tinto.
 
 ---
 
-El vuelo de Medellín a Bogotá salió a las siete de la mañana del jueves 22 de junio. El de Bogotá a Amsterdam, a las once.
+El vuelo de Medellín a Bogotá salió a las siete de la mañana del viernes 22 de junio. El de Bogotá a Amsterdam, a las once.
 
-Carmen y Hernando lo llevaron al aeropuerto de Rionegro en el carro de un vecino que los había ofrecido la noche anterior — Hernando todavía no podía manejar, y en el fondo era mejor así porque así iban los tres.
+Carmen y Hernando lo llevaron al aeropuerto de Rionegro en el carro de un vecino que se había ofrecido la noche anterior — Hernando todavía no podía manejar, y en el fondo era mejor así porque así iban los tres.
 
 En el aeropuerto, la despedida fue la que eran las despedidas de los Reyes: breve, sin drama, con la densidad específica de las cosas que se dicen sin decirse.
 

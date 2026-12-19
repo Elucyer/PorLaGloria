@@ -25,10 +25,10 @@
 - **Cierre 2020**: **Caps 134–139 y 148–149.** Return Colombia (134), Merckx podcast ep. 6 (135), convocatoria olímpica (136), asuntos comerciales (137), San José de la Montaña / Rodrigo Torres (138), regreso Europa + recon Flandes (139), cierre temporada + remisión completa Hernando (148), bicicleta nueva + Alto de Minas (149).
 - **Lieja 2021**: Santi gana (en realidad: Pogačar).
 - **Vuelta 2021**: Santi gana con exhibición en Sierra Nevada (en realidad: Roglič).
-- **Tour 2022**: Santi 2.º, pierde la CRI final por 8 segundos ante Vingegaard.
+- **Tour 2022**: Santi 3.º a 28" de Vingegaard (Pogačar 2.º a 17"), con la clavícula rota el 9 de junio (cap. 192). El plan original era 2.º a 8".
 - **Hernando**: Remisión completa confirmada noviembre 2020 (Pablo Tobón Uribe, Dr. Restrepo). Recibe bicicleta nueva Specialized azul marino Dura-Ace Di2 en diciembre 2020. Primera salida en bicicleta: Alto de Minas 12 dic 2020, llegan al km 16. La bicicleta del Giro 2019 es recuerdo, no herramienta.
 - **Hospital**: El hospital de Hernando es siempre el **Hospital Pablo Tobón Uribe** (Robledo, Medellín). No San Vicente. La cirugía inicial (2018) fue en la Clínica Las Américas.
-- **Laureles**: La familia vivió en Floresta desde 2012 (llegada de San José). Se mudó a Laureles ~2017 con el primer contrato serio de FCV.
+- **Laureles**: La familia vivió en Floresta desde 2012 (llegada de San José). Se mudó a Laureles en mayo de 2018: cuarto piso, calle 34, sin ascensor, balcón al parque.
 
 ---
 
@@ -64,7 +64,7 @@
 | 108 | El invierno de Laureles | Nov–dic 2019 | ✅ | Actos oficiales post-triunfos. Visita Ospina (foto de Hernando en el RCN 1994). 5.º ciclo quimio en noviembre. Seguimiento diciembre: 53% reducción tumoral. Noche del 31 de diciembre: la radioterapia, el Tour, el apartamento de Floresta que ahora es Laureles. |
 | 109 | Campo base enero 2020 | Ene 2020 | ✅ | Sierra Nevada. Rusconi y la aritmética del Tour: necesita +40" sobre Roglič antes de La Planche. **Luca Arnheim — 4 encuentros en el Veleta.** El alemán silencioso que responde a los incrementos de Santi como si los hubiera anticipado. |
 | 110 | El mundo se para | Mar 2020 | ✅ | COVID. Girona confinada. Hernando en el Pablo Tobón bajo protocolo pandemia. El rodillo. El simulador. Julián Estrada propone el podcast. **Nace "Aprender a Matar."** |
-| 111 | Ep. 1 — Egan Bernal | Abr 2020 | ✅ | Certezas matemáticas vs. decisiones. El Stelvio visto desde afuera. Hernando escucha el podcast y le pregunta por qué atacó en el km 4 y no en el 3. |
+| 111 | Ep. 1 — Egan Bernal | Abr 2020 | ✅ | Certezas matemáticas vs. decisiones. El Stelvio visto desde afuera. Hernando escucha el podcast y le pregunta por qué atacó en el km 16 del Stelvio y no en el 15. |
 | 112 | Ep. 2 — Nairo Quintana | Abr 2020 | ✅ | *"El que decide primero tiene los segundos del que espera."* El Tour 2013 desgranado. El miedo al tiempo que llega cuando quedan 5 años. |
 | 113 | Ep. 3 — Rigoberto Urán | May 2020 | ✅ | *"El talento que parece fácil es una trampa."* La carrera que no esperabas perder llega para todos. |
 | 114 | Las Palmas de vuelta | May–jul 2020 | ✅ | Regreso a Medellín. Remisión completa del Pablo Tobón. Entrenamiento en los puertos antioqueños. Hernando en el balcón a las 5 AM viendo la luz de la bicicleta bajar por la calle. |
@@ -79,7 +79,7 @@
 ## BLOQUE 3 — TOUR DE FRANCE 2020 (Caps 118–133)
 **Fechas reales: 29 agosto – 20 septiembre 2020**
 **Ganador real: Tadej Pogačar — Roglič colapsa 57" en la CRI final de La Planche des Belles Filles**
-**EN LA FICCIÓN: SANTI GANA EL TOUR 2020. Pogačar 2.º (+45"), Roglič 3.º. Santi gana 3 etapas: E9 (Marie-Blanque), E15 (Grand Colombier), E17 (Col de la Loze). En la CRI final de La Planche, Pogačar hace una CRI histórica pero no alcanza los 45" que necesita.**
+**EN LA FICCIÓN: SANTI GANA EL TOUR 2020. Roglič 2.º (+14"), Pogačar 3.º (+50"). Santi gana 3 etapas: E9 (Marie-Blanque), E15 (Grand Colombier), E17 (Col de la Loze). Roglič gana la CRI final de La Planche (55:11; Pogačar 55:32, Santi 55:58) pero no le alcanza.**
 **Estilo narrativo: los tres tiburones — múltiples ataques por etapa, sin descanso, sin misericordia**
 
 > **NOTA DE PLANIFICACIÓN:** Los caps 118–126 cubren E1–E16. Los caps 127–131 cubren E17 (Loze) en detalle. Los caps 132–133 cubren E17 noche, E18, y los caps finales (E19–E21 CRI y Campos Elíseos) deben absorberse en caps 132–133 o requerir ajuste interno del bloque cuando se escriban.
@@ -116,8 +116,8 @@
 | 129 | Col de la Loze — los tres solos | E17, Loze km 1–10 | ✅ | Al km 4 del Loze, los tres se quedan solos sin que nadie haya atacado. El pelotón los soltó porque nadie más puede seguir el ritmo que los tres ponen sin atacar. **El diálogo del pedaleo**: Santi en el interior, Pogačar a su derecha, Roglič atrás de los dos. Los tres miden. Los tres calculan. El Loze al 8,5% de promedio con rampas del 11% en el tramo central. Hernando en Laureles: el lápiz sobre el cuaderno sin escribir. |
 | 130 | Col de la Loze — Roglič cede | E17, Loze km 11–16 | ✅ | Km 11: **Santi se para en los pedales.** No el incremento — el ataque limpio. Pogačar lo sigue en 3 segundos. Roglič aguanta 400 metros y cede 10 metros. Santi ataca de nuevo en el km 13. Pogačar responde. Roglič se estabiliza a 12 metros — no cede más pero tampoco cierra. Km 15: Roglič intenta contraatacar en una rampa del 11%. Santi y Pogačar lo neutralizan en 4 pedaladas. **El líder del Tour cediendo en la montaña más alta.** El cuaderno de Hernando: *"Roglič tiene un techo."* |
 | 131 | Col de la Loze — Santi y Pogačar | E17, Loze km 16–21 | ✅ | Los últimos 5 km del Loze: **solo Santi y Pogačar.** Roglič a 15 metros que se convierten en 20. Nadie habla. El asfalto del Loze a 2.200 metros sobre el nivel del mar, el frío de la cima que baja 15 grados, el viento del norte. Santi ataca una tercera vez. Pogačar responde una tercera vez. Es el diálogo de dos cuerpos que se reconocen como iguales en ese terreno. **Santi gana la etapa por 4 segundos.** Pogačar 2.º. Roglič 3.º a 24 segundos. Hernando escribe: *Col de la Loze. Primero.* Carmen de pie sin saber cuándo se levantó. |
-| 132 | La noche del Col de la Loze | Noche E17 | ✅ | La llamada desde Méribel. Hernando: *"el esloveno del Jumbo cedió."* Santi: *"sí."* Hernando: *"¿y Pogačar?"* Santi tarda. *"Pogačar es diferente."* La conversación de doce palabras que define la rivalidad. **GC:** Roglič lidera con 57" sobre Pogačar. Santi 3.º a 1:21. Los números de la crono final en los modelos de Rusconi toda la noche. |
-| 133 | Col de la Madeleine — hacia la crono | E18–E21 (Méribel–La Roche-sur-Foron / CRI La Planche / Campos Elíseos) | ✅ | El día después del Loze. Roglič ataca en el Madeleine — respuesta al cedimiento del Loze. Pogačar y Santi responden. **E20 CRI La Planche (36 km):** Santi sale con 45" sobre Pogačar. Los splits se cierran km a km. Hernando en Laureles con el teléfono. En el km 33, la diferencia es 8". En la subida final (17%), Santi recupera. **Santi GANA el Tour 2020** — Pogačar 2.º a 45", Roglič 3.º. **Campos Elíseos:** Santi de amarillo. El primer colombiano en ganar el Tour de France. Hernando cierra el cuaderno. Una sola línea: *"Ganó el Tour."* |
+| 132 | La noche del Col de la Loze | Noche E17 | ✅ | La llamada desde Méribel. Hernando: *"el esloveno del Jumbo cedió."* Santi: *"sí."* Hernando: *"¿y Pogačar?"* Santi tarda. *"Pogačar es diferente."* La conversación de doce palabras que define la rivalidad. **GC:** Santi líder, Roglič a 1:01, Pogačar a 1:16. Los números de la crono final en los modelos de Rusconi toda la noche. |
+| 133 | Col de la Madeleine — hacia la crono | E18–E21 (Méribel–La Roche-sur-Foron / CRI La Planche / Campos Elíseos) | ✅ | El día después del Loze. Roglič ataca en el Madeleine — respuesta al cedimiento del Loze. Pogačar y Santi responden. **E20 CRI La Planche (36 km):** Santi sale con 1:01 sobre Roglič y 1:16 sobre Pogačar. Los splits se cierran km a km. Roglič gana la etapa y recorta 47"; Pogačar, 26". **Santi GANA el Tour 2020** — Roglič 2.º a 14", Pogačar 3.º a 50". **Campos Elíseos:** Santi de amarillo. El primer colombiano en ganar el Tour de France. Hernando cierra el cuaderno. Una sola línea: *"Ganó el Tour."* |
 
 ---
 
@@ -344,7 +344,7 @@ Strade Bianche: Pogačar (Santi 2.º) / Tirreno: Roglič (sin Santi) / Sanremo: 
 
 | Carrera | Ganador | Santi | Pogačar | Vingegaard | Carnicería |
 |---------|---------|-------|---------|------------|------------|
-| Tour 2020 | **Santi** | **1.º** | **2.º (+45")** | Ausente | E9 Marie-Blanque + E15 Grand Colombier + E17 Col de la Loze. CRI La Planche: Pogačar histórico pero insuficiente. **Santi gana el Tour.** |
+| Tour 2020 | **Santi** | **1.º** | **3.º (+50"; Roglič 2.º, +14")** | Ausente | E9 Marie-Blanque + E15 Grand Colombier + E17 Col de la Loze. CRI La Planche: la gana Roglič, insuficiente. **Santi gana el Tour.** |
 | Tour 2021 | Pogačar | **2.º (+2")** | **1.º** | **3.º** | Ventoux doble + Portet + Luz-Ardiden. Crono Libourne decide por 14". **Santi llega al Tour con el Giro ganado.** |
 | Tour 2022 | Vingegaard | 3.º (+28") | 2.º (+17") | 1.º | Granon + Alpe d'Huez + Hautacam, pero Santi llega con clavícula rota 22 días antes y prep. comprimida — resumido en cap 192 (podcast), no narrado etapa por etapa |
 

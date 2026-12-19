@@ -15,7 +15,7 @@ La mañana de la Etapa 7 amaneció nublada sobre Pizzo y el mar Tirreno estaba g
 
 Santi ocupó su asiento habitual. Nadie le preguntó por el Etna.
 
-Eso era lo que había aprendido en el año anterior sobre el ciclismo profesional: que la memoria de la carrera duraba cuarenta y ocho horas como máximo. Ayer habías ganado en el volcán. Hoy eras el gregario colombiano del equipo con la tarea de llevar bidones y cubrir la rueda de Clarke en el sector cuatro. El mundo no te debía ninguna continuidad.
+Eso era lo que había aprendido en cuatro meses sobre el ciclismo profesional: que la memoria de la carrera duraba cuarenta y ocho horas como máximo. Ayer habías ganado en el volcán. Hoy eras el gregario colombiano del equipo con la tarea de llevar bidones y cubrir la rueda de Clarke en el sector cuatro. El mundo no te debía ninguna continuidad.
 
 En el kilómetro sesenta y tres, cuando el pelotón rodaba sin urgencia por la costa calabresa, Clarke se puso a su altura.
 
@@ -33,7 +33,7 @@ Santi lo miró un momento.
 
 —¿Y a vos te pasa?
 
-—A mí me pasó todo el Giro del 2015 —dijo Clarke—. Ese año no debería haber salido de Irlanda.
+—A mí me pasó todo el Giro del 2015 —dijo Clarke—. Ese año no debería haber salido de Melbourne.
 
 Bennett ganó el sprint.
 
@@ -87,7 +87,7 @@ Duchêne de pie:
 
 Se sentó. Ferretti se puso de pie.
 
-—Hoy Pieter tiene que llegar en el grupo de cabeza. Ferretti lo miró. —Pieter, ¿cómo están las piernas?
+—Hoy Pieter tiene que llegar en el grupo de cabeza. —Ferretti lo miró—. Pieter, ¿cómo están las piernas?
 
 Verstraeten, desde la primera fila:
 
@@ -95,7 +95,7 @@ Verstraeten, desde la primera fila:
 
 —¿La rodilla?
 
-Un silencio de menos de un segundo. Solo un segundo. Pero estaba.
+Un silencio de un segundo. Solo uno. Pero estaba.
 
 —Bien —repitió.
 
@@ -139,9 +139,9 @@ Santi lo vio soltarse.
 
 No era su día, y lo sabía, pero lo que sintió en ese momento no fue frustración sino algo más tranquilo y más pesado: la certeza de que el tiempo de Verstraeten en el Giro se estaba midiendo en etapas, no en semanas. Que esa rodilla que el belga había mencionado con ese segundo de pausa por la mañana era algo que estaba allí desde antes y que el calor del Negev y los tres mil metros de desnivel acumulado habían convertido en una cuenta regresiva.
 
-Subió el Gran Sasso junto a Verstraeten. El viento en la meseta era exactamente lo que Duchêne había predicho: cruzado, frío, de ráfagas irregulares. Llegaron en el grupo que seguía al de los favoritos —cuatro minutos atrás, con el mismo tiempo que veinte corredores más.
+Subió el Gran Sasso junto a Verstraeten. El viento en la meseta era exactamente lo que Duchêne había predicho: cruzado, frío, de ráfagas irregulares. Llegaron en el grupo que seguía al de los favoritos —a un minuto y doce, con el mismo tiempo que veinte corredores más.
 
-Yates ganó. Como siempre.
+Yates ganó. De rosa.
 
 En el área de llegada, mientras los mecánicos recogían las bicicletas, Ferretti se acercó a Santi. No dijo nada de la etapa ni del resultado. Dijo solo:
 
@@ -159,7 +159,7 @@ Santi durmió hasta las nueve, hizo una hora de rodillo en el salón de entrenam
 
 El teléfono sonó a las tres y diecisiete.
 
-Hernando Reyes. No era la hora habitual. Las llamadas del padre llegaban por la noche —después de las etapas, antes de dormir, siempre la misma estructura de frases cortas y silencios funcionales. Las dos y diecisiete de la tarde en Italia eran las siete y diecisiete de la mañana en Medellín. Su padre no llamaba a las siete de la mañana.
+Hernando Reyes. No era la hora habitual. Las llamadas del padre llegaban por la noche —después de las etapas, antes de dormir, siempre la misma estructura de frases cortas y silencios funcionales. Las tres y diecisiete de la tarde en Italia eran las ocho y diecisiete de la mañana en Medellín. Su padre no llamaba a las ocho de la mañana.
 
 Santi respondió.
 
@@ -169,7 +169,7 @@ Santi respondió.
 
 Santi no dijo nada. Aprendió hace años que cuando alguien abre con esa frase lo mejor es no interrumpir porque la frase siguiente ya está formulada y no se puede mejorar con preguntas.
 
-—Fui al médico la semana pasada. Tenía tos desde hace tiempo —desde diciembre, pero no te quise decir nada porque no parecía nada. Los resultados llegaron el viernes. —Otra pausa—. Dicen que hay algo en el pulmón que hay que revisar. Todavía no saben bien qué es. Hay que hacer más exámenes.
+—Fui donde el especialista la semana pasada. Los resultados llegaron el viernes. —Otra pausa—. La tos no es de abril. Es de diciembre. No te quise decir nada porque no parecía nada. Dicen que no es una infección vieja. Que hay algo en el pulmón que hay que revisar. Todavía no saben bien qué es. Hay que hacer más exámenes.
 
 Santi escuchó.
 
@@ -187,7 +187,7 @@ Un silencio breve.
 
 —Santi.
 
-—¿Por qué esperaste una semana para llamarme?
+—¿Por qué esperaste tres días para llamarme?
 
 El silencio del otro lado tenía textura —no era el silencio de quien no tiene respuesta sino el de quien la tiene y está decidiendo si darla.
 
@@ -233,7 +233,7 @@ Hubo un silencio del otro lado, el tipo de silencio que en Ospina no era ausenci
 
 —Como yo lo hubiera tomado. Bien, por fuera.
 
-Ospina no dijo *vas a estar bien* ni *eso lo resuelven rápido* ni ninguna de las frases que la gente dice cuando no sabe qué decir y necesita decir algo. Conocía a Hernando hacía diez años y sabía que esas frases, en la boca de cualquier otro, Hernando las habría recibido con la misma cortesía con que recibía todo lo que no le servía.
+Ospina no dijo *vas a estar bien* ni *eso lo resuelven rápido* ni ninguna de las frases que la gente dice cuando no sabe qué decir y necesita decir algo. Conocía a Hernando hacía tres años, los suficientes para saber que esas frases, en boca de cualquier otro, Hernando las habría recibido con la misma cortesía con que recibía todo lo que no le servía.
 
 —¿Qué necesitás? —dijo Ospina.
 
@@ -249,11 +249,11 @@ Ospina tardó un momento.
 
 Colgaron.
 
-Ospina se quedó con la libreta abierta en la página del corredor juvenil, sin verla. Pensó en Hernando Reyes hace años, en la oficina detrás del mismo taller, contándole la fuga del kilómetro catorce que nadie recordaba y que él sí. Pensó que un hombre así no llamaba a pedir nada salvo cuando ya había decidido cargar con todo el resto solo.
+Ospina se quedó con la libreta abierta en la página del corredor juvenil, sin verla. Pensó en Hernando Reyes tres años atrás, en ese mismo taller, estrechándole la mano como quien mide una rueda, contándole la fuga del kilómetro catorce que nadie recordaba y que él sí. Pensó que un hombre así no llamaba a pedir nada salvo cuando ya había decidido cargar con todo el resto solo.
 
 Esa noche le mandó un mensaje a Santi, sin mencionar a Hernando: *Cómo van las piernas.*
 
-No era la pregunta que solía hacer un martes de etapa llana. Era, simplemente, la única manera que tenía Ospina de estar cerca de algo que no podía nombrar todavía.
+No era una pregunta para un día de descanso, en el que no había habido etapa ni piernas de las que hablar. Era, simplemente, la única manera que tenía Ospina de estar cerca de algo que no podía nombrar todavía.
 
 ---
 
@@ -261,7 +261,7 @@ Las Etapas 10, 11 y 12 pasaron de la manera en que pasan las etapas que no perte
 
 Santi trabajó. Llevó bidones en la Etapa 10 —doscientos cuarenta y cuatro kilómetros de Penne a Gualdo Tadino, la etapa más larga del bloque. En la Etapa 11, en Osimo, se fijó en cómo Yates ganaba el sprint reducido sin parecer que lo estaba ganando —con esa economía que tenían los corredores de los últimos veinte metros, la aceleración que se activa cuando el cuerpo ya sabe que el trabajo está hecho. En la Etapa 12, en el circuito de Imola, pedaló en el pelotón durante cuatro horas y media y pensó, en algún momento del kilómetro ciento sesenta, que su padre había estado enfermo desde diciembre sin decirle nada.
 
-Cuatro meses.
+Cinco meses.
 
 No era rencor. Era algo más difícil de nombrar: el reconocimiento de que había una distancia entre lo que los dos decían y lo que los dos sabían, y que esa distancia no era un malentendido sino un acuerdo tácito que los dos habían construido con cuidado durante años. Hernando no llamaba para hablar de lo que le preocupaba. Santi no preguntaba porque sabía que si preguntaba el padre respondería con la misma moneda: bien. Todo bien.
 
@@ -273,7 +273,7 @@ El sábado 19 de mayo había una montaña. El padre llamaría después.
 
 La Etapa 13 fue la última etapa llana del bloque —ciento ochenta kilómetros de Ferrara a Nervesa della Battaglia, sprint masivo, Viviani ganando con autoridad delante de Bennett. Santi llegó en el pelotón sin incidentes y sin haber necesitado hacer nada que valiera la pena recordar.
 
-Esa noche en el hotel de Vittorio Veneto, con el norte de Italia afuera y los Dolomitas invisibles en la oscuridad, Santi abrió el cuaderno.
+Esa noche en el hotel de San Vito al Tagliamento, con el norte de Italia afuera y los Dolomitas invisibles en la oscuridad, Santi abrió el cuaderno.
 
 Escribió la fecha. Escribió los tiempos de las etapas. Escribió la clasificación general aproximada de memoria.
 
@@ -287,13 +287,13 @@ Dejó el cuaderno en la mesa.
 
 Durante una hora intentó dormir y no pudo, que era lo mismo que le había pasado la noche anterior al Etna y la noche anterior a cualquier cosa que importara de verdad. No era nerviosismo exactamente —era algo más parecido al estado de los perros antes de la tormenta: el cuerpo respondiendo a algo que el cerebro todavía no había procesado del todo.
 
-A la una y cuarenta de la madrugada se levantó, fue a la ventana, miró la calle vacía del pueblo véneto donde todo el mundo dormía excepto él.
+A la una y cuarenta de la madrugada se levantó, fue a la ventana, miró la calle vacía del pueblo friulano donde todo el mundo dormía excepto él.
 
 En algún lugar al norte, a dos horas de coche, el Zoncolan llevaba toda la noche siendo el Zoncolan: diez kilómetros al doce por ciento, pendientes de veintidós, el asfalto húmedo de la noche antes del sol.
 
 No le importaba el porcentaje.
 
-Le importaba que mañana Ferretti iba a decir por el pinganillo las palabras que llevaban dos semanas sin decirse.
+Le importaba que mañana Ferretti iba a decir por el pinganillo las palabras que llevaban días sin decirse.
 
 Se volvió a la cama.
 

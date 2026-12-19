@@ -18,7 +18,7 @@ El presentador llamó los dorsales por orden.
 
 Dorsal uno: Tadej Pogačar.
 
-Santi lo vio desde quince metros — el esloveno del UAE Team Emirates que en el Palais de los Congrès de Niza el pasado septiembre había cruzado la línea del Tour de France a cuarenta y cinco segundos de Santi, segundo en la general, con la cara del corredor de veintiún años que sabía que había llegado más cerca de lo que nadie había previsto y que el año siguiente iba a estar más cerca todavía.
+Santi lo vio desde quince metros — el esloveno del UAE Team Emirates que el pasado septiembre, en París, había terminado el Tour de France a cincuenta segundos de Santi, tercero en la general, con la cara del corredor de veintiún años que sabía que había llegado más cerca de lo que nadie había previsto y que el año siguiente iba a estar más cerca todavía.
 
 Pogačar firmó.
 
@@ -28,7 +28,7 @@ La tribuna rugió.
 
 Y en ese segundo — el segundo en que Pogačar sonreía hacia la tribuna con la naturalidad del corredor que en los últimos seis meses se había convertido en el deportista más reconocible del ciclismo mundial — Santi calculó.
 
-No calculó tiempos ni vatios. Calculó otra cosa: la distancia entre lo que Pogačar era hoy y lo que sería en julio. Seis meses desde el Tour. Seis meses en los que el esloveno había entrenado el invierno con la misma metodología de los campeones que no se conforman con haber ganado sino que estudian qué faltó para ganar más. Pogačar no había ganado más — había ganado todo. Pero los campeones que ganan todo buscan la brecha de los siguientes que ya no es la brecha del segundo sino la brecha entre el primero y la perfección.
+No calculó tiempos ni vatios. Calculó otra cosa: la distancia entre lo que Pogačar era hoy y lo que sería en julio. Seis meses desde el Tour. Seis meses en los que el esloveno había entrenado el invierno con la metodología de los que no se conforman con haber estado cerca sino que estudian qué faltó. A Pogačar le habían faltado cincuenta segundos. Y un corredor como él no pasaba el invierno lamentando cincuenta segundos — lo pasaba buscando, vatio por vatio, dónde los había dejado.
 
 Dorsal dos: Santiago Reyes Cardona.
 

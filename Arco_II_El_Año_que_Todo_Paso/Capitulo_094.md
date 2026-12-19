@@ -12,11 +12,11 @@ El coche que había venido a buscarlos era el Renault de Carmen — el mismo Ren
 
 Santi iba detrás.
 
-El trayecto del Pablo Tobón a Laureles — quince minutos por la avenida Las Vegas y luego por el barrio, la ruta que Carmen hacía cada semana para el mercado, la ruta que Santi había aprendido a los doce años cuando llegaron de San José y que en el cuerpo tenía la familiaridad de los recorridos que uno hace sin pensar.
+El trayecto del Pablo Tobón a Laureles — quince minutos bajando de Robledo por la avenida Ochenta y luego por el barrio, la ruta que Carmen hacía cada semana y que Santi había recorrido en bicicleta tantas madrugadas que en el cuerpo tenía la familiaridad de los recorridos que uno hace sin pensar.
 
 Hernando miró por la ventana del carro con la expresión de quien sale de un espacio cerrado y se reencuentra con el espacio abierto — no el asombro del que lo ve por primera vez sino el reconocimiento del que vuelve a algo familiar después de demasiado tiempo.
 
-— Podaron los árboles de la carrera — dijo, señalando hacia los samanes de la avenida Las Vegas que efectivamente habían recibido la poda municipal de junio y que tenían esa apariencia de recorte excesivo que los árboles tropicales tienen dos semanas después de que el municipio decide que es momento de podarlos.
+— Podaron los árboles de la carrera — dijo, señalando hacia los samanes de la Ochenta que efectivamente habían recibido la poda municipal de junio y que tenían esa apariencia de recorte excesivo que los árboles tropicales tienen una semana después de que el municipio decide que es momento de podarlos.
 
 — Los podaron la semana pasada — dijo Carmen, sin apartar la vista de la carretera.
 
@@ -26,7 +26,7 @@ Hernando miró por la ventana del carro con la expresión de quien sale de un es
 
 — Aun así.
 
-Era Hernando. Era, Santi pensó, exactamente el signo de que Hernando estaba volviendo: la opinión sobre la poda de los árboles municipales de la avenida Las Vegas, la evaluación de algo que no tenía consecuencias reales pero que en el universo de Hernando merecía ser nombrada.
+Era Hernando. Era, Santi pensó, exactamente el signo de que Hernando estaba volviendo: la opinión sobre la poda de los árboles municipales de la avenida Ochenta, la evaluación de algo que no tenía consecuencias reales pero que en el universo de Hernando merecía ser nombrada.
 
 ---
 
@@ -40,7 +40,7 @@ También había movido la cama del cuarto — los colchones ahora separados para
 
 Hernando lo vio todo y no dijo nada.
 
-Era el no-decir de la aceptación — la persona que entiende que estas reorganizaciones son el trabajo de amor de alguien que lleva cuarenta y dos años haciéndolo y que no necesita comentario.
+Era el no-decir de la aceptación — la persona que entiende que estas reorganizaciones son el trabajo de amor de alguien que lleva más de veinte años haciéndolo y que no necesita comentario.
 
 Se sentó en el sofá.
 
@@ -56,7 +56,7 @@ El verano colombiano no existe como el verano europeo — en la zona cafetera no
 
 Hernando salía al balcón por las mañanas.
 
-El balcón del apartamento de Laureles — el balcón de dos metros cuadrados con la baranda de hierro y las dos sillas de plástico blancas que Carmen había puesto ahí cuando llegaron al apartamento doce años atrás y que habían sobrevivido a doce años de lluvia y sol con la resiliencia de los objetos de plástico que no son bonitos pero son eternos. El balcón con la vista hacia la calle de debajo y el parque con la arboleda recién podada del municipio.
+El balcón del apartamento de Laureles — el balcón de dos metros cuadrados con la baranda de hierro y las dos sillas de plástico blancas que Carmen se había traído de la casa de Floresta y que habían sobrevivido a dos mudanzas y a siete años de lluvia y sol con la resiliencia de los objetos de plástico que no son bonitos pero son eternos. El balcón con la vista hacia la calle de debajo y el parque con la arboleda recién podada del municipio.
 
 Hernando tomaba el café de la mañana en el balcón.
 
@@ -64,9 +64,9 @@ El café de Laureles — el que Carmen preparaba en la mañana con la misma mezc
 
 Santi salía al balcón después de entrenar.
 
-Las mañanas de Santi en esas semanas eran las mañanas del corredor en transición — la transición del corredor de Giro al corredor de julio, la transición del noventa y cuatro del esfuerzo máximo al ochenta y cinco del entrenamiento de base que reconstruye sin demoler. Salía a las seis, hacía la subida de Las Palmas o el Boquerón o a veces la vuelta larga por Santa Elena — los puertos de Antioquia que en los doce años desde que la familia llegó de San José se habían convertido en el territorio propio, el terreno donde el cuerpo de Santi había aprendido a ser lo que era.
+Las mañanas de Santi en esas semanas eran las mañanas del corredor en transición — la transición del corredor de Giro al corredor de julio, la transición del noventa y cuatro del esfuerzo máximo al ochenta y cinco del entrenamiento de base que reconstruye sin demoler. Salía a las seis, hacía la subida de Las Palmas o el Boquerón o a veces la vuelta larga por Santa Elena — los puertos de Antioquia que en los siete años desde que la familia llegó al valle se habían convertido en el territorio propio, el terreno donde el cuerpo de Santi había aprendido a ser lo que era.
 
-Volvía entre las ocho y las ocho y media. Duchaba. Bajaba al balcón.
+Volvía entre las ocho y las ocho y media. Se duchaba. Salía al balcón.
 
 Hernando siempre ya estaba ahí.
 
@@ -100,7 +100,7 @@ Hernando tardó.
 
 — No — dijo finalmente.
 
-No era bravuconería. Era Hernando — la evaluación honesta del hombre que ha mirado la cosa y ha calculado qué siente al respecto y ha llegado a la conclusión de que no es miedo. Podría ser otra cosa: la fatiga de haber peleado seis meses con el cuerpo, la certeza de que hay cosas que están dentro del control y cosas que no, la economía del hombre que no invierte energía en los estados que no le sirven.
+No era bravuconería. Era Hernando — la evaluación honesta del hombre que ha mirado la cosa y ha calculado qué siente al respecto y ha llegado a la conclusión de que no es miedo. Podría ser otra cosa: la fatiga de llevar más de un año peleando con el cuerpo, la certeza de que hay cosas que están dentro del control y cosas que no, la economía del hombre que no invierte energía en los estados que no le sirven.
 
 — ¿Y vos? — dijo Hernando.
 
@@ -118,7 +118,7 @@ No explicó más. Santi no preguntó más. Entre los dos, eso ya era una convers
 
 ---
 
-En julio, Santi voló a Europa tres veces.
+Entre julio y agosto, Santi voló a Europa tres veces.
 
 La primera: una semana en Mallorca con Ferretti y el equipo de análisis de rendimiento, el trabajo de las cronos que Hernando había nombrado y que Ferretti tenía ya planificado. Las cronos de montaña eran el punto fuerte de Santi — la crono de montaña donde el escalador puede usar la pendiente para reducir la diferencia con los especialistas. Las cronos de llanura — los diecisiete kilómetros de Verona, los cuarenta kilómetros de las etapas llanas del Tour — eran el terreno del especialista y el terreno donde Santi perdía.
 
@@ -146,7 +146,7 @@ Pasaron los cinco días siguientes corrigiéndolo.
 
 No en el túnel de viento — en la carretera, con la repetición que era la única manera de cambiar el gesto del hombro que era muscular y no cerebral, la corrección que requería que el cuerpo aprendiera de nuevo sin que el cerebro tuviera que intervenir cada vez.
 
-Al quinto día, en el kilómetro tres del circuito plano con la cámara de Rusconi en el moto detrás, el hombro estuvo quieto.
+Al quinto día, en el kilómetro tres del circuito plano con la cámara de Rusconi en la moto detrás, el hombro estuvo quieto.
 
 — Bien — dijo Rusconi.
 
@@ -154,7 +154,7 @@ Era el *bien* técnico. El que no necesitaba adjetivos.
 
 ---
 
-La segunda vez que voló a Europa fue para la Clásica de San Sebastián — la primera carrera de Santi después del Giro, el veintisiete de julio, el día donde el pelotón volvió a verlo.
+La segunda vez que voló a Europa fue para la Clásica de San Sebastián — la primera carrera de Santi después del Giro, el tres de agosto, el día donde el pelotón volvió a verlo.
 
 En el pelotón, los primeros kilómetros de la Clásica de San Sebastián tenían esa atmósfera específica de los corredores que no se han visto en semanas y que en el pelotón se encuentran de nuevo: los saludos, los posicionamientos, la evaluación que el profesional hace del rival al primer vistazo.
 
@@ -170,7 +170,7 @@ Roglič lo saludó en el kilómetro cuatro.
 
 Y cada uno fue a su rueda.
 
-Nibali lo encontró en el kilómetro dieciséis. El italiano tenía la cara del verano — más oscuro, más delgado que en el Giro, el corredor que en julio había descansado y que ahora volvía.
+Nibali lo encontró en el kilómetro dieciséis. El italiano tenía la cara del verano — más oscuro, más delgado que en el Giro, el corredor que había ido al Tour a buscar una etapa, la había encontrado el último día de montaña, y ahora volvía a lo suyo.
 
 — Hiciste una gran carrera — dijo Nibali. — Mereces el Giro.
 
@@ -184,13 +184,13 @@ Nibali soltó una pequeña risa — no la risa grande, la risa del ciclista expe
 
 Era el saludo del pelotón: la carrera siguiente, siempre la carrera siguiente.
 
-Santi no ganó la Clásica de San Sebastián. Llegó quinto — el quinto de quien ha corrido el Giro cuatro semanas atrás y que en su primera carrera después sigue teniendo las piernas del Giro en el cuerpo, no las piernas de agosto. Era suficiente para la primera carrera de la segunda mitad de la temporada.
+Santi no ganó la Clásica de San Sebastián. Llegó quinto — el quinto de quien ha corrido el Giro dos meses atrás y que en su primera carrera después sigue teniendo las piernas del Giro en el cuerpo, no las piernas del que viene de afinarse en un Tour. Era suficiente para la primera carrera de la segunda mitad de la temporada.
 
-Voló de vuelta a Medellín el veintinueve de julio.
+Voló de vuelta a Medellín el domingo. El martes tenía una cita a la que no pensaba faltar.
 
 ---
 
-La tercera vez fue para la Clasica Cycliste de Bretagne de agosto — una carrera menor, de preparación, que el equipo había inscrito como parte del bloque de entrenamiento en carrera. Santi fue, terminó en el grupo de los cuatro primeros, volvió.
+La tercera vez fue para una clásica menor de Bretaña, a mediados de agosto — una carrera de preparación que el equipo había inscrito como parte del bloque de entrenamiento en carrera. Santi fue, terminó en el grupo de los cuatro primeros, volvió.
 
 Entre las tres idas y las tres vueltas: Laureles.
 
@@ -260,9 +260,9 @@ Un silencio.
 
 Santi sonrió.
 
-No era la sonrisa grande. Era la sonrisa de quien reconoce que esto — esta conversación, en este cuarto, con el gotero y la medicación y el libro del ferrocarril cerrado en las rodillas — era exactamente lo que era: su padre siendo su padre con toda la integridad de lo que eso significaba en cuarenta y dos años de vida.
+No era la sonrisa grande. Era la sonrisa de quien reconoce que esto — esta conversación, en este cuarto, con el gotero y la medicación y el libro del ferrocarril cerrado en las rodillas — era exactamente lo que era: su padre siendo su padre con toda la integridad de lo que eso significaba después de todo lo que le habían puesto en las venas.
 
-— En el Tour — dijo Hernando, todavía con los ojos cerrados — los alpes son más largos que los Dolomitas.
+— En el Tour — dijo Hernando, todavía con los ojos cerrados — los Alpes son más largos que los Dolomitas.
 
 — Lo sé.
 
@@ -276,7 +276,7 @@ Pausa.
 
 — ¿Cuándo vas a subir el Galibier?
 
-— En la pretemporada. Noviembre o diciembre, dependiendo del nieve.
+— En la pretemporada. Noviembre o diciembre, dependiendo de la nieve.
 
 — El Galibier en noviembre — dijo Hernando. — No hay nieve en noviembre.
 
@@ -294,7 +294,7 @@ Lo estaba demostrando.
 
 A finales de agosto, el doctor Gustavo hizo el control de seguimiento del tercer ciclo.
 
-La imagen de control — la tomografía que en el laboratorio de radiología tardaba una hora en hacerse y tres días en interpretar con el detalle que el oncólogo necesitaba — mostró lo que el doctor Gustavo llamó *respuesta parcial significativa*: el tumor en el pulmón contralateral había reducido su tamaño en un treinta y seis por ciento respecto a la imagen de abril.
+La imagen de control — la tomografía que en el laboratorio de radiología tardaba una hora en hacerse y tres días en interpretar con el detalle que el oncólogo necesitaba — mostró lo que el doctor Gustavo llamó *respuesta parcial significativa*: el tumor del pulmón derecho había reducido su tamaño en un treinta y seis por ciento respecto a la imagen de abril.
 
 Treinta y seis por ciento.
 
@@ -304,7 +304,7 @@ El doctor Gustavo los reunió en el consultorio — Hernando, Carmen y Santi —
 
 La diferencia era visible incluso para quien no supiera leer una tomografía: la mancha en el pulmón derecho que en abril ocupaba un área y que en agosto ocupaba un área menor.
 
-— Quinto ciclo — dijo el doctor Gustavo — vamos a ver si llegamos al cuarenta por ciento de reducción. Si llegamos ahí, empezamos a hablar de radioterapia localizada para el tejido restante.
+— Con dos ciclos más — dijo el doctor Gustavo — vamos a ver si llegamos al cuarenta y cinco por ciento de reducción. Si llegamos ahí, empezamos a hablar de radioterapia localizada para el tejido restante.
 
 Hernando miró las imágenes en el monitor durante un momento.
 

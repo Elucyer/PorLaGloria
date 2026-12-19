@@ -5,22 +5,22 @@
 ---
 
 *Vuelta del Porvenir 2017 — Etapa 5 (reina). Muzo → Puerto de Boyacá.*
-*43 km totales: 10 km de llano de salida + 1 km de transición + 32 km de ascenso desde los 980 m hasta los 2.800 m.*
+*43 km totales: 10 km de llano de salida + 1 km de transición + 32 km de ascenso desde los 980 m hasta los 3.280 m.*
 *Perfil del puerto: km 0-12 al 7% continuo · km 12-14 respiro al 5,5% · km 14-26 vuelve al 7% · km 26-32 rampas al 8-9% (los seis kilómetros decisivos).*
 
 ---
 
 Muzo amaneció con neblina baja y olor a tierra roja.
 
-Era la clase de neblina que no preocupa a los organizadores —fina, sin lluvia, la que el sol borra en media hora— y que en cambio sí preocupa a los corredores, porque en las curvas cerradas de montaña la carretera mojada tiene una manera de traicionar que el asfalto seco no conoce. Santi la vio desde la ventana del hotel a las seis y media de la mañana y calculó: para las nueve, cuando saliera la carrera, la neblina habría cedido. Para el mediodía, cuando llegaran al kilómetro veinticinco del puerto, el sol estaría alto y el frío sería el frío limpio del altiplano, no el frío húmedo de la madrugada.
+Era la clase de neblina que no preocupa a los organizadores —fina, sin lluvia, la que el sol borra en media hora— y que en cambio sí preocupa a los corredores, porque en las curvas cerradas de montaña la carretera mojada tiene una manera de traicionar que el asfalto seco no conoce. Santi la vio desde la ventana del hotel a las seis y media de la mañana y calculó: para las nueve, cuando saliera la carrera, la neblina habría cedido. Para las diez y media, cuando llegaran al kilómetro veinticinco del puerto, el sol estaría alto y el frío sería el frío limpio del altiplano, no el frío húmedo de la madrugada.
 
 Muzo era un pueblo de esmeraldas. Ese era su carácter: las esmeraldas lo habían construido y las esmeraldas lo habían destruido en varias ocasiones y las esmeraldas lo mantenían funcionando con esa mezcla peculiar de opulencia y violencia que las ciudades mineras tienen en Colombia. En el comedor del hotel los ciclistas compartían las mesas con comerciantes de piedras y con hombres de camisa manga corta que tenían la mirada de quien sabe exactamente cuánto vale cada cosa en el mundo y no necesita preguntarlo. Santi comió avena, dos huevos, fruta. Tomó tinto. No habló con nadie.
 
 En la reunión del equipo, a las siete y media, Mejía dibujó el perfil de la etapa en la pizarrina portátil que llevaba desde Medellín a cada competencia:
 
-—Salimos de Muzo a novecientos ochenta metros sobre el nivel del mar. Diez kilómetros de llano antes de la entrada al puerto. La base del Puerto de Boyacá empieza en el kilómetro once. Desde ahí, treinta y dos kilómetros hasta la cima a dos mil ochocientos. —Marcó tres puntos en el perfil—. Los primeros doce kilómetros del puerto son regulares. Siete por ciento continuo, sin rampas explosivas, el tipo de subida que expulsa primero a los que no son escaladores y luego trabaja lento al resto. En el kilómetro doce hay una recta de dos kilómetros al cinco y medio —el respiro— antes de que vuelva al siete en el kilómetro catorce. —Pausa—. Del kilómetro veintiséis al treinta y dos, las rampas suben al ocho y nueve. Esos son los seis kilómetros que deciden la etapa.
+—Salimos de Muzo a novecientos ochenta metros sobre el nivel del mar. Diez kilómetros de llano antes de la entrada al puerto. La base del Puerto de Boyacá empieza en el kilómetro once. Desde ahí, treinta y dos kilómetros hasta la cima, a tres mil doscientos ochenta. —Marcó tres puntos en el perfil—. Los primeros doce kilómetros del puerto son regulares. Siete por ciento continuo, sin rampas explosivas, el tipo de subida que expulsa primero a los que no son escaladores y luego trabaja lento al resto. En el kilómetro doce hay una recta de dos kilómetros al cinco y medio —el respiro— antes de que vuelva al siete en el kilómetro catorce. —Pausa—. Del kilómetro veintiséis al treinta y dos, las rampas suben al ocho y nueve. Esos son los seis kilómetros que deciden la etapa.
 
-Santi escuchó sin tomar notas. Tenía el perfil memorizado desde hace dos semanas.
+Santi escuchó sin tomar notas. Tenía el perfil memorizado desde hacía dos semanas.
 
 —Posición en la general: cuarto. Diferencia con Arroyave: cuarenta y ocho segundos. —Mejía lo miró—. Necesitas sacarle más de cuarenta y ocho segundos en treinta y dos kilómetros de subida. Es posible. Pero solo si lo manejas bien.
 
@@ -34,7 +34,7 @@ Santi escuchó sin tomar notas. Tenía el perfil memorizado desde hace dos seman
 
 Santi no dijo nada.
 
-El bus salió hacia la línea de salida a las ocho y veinte. El pueblo desfilaba por la ventanilla: los murales de esmeraldas en las paredes del mercado, los vendedores de tintos en los carritos de plástico, los niños que ya estaban en las aceras a esa hora para ver salir la carrera. Muzo en agosto era caliente y seco y tenía esa manera de las ciudades mineras de mostrar todo hacia afuera —la opulencia y la pobreza juntas, sin pudor, como si nadie hubiera decidido nunca que había que separarlas.
+El bus salió hacia la línea de salida a las ocho y veinte. El pueblo desfilaba por la ventanilla: los murales de esmeraldas en las paredes del mercado, los vendedores de tintos en los carritos de plástico, los niños que ya estaban en las aceras a esa hora para ver salir la carrera. Muzo en agosto era caliente y pesado y tenía esa manera de las ciudades mineras de mostrar todo hacia afuera —la opulencia y la pobreza juntas, sin pudor, como si nadie hubiera decidido nunca que había que separarlas.
 
 ---
 
@@ -64,17 +64,17 @@ El primer kilómetro neutralizado por las calles de Muzo fue lo más parecido a 
 
 Santi rodó con las manos en el manubrio, sin fuerza, dejando que el cuerpo terminara de entrar en temperatura. El calor ya estaba —Muzo en agosto a las nueve de la mañana era húmedo y caliente, el tipo de calor que transpira aunque uno no esté haciendo nada— y en el segundo kilómetro, cuando cruzaron el letrero de salida del municipio y el juez levantó la bandera de inicio real, el pelotón aceleró de golpe con esa manera que tienen los pelotones de pasar de cero a cuarenta kilómetros por hora en tres pedaladas, como si alguien hubiera cambiado el voltaje de un interruptor.
 
-Los diez kilómetros de llano antes de la base del puerto los hicieron a cuarenta y cuatro kilómetros por hora de media. Cuarenta y cuatro kilómetros por hora en carretera del altiplano cundiboyacense, con la tierra roja de los cultivos de papa y cebolla a los costados, los postes de la luz con sus cables que hacían sombra corta, los perros que ladraban desde los bordes sin atreverse a más, los campesinos que miraban desde las puertas con la indiferencia de quien ha visto pasar carreras toda la vida y sabe que en diez segundos el ruido se irá y el silencio volverá.
+Los diez kilómetros de llano antes de la base del puerto los hicieron a cuarenta y cuatro kilómetros por hora de media. Cuarenta y cuatro kilómetros por hora con el cacao y el plátano a los costados y el río Minero sonando en algún lugar de la izquierda, los postes de la luz con sus cables que hacían sombra corta, los perros que ladraban desde los bordes sin atreverse a más, los campesinos que miraban desde las puertas con la indiferencia de quien ha visto pasar carreras toda la vida y sabe que en diez segundos el ruido se irá y el silencio volverá.
 
 Tres equipos rotaban en la cabeza: Boyacá, que quería que la etapa se decidiera tarde y en las rampas altas donde su gente conocía cada piedra; Cundinamarca, que tenía a su corredor de montaña en el grupo de favoritos y necesitaba que la carrera llegara a la cima sin explosiones tempranas; e Indeportes Antioquia, que controlaba el ritmo alto para prevenir fugas que pudieran complicar el trabajo posterior.
 
-Santi rodó en la posición dieciocho, a salvo del viento en el centro del pelotón, ahorrando lo que podía ahorrarse. Tres bidones en el portabidón —uno adicional al estándar, acordado con Mejía la noche anterior. La diferencia de altitud entre Muzo y la cima era mil ochocientos metros: la temperatura iba a bajar doce o quince grados durante la subida. El cuerpo suda diferente en el altiplano boyacense que en Medellín —el aire seco succiona el líquido antes de que el corredor lo sienta, y el primer aviso suele llegar tarde.
+Santi rodó en la posición dieciocho, a salvo del viento en el centro del pelotón, ahorrando lo que podía ahorrarse. Tres bidones en el portabidón —uno adicional al estándar, acordado con Mejía la noche anterior. La diferencia de altitud entre Muzo y la cima era de dos mil trescientos metros: la temperatura iba a bajar quince grados durante la subida. El cuerpo suda diferente en el altiplano boyacense que en Medellín —el aire seco succiona el líquido antes de que el corredor lo sienta, y el primer aviso suele llegar tarde.
 
 ---
 
 La base del puerto llegó en el kilómetro once con un letrero amarillo de carretera que decía *Curva peligrosa — 30 km/h* y una rampa que el pelotón absorbió con ese aumento de esfuerzo que los escaladores procesan como una bienvenida y el resto como un primer aviso.
 
-El primer kilómetro de la subida al Puerto de Boyacá era traicionero en ese sentido: empezaba al seis por ciento, no al siete, y ese primer kilómetro de respiro engañaba a los que no conocían el puerto, hacía que los optimistas aceleraran cuando debían administrar. Santi lo sabía. Había estudiado el perfil durante dos semanas. Había hablado con Ospina, que había subido ese puerto en sus tiempos de corredor hace dieciséis años.
+El primer kilómetro de la subida al Puerto de Boyacá era traicionero en ese sentido: empezaba al seis por ciento, no al siete, y ese primer kilómetro de respiro engañaba a los que no conocían el puerto, hacía que los optimistas aceleraran cuando debían administrar. Santi lo sabía. Había estudiado el perfil durante dos semanas. Había hablado con Ospina, que había subido ese puerto en sus tiempos de corredor, hacía casi treinta años.
 
 —El primer kilómetro miente —había dicho Ospina—. Los que suben rápido ahí son los que explotan en el veinte. Tú entra despacio y deja que los optimistas abran brecha. A los cinco kilómetros esa brecha no existe más.
 
@@ -174,7 +174,7 @@ Cuarenta y ocho segundos de general.
 
 El kilómetro veinte fue cuando Santi empezó a mirar.
 
-No hacia la montaña —hacia Arroyave. Lo miraba como Ospina le había enseñado a mirar a los rivales en la subida: sin evadirlo pero sin que el otro lo notara, procesando cadencia, posición del torso, ritmo de la respiración. Arroyave pedaleaba en ochenta y dos revoluciones por minuto —lo sabía porque lo había contado durante quince segundos y multiplicado por cuatro. Ochenta y dos era eficiente. No era forzado. El torso ligeramente inclinado hacia adelante, los codos a cuarenta y cinco grados, la cabeza alta pero sin rigidez. El tipo de postura que indica comodidad en el esfuerzo. Todavía bien.
+No hacia la montaña —hacia Arroyave. Lo miraba como Ospina le había enseñado a mirar a los rivales en la subida: sin evadirlo pero sin que el otro lo notara, procesando cadencia, posición del torso, ritmo de la respiración. Arroyave seguía clavado en las mismas ochenta y dos revoluciones de hacía once kilómetros. El torso ligeramente inclinado hacia adelante, los codos a cuarenta y cinco grados, la cabeza alta pero sin rigidez. El tipo de postura que indica comodidad en el esfuerzo. Todavía bien.
 
 Posada dio su última palada al ritmo en el kilómetro veinte y medio y se abrió.
 
@@ -192,7 +192,7 @@ Arroyave solo con un gregario.
 
 El kilómetro veintiuno tenía una curva larga y abierta desde la que la cima del puerto era visible por primera vez: una silueta de páramo en el horizonte, verde oscuro y gris, sin los árboles de la parte baja, sin los cafetales ni los platanales que habían bordeado el camino en los primeros metros de subida. Solo el pasto de altura y las rocas y el cielo de Boyacá, que a dos mil cuatrocientos metros de altitud tenía ese azul particular —más saturado que el azul de Medellín, como si la menor cantidad de aire lo concentrara.
 
-Quedaban once kilómetros y doscientos metros de desnivel.
+Quedaban once kilómetros y más de ochocientos metros de desnivel.
 
 Santi calculó: si mantenía el ritmo actual, si Arroyave no atacaba, si las piernas aguantaban, llegaría a la cima en unos treinta y tres minutos. Eso era mucho tiempo para no hacer nada.
 
@@ -210,7 +210,7 @@ La voz de Mejía en el auricular:
 
 —¿Cuánto tienes?
 
-Santi miró el marcador de potencia. Dos horas y dieciséis minutos de carrera, de las cuales una hora y cinco eran de subida sostenida. La potencia normalizada estaba en trescientos veintinueve vatios.
+Santi miró el marcador de potencia. Una hora y media de carrera, de las cuales una hora y cuarto eran de subida sostenida. La potencia normalizada estaba en trescientos veintinueve vatios.
 
 —Suficiente.
 
@@ -222,7 +222,7 @@ No dijo que estaba considerando otra cosa. Las cosas que uno considera y no dice
 
 ---
 
-El kilómetro veintidós pasó sin novedad. El veintitres empezó con el segundo gregario todavía en la cabeza, con el ritmo en el siete y la cadencia en ochenta y uno, y Santi en la segunda posición mirando la espalda de ese corredor del Valle y midiendo la distancia que lo separaba del momento en que ese hombre también iba a abrirse.
+El kilómetro veintidós pasó sin novedad. El veintitrés empezó con el segundo gregario todavía en la cabeza, con el ritmo en el siete y la cadencia en ochenta y uno, y Santi en la segunda posición mirando la espalda de ese corredor del Valle y midiendo la distancia que lo separaba del momento en que ese hombre también iba a abrirse.
 
 Y entonces el ritmo bajó.
 
@@ -308,7 +308,7 @@ Arroyave estaba a cuarenta metros.
 
 Cuarenta metros en el kilómetro veintiséis de una subida de treinta y dos. Seis kilómetros al ocho y nueve por ciento. Cuarenta metros a la velocidad a la que iban equivalía a menos de diez segundos de diferencia —pero diez segundos en una subida, cuando el que está atrás ya está roto y el que está delante todavía no, se convierten en veinte, en treinta, en lo que necesita el cuerpo para procesar el abandono. Arroyave iba a perder más tiempo en los próximos seis kilómetros de lo que había perdido en los tres anteriores. Eso Santi lo sabía como sabía que la carretera seguía hacia arriba: con la certeza de quien lleva años leyendo montañas.
 
-Mejía en el auricular: —Arroyave soltó. Vas solo. Cuarenta y ocho segundos de recuperar. Tienes seis kilómetros.
+Mejía en el auricular: —Arroyave soltó. Vas solo. Cuarenta y ocho segundos por recuperar. Tienes seis kilómetros.
 
 *Ve.*
 
@@ -322,17 +322,17 @@ Cuando hay un rival detrás la carrera es un diálogo: cada pedalada responde a 
 
 Seis kilómetros.
 
-Cuarenta y ocho segundos de recuperar, a razón de ocho segundos por kilómetro, más uno de margen para los errores que siempre existen. Santi hizo la matemática sin dejar de pedalear: ocho segundos por kilómetro durante seis kilómetros era cuarenta y ocho. Exacto. Sin margen. Tenía que mantener una velocidad exactamente ocho segundos por kilómetro más rápida que Arroyave durante los seis kilómetros restantes. Y eso, con Arroyave quebrado y él con las piernas todavía respondiendo, era posible.
+Cuarenta y ocho segundos por recuperar, a razón de ocho segundos por kilómetro, más uno de margen para los errores que siempre existen. Santi hizo la matemática sin dejar de pedalear: ocho segundos por kilómetro durante seis kilómetros era cuarenta y ocho. Exacto. Sin margen. Tenía que mantener una velocidad exactamente ocho segundos por kilómetro más rápida que Arroyave durante los seis kilómetros restantes. Y eso, con Arroyave quebrado y él con las piernas todavía respondiendo, era posible.
 
 Posible. No seguro.
 
 El kilómetro veintisiete al ocho y medio. El veintiocho al ocho. En el veintinueve la rampa del nueve llegó sin letrero —las rampas del nueve no avisan— y Santi la absorbió cambiando de piñón sin perder cadencia, sin el salto de velocidad que produce el cambio tardío cuando el músculo ya está al límite.
 
-En el kilómetro veintinueve Mejía habló: —Cuarenta metros sobre Arroyave. Treinta y dos segundos. Necesitas dieciséis más.
+En el kilómetro veintinueve Mejía habló: —Ciento sesenta metros sobre Arroyave. Treinta y dos segundos. Necesitas diecisiete más.
 
 Treinta y dos segundos. Tres kilómetros.
 
-Diez segundos de ganancia por kilómetro.
+Casi seis segundos por kilómetro.
 
 Santi calculó: si mantenía la potencia actual —trescientos ochenta y cinco vatios—, la velocidad relativa a Arroyave era suficiente. Si bajaba de trescientos setenta, no.
 
@@ -340,7 +340,7 @@ No bajó.
 
 ---
 
-El kilómetro treinta tenía una curva de herradura hacia la izquierda donde el asfalto había absorbido el calor del mediodía y olía a brea caliente —ese olor específico del asfalto de montaña en agosto colombiano que Santi asociaba con todas las horas de entrenamiento en el Boquerón y en Santa Elena. Olía a trabajo. A las horas del miércoles en las que Ospina cronometraba desde el carro y él subía sin decir nada, sin necesitar que le dijeran que era suficiente porque nunca era suficiente hasta que se decidía que era suficiente.
+El kilómetro treinta tenía una curva de herradura hacia la izquierda donde el asfalto había absorbido el sol de toda la mañana y olía a brea caliente —ese olor específico del asfalto de montaña en agosto colombiano que Santi asociaba con todas las horas de entrenamiento en el Boquerón y en Santa Elena. Olía a trabajo. A las horas del miércoles en las que Ospina cronometraba desde el carro y él subía sin decir nada, sin necesitar que le dijeran que era suficiente porque nunca era suficiente hasta que se decidía que era suficiente.
 
 Olía a los domingos de San José de la Montaña cuando su padre le daba el primer empujón en la bicicleta prestada y el camino de tierra subía hacia el páramo.
 
@@ -362,7 +362,7 @@ Dos kilómetros.
 
 Santi no pensó en los números. Los números los procesó como datos y continuó.
 
-Más velocidad. El cuerpo preguntó si era posible. La cabeza dijo que sí. El cuerpo preguntó otra vez —una pregunta diferente, más precisa, la pregunta del músculo que ya lleva casi tres horas de carrera y quiere saber cuánto más. La cabeza dijo que dos kilómetros. Y las piernas —las piernas que habían aprendido a subir en San José de la Montaña antes de que Santi supiera lo que era una carrera, que habían subido el Boquerón en diciembre en el frío de las cinco de la mañana, que habían rodado detrás de Ospina en la oscuridad de los jueves cuando nadie miraba— respondieron.
+Más velocidad. El cuerpo preguntó si era posible. La cabeza dijo que sí. El cuerpo preguntó otra vez —una pregunta diferente, más precisa, la pregunta del músculo que ya lleva dos horas de carrera y quiere saber cuánto más. La cabeza dijo que dos kilómetros. Y las piernas —las piernas que habían aprendido a subir en San José de la Montaña antes de que Santi supiera lo que era una carrera, que habían subido el Boquerón en diciembre en el frío de las cinco de la mañana, que habían rodado detrás de Ospina en la oscuridad de los jueves cuando nadie miraba— respondieron.
 
 Cuatrocientos vatios.
 
@@ -372,9 +372,9 @@ El kilómetro treinta y uno al nueve por ciento y Santi Reyes Cardona a cuatroci
 
 El letrero de meta apareció en el horizonte a ochocientos metros.
 
-Santi lo vio. Cambió de piñón. No para descansar —para acumular: el cambio al piñón más pequeño del casete, el once, la relación dura, la que solo se usa cuando la cima está cerca y el cuerpo tiene lo último.
+Santi lo vio. Cambió de piñón. No para descansar: uno más pequeño, una relación más dura, la que en un nueve por ciento solo se toca cuando la cima está a la vista y ya no hay para qué guardar nada.
 
-La cadena en el once. Ochenta y nueve revoluciones por minuto. Ciento ochenta y dos pulsaciones. Cuatrocientos diez vatios.
+La cadena cayó un diente. Ochenta y nueve revoluciones por minuto. Ciento ochenta y dos pulsaciones. Cuatrocientos diez vatios.
 
 El letrero de meta a cuatrocientos metros.
 
@@ -390,7 +390,7 @@ La línea.
 
 ---
 
-Cruzó con los dos pies todavía en los pedales, el cuerpo inclinado hacia adelante, la respiración en ese ritmo de quien acaba de llegar al final de algo que empezó dos horas y cincuenta y cuatro minutos antes en las calles de Muzo.
+Cruzó con los dos pies todavía en los pedales, el cuerpo inclinado hacia adelante, la respiración en ese ritmo de quien acaba de llegar al final de algo que empezó dos horas y siete minutos antes en las calles de Muzo.
 
 Se detuvo a un metro después de la línea. Mantuvo los pies en los pedales. No bajó.
 
@@ -406,21 +406,21 @@ Cuarenta y ocho necesitados.
 
 Cuatro de diferencia.
 
-El viento del altiplano boyacense le golpeaba la cara. A dos mil ochocientos metros el aire era delgado y frío y limpio, sin el peso de la humedad de Muzo, y los sonidos llegaban de otra manera —los aplausos más nítidos, las voces más definidas— como si la montaña filtrara el ruido y dejara solo lo esencial.
+El viento del altiplano boyacense le golpeaba la cara. A tres mil doscientos ochenta metros el aire era delgado y frío y limpio, sin el peso de la humedad de Muzo, y los sonidos llegaban de otra manera —los aplausos más nítidos, las voces más definidas— como si la montaña filtrara el ruido y dejara solo lo esencial.
 
 Cuatro segundos.
 
 Cuatro.
 
-Menos de cien metros de carretera a la velocidad que habían llevado. Menos de diez pedaladas. La distancia entre lo que era y lo que iba a ser.
+Veinticinco metros de carretera a la velocidad que habían llevado. Seis pedaladas. La distancia entre lo que era y lo que iba a ser.
 
-Santi miró la montaña al fondo —el Puerto de Boyacá todavía iluminado por el sol del mediodía, con las curvas de herradura visibles en el flanco verde desde la cima— y no dijo nada durante un minuto y cuarenta segundos. No porque no tuviera nada que decir. Sino porque los cuatro segundos ya existían y decirles algo no los iba a cambiar y si algo Ospina le había enseñado es que los hechos son más dignos de silencio que de palabras.
+Santi miró la montaña al fondo —el Puerto de Boyacá todavía iluminado por el sol de las once, con las curvas de herradura visibles en el flanco verde desde la cima— y no dijo nada. Los cuatro segundos ya existían. Decirles algo no los iba a cambiar.
 
 ---
 
 Arroyave cruzó la línea cuarenta y cuatro segundos después con la cara de quien ha corrido al límite y sabe que llegó donde llegó porque ahí era donde llegaba hoy.
 
-Se acercó antes de que los organizadores los pusieran en posición para el podio provisional. Le extendió la mano.
+Se acercó antes de que los organizadores los pusieran en posición para el podio. Le extendió la mano.
 
 El apretón fue parejo. De igual a igual.
 
@@ -454,7 +454,7 @@ Lo anotó, después, en la libreta. No el dato. La frase.
 
 ---
 
-Ospina llegó al área técnica cuando el protocolo del podio provisional ya había terminado. Llegó caminando despacio, con las manos en los bolsillos del chaleco de director, con esa expresión de quien ya calculó todo y espera que el otro también lo haya calculado.
+Ospina llegó al área técnica cuando el protocolo del podio ya había terminado. Llegó caminando despacio, con las manos en los bolsillos del chaleco de director, con esa expresión de quien ya calculó todo y espera que el otro también lo haya calculado.
 
 —Cuatro segundos —dijo Santi.
 
@@ -468,7 +468,7 @@ Ospina llegó al área técnica cuando el protocolo del podio provisional ya hab
 
 Ospina lo miró durante un momento. Luego miró la montaña.
 
-—Perdiste y ganaste —dijo—. El ataque en el veintitrés gastó reservas que en el veintisiete podrías haber usado. Si hubieras esperado al veintiséis tal como estaba el plan, llegas al sprint final con más en las piernas. Eso es lo que perdiste. —Pausa—. Lo que ganaste es que viste cómo responde tu cuerpo cuando la cabeza dice *ahora* en lugar de *espera*. Que el cuerpo a veces sabe antes que el plan. —Otra pausa—. Y que cuatrocientos vatios en el kilómetro treinta y uno, con casi tres horas de carrera en las piernas, es algo que muy poca gente puede hacer a los diecisiete años.
+—Perdiste y ganaste —dijo—. El ataque en el veintitrés gastó reservas que en el veintisiete podrías haber usado. Si hubieras esperado al veintiséis tal como estaba el plan, llegas al sprint final con más en las piernas. Eso es lo que perdiste. —Pausa—. Lo que ganaste es que viste cómo responde tu cuerpo cuando la cabeza dice *ahora* en lugar de *espera*. Que el cuerpo a veces sabe antes que el plan. —Otra pausa—. Y que cuatrocientos vatios en el kilómetro treinta y uno, con cinco días de carrera en las piernas, es algo que muy poca gente puede hacer a los diecisiete años.
 
 —Cuatro segundos sí tienen precio.
 
@@ -488,15 +488,19 @@ Santi se mordió el labio. Miró el altiplano. Tunja en algún lugar abajo, invi
 
 Ospina guardó silencio. Miró sus notas. Luego lo miró a él.
 
-—Mañana es la quinta etapa —dijo—. Tenemos que terminar la Porvenir primero.
+—Mañana dormís —dijo—. La Porvenir se acabó hoy. Dejala que se acabe.
 
-—Sí. Pero después.
+—Entonces pasado.
 
-—Después —dijo Ospina— hablamos.
+—Pasado —dijo Ospina— hablamos.
 
 Ospina ya se había dado media vuelta hacia el carro, pero Santi se quedó un segundo más con la palabra en el oído, segurísimo de que *hablamos*, dicho así, sin apuro, significaba *sí*.
 
-Abajo, en el fondo del valle que la tarde iba oscureciendo, las luces de Muzo empezaban a encenderse una por una, las casas de la ciudad esmeraldífera preparándose para la noche. La carretera que los había traído hasta aquí —treinta y dos kilómetros de asfalto y sudor y cuatrocientos vatios y cuatro segundos— bajaba hacia allá en curvas que en la luz del atardecer parecían un hilo de plata cosido a la montaña.
+El teléfono le vibró en el bolsillo del maillot seco. Un mensaje de su padre, sin saludo y sin signos de admiración, que Hernando Reyes no había usado en su vida: *La oí entera. Cuatro segundos. Yo no llegué ni a la salida.*
+
+Santi lo leyó dos veces y guardó el teléfono.
+
+Abajo, en el fondo del valle, Muzo era un puñado de tejados entre la bruma del calor. La carretera que los había traído hasta aquí —treinta y dos kilómetros de asfalto y sudor y cuatrocientos vatios y cuatro segundos— bajaba hacia allá en curvas que bajo el sol parecían un hilo de plata cosido a la montaña.
 
 Cuatro segundos.
 

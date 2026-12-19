@@ -6,11 +6,11 @@
 
 El número era el 22.
 
-Lo pintaron en un trozo de cartulina blanca que una voluntaria del Club Ciclismo Rionegro le enganchó a la camiseta con dos ganchitos, uno en el pecho y otro en la espalda, con esa eficiencia de quien ha hecho lo mismo doscientas veces y ya no lo piensa. Santi miró el número. Lo tocó con la punta del dedo. En la categoría sub-17 del Torneo Departamental Antioqueño de Ciclismo de Ruta, enero de 2015, la carrera comenzaba a las nueve de la mañana en el parque principal de Guarne y terminaba —tres etapas después, dos días— en el mismo punto. El recorrido total era de ciento cuarenta y dos kilómetros, con tres puertos incluidos.
+Lo pintaron en un trozo de cartulina blanca que una voluntaria del Club Ciclismo Rionegro le enganchó a la camiseta con dos ganchitos, uno en el pecho y otro en la espalda, con esa eficiencia de quien ha hecho lo mismo doscientas veces y ya no lo piensa. Santi miró el número. Lo tocó con la punta del dedo. En la categoría sub-17 del Torneo Departamental Antioqueño de Ciclismo de Ruta, enero de 2015, la carrera comenzaba a las nueve de la mañana en el parque principal de Guarne y terminaba —tres etapas y tres días después— en el mismo punto. El recorrido total era de ciento cuarenta y tres kilómetros, con tres puertos incluidos.
 
-Santi tenía quince años y era la primera vez que competía con número oficial bajo la camiseta del Club Ciclismo Rionegro.
+Santi tenía catorce años —cumplía quince al mes siguiente— y era la primera vez que competía con número oficial bajo la camiseta del Club Ciclismo Rionegro.
 
-Sentía el gancho pinchar levemente la tela del camiseta cada vez que respiraba hondo.
+Sentía el gancho tirar levemente de la tela de la camiseta cada vez que respiraba hondo.
 
 ---
 
@@ -38,11 +38,13 @@ Santi asintió, pero por debajo de la respuesta correcta ya estaba haciendo cuen
 
 La primera etapa fue un circuito por las carreteras planas del oriente antioqueño, entre Guarne y El Retiro, con un final en alto en la subida a La Unión: ocho kilómetros de asfalto tendido pero constante, sin rampas explosivas, el tipo de final donde no gana el más fuerte sino el más listo.
 
-El kilómetro diecinueve le reveló algo que no estaba en ningún plan de entrenamiento: la llanta trasera se desinfló con un sonido seco y sin aviso, en un tramo de asfalto deteriorado entre El Retiro y el inicio de la subida. Santi bajó, colocó la bicicleta boca arriba, cambió el neumático con las manos que todavía no conocían bien la urgencia de ese movimiento. Cuarenta y siete segundos. Más tarde, revisando los cronómetros, supo que cuarenta y siete segundos era exactamente el tiempo que necesitaría para recuperar las posiciones que había perdido esperando en el arcén. No las recuperó todas. Pero casi.
+El kilómetro diecinueve le reveló algo que no estaba en ningún plan de entrenamiento: la llanta trasera se desinfló con un sonido seco y sin aviso, en un tramo de asfalto deteriorado entre El Retiro y el inicio de la subida. Santi bajó, colocó la bicicleta boca arriba, cambió el neumático con las manos que todavía no conocían bien la urgencia de ese movimiento. Cuarenta y siete segundos. Nunca había cambiado una llanta con una carrera pasándole al lado.
 
-Desde el arcén, mientras sus compañeros del pelotón pasaban a la velocidad que no le esperaba nadie, un hombre con libreta en la mano y expresión de quien está procesando algo lo vio hacer el cambio. No dijo nada. Solo anotó.
+Al otro lado de la vía, mientras el pelotón se iba sin esperarlo, un hombre con una libreta lo vio hacer el cambio de principio a fin. Ancho de hombros, quieto, sin la camiseta de ningún club. No dijo nada. Miró el reloj y anotó.
 
-Santi siguió las instrucciones de Ospina durante los primeros treinta y dos kilómetros restantes. Se quedó en el pelotón, en una posición de quinto o sexto fila, estudiando. Vio cómo el equipo de Bello tenía tres hombres en la cabeza controlando el ritmo. Vio al corredor del Indeportes Antioquia —un chico rubio y grande, de dieciséis años, con las piernas de un rodador— intentar tres ataques en los llanos que el pelotón absorbió sin esfuerzo. Vio cómo Camilo, que conocía el final, fue subiendo posiciones a medida que se acercaban al inicio de la subida.
+Santi volvió a montar y pedaleó solo hasta que la cola del grupo dejó de alejarse, y luego hasta que la tuvo encima.
+
+De ahí hasta la subida siguió las instrucciones de Ospina. Se quedó en el pelotón, en la quinta o la sexta fila, estudiando. Vio cómo el equipo de Bello tenía tres hombres en la cabeza controlando el ritmo. Vio al corredor del Indeportes Antioquia —un chico rubio y grande, de dieciséis años, con las piernas de un rodador— intentar tres ataques en los llanos que el pelotón absorbió sin esfuerzo. Vio cómo Camilo, que conocía el final, fue subiendo posiciones a medida que se acercaban al inicio de la subida.
 
 En el kilómetro treinta y tres, cuando la carretera empezó a levantarse hacia La Unión, Santi subió también.
 

@@ -6,7 +6,7 @@
 
 Duarte llamó el lunes siguiente a las nueve de la mañana.
 
-Santi estaba en Las Palmas, en el kilómetro doce de la subida, con la frecuencia cardíaca en ciento setenta y dos y el asfalto mojado por la llovizna de agosto que en la carretera de Las Palmas era la llovizna de siempre — la que llegaba entre las diez y las once y que los corredores de Medellín aprendían a calcular desde los primeros años de entrenamiento.
+Santi estaba en Las Palmas, en el kilómetro doce de la subida, con la frecuencia cardíaca en ciento setenta y dos y el asfalto mojado por la llovizna de agosto que en la carretera de Las Palmas era la llovizna de siempre — la que llegaba a media mañana y que los corredores de Medellín aprendían a calcular desde los primeros años de entrenamiento.
 
 Contestó porque el teléfono estaba en el bolsillo de la camiseta y porque Duarte era uno de los tres contactos que tenía autorización para interrumpir un entrenamiento.
 
@@ -16,7 +16,7 @@ Contestó porque el teléfono estaba en el bolsillo de la camiseta y porque Duar
 
 — Bien — dijo Santi.
 
-— Los suizos me mandaron la contraoferta — continuó Duarte. — Empezaron en ciento ochenta mil euros anuales. Subieron a doscientos treinta y cuatro. Les faltan veinte para llegar a los doscientos cincuenta que pedimos.
+— Los suizos me mandaron la contraoferta — continuó Duarte. — Empezaron en ciento ochenta mil euros anuales. Subieron a doscientos treinta y cuatro. Les faltan dieciséis para llegar a los doscientos cincuenta que pedimos.
 
 — ¿Los cerrás?
 
@@ -54,7 +54,7 @@ No en Medellín — por videollamada desde Lausana, con el director de asociacio
 
 Duarte condujo la llamada desde Bogotá. Santi estaba en el balcón de Laureles con el teléfono en altavoz.
 
-El número final era doscientos cincuenta mil euros anuales — el doble del número inicial — más un bono de ochenta mil euros por cada gran vuelta ganada mientras durara el contrato. Cuatro años. Si Santi ganaba dos grandes vueltas por año, el acuerdo superaba el millón y medio de euros. Era el bono del relojero suizo que entendía que asociarse a un campeón del Giro era una cosa y asociarse al corredor que siguiera ganando grandes vueltas en los próximos años era otra categoría completamente diferente.
+El número final era doscientos cincuenta mil euros anuales — setenta mil más que el número inicial — más un bono de ochenta mil euros por cada gran vuelta ganada mientras durara el contrato. Cuatro años. Si Santi ganaba dos grandes vueltas por año, el acuerdo superaba el millón y medio de euros. Era el bono del relojero suizo que entendía que asociarse a un campeón del Giro era una cosa y asociarse al corredor que siguiera ganando grandes vueltas en los próximos años era otra categoría completamente diferente.
 
 Cuando terminó la llamada, Duarte le mandó un mensaje: *Listo. Patiño tiene los documentos. Revisá los términos del bono — está bien redactado pero quiero que lo veas vos antes de firmar.*
 
@@ -76,9 +76,9 @@ Vélez llegó con un diseñador joven — veintitrés años, del programa de dis
 
 Santi los recibió en la mesa del comedor.
 
-— El problema con la ropa de ciclismo de gama alta — dijo Santi, antes de que el diseñador abriera la bolsa — es que la hacen gente que no ha subido el Stelvio en agosto.
+— El problema con la ropa de ciclismo de gama alta — dijo Santi, antes de que el diseñador abriera la bolsa — es que la hacen gente que no ha subido el Stelvio en mayo.
 
-Vélez se rió. El diseñador no se rió — tomó nota.
+Vélez se rio. El diseñador no se rio — tomó nota.
 
 La hora se convirtió en dos. Santi habló de los puños que en el frío de alta montaña no sellaban bien contra los guantes y dejaban entrar el viento. De los bolsillos traseros que en los descensos se abrían con la vibración del asfalto malo. Del tejido que en el calor húmedo de Colombia perdía la transpirabilidad después de la segunda hora de esfuerzo. Del peso de la cremallera frontal que en algunos modelos era la diferencia entre el corredor aerodinámico y el corredor que pelea contra su propia ropa.
 
@@ -88,7 +88,7 @@ Vélez miraba a Santi con la expresión del empresario que ha conseguido exactam
 
 — ¿Algo más? — dijo el diseñador cuando Santi terminó.
 
-— Los colores — dijo Santi. — El rojo y el amarillo los usamos todos. Buscad algo que sea Colombia pero que no sea la camiseta de la selección.
+— Los colores — dijo Santi. — El rojo y el amarillo los usamos todos. Busquen algo que sea Colombia pero que no sea la camiseta de la selección.
 
 El diseñador asintió y subrayó algo.
 
