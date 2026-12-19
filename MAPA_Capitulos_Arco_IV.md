@@ -205,7 +205,7 @@ Enero-junio sin competir; alta médica en junio; regreso a la competencia en oct
 - [x] Puerto/etapa exacta donde Santi pierde el Giro 2024 frente a Pogačar — **Monte Grappa, etapa 20** (cap. 243).
 - [x] Detalle de la escena de la falla mecánica en la Flèche Wallonne 2023 — cap. 210.
 - [x] Momentos específicos de 2025 — cubiertos en caps. 256-264.
-- [ ] Cómo se reescribe la sección del Arco IV en `BIBLIA_PorLaGloria.md` (la actual quedó obsoleta, sigue pendiente).
+- [x] Reescritura de la sección del Arco IV en `BIBLIA_PorLaGloria.md` — **hecha (dic. 2026)**, junto con la cronología, los Arcos III y V y el romance.
 - [x] Ajuste del Arco V — **resuelto (julio 2026):** regreso adelantado a octubre de 2025, Tour 2026 como eje del Arco V. Ver `MAPA_Capitulos_Arco_V.md` (reescrito).
 - [x] Nivel de Santi en su primera carrera de regreso — **resuelto:** competitivo pero no ganador: 3.º en el Lombardia 2025 detrás de Pogačar y Evenepoel.
 - [ ] Revisar si Ferretti, Rusconi y Koen continúan con el mismo rol en el Arco V tras el ciclo de contrato 2023-2026 (Luca Arnheim confirmado: capitán de ruta del superequipo 2026).
@@ -213,6 +213,6 @@ Enero-junio sin competir; alta médica en junio; regreso a la competencia en oct
 
 ---
 
-*Documento creado: 2026-06-18. Arco IV completado: caps. 201-265 + especial 227_especial_1 (Pinot). Total: 65 capítulos + 1 especial.*
+*Documento creado: 2026-06-18. Arco IV completado: caps. 201-265 + 5 especiales (227, 229, 259, 264 y 265_especial_1). Total: 65 capítulos + 5 especiales.*
 
 *Revisado: 2026-07-14 — **canon del cierre revisado**: la recuperación se acorta (alta médica junio 2025, regreso en las clásicas italianas de octubre 2025, Lombardia 3.º), Clarke/Colombo/Rensen se retiran en el Lombardia 2025 con despedida presencial (retcon), presión de patrocinadores y superequipo 2026 incorporados. Caps. 261-265 y 265_especial_1 marcados para reescritura/retoque. El Arco V fue replanificado desde cero (Tour 2026 como eje) y sus caps. 266-279 del plan viejo eliminados.*

@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Mapa de Capítulos — Arco I: El Hijo del Frío
-### Total: 38 capítulos ✅ COMPLETADO
+### Total: 39 capítulos ✅ COMPLETADO
 
 ---
 
@@ -72,7 +72,7 @@
 
 ---
 
-## ARCO II (inicia cap. 39)
+## ARCO II (inicia cap. 40)
 
-Cubre 2018–2024: Giro de Italia completo (incluyendo Stelvio), consolidación europea, Tour de France, cima de la carrera.
+Cubre 2018–2019: los Giros de 2018 y 2019 (incluido el Stelvio) y la enfermedad de Hernando.
 Ver BIBLIA_PorLaGloria.md para detalles del Arco II.

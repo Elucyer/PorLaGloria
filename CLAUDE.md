@@ -14,18 +14,22 @@ Este repositorio no contiene código — es una novela en proceso de escritura. 
 
 ## Documentos maestros (leer antes de cualquier tarea)
 
-- **`BIBLIA_PorLaGloria.md`** — Documento definitivo. Contiene logline, protagonista, cronología oficial, estructura de arcos, personajes secundarios, romance, los dos picos narrativos, tono/estilo e influencias literarias. Leer siempre antes de escribir o corregir un capítulo.
-- **`MAPA_Capitulos_Arco_I.md`** — Estado actual de cada capítulo del Arco I (escrito / corregido / pendiente) y lista de correcciones pendientes específicas.
-- **`MAPA_Capitulos_Arco_III.md`** — Eje narrativo del Arco III, cambios al plan original de la Biblia (resultados reales vs. ficticios, expansión de bloques, estado de Hernando), y planificación detallada de capítulos 105–225. **Leer antes de escribir cualquier capítulo del Arco III.**
+- **`BIBLIA_PorLaGloria.md`** — Documento definitivo. Contiene logline, protagonista, cronología oficial, estructura de arcos, personajes secundarios, podcast, romance, los dos picos narrativos, tono/estilo e influencias literarias. Leer siempre antes de escribir o corregir un capítulo.
+- **`MAPA_Capitulos_Arco_I.md`** — Estado de cada capítulo del Arco I y notas de continuidad (Rodrigo, Julián, Carmen, Arroyave, geografía).
+- **`MAPA_Capitulos_Arco_III.md`** — Eje narrativo del Arco III, cambios al plan original (resultados reales vs. ficticios), bloques 105–200, palmarés acumulado y arco de Hernando.
+- **`MAPA_Capitulos_Arco_IV.md`** — Cambios de canon del Arco IV, calendarios 2023-2025, estado de los caps. 201–265 y especiales de podcast.
+- **`MAPA_Capitulos_Arco_V.md`** — Plantilla del superequipo 2026, Tour de France 2026 real y ficticio etapa por etapa, estado de los caps. 266–302, plan de 303–310 y esquema de 2027-2028. **Leer antes de escribir cualquier capítulo del Arco V.**
+
+**Jerarquía de canon:** si hay contradicción, manda el texto escrito de los capítulos; después, el mapa del arco más reciente; la Biblia se corrige para alinearse.
 
 ### Archivos de referencia técnica
 
 - **`REFERENCIA_Puertos_y_Escenarios.md`** — Puertos ciclistas europeos: altitudes, pendientes, distancias, carácter narrativo.
 - **`REFERENCIA_Puertos_Colombia_Medellin.md`** — Puertos colombianos y escenarios de Medellín.
-- **`REFERENCIA_Ciclistas_Contemporaneos.md`** — Fichas de corredores reales del pelotón (rivales de Santi en el Arco II).
-- **`PERFILES_Corredores.md`** — Perfiles detallados de personajes ciclistas.
+- **`REFERENCIA_Ciclistas_Contemporaneos.md`** — Fichas de corredores reales del pelotón (Pogačar, Vingegaard, Evenepoel, del Toro, Seixas, etc.).
+- **`PERFILES_Corredores.md`** — Perfiles detallados de personajes ciclistas ficticios (Arnheim, Clarke, Colombo, Rensen, Cano…).
 - **`GIRO_2018_Referencia.md`** — Datos del Giro de Italia 2018 (primer Giro de Santi).
-- **`GIRO_2019_Referencia.md`** — Datos del Giro de Italia 2019 (segundo Giro, donde muere Hernando).
+- **`GIRO_2019_Referencia.md`** — Datos del Giro de Italia 2019 (segundo Giro, el del Stelvio y la recaída de Hernando).
 - **`REGLAS_Geografia.md`** — Reglas de consistencia geográfica para no inventar datos.
 
 ---
@@ -34,14 +38,14 @@ Este repositorio no contiene código — es una novela en proceso de escritura. 
 
 | Arco | Período | Capítulos | Estado |
 |------|---------|-----------|--------|
-| I — El Hijo del Frío | 2000–2018 | 1–39 | Completo (pendientes correcciones menores) |
-| II — El Año que Todo Pasó | 2018–2019 | 40–104 | Completo (caps. 40–104 escritos en `Arco_II_El_Año_que_Todo_Paso/`) |
-| III — Aprender a Matar | 2020–2022 | 105–225 | En curso (caps. 105–155 escritos en `Arco_III_Aprender_a_Matar/`, ver MAPA_Capitulos_Arco_III.md) |
-| IV — El Reinado Incompleto | 2022–2025 | 226–(por definir) | No iniciado |
-| V — La Cosecha | 2025–2028 | 195–256 | No iniciado |
-| VI — El Cóndor y el Silencio | 2029–2033 | 257–300 | No iniciado |
+| I — El Hijo del Frío | 2000–2018 | 1–39 | Completo y corregido |
+| II — El Año que Todo Pasó | 2018–2019 | 40–104 | Completo |
+| III — Aprender a Matar | 2019–2022 | 105–200 + 7 especiales | Completo |
+| IV — El Reinado Incompleto | 2023–2025 | 201–265 + 5 especiales | Completo |
+| V — La Cosecha | 2026–2028 | 266–~330 | En curso: 266–302 escritos (invierno, primavera y Tour 2026). Siguiente: 303 (post-Tour, agosto 2026) |
+| VI — El Cóndor y el Silencio | 2029–2033 | Por definir | No iniciado |
 
-**Nota:** El `README.md` tiene una estructura de arcos desactualizada. `BIBLIA_PorLaGloria.md` es la fuente de verdad.
+Total escrito (dic. 2026): 302 capítulos + 12 especiales, ~837.000 palabras.
 
 ---
 
@@ -57,21 +61,22 @@ Este repositorio no contiene código — es una novela en proceso de escritura. 
 
 ## Personajes principales
 
-- **Santiago "Santi" Reyes Cardona** — Protagonista. Nacido 14/02/2000, San José de la Montaña. Reservado, feroz, leal. Nunca dice más de lo necesario.
-- **Hernando Reyes** — El padre. Exgregario. Muere en el Arco II (Giro 2019, Stelvio). Presente en flashbacks durante toda la novela.
-- **Mariana Castañeda** — La fotógrafa bogotana. Entra en el Arco III (nov. 2022). No sabe de ciclismo — eso es exactamente lo que Santi necesita.
-- **Maurizio Ferretti** — Director deportivo italiano. Figura paterna real. Muere de enfermedad en el Arco V.
+- **Santiago "Santi" Reyes Cardona** — Protagonista. Nacido 14/02/2000, San José de la Montaña. Reservado, feroz, leal. Nunca dice más de lo necesario. Desde el Arco V, más agresivo en carrera ("vamos a ir a muerte"). Palmarés al cierre del Tour 2026: 3 Giros (2019, 2021, 2022), 2 Tours (2020, 2023), los 5 Monumentos, 2 Mundiales, oro olímpico; la Vuelta nunca ganada.
+- **Hernando Reyes** — El padre. Exgregario del RCN. **Sobrevive**: recaída de cáncer en el Giro 2019, remisión completa en noviembre de 2020, vuelve a la bicicleta. Lleva un cuaderno con cada carrera de Santi (no usarlo como cierre automático de cada capítulo).
+- **Carmen Cardona** — La madre. Su primera carrera en vivo fue el Tourmalet 2024.
+- **Mariana Castañeda** — La fotógrafa bogotana. La foto en Marinilla (nov. 2022, caps. 197-198); amigos en 2023, pareja desde 2024, viven juntos en Girona desde enero de 2026.
+- **Maurizio Ferretti** — Director deportivo italiano. Figura paterna real. **No muere en el Arco V**; su muerte queda pendiente de ubicar (posiblemente Arco VI).
+- **Tadej Pogačar** — El rival de la década. Gana el Tour 2026 por 4" sobre Santi.
 
 ---
 
-## Continuidad entre capítulos (personajes con hilo abierto)
+## Continuidad (hilos abiertos y pendientes conocidos)
 
-Extraído de `MAPA_Capitulos_Arco_I.md`. Verificar antes de escribir o corregir capítulos que involucren estos personajes:
-
-- **Rodrigo Torres** (caps. 3, 4, 16, 22): operado de cáncer de pulmón en mayo 2017 (operable). Pendiente: llamada de Santi desde Bélgica (entre caps. 33–34).
-- **Julián Estrada** (caps. 6, 7, 16, 24): parte a Bogotá, periodismo deportivo en la Javeriana. Reaparece en Arco II.
-- **Carmen (madre)** (caps. 3, 5, 11, 28): pendiente escena antes del vuelo de Santi a Europa.
-- **David Arroyave** (caps. 17, 21, 23, 26, 27): gana Porvenir 2017 por 4 segundos. Rival definitivo del Arco I. Reaparece en Arco II como profesional.
+- **Remco Evenepoel**: el agravio de Como (Lombardia 2025) sigue vivo; batalla táctica decisiva sin año fijo.
+- **Andrés Cano**: primer corredor de la Fundación en el WorldTour; no corrió el Tour 2026, puerta abierta para 2027.
+- **2027**: decidir si Santi gana su 4.º Giro o solo hace podio (ver `MAPA_Capitulos_Arco_V.md`).
+- **Alto de Minas**: la auditoría geográfica del Arco I estableció que no existe un Alto de Minas cercano a Medellín (el real está en La Pintada/Caldas) y lo reemplazó por Santa Elena, pero el nombre sigue usándose como puerto de entrenamiento familiar en los Arcos II–V (p. ej. cap. 149, cap. 258). Pendiente de decisión.
+- **Mapa del Arco III**: falta verificar si Vingegaard aparece en el Tour 2020 (caps. 118–133) aunque en la realidad no lo corrió.
 
 ---
 
