@@ -60,7 +60,7 @@ En la pantalla gigante: los datos de cada corredor mientras el locutor los nombr
 
 Fuglsang en el Astana — el danés que había visto a Santi ganar el Lombardia desde el grupo de perseguidores.
 
-Valverde en el Movistar — el murciano del podcast que desde la Promenade des Anglais tenía la cara del corredor de treinta y nueve años que sabe exactamente lo que tiene y exactamente lo que no tiene y que ha aprendido a correr con los dos saberes al mismo tiempo.
+Valverde en el Movistar — el murciano del podcast que desde la Promenade des Anglais tenía la cara del corredor de cuarenta años que sabe exactamente lo que tiene y exactamente lo que no tiene y que ha aprendido a correr con los dos saberes al mismo tiempo.
 
 El décimo equipo: Deceuninck-Quick Step. Alaphilippe. El francés pequeño que en el Jenkin Road había sido la alternativa a Santi y que en el Tour de France del año anterior había llevado el maillot amarillo catorce días antes de perderlo en las montañas.
 
@@ -116,7 +116,7 @@ Santi levantó la mano.
 
 No buscó a Pogačar con la mirada. No buscó a Roglič. Miró el mar.
 
-A las siete de la tarde en Medellín — la una de la noche de Niza — Hernando tenía el televisor encendido con la transmisión en vivo de la presentación de equipos. El canal de deportes colombiano que retransmitía la señal de France 2 con el narrador en español que describía la presentación de Santi con la voz del locutor que en veinte años de ciclismo colombiano ha aprendido el tono exacto para los momentos que merecen el tono.
+A la una de la tarde en Medellín — las ocho de la noche de Niza — Hernando tenía el televisor encendido con la transmisión en vivo de la presentación de equipos. El canal de deportes colombiano que retransmitía la señal de France 2 con el narrador en español que describía la presentación de Santi con la voz del locutor que en veinte años de ciclismo colombiano ha aprendido el tono exacto para los momentos que merecen el tono.
 
 El cuaderno sobre las rodillas.
 

@@ -28,13 +28,13 @@ Rusconi con el portátil abierto antes de que Santi se sentara.
 
 Santi sirvió la pasta y dejó que el suizo siguiera — sabía que Rusconi necesitaba terminar el párrafo entero antes de aceptar una pregunta.
 
-— El Tour 2020 tiene dos cronómetros — siguió Rusconi, sin que se lo pidieran. La primera: veintisiete kilómetros de Sisteron a Orciéres-Merlette, con veinte kilómetros de montaña al final. No es una crono plana. Es mixta. En la parte plana, el ajuste aerodinámico aplica entero. En la montaña, ya no — la pendiente cambia el ángulo natural del corredor, y ahí el dato que importa no es el viento, es la potencia relativa contra los especialistas. Y el especialista más difícil del análisis tiene nombre.
+— El Tour 2020 tiene dos cronómetros — siguió Rusconi, sin que se lo pidieran. La primera: ocho kilómetros y medio en Niza, el primer día, con una rampa al final. No es una crono plana. Es mixta. En la parte plana, el ajuste aerodinámico aplica entero. En la rampa, ya no — la pendiente cambia el ángulo natural del corredor, y ahí el dato que importa no es el viento, es la potencia relativa contra los especialistas. Y el especialista más difícil del análisis tiene nombre.
 
 — Roglič.
 
-Rusconi asintió, casi imperceptible, la cabeza inclinada sobre la pantalla del portátil. El esloveno del Jumbo-Visma había terminado cuarto en el Tour 2019 y ganado esa misma temporada su primera Vuelta a España — el corredor que en el llano hacía lo que los escaladores puros no podían hacer, y que en la montaña sostenía los vatios suficientes para que el llano alcanzara a decidir la carrera.
+Rusconi asintió, casi imperceptible, la cabeza inclinada sobre la pantalla del portátil. El esloveno del Jumbo-Visma había terminado tercero en el Giro 2019 y ganado esa misma temporada su primera Vuelta a España — el corredor que en el llano hacía lo que los escaladores puros no podían hacer, y que en la montaña sostenía los vatios suficientes para que el llano alcanzara a decidir la carrera.
 
-— En los primeros siete kilómetros planos, le cedés entre dieciocho y veintidós segundos. En los veinte de montaña de Orciéres-Merlette, el modelo te da cuatro minutos veinticinco contra los cuatro cuarenta de él. Quince segundos a tu favor.
+— En los primeros cuatro kilómetros planos, le cedés entre diez y doce segundos. En los cuatro y medio de la rampa, el modelo te da siete a tu favor.
 
 — ¿Y Pogačar?
 
@@ -42,15 +42,15 @@ Rusconi asintió, casi imperceptible, la cabeza inclinada sobre la pantalla del 
 
 Santi hizo la cuenta antes de que Rusconi la cerrara.
 
-— Pierdo diecinueve en el llano, gano quince en la montaña.
+— Pierdo once en el llano, gano siete en la rampa.
 
-— Balance de la etapa: cuatro segundos a tu favor — confirmó Rusconi.
+— Balance de la etapa: cuatro segundos en contra — confirmó Rusconi. — Si sale perfecta.
 
 Cuatro segundos.
 
-En la primera crono del Tour de France 2020, con el ajuste aerodinámica de diciembre, el balance era cuatro segundos a favor de Santi contra Roglič.
+En la primera crono del Tour de France 2020, con el ajuste aerodinámica de diciembre, el balance era cuatro segundos en contra de Santi.
 
-Cuatro segundos en una sola etapa de veintisiete kilómetros.
+Cuatro segundos en una sola etapa de ocho kilómetros y medio.
 
 En las etapas de montaña del Tour, donde los escaladores de la talla de Santi y Bernal y Pogačar podían abrir diferencias de uno o dos minutos contra los especialistas del cronómetro, cuatro segundos era un número casi invisible. Casi.
 
@@ -58,7 +58,7 @@ En las etapas de montaña del Tour, donde los escaladores de la talla de Santi y
 
 Rusconi cambió la pantalla sin levantar la vista.
 
-— Treinta y seis kilómetros. Veintidós planos, catorce de montaña al ocho y al diecisiete en el tramo final. Esa es la que puede decidir el Tour. Si llegás con ventaja acumulada de la montaña, te mantiene en la posición. Si llegás corto, Roglič te la quita ahí.
+— Treinta y seis kilómetros. Treinta planos, seis de montaña al ocho y medio, con una rampa al veinticuatro en el final. Esa es la que puede decidir el Tour. Si llegás con ventaja acumulada de la montaña, te mantiene en la posición. Si llegás corto, Roglič te la quita ahí.
 
 — ¿Cuánto necesito acumular antes?
 
@@ -100,7 +100,7 @@ Santi quedó en el grupo de los cuatro más fuertes.
 
 Al kilómetro nueve, eran dos.
 
-El otro corredor del equipo en el grupo de dos era el gregario de montaña del FCV — Duchêne, el francés que en el Tour anterior había sido el gregario que había subido el Galibier con Santi y que en el campo de Sierra Nevada era el compañero de referencia para el trabajo de montaña.
+El otro corredor del equipo en el grupo de dos era el gregario de montaña del FCV — Duchêne, el francés que en el Tour anterior había subido el Galibier con los favoritos y que en el campo de Sierra Nevada era el compañero de referencia para el trabajo de montaña.
 
 En el kilómetro quince, Duchêne cedió.
 

@@ -1,12 +1,12 @@
 # POR LA GLORIA
 ## Arco III — Aprender a Matar
-### Capítulo 146 — La crono del Ézaro (Etapa 13, 5 de noviembre de 2020)
+### Capítulo 146 — La crono del Ézaro (Etapa 13, 3 de noviembre de 2020)
 
 ---
 
 *Etapa 13 de la Vuelta a España 2020.*
 *Muros — Mirador de Ézaro, 33,7 kilómetros contrarreloj.*
-*5 de noviembre de dos mil veinte.*
+*3 de noviembre de dos mil veinte.*
 *Terreno: 28,2 km planos o suaves, subida final al Mirador de Ézaro (5,5 km / 6,2%).*
 *Temperatura: 14°C. Viento del noroeste a 15 km/h.*
 
@@ -112,7 +112,7 @@ En Laureles.
 
 El narrador:
 
-— *Santi Reyes en el circuito de la crono. El colombiano en posición aerodinámica. Primer split al kilómetro cinco: 6:48. Roglič todavía no ha salido — sale último, como líder de la general — pero su referencia en el Tour, en condiciones similares, era 6:38. Santi pierde siete segundos en los primeros cinco kilómetros. En línea: cuarenta segundos de pérdida en treinta kilómetros planos. Es la historia de siempre. El escalador en el llano contra el especialista de la crono.*
+— *Santi Reyes en el circuito de la crono. El colombiano en posición aerodinámica. Primer split al kilómetro cinco: 6:48. Roglič todavía no ha salido — sale último, como líder de la general — pero su referencia en el Tour, en condiciones similares, era 6:41. Santi pierde siete segundos en los primeros cinco kilómetros. En línea: cuarenta segundos de pérdida en treinta kilómetros planos. Es la historia de siempre. El escalador en el llano contra el especialista de la crono.*
 
 Hernando escribió: *Km 5. Santi 6:48. Ref Roglič 6:41. -7".*
 
@@ -280,9 +280,9 @@ Se oía la lluvia contra la ventana del balcón, el único sonido entre los dos 
 
 Santi procesó.
 
-Un minuto treinta y dos sobre Carthy — el cuarto de la GC que era el podio y que ahora estaba a un minuto treinta y dos.
+Un minuto treinta y dos sobre Carthy — el cuarto de la GC. El podio, más lejos todavía: Mas, a dos minutos doce.
 
-Con tres etapas de montaña en los últimos días de la Vuelta.
+Con una sola etapa de montaña de verdad en los últimos días de la Vuelta.
 
 — ¿La Covatilla? — dijo Santi.
 
@@ -314,9 +314,9 @@ Escribió:
 
 *Roglič va a ganar la Vuelta.*
 
-*Tres diez de diferencia con siete etapas. Sin crono que cambie eso.*
+*Tres diez de diferencia con cinco etapas. Sin crono que cambie eso.*
 
-*Pero Santi corre las siete etapas igual.*
+*Pero Santi corre las cinco etapas igual.*
 
 *No por la GC.*
 

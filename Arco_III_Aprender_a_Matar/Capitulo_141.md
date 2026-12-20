@@ -6,13 +6,13 @@
 
 *Vuelta a España 2020. 75.ª edición.*
 *20 de octubre – 8 de noviembre de 2020.*
-*18 etapas. Distancia total: 3.257 kilómetros.*
+*18 etapas. Distancia total: 2.882 kilómetros.*
 *Grand Départ: Irún, País Vasco.*
 *Equipos: 23. Corredores: 176.*
 
 ---
 
-El bus del FCV-WorldTour salió de Oudenaarde a las seis de la mañana del domingo veinte.
+El bus del FCV-WorldTour salió de Oudenaarde a las seis de la mañana del lunes diecinueve.
 
 Trece corredores del equipo, los mecánicos, el personal médico, Ferretti al frente. El bus en la autopista E40 hacia Francia, Francia hacia España, España hacia el País Vasco — diecisiete horas de trayecto que en el calendario del Flandes-a-Vuelta eran el tiempo que mediaba entre el polvo del Paterberg y la línea de salida de Irún.
 
@@ -56,15 +56,15 @@ Sin el público que en el País Vasco el ciclismo normalmente atraía — el pro
 
 Los equipos de los favoritos.
 
-Jumbo-Visma con Primož Roglič al frente — el esloveno de treinta años que venía de haber ganado la Vuelta 2019 y de haber perdido el Tour 2020 en la crono de La Planche. El campeón defensor que en Irún llegaba como favorito absoluto, con Jonas Vingegaard como gregario de montaña — el danés de veintitrés años que había hecho su debut en un Grand Tour un mes antes, en el Tour de France, y que en la Vuelta 2020 corría su segundo Grand Tour del año, el mismo corredor que el año siguiente iba a subir al podio del Tour de France.
+Jumbo-Visma con Primož Roglič al frente — el esloveno de treinta años que venía de haber ganado la Vuelta 2019 y de haber perdido el Tour 2020 por catorce segundos. El campeón defensor que en Irún llegaba como favorito absoluto, con Jonas Vingegaard como gregario de montaña — el danés de veintitrés años que había hecho su debut en un Grand Tour un mes antes, en el Tour de France, y que en la Vuelta 2020 corría su segundo Grand Tour del año, el mismo corredor que el año siguiente iba a subir al podio del Tour de France.
 
-Ineos Grenadiers con Richard Carapaz — el ecuatoriano de veintisiete años que venía de ganar el Giro de Italia hacía menos de un mes — el campeón vigente, el corredor que llegaba a la Vuelta con la confianza del que acaba de demostrar que está en el mejor momento de su carrera. El corredor que en el pelotón era el rival de la misma generación, el que había llegado al profesionalismo por el mismo camino de la montaña sudamericana aunque por diferente ruta geográfica y diferente estilo de carrera.
+Ineos Grenadiers con Richard Carapaz — el ecuatoriano de veintisiete años que venía de trabajar para otros en el Tour y que en la Vuelta corría por fin para sí mismo — el corredor que llegaba con la confianza del que sabe que está en el mejor momento de su carrera. El corredor que en el pelotón era el rival de la misma generación, el que había llegado al profesionalismo por el mismo camino de la montaña sudamericana aunque por diferente ruta geográfica y diferente estilo de carrera.
 
 Movistar con Enric Mas — el español de veinticinco años del que el ciclismo español esperaba la continuidad de Valverde y Contador, el escalador de la nueva generación que en las montañas del norte de España tenía el apoyo del público local que en las otras carreras no existía de la misma manera.
 
 EF Pro Cycling con Hugh Carthy — el británico de veintiséis años escalador puro que en la Vuelta 2020 iba a ser la revelación. El corredor que en el pelotón nadie nombraba en la primera línea de favoritos y que en el Angliru iba a demostrar que el Angliru tiene su propio idioma y que ese idioma a veces lo habla alguien que el pelotón no vio venir.
 
-Y Alejandro Valverde del Movistar — el murciano de cuarenta años que en el ciclismo español era la memoria viviente de una generación completa, el que en 2003 había ganado la Vuelta por primera vez y que en 2020 seguía en el pelotón con la consistencia del escalador que en el tiempo ha aprendido que la experiencia compensa lo que los años le van quitando al cuerpo.
+Y Alejandro Valverde del Movistar — el murciano de cuarenta años que en el ciclismo español era la memoria viviente de una generación completa, el que en 2009 había ganado la Vuelta y que en 2020 seguía en el pelotón con la consistencia del escalador que en el tiempo ha aprendido que la experiencia compensa lo que los años le van quitando al cuerpo.
 
 FCV-WorldTour con Santiago Reyes — el campeón del Tour de France, el ganador del Flandes de hacía cuarenta y ocho horas. El corredor al que el pelotón miraba desde la línea de salida de Irún con la mezcla del que respeta y el que planifica cómo frenarlo.
 

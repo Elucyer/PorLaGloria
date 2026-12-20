@@ -6,13 +6,13 @@
 
 *Il Lombardia 2021. El tramo final.*
 *Civiglio (cat. 1, 4,7 km al 9,9%, 466m D+, alt. 730m) · descenso · San Fermo della Battaglia (cat. 2, 2,0 km al 8,0%, 160m D+, alt. 403m) · descenso hacia Como · llegada en el lungolago, Via Borgovico.*
-*Kilómetro 196 → kilómetro 239 del recorrido total.*
+*Kilómetro 212 → kilómetro 239 del recorrido total.*
 
 ---
 
 El Civiglio empieza con una trampa.
 
-El primer kilómetro es al seis por ciento — razonable, casi manejable, el tipo de pendiente que en la primera semana de un Grand Tour no exigiría nada. Pero en el kilómetro ciento noventa y seis de Il Lombardia, con el Ghisallo y el Sormano y el Muro en las piernas, el seis por ciento es suficiente para medir quién tiene algo y quién está corriendo ya por inercia.
+El primer kilómetro es al seis por ciento — razonable, casi manejable, el tipo de pendiente que en la primera semana de un Grand Tour no exigiría nada. Pero en el kilómetro doscientos doce de Il Lombardia, con el Ghisallo y el Sormano y el Muro en las piernas, el seis por ciento es suficiente para medir quién tiene algo y quién está corriendo ya por inercia.
 
 El UAE no tenía gregarios — Pogačar lo había perdido todo en el Sormano. Jumbo-Visma tampoco — Vingegaard llevaba dos kilómetros en solitario. El MercadoLibre-FCV había perdido a Colombo en la Colma.
 
@@ -48,7 +48,7 @@ Cuatro centésimas de W/kg. En cuatro coma siete kilómetros al nueve coma nueve
 
 Pero el Civiglio no terminaba en la cima.
 
-Terminaba en Como, treinta kilómetros más allá, con el San Fermo entre medias.
+Terminaba en Como, veinte kilómetros más allá, con el San Fermo entre medias.
 
 ---
 
@@ -60,7 +60,7 @@ Santi respondió.
 
 No en dos décimas. En ocho.
 
-Ocho décimas en el once y medio por ciento, con los dos en el límite de lo que el cuerpo daba en el kilómetro ciento noventa y ocho de Il Lombardia.
+Ocho décimas en el once y medio por ciento, con los dos en el límite de lo que el cuerpo daba en el kilómetro doscientos quince de Il Lombardia.
 
 En esas ocho décimas, Pogačar abrió dos metros.
 
@@ -96,7 +96,7 @@ Pogačar entró al San Fermo con cuatro metros de ventaja.
 
 Santi entró con cuatro metros de desventaja y la decisión de que el San Fermo era el momento.
 
-No porque los datos lo dijeran — Rusconi ya no hablaba por la radio. Sino porque el cuerpo, después de doscientos veinte kilómetros de carrera y tres puertos importantes y el Muro al veintisiete por ciento y el Civiglio casi al doce, tenía exactamente una cosa más: el San Fermo.
+No porque los datos lo dijeran — Rusconi ya no hablaba por la radio. Sino porque el cuerpo, después de casi doscientos treinta kilómetros de carrera y tres puertos importantes y el Muro al veintisiete por ciento y el Civiglio casi al doce, tenía exactamente una cosa más: el San Fermo.
 
 Y el San Fermo era el último sitio donde podía pasar algo.
 
@@ -110,11 +110,11 @@ El ataque de un corredor que tiene lo que tiene y lo pone todo, porque lo que ti
 
 El medidor: 6,29 W/kg.
 
-No el 6,58 del Portet. No el 6,38 del Wijnpersberg. El 6,29 de lo que quedaba después de doscientos veintidós kilómetros.
+No el 6,58 del Portet. No el 6,38 del Wijnpersberg. El 6,29 de lo que quedaba después de doscientos veintinueve kilómetros.
 
 Pogačar, con cuatro metros de ventaja, sintió la aceleración de Santi detrás — no la vio, la sintió en la manera en que el aire del peloton cambia cuando el corredor que viene detrás acelera. El esloveno respondió.
 
-Dos corredores, en el San Fermo della Battaglia, a ciento noventa y dos kilómetros de donde la carrera había empezado esa mañana en Bérgamo.
+Dos corredores, en el San Fermo della Battaglia, a doscientos treinta kilómetros de donde la carrera había empezado esa mañana en Bérgamo.
 
 Al medio kilómetro, la diferencia seguía siendo cuatro metros.
 
@@ -224,7 +224,7 @@ A ochocientos.
 
 Santi cruzó la línea de meta de Via Borgovico con ocho segundos sobre Pogačar.
 
-No ocho segundos de distancia en el sprint — Pogačar cruzó en el mismo segundo. Ocho segundos en el crono del transponder, que registraba la diferencia de tiempo desde que los dos se habían separado en el kilómetro de los cuatrocientos metros, cuando Santi había abierto y el esloveno había tardado más de lo esperado en responder.
+No ocho segundos de sprint — ocho segundos de vacío. A cuatrocientos metros, Santi lo había pasado, y el esloveno, que había lanzado desde demasiado lejos, se había sentado en el sillín y no había vuelto a levantarse.
 
 Ocho segundos.
 
@@ -288,9 +288,9 @@ El director tenía la cara del hombre que ha visto doscientos treinta y nueve ki
 
 Santi solo asintió.
 
-Colombo estaba sentado en el escalón del coche de equipo, todavía con el casco puesto, la bolsa de agua vacía a un lado. Había cruzado la línea casi una hora antes, descolgado en la Colma, sin que nadie en la zona de prensa le preguntara nada — el destino habitual del gregario que rinde su trabajo lejos de las cámaras.
+Colombo estaba sentado en el escalón del coche de equipo, todavía con el casco puesto, la bolsa de agua vacía a un lado. Se había bajado de la bicicleta después de la Colma, descolgado, con el trabajo hecho, y había llegado a Como en coche sin que nadie en la zona de prensa le preguntara nada — el destino habitual del gregario que rinde su trabajo lejos de las cámaras.
 
-No se levantó cuando Santi se acercó. Solo lo miró, el casco todavía atado, el sudor seco en la cara después de las dos horas que llevaba esperando en la zona de equipo.
+No se levantó cuando Santi se acercó. Solo lo miró, el casco todavía atado, el sudor seco en la cara después de la hora larga que llevaba esperando en la zona de equipo.
 
 — La carretera por la que entraste al Civiglio — dijo Colombo — pasa a cuatro kilómetros de la casa de mi abuela.
 
@@ -372,7 +372,7 @@ El lago de Como. El otoño lombardo. Y el invierno acercándose desde el norte, 
 
 ---
 
-En el vuelo de Milán a Barcelona — la última etapa de la temporada, el vuelo de vuelta a Girona donde el invierno esperaba con los datos de Rusconi y el túnel de viento de Montmeló y los 0,224 de CdA que tenían que convertirse en 0,210 en ocho meses —, Santi sacó el cuaderno de tapas azules.
+En el vuelo de Milán a Barcelona — la última etapa de la temporada, el vuelo de vuelta a Girona donde el invierno esperaba con los datos de Rusconi y el túnel de viento de Sion y los 0,224 de CdA que tenían que convertirse en 0,210 en ocho meses —, Santi sacó el cuaderno de tapas azules.
 
 Fue a la última página escrita — la del vuelo de Tokio, con la lista de la temporada y la palabra *El invierno* debajo de los datos de potencia.
 

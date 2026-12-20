@@ -48,7 +48,7 @@ Hablaron, al principio, de la temporada completa, de los detalles que Mariana ha
 
 Santi se quedó callado un rato largo, mirando el valle, sopesando si responder con una evasiva amable, como hacía casi siempre, o decir la verdad.
 
-— Tengo un sueño recurrente —dijo, finalmente, sin mirarla, con la voz más baja de lo habitual—. Desde 2021. La crono que perdí por catorce segundos. Se repite casi exacto cada vez: la salida, el cronómetro, la cifra al final. Nunca cambia. Mi papá no lo sabe del todo, aunque sospecha algo. A Rusconi ni se me ocurriría contárselo. Es ridículo, decirlo en voz alta. Soy el campeón del Tour de Francia y todavía sueño con perder por catorce segundos una carrera que ya ni siquiera importa.
+— Tengo un sueño recurrente —dijo, finalmente, sin mirarla, con la voz más baja de lo habitual—. Desde 2021. La crono que perdí por diecisiete segundos. Se repite casi exacto cada vez: la salida, el cronómetro, la cifra al final. Nunca cambia. Mi papá no lo sabe del todo, aunque sospecha algo. A Rusconi ni se me ocurriría contárselo. Es ridículo, decirlo en voz alta. Soy el campeón del Tour de Francia y todavía sueño con perder por diecisiete segundos una carrera que ya ni siquiera importa.
 
 — No es ridículo —dijo Mariana, sin apartar la vista de él—. ¿Te pasó este año, durante el Tour?
 
@@ -56,7 +56,7 @@ Santi se quedó callado un rato largo, mirando el valle, sopesando si responder 
 
 — ¿Y qué creés que significa, en serio? —preguntó Mariana—. No la versión de entrevista. La versión que pensás de noche, solo.
 
-— Que en el fondo no estoy seguro de que ganar borre nada —dijo Santi, después de un silencio—. Que puedo acumular victorias toda mi vida y esos catorce segundos van a seguir ahí, en algún lugar, esperando a que baje la guardia. Nunca le dije esto a nadie con estas palabras exactas.
+— Que en el fondo no estoy seguro de que ganar borre nada —dijo Santi, después de un silencio—. Que puedo acumular victorias toda mi vida y esos diecisiete segundos van a seguir ahí, en algún lugar, esperando a que baje la guardia. Nunca le dije esto a nadie con estas palabras exactas.
 
 Mariana no dijo nada de inmediato. Estiró la mano, despacio, y la dejó sobre la de él, sobre el brazo de la silla, sin presión, sin pedir nada a cambio del gesto.
 
@@ -84,7 +84,7 @@ Esa noche, de vuelta en Laureles, Hernando lo notó más callado que de costumbr
 
 — ¿Cómo estuvo Marinilla? —preguntó.
 
-— Bien —dijo Santi, despacio, sin la evasiva habitual—. Le conté lo de los catorce segundos. Lo del sueño.
+— Bien —dijo Santi, despacio, sin la evasiva habitual—. Le conté lo de los diecisiete segundos. Lo del sueño.
 
 Hernando dejó el tenedor sobre el plato, sin terminar de masticar, mirando a su hijo con una atención distinta a la de cualquier otra cena de esa semana.
 
@@ -132,6 +132,6 @@ Antes de dormir, revisó el teléfono una última vez. Mariana le había mandado
 
 Apagó la luz, finalmente, con esa pequeña certeza sosteniéndolo mejor que cualquier otra cosa que hubiera pensado esa noche: no sabía todavía qué iba a pasar con San Sebastián, con Lombardía, con el resto del calendario que faltaba antes de diciembre, pero sabía, con una claridad que no necesitaba ningún cuaderno de Rusconi para confirmarla, que algo había cambiado esa tarde en el cobertizo de la finca, algo que ya no podía deshacerse con una excusa sobre el entrenamiento del día siguiente.
 
-Se quedó dormido pensando en la mano de Mariana sobre la suya, en el peso distinto de haber dicho en voz alta, por primera vez, lo de los catorce segundos, y en la frase de Carmen sobre los años en que escuchó hablar dormido a su hijo sin decir nada. Pensó que tal vez ese era el verdadero patrón familiar —no la indecisión, como había creído en abril, sino la costumbre de cargar las cosas más pesadas en silencio, hasta que alguien, por fin, encontraba la forma de hacerlas livianas.
+Se quedó dormido pensando en la mano de Mariana sobre la suya, en el peso distinto de haber dicho en voz alta, por primera vez, lo de los diecisiete segundos, y en la frase de Carmen sobre los años en que escuchó hablar dormido a su hijo sin decir nada. Pensó que tal vez ese era el verdadero patrón familiar —no la indecisión, como había creído en abril, sino la costumbre de cargar las cosas más pesadas en silencio, hasta que alguien, por fin, encontraba la forma de hacerlas livianas.
 
 ---

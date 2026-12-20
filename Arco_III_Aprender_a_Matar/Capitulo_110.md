@@ -220,7 +220,7 @@ Las preguntas de Santi Reyes, veinte años, campeón del mundo y del Giro y del 
 
 El primer invitado del podcast iba a ser Egan Bernal.
 
-El Tour de France 2019 lo había ganado Bernal — el colombiano de Zipaquirá que con veintidós años había sido el corredor más joven en ganar el Tour en ochenta y tres años. El corredor colombiano con el que Santi había compartido pelotón en el Mundial de Yorkshire, el hombre que en la noche de Harrogate le había dicho *lo que dijiste de Colombia en la rueda de prensa lo dijiste bien*.
+El Tour de France 2019 lo había ganado Bernal — el colombiano de Zipaquirá que con veintidós años había sido el corredor más joven en ganar el Tour en ciento diez años. El corredor colombiano con el que Santi había compartido pelotón en el Mundial de Yorkshire, el hombre que en la noche de Harrogate le había dicho *lo que dijiste de Colombia en la rueda de prensa lo dijiste bien*.
 
 Julián coordinó.
 
@@ -230,7 +230,7 @@ Egan en Zipaquirá, en el apartamento de los padres donde el confinamiento lo ha
 
 *Semana cuatro del confinamiento.*
 
-El mensaje de Hernando llegó un martes a las diez de la noche.
+El mensaje de Hernando llegó un jueves a las diez de la noche.
 
 Santi acababa de terminar la sesión en el rodillo — la sesión del jueves que en el programa de Rusconi era la sesión larga, ciento diez minutos a la zona tres con quince minutos finales al umbral. El sudor en el piso del apartamento, la bicicleta todavía apoyada en el rodillo, las piernas con el peso específico de las piernas que han trabajado.
 

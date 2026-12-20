@@ -42,7 +42,7 @@ Rigo: — Estaba siguiéndolo por televisión, que es lo mismo.
 
 Era el tono del episodio con Rigo — el tono que los dos primeros episodios no habían tenido porque Egan y Nairo no eran el tipo de persona que aligeraba el aire con humor antes de decir lo que tenía que decir. Rigo sí. Rigo era el corredor que en veinte años de pelotón había aprendido que el humor es también una forma de exactitud: que se puede decir la verdad grave desde la frase que hace reír, y que la frase que hace reír se queda en la memoria más tiempo que la frase que no la hace.
 
-Julián: — Rigo, en el Tour 2017, segundo a cinco segundos de Froome. ¿Qué pasó en la crono de Marsella?
+Julián: — Rigo, en el Tour 2017, segundo a cincuenta y cuatro segundos de Froome. ¿Qué pasó en la crono de Marsella?
 
 Rigo: — Pasó que Froome tenía unos vatios que yo no tenía. Así de simple.
 

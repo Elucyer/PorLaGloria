@@ -6,7 +6,7 @@
 
 *Etapas 8 y 9 del Tour de France 2021.*
 *Etapa 8 — Oyonnax → Le Grand-Bornand. 150,8 kilómetros. Desnivel acumulado: 3.674 metros. 3 de julio de dos mil veintiuno.*
-*Puertos E8: Col de la Biche (cat. 1, 12,9 km al 6,3%, 813m D+, alt. 1.134m) · Col du Grand Colombier (cat. HC, 17,4 km al 7,1%, 1.233m D+, alt. 1.501m) · Col de Romme (cat. HC, 8,8 km al 8,9%, 784m D+, alt. 1.297m) · Col de la Colombière (cat. HC, 7,5 km al 8,5%, 637m D+, alt. 1.613m — llegada en descenso, Le Grand-Bornand).*
+*Puertos E8: Côte de Mont-Saxonnex (cat. 1, 5,7 km al 8,3%, 473m D+, alt. 978m) · Col de Romme (cat. 1, 8,8 km al 8,9%, 784m D+, alt. 1.297m) · Col de la Colombière (cat. 1, 7,5 km al 8,5%, 637m D+, alt. 1.613m — llegada en descenso, Le Grand-Bornand).*
 *Etapa 9 — Cluses → Tignes. 144,9 kilómetros. Desnivel acumulado: 4.450 metros. 4 de julio de dos mil veintiuno.*
 *Puertos E9: Col des Aravis (cat. 1, 13,0 km al 5,1%, 664m D+, alt. 1.498m) · Cormet de Roselend (cat. HC, 19,9 km al 6,0%, 1.194m D+, alt. 1.968m) · Montée de Tignes (cat. HC, 20,3 km al 5,1%, 1.037m D+, alt. 2.067m — llegada en alto).*
 
@@ -22,7 +22,7 @@
 
 ---
 
-Oyonnax-Le Grand-Bornand: ciento cincuenta kilómetros con tres puertos de primera categoría — el Col de Romme, el Col de la Colombière, y un final que llegaba directamente a Le Grand-Bornand después de la bajada del Colombière, una de las bajadas más técnicas del calendario alpino, con veinte kilómetros de curvas cerradas sobre asfalto que en julio, si había llovido la tarde anterior, podía estar mojado en los tramos de sombra.
+Oyonnax-Le Grand-Bornand: ciento cincuenta kilómetros con tres puertos de primera categoría — Mont-Saxonnex, el Col de Romme, el Col de la Colombière — y un final que llegaba directamente a Le Grand-Bornand después de la bajada del Colombière, una de las bajadas más técnicas del calendario alpino, con veinte kilómetros de curvas cerradas sobre asfalto que en julio, si había llovido la tarde anterior, podía estar mojado en los tramos de sombra.
 
 Había llovido la tarde anterior.
 
@@ -30,7 +30,7 @@ El pelotón salió de Oyonnax con el asfalto seco en los primeros cincuenta kil�
 
 Una fuga de siete corredores se formó a los veinte kilómetros. Ninguno de los siete estaba a menos de ocho minutos de Pogačar en la general — ninguna amenaza para el amarillo. El pelotón dejó ir.
 
-En el Col de Romme — el primer puerto, dieciséis kilómetros al siete por ciento desde Cluses, con una vista del Mont Blanc en los días despejados que ese día estaba cubierto por las nubes bajas de la Haute-Savoie — el Ineos marcó un ritmo sostenido que fue comiendo posiciones en el pelotón. A cinco kilómetros de la cima, el grupo de favoritos se había reducido a veinte corredores.
+En el Col de Romme — casi nueve kilómetros al nueve por ciento desde Cluses, con una vista del Mont Blanc en los días despejados que ese día estaba cubierto por las nubes bajas de la Haute-Savoie — el Ineos marcó un ritmo sostenido que fue comiendo posiciones en el pelotón. A cinco kilómetros de la cima, el grupo de favoritos se había reducido a veinte corredores.
 
 A la cima, a quince.
 
@@ -44,7 +44,7 @@ Vingegaard, más atrás, bajaba con prudencia. No lentitud — el danés era té
 
 Llegaron juntos a la base del Col de la Colombière.
 
-El Colombière: dieciséis coma tres kilómetros al seis por ciento desde Le Reposoir — un puerto más amable en sus números que el Romme, pero que llegaba en las piernas después de cuarenta kilómetros de esfuerzo previo, lo cual lo hacía, en la práctica, más duro de lo que el perfil prometía.
+El Colombière: siete kilómetros y medio al ocho y medio por ciento desde Le Reposoir — un puerto algo más amable en sus números que el Romme, pero que llegaba en las piernas después de cuarenta kilómetros de esfuerzo previo, lo cual lo hacía, en la práctica, más duro de lo que el perfil prometía.
 
 A cuatro kilómetros de la cima, van Aert atacó.
 
@@ -114,11 +114,11 @@ Felipe procesó la respuesta en silencio, como si fuera un kōan que todavía no
 
 *La etapa de Tignes fue, en muchos sentidos, el momento en que el Tour de France 2021 adquirió la forma definitiva que iba a conservar hasta París.*
 
-*Cluses-Tignes: ciento cuarenta y cuatro kilómetros con tres puertos de categoría especial — el Col des Aravis (1.498 metros), el Cormet de Roselend (1.968 metros), y la subida final a Tignes, donde la carretera terminaba en un balneario de montaña a dos mil kilómetros de altitud, con las últimas rampas al nueve y diez por ciento que en julio, a esa altura, producían en el cuerpo un efecto diferente al de las subidas más bajas: el aire más fino, el esfuerzo cardiovascular amplificado, el margen de error reducido al mínimo.*
+*Cluses-Tignes: ciento cuarenta y cuatro kilómetros con tres grandes puertos — el Col des Aravis (1.498 metros), el Cormet de Roselend (1.968 metros), y la subida final a Tignes, donde la carretera terminaba en una estación de montaña a dos mil metros de altitud, con las últimas rampas al nueve y diez por ciento que en julio, a esa altura, producían en el cuerpo un efecto diferente al de las subidas más bajas: el aire más fino, el esfuerzo cardiovascular amplificado, el margen de error reducido al mínimo.*
 
 *El Tour, en sus ciento dieciocho ediciones, había generado miles de etapas memorables. Tignes no iba a ser necesariamente una de las más dramáticas. No habría ninguna caída espectacular, ningún abandono de un favorito por lesión o enfermedad, ningún coup de théâtre que cambiara la carrera de manera irreversible. Lo que Tignes iba a ofrecer era algo más raro y, en retrospectiva, más valioso: la primera vez en el Tour de 2021 que los tres corredores que iban a disputarse la carrera se miraron a los ojos, en la carretera, sin ningún intermediario.*
 
-El Col des Aravis pasó sin sobresaltos. El Cormet de Roselend — dieciséis kilómetros de ascenso desde Bourg-Saint-Maurice, con tramos que superaban el diez por ciento en la parte media antes de suavizarse en el tramo final— fue donde el Tour empezó a hablar en serio.
+El Col des Aravis pasó sin sobresaltos. El Cormet de Roselend — casi veinte kilómetros de ascenso desde Beaufort, con tramos que superaban el diez por ciento en la parte media antes de suavizarse en el tramo final— fue donde el Tour empezó a hablar en serio.
 
 A seis kilómetros de la cima del Roselend, con el grupo de favoritos reducido a nueve corredores por el trabajo previo del Ineos, Pogačar aceleró.
 
@@ -132,7 +132,7 @@ La bajada hacia Bourg-Saint-Maurice — doce kilómetros de descenso rápido sob
 
 En Bourg-Saint-Maurice, a pie de la última subida, Santi miró el medidor de potencia: el cuerpo estaba en el noventa y dos por ciento de su nivel máximo previo a la etapa. Ocho por ciento de margen. En la subida a Tignes, ese margen iba a desaparecer en los primeros minutos.
 
-Tignes: la subida. Dieciséis kilómetros de una carretera que serpentea entre los pueblos de la montaña — Bourg-Saint-Maurice en la base, Les Brevières a mitad de camino, el embalse del Chevril con el agua verde oscuro del deshielo, y finalmente Tignes-le-Lac en la cima, donde la carretera terminaba en una plaza de pueblo que en invierno era el corazón de una de las estaciones de esquí más grandes de los Alpes.
+Tignes: la subida. Veinte kilómetros de una carretera que serpentea entre los pueblos de la montaña — Bourg-Saint-Maurice en la base, Les Brevières a mitad de camino, el embalse del Chevril con el agua verde oscuro del deshielo, y finalmente Tignes-le-Lac en la cima, donde la carretera terminaba en una plaza de pueblo que en invierno era el corazón de una de las estaciones de esquí más grandes de los Alpes.
 
 Los primeros seis kilómetros los marcó un gregario del UAE que Pogačar tenía todavía en el grupo. El ritmo era alto — no el ritmo de descalificación del principio de un puerto sino el ritmo sostenido de quien quiere llegar al tramo duro sin haber gastado todo.
 
@@ -168,15 +168,15 @@ Lo que siguió fueron ciento ochenta metros de sprint que en cualquier otro depo
 
 Pogačar cruzó la línea primero.
 
-Santi, a continuación, a dos ruedas — centímetros en tiempo real, tres segundos en bonificaciones de etapa.
+Santi, a continuación, a dos ruedas — centímetros en tiempo real, cuatro segundos en bonificaciones de etapa.
 
-Vingegaard, a medio segundo de Santi — cuatro segundos en bonificaciones, uno más que el segundo puesto.
+Vingegaard, a medio segundo de Santi — otros dos segundos de bonificación perdidos.
 
 La clasificación general después de la E9:
 
 Pogačar, líder. Santi a treinta y cuatro segundos. Vingegaard a cuarenta y cuatro segundos.
 
-*Tres segundos menos de ventaja para Pogačar sobre Santi, respecto a la crono. Las bonificaciones de etapa habían dado a Santi diez segundos más que a Pogačar. El Tour había empezado a moverse.*
+*Cuatro segundos más de ventaja para Pogačar sobre Santi, respecto a la crono: lo que separa la bonificación del primero de la del segundo. El Tour había empezado a moverse.*
 
 En la zona de meta de Tignes, los tres se encontraron casi al mismo tiempo. Las cámaras los rodearon. Los periodistas empujaban.
 
@@ -244,7 +244,7 @@ Felipe Ríos, al final de la mesa, había estado escuchando con la expresión de
 
 — ¿Y el descanso mañana ayuda? — preguntó.
 
-— El descanso ayuda a todos — dijo Rusconi. — La pregunta es a quién le ayuda más. — El técnico cerró la laptop. — Mañana descansamos. El martes es el Ventoux. Y el Ventoux es donde vamos a saber algo que hoy Tignes no nos terminó de decir.
+— El descanso ayuda a todos — dijo Rusconi. — La pregunta es a quién le ayuda más. — El técnico cerró la laptop. — Mañana descansamos. El miércoles es el Ventoux. Y el Ventoux es donde vamos a saber algo que hoy Tignes no nos terminó de decir.
 
 — ¿Qué cosa?
 

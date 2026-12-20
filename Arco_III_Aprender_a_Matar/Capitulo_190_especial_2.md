@@ -28,7 +28,7 @@ Vingegaard tardó en responder — la pausa que en el podcast ya era su firma.
 
 Santi, desde el otro micrófono: — No es así.
 
-— Es un poco así — dijo Vingegaard, con la calma de quien no necesita convencer a nadie de nada—. En Luz-Ardiden me sacaste doce segundos. En el Portet me sacaste siete. No fueron ataques contra mí. Fueron ataques contra Tadej que a mí también me alcanzaron.
+— Es un poco así — dijo Vingegaard, con la calma de quien no necesita convencer a nadie de nada—. En Luz-Ardiden me sacaste cuatro segundos. En el Portet me sacaste siete. No fueron ataques contra mí. Fueron ataques contra Tadej que a mí también me alcanzaron.
 
 — Pero en el Ventoux ganaste la etapa contra los dos.
 
@@ -90,7 +90,7 @@ Al minuto treinta y nueve, Vingegaard hizo su única pregunta del episodio — m
 
 — Decime.
 
-— En la crono de Libourne — dijo Vingegaard—, hiciste 45:58. Yo hice 46:51. Casi un minuto de diferencia en treinta kilómetros. ¿Qué tenés en la crono que yo no tengo?
+— En la crono de Libourne — dijo Vingegaard—, hiciste 46:01. Yo hice 49:47. Casi cuatro minutos de diferencia en treinta kilómetros. ¿Qué tenés en la crono que yo no tengo?
 
 Santi pensó la respuesta con el mismo cuidado que había usado con Pogačar dos semanas antes.
 

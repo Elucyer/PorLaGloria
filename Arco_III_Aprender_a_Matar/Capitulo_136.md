@@ -36,11 +36,11 @@ Santi lo miró.
 
 — ¿El perfil de subida al Fuji? — dijo Santi.
 
-— El segmento que usa el recorrido olímpico — dijo Patricia — comienza en Subashiri, en la falda oriental del volcán. Son aproximadamente 28 kilómetros de ascenso. Pendiente media del 5,6%. Los últimos diez kilómetros al 7,5%, con rampas que llegan al 9% en el tramo final antes de la entrada al Fuji Speedway.
+— El segmento que usa el recorrido olímpico — dijo Patricia — comienza en Subashiri, en la falda oriental del volcán. Son trece kilómetros y medio de ascenso. Pendiente media del 8,2%. Los últimos tres kilómetros al diez, con rampas que llegan al once en el tramo final antes de la entrada al Fuji Speedway.
 
 Santi lo observó.
 
-El Monte Fuji — 3.776 metros de altitud total, pero el recorrido no llegaba a la cima. La llegada era en el Fuji International Speedway, a 1.200 metros de altitud. 28 kilómetros de ascenso desde los 500 metros de Subashiri hasta los 1.200 del Speedway: 700 metros de desnivel positivo en el último segmento, después de 206 kilómetros de carrera.
+El Monte Fuji — 3.776 metros de altitud total, pero el recorrido no llegaba a la cima. La llegada era en el Fuji International Speedway, a 1.200 metros de altitud. Trece kilómetros y medio de ascenso: más de mil metros de desnivel positivo en el último segmento, después de 220 kilómetros de carrera.
 
 — ¿Los circuitos antes del Fuji? — dijo Santi.
 
@@ -148,7 +148,7 @@ El Monte Fuji en 284 días.
 
 *Escribió:*
 
-*Tokyo 2021. Ruta. 24 de julio. 234 km. Fuji Speedway a 1.200 msnm. 28 km de subida al Fuji — 5,6% media, 7,5% últimos 10 km.*
+*Tokyo 2021. Ruta. 24 de julio. 234 km. Fuji Speedway a 1.200 msnm. 13,6 km de subida al Fuji — 8,2% media, 10% los últimos 3 km.*
 
 *Debajo, una lista:*
 

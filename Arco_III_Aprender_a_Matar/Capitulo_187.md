@@ -122,7 +122,7 @@ Y entonces Roglic atacó.
 
 ---
 
-El ataque de Roglic en el pie del Muro era el ataque de un hombre que había perdido demasiadas veces por esperar. El esloveno del Jumbo-Visma — que en el Tour 2020 había perdido el maillot amarillo a falta de una etapa cuando lideraba por cincuenta y seis segundos, que en el Tour 2021 había terminado tercero detrás de Pogačar y Santi, que en la Vuelta 2021 había ganado por decimocuarto segundos al último día — atacó en el Muro con la energía del corredor que ha decidido que esperar es más caro que arriesgarse.
+El ataque de Roglic en el pie del Muro era el ataque de un hombre que había perdido demasiadas veces por esperar. El esloveno del Jumbo-Visma — que en el Giro 2019 había terminado tercero, que en el Tour 2021 se había ido a casa en la primera semana, por una caída, sin llegar a ver una montaña — atacó en el Muro con la energía del corredor que ha decidido que esperar es más caro que arriesgarse.
 
 Vingegaard respondió en dos segundos.
 
@@ -186,7 +186,7 @@ A cuarenta y tres kilómetros de la meta de Como.
 
 Ferretti, por la radio:
 
-— Bien. Roglic no viene. Vingegaard está con vosotros. — Pausa. — El Civiglio en dieciséis kilómetros. Llegás al Civiglio con los dos, ahí vemos.
+— Bien. Roglic no viene. Vingegaard está con vosotros. — Pausa. — El Civiglio en veinticinco kilómetros. Llegás al Civiglio con los dos, ahí vemos.
 
 — Entendido.
 
@@ -200,7 +200,7 @@ Ferretti no preguntó más.
 
 ---
 
-*Los dieciséis kilómetros entre la base del Sormano y el pie del Civiglio los corrieron los tres juntos, sin que ninguno tomara el frente de manera sostenida. Era el tiempo de la carretera que servía para recuperar — no recuperar de verdad, porque en el kilómetro ciento noventa de Il Lombardia no existía recuperar de verdad, sino recuperar lo suficiente como para llegar al Civiglio con algo todavía disponible.*
+*Los veinticinco kilómetros entre la base del Sormano y el pie del Civiglio los corrieron los tres juntos, sin que ninguno tomara el frente de manera sostenida. Era el tiempo de la carretera que servía para recuperar — no recuperar de verdad, porque en el kilómetro ciento noventa de Il Lombardia no existía recuperar de verdad, sino recuperar lo suficiente como para llegar al Civiglio con algo todavía disponible.*
 
 *Pogačar bebió. Santi comió el último gel. Vingegaard no hizo ninguna de las dos cosas — el danés que en ese otoño de 2021 había aprendido a gestionar sus últimas reservas de una manera que en los años siguientes le daría un resultado diferente, pero que ese octubre todavía no había encontrado del todo.*
 

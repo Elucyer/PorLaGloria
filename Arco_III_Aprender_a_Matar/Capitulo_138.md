@@ -8,7 +8,7 @@ Santi salió de Laureles a las seis y media de la mañana, en su Jeep Wrangler n
 
 No le pidió el carro a Duarte. No le pidió que lo llevara. Este viaje lo quería hacer solo — el mismo trayecto que de niño hacía con Hernando los domingos, pero ahora con las manos en el timón de un carro que era suyo, comprado con el dinero de un Tour que había ganado un muchacho de San José de la Montaña.
 
-La Autopista Norte primero, después la carretera hacia Don Matías, después la vía estrecha que serpenteaba hacia el municipio a través de las fincas cafeteras y los eucaliptos de la cordillera central.
+La Autopista Norte primero, después la carretera hacia Don Matías, después la vía estrecha que serpenteaba hacia el municipio a través de las fincas lecheras y los eucaliptos de la cordillera central.
 
 Dos horas largas.
 
@@ -30,7 +30,7 @@ El parque principal del municipio — la iglesia de piedra con el campanario, la
 
 Estacionó el Jeep frente al almacén de don Elías.
 
-El frío de los 2.100 metros — el frío seco de la cordillera central que en Medellín en octubre no existía y que en San José de la Montaña era el de siempre, el del amanecer y el de la tarde cuando las nubes bajaban desde el Cerro La Vieja.
+El frío de los 2.500 metros — el frío seco de la cordillera central que en Medellín en octubre no existía y que en San José de la Montaña era el de siempre, el del amanecer y el de la tarde cuando las nubes bajaban desde el Cerro La Vieja.
 
 Se puso la mascarilla. Bajó.
 
@@ -64,7 +64,7 @@ Rodrigo estaba de espaldas, subido en una escalera pequeña, acomodando cajas en
 
 Rodrigo se volteó.
 
-Veintiún años. Más fornido de lo que Santi recordaba — los brazos y la espalda de alguien que llevaba dos años cargando bultos de cemento y rollos de alambre y láminas de zinc, no el cuerpo flaco del adolescente que Santi había dejado en 2016. Barba de varios días. La cara igual. Los ojos iguales. La sonrisa lenta de siempre, la que tardaba un segundo en llegar pero cuando llegaba se quedaba.
+Veintiún años. Más fornido de lo que Santi recordaba — los brazos y la espalda de alguien que llevaba dos años cargando bultos de cemento y rollos de alambre y láminas de zinc, no el cuerpo flaco del adolescente que Santi recordaba de los dieciséis. Barba de varios días. La cara igual. Los ojos iguales. La sonrisa lenta de siempre, la que tardaba un segundo en llegar pero cuando llegaba se quedaba.
 
 — No jodás — dijo Rodrigo.
 
@@ -72,7 +72,7 @@ Bajó de la escalera de dos saltos, cruzó el local y lo abrazó —sin protocol
 
 — Hermano — dijo Santi.
 
-Se quedaron así un momento, en medio de la ferretería, entre los estantes de tornillos y las correas colgadas, dos hombres de veintiún años que se conocían desde que tenían siete y que habían aprendido, cada uno por su lado, lo que cuesta seguir adelante cuando el cuerpo decide no cooperar.
+Se quedaron así un momento, en medio de la ferretería, entre los estantes de tornillos y las correas colgadas, dos hombres de veinte y veintiún años que se conocían desde que tenían siete y que habían aprendido, cada uno por su lado, lo que cuesta seguir adelante cuando el cuerpo decide no cooperar.
 
 — Te vi por la tele — dijo Rodrigo, separándose. — Toda la familia. Mi papá lloró. No se lo digás que te lo conté.
 
@@ -98,7 +98,7 @@ La sala tenía los mismos muebles de siempre. El sofá de cuero marrón, la mesa
 
 En la pared, fotografías.
 
-Las dos bicicletas apoyadas contra el muro de la casa de la abuela, verano de 2010. Los dos en el kiosco de doña Petra con la gaseosa Postobón, una foto que algún adulto les había tomado sin que ellos se dieran cuenta. Y una más grande, en el centro: los dos en la salida del Alto de Minas, 2015 — Santi con dieciséis años, Rodrigo con el maillot del club de ciclismo de San José, los dos con la bicicleta y la expresión del que lleva cuatro horas de subida y todavía tiene el cuerpo encendido.
+Las dos bicicletas apoyadas contra el muro de la casa de la abuela, verano de 2010. Los dos en el kiosco de doña Petra con la gaseosa Postobón, una foto que algún adulto les había tomado sin que ellos se dieran cuenta. Y una más grande, en el centro: los dos en la salida del Alto de Minas, 2015 — Santi con quince años, Rodrigo con el maillot del club de ciclismo de San José, los dos con la bicicleta y la expresión del que lleva cuatro horas de subida y todavía tiene el cuerpo encendido.
 
 — Esa me la tomó tu papá — dijo Rodrigo. — La tengo ampliada hace años.
 
@@ -162,7 +162,7 @@ Era verdad. En el Mundial de Yorkshire de 2019, antes del maillot arcoíris, hab
 
 — Ya quedó dicho.
 
-Afuera, el viento en los eucaliptos de la calle. Un perro ladrando dos cuadras más allá, después otro, después nada. El bus de las doce pasó frente al parque y el motor diésel quedó vibrando un segundo en el vidrio de la ventana — el sonido de los 2.100 metros que en el balcón de Laureles no existía.
+Afuera, el viento en los eucaliptos de la calle. Un perro ladrando dos cuadras más allá, después otro, después nada. El bus de las doce pasó frente al parque y el motor diésel quedó vibrando un segundo en el vidrio de la ventana — el sonido de los 2.500 metros que en el balcón de Laureles no existía.
 
 — ¿Cómo está Hernando? — dijo Rodrigo.
 
@@ -190,9 +190,9 @@ Era la frase que nadie más le había dicho exactamente así — ni Ferretti, ni
 
 Después del almuerzo —el sancocho de gallina con yuca y plátano, el arroz con hogao, la arepa de chócolo— salieron al corredor de la casa.
 
-Desde ahí se veía el Alto de Minas, en la ladera opuesta: la carretera subiendo entre los cafetales, la cinta gris del asfalto perdiéndose donde la vegetación ya no dejaba ver más.
+Desde ahí se veía la carretera del alto, en la ladera opuesta: el asfalto subiendo entre los potreros, la cinta gris del asfalto perdiéndose donde la vegetación ya no dejaba ver más.
 
-— ¿Lo subiste? — dijo Rodrigo.
+— ¿Y el Minas? ¿Lo subiste? — dijo Rodrigo.
 
 — La semana pasada.
 
@@ -248,7 +248,7 @@ Santi subió al Jeep. Bajó el vidrio.
 
 Arrancó hacia Medellín a las cuatro y diez.
 
-Tomó la misma carretera de la mañana, en sentido contrario — la ceiba del kilómetro cuarenta y seis, los cafetales, las curvas que conocía de memoria desde que tenía ocho años.
+Tomó la misma carretera de la mañana, en sentido contrario — la ceiba del kilómetro cuarenta y seis, los potreros, las curvas que conocía de memoria desde que tenía ocho años.
 
 La ceiba de siempre.
 

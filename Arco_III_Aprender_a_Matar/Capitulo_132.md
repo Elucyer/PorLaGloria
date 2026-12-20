@@ -205,7 +205,7 @@ La GC final del Tour de France 2020:
 
 ---
 
-*En Laureles, a las cinco y cuatro de la tarde de Colombia.*
+*En Laureles, a las nueve y cuarenta de la mañana de Colombia.*
 
 *El narrador, con la voz que en veinte años no había usado para esto:*
 
@@ -233,7 +233,7 @@ La GC final del Tour de France 2020:
 
 *Cerró el cuaderno.*
 
-*El Valle de Aburrá abajo. La ciudad que en la tarde del 19 de septiembre de 2020 era la ciudad de siempre — el bus, el taxi, el motor de la moto — excepto que en el apartamento del cuarto piso de Laureles había dos personas en el balcón que no podían decir nada porque lo que acababa de pasar no tenía palabras que lo alcanzaran.*
+*El Valle de Aburrá abajo. La ciudad que en la mañana del 19 de septiembre de 2020 era la ciudad de siempre — el bus, el taxi, el motor de la moto — excepto que en el apartamento del cuarto piso de Laureles había dos personas en el balcón que no podían decir nada porque lo que acababa de pasar no tenía palabras que lo alcanzaran.*
 
 *Carmen le puso la mano encima del cuaderno.*
 
@@ -257,7 +257,7 @@ La misma del Stelvio. La misma del podio de Roma del primer Giro, del podio de V
 
 Pero esta vez:
 
-El padre en Laureles, remisión completa, la bicicleta nueva, el balcón con el parque abajo, el café de las tardes.
+El padre en Laureles, remisión completa, el balcón con el parque abajo, el café de las tardes.
 
 El hijo en La Planche des Belles Filles con el maillot amarillo del Tour de France.
 

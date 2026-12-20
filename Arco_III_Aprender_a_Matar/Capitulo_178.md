@@ -173,13 +173,13 @@ Fue suficiente para la zona de prensa. Santi saludó y se fue hacia el autobús 
 
 La cena esa noche fue diferente a la de después del Ventoux. No porque la victoria fuera más importante — un segundo en la E11 y un primero en la E15 eran resultados distintos pero no cualitativamente opuestos — sino porque la victoria de Andorra había confirmado algo que el equipo necesitaba confirmar: que Santi podía ganar etapas en este Tour. Que el nivel estaba ahí.
 
-— Ocho segundos — dijo Ferretti, en la cena. — Quedan tres semanas de diferencia de crono que recuperar. El Portet es donde tenemos que atacar de verdad.
+— Ocho segundos — dijo Ferretti, en la cena. — Quedan veintiséis. El Portet es donde tenemos que atacar de verdad.
 
 — ¿Cuántos segundos querés del Portet? — preguntó Colombo.
 
 Ferretti miró a Rusconi.
 
-— Si consigue soltar a Pogačar en el Portet — dijo Rusconi — hablamos de más de quince segundos. Potencialmente veinte. Eso lo pondría por delante de Pogačar antes de Luz-Ardiden.
+— Si consigue soltar a Pogačar en el Portet — dijo Rusconi — hablamos de más de quince segundos. Potencialmente veinte. Con la bonificación, eso lo pondría por delante de Pogačar antes de Luz-Ardiden.
 
 — ¿Y de Vingegaard?
 
@@ -191,17 +191,19 @@ Felipe Ríos, desde el extremo de la mesa, habló por primera vez en la cena:
 
 — ¿Cuánto falta para el Portet?
 
-— Tres días — dijo Santi, sin levantar la vista. — La E16 es de transición. Mañana es el descanso. El Portet es el jueves.
+— Tres días — dijo Santi, sin levantar la vista. — Mañana, el descanso. La E16 es de transición. El Portet es el miércoles.
 
 Felipe asintió, y volvió a su pasta.
 
 ---
 
-La E16, al día siguiente, fue exactamente lo que el perfil prometía: una etapa de descenso y transición desde Andorra hasta Saint-Gaudens, en los Pirineos centrales. Mohorič ganó desde la escapada, con ciento y tantos kilómetros de soledad en el grupo delantero, el esloveno que tenía la costumbre específica de aparecer en las etapas de transición para hacer lo que los líderes no podían hacer ese día.
+El lunes, en Andorra, Santi no entrenó. Rusconi había prescrito descanso completo — el segundo día de descanso era siempre más importante para la recuperación que el primero, porque el cuerpo llegaba a él con más carrera encima.
+
+La E16, el martes, fue exactamente lo que el perfil prometía: una etapa de descenso y transición desde Andorra hasta Saint-Gaudens, en los Pirineos centrales. Mohorič ganó desde la escapada, con ciento y tantos kilómetros de soledad en el grupo delantero, el esloveno que tenía la costumbre específica de aparecer en las etapas de transición para hacer lo que los líderes no podían hacer ese día.
 
 Los favoritos llegaron en pelotón.
 
-El descanso dos fue en Saint-Gaudens — un pueblo del Comminges, al pie de los Pirineos, con el perfil de las montañas visible desde cualquier punto del centro histórico, incluyendo desde la terraza del hotel donde el MercadoLibre-FCV hizo su segunda reunión técnica del Tour.
+Esa noche durmieron en Saint-Gaudens — un pueblo del Comminges, al pie de los Pirineos, con el perfil de las montañas visible desde cualquier punto del centro histórico, incluyendo desde la terraza del hotel donde el MercadoLibre-FCV hizo su segunda reunión técnica del Tour.
 
 La reunión fue más breve que la del primer descanso.
 
@@ -225,9 +227,7 @@ Santi asintió.
 
 ---
 
-Esa tarde, en el descanso dos, Santi no entrenó. Rusconi había prescrito descanso completo — el segundo día de descanso era siempre más importante para la recuperación que el primero, porque el cuerpo llegaba a él con dos días más de carrera encima.
-
-Durmió dos horas por la tarde. Comió a las siete. Llamó a Hernando a las nueve.
+Santi comió con el equipo, subió a la habitación y llamó a Hernando a las nueve.
 
 — Mañana — dijo Hernando, sin preámbulo.
 

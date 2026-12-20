@@ -80,7 +80,7 @@ El esloveno caminó los tres metros.
 
 Le puso la mano en el hombro.
 
-No la palmada del rival que felicita — la presión del corredor que en el otro reconoce algo que aprecia con la misma honestidad con que había reconocido en el podcast de noviembre que Santi era el corredor que le hacía tener más miedo de perder.
+No la palmada del rival que felicita — la presión del corredor que en el otro reconoce algo que aprecia con la misma honestidad con que había reconocido en el podcast de junio que Santi era el corredor que le hacía tener más miedo de perder.
 
 Antes de hablar, apretó los labios un segundo — el gesto que Santi ya conocía de las zonas mixtas y de las cámaras del pelotón, el de Pogačar buscando la palabra exacta en un idioma que no era el suyo antes de decir algo que de verdad pensaba.
 
@@ -128,7 +128,7 @@ Con la cara pintada amarillo y azul.
 
 Santi se acercó a la barrera.
 
-Julián estaba llorando — no el llanto del dramatismo, las lágrimas del hombre de treinta años que ha seguido desde San José de la Montaña la carrera de su amigo durante doce años y que en el boulevard de Liège en el domingo de abril con la cara pintada ha visto el sprint final en la pantalla y ha esperado cuarenta y tres segundos de foto finish y ha escuchado el nombre de su amigo en el speaker de la organización.
+Julián estaba llorando — no el llanto del dramatismo, las lágrimas del hombre de veintiún años que ha seguido desde San José de la Montaña la carrera de su amigo durante doce años y que en el boulevard de Liège en el domingo de abril con la cara pintada ha visto el sprint final en la pantalla y ha esperado cuarenta y tres segundos de foto finish y ha escuchado el nombre de su amigo en el speaker de la organización.
 
 No dijo nada.
 
@@ -236,15 +236,15 @@ No durmió — no había energía para dormir, el cuerpo en el estado de la fati
 
 Rusconi llamó desde Ginebra.
 
-— El CdA — dijo Rusconi antes de saludar, antes de decir nada sobre el resultado. — El CdA en la crono de San Benedetto del Tronto fue 0,220. El objetivo para el Tour es 0,218. Dos centésimas. — Pausa. — Dos centésimas en veinte semanas.
+— El CdA — dijo Rusconi antes de saludar, antes de decir nada sobre el resultado. — El CdA en la crono de San Benedetto del Tronto fue 0,220. El objetivo para el Tour es 0,218. Dos milésimas. — Pausa. — Dos milésimas en nueve semanas.
 
 Santi lo escuchó.
 
 El técnico que en el día de la victoria del Lieja hablaba del CdA — la razón por la que Rusconi era el técnico correcto para ese corredor: porque sabía que la victoria del Lieja era la victoria del Lieja y que el Tour era el Tour y que los dos existían en el mismo continuum pero que confundirlos era el error que los equipos sin disciplina cometían.
 
-— Dos centésimas — dijo Santi.
+— Dos milésimas — dijo Santi.
 
-— Dos centésimas en veinte semanas es lo que necesitás para que el Tour no se decida en la crono de Rocamadour.
+— Dos milésimas en nueve semanas es lo que necesitás para que el Tour no se decida en la crono de Saint-Émilion.
 
 — Entendido.
 
@@ -260,15 +260,15 @@ Santi dejó el teléfono en el asiento.
 
 El autobús del equipo con el ruido de Liège afuera — los aficionados que todavía en la tarde de domingo seguían en el boulevard, la ciudad que en el día del Lieja era la ciudad de la carrera.
 
-Veinte semanas.
+Nueve semanas.
 
 El Tour de France.
 
 Pogačar.
 
-El mismo Pogačar que en el boulevard le había dicho *bien jugado* y que en veinte semanas iba a estar en la misma carretera con el mismo motor y con el mismo combustible de no querer perder.
+El mismo Pogačar que en el boulevard le había dicho *bien jugado* y que en nueve semanas iba a estar en la misma carretera con el mismo motor y con el mismo combustible de no querer perder.
 
-Lo que hoy había sido el Lieja en veinte semanas iba a ser el Tour.
+Lo que hoy había sido el Lieja en nueve semanas iba a ser el Tour.
 
 Y el Tour era tres semanas.
 
@@ -296,7 +296,7 @@ Santi en el primero — el escalón del centro, el más alto.
 
 Pogačar en el segundo — el esloveno que había subido al escalón con la naturalidad del corredor que no necesita fingir que el segundo escalón le parece bien porque en su sistema de valores el segundo escalón era exactamente lo que era: el segundo escalón, el lugar del corredor que ha llegado segundo en la carrera más larga de las Ardenas, el lugar desde donde va a analizar lo que pasó y va a preparar lo que viene.
 
-Alaphilippe en el tercero — el francés del maillot arcoíris que había llegado tercero a diecinueve segundos, con la elegancia del corredor que en el podio del Lieja aparece como el tercero del podio de la misma manera que en los anteriores había aparecido como el primero o como el segundo — el corredor de las Ardenas que en las Ardenas siempre estaba.
+Alaphilippe en el tercero — el francés que había llegado tercero a diecinueve segundos, con la elegancia del corredor que en el podio del Lieja aparece como el tercero del podio de la misma manera que en los anteriores había aparecido como el primero o como el segundo — el corredor de las Ardenas que en las Ardenas siempre estaba.
 
 El trofeo.
 
@@ -318,15 +318,15 @@ La fotografía que el fotógrafo de la organización tomó en ese momento — el
 
 Y en Medellín.
 
-En Medellín era el lunes de la mañana y los diarios de Medellín tenían portada.
+En Medellín todavía era domingo por la mañana y los diarios ya estaban cambiando la portada del lunes.
 
 ---
 
-*En Laureles, en la tarde del domingo de abril.*
+*En Laureles, en la mañana del domingo de abril.*
 
-*La hora de Colombia: las once y media de la mañana.*
+*La hora de Colombia: las nueve y media de la mañana.*
 
-*El televisor del balcón prendido desde las ocho de la mañana porque en Colombia el Lieja empezaba a las ocho de la mañana y Hernando lo miraba desde las ocho aunque las primeras cinco horas fueran la carretera hacia Bastogne y la vuelta hacia Liège sin nada decisivo todavía.*
+*El televisor del balcón prendido desde antes de que amaneciera porque en Colombia el Lieja empezaba a las tres y media de la mañana y Hernando lo miraba desde el principio aunque las primeras cuatro horas fueran la carretera hacia Bastogne y la vuelta hacia Liège sin nada decisivo todavía.*
 
 *Carmen con la manguera de las matas.*
 

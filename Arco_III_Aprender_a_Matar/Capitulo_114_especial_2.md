@@ -44,7 +44,7 @@ Van Aert, desde Herentals: — *Era esto o seguir viendo Netflix.*
 
 Julián abrió con Pogačar.
 
-— Tadej, veinte años. Tercer puesto en la Vuelta 2019. ¿Qué fue lo más difícil de ese resultado?
+— Tadej, veintiún años. Tercer puesto en la Vuelta 2019. ¿Qué fue lo más difícil de ese resultado?
 
 Pogačar: — Que nadie esperaba que llegara tan lejos y yo sí lo esperaba. — Pausa. — No es arrogancia. Es que cuando te preparás para algo específico, cuando tu cuerpo dice que está listo para ese nivel, y llegás al nivel, la sorpresa no es tuya. La sorpresa es de los demás.
 
@@ -74,13 +74,13 @@ Nadie dijo nada durante un par de segundos. Se oía, de fondo, el zumbido leve d
 
 Julián: — Wout, vos sabés algo de esto.
 
-No era pregunta. Era la introducción a lo que todos en el podcast sabían que iba a llegar: el Tour de France 2019, la prueba contrarreloj del cinco de julio, la caída en el descenso de la cabra a cuarenta y cuatro kilómetros por hora, la barrera de metal, la herida en el muslo que en los primeros reportes se describió como "grave" y que en los días siguientes se entendió que había estado mucho más cerca del peor escenario.
+No era pregunta. Era la introducción a lo que todos en el podcast sabían que iba a llegar: el Tour de France 2019, la prueba contrarreloj del diecinueve de julio, la caída en una curva a cuarenta y cuatro kilómetros por hora, la barrera de metal, la herida en el muslo que en los primeros reportes se describió como "grave" y que en los días siguientes se entendió que había estado mucho más cerca del peor escenario.
 
 Van Aert fue.
 
 No porque Julián lo empujara — porque el episodio era el lugar correcto para ir.
 
-— El cinco de julio de 2019 — dijo Van Aert — fue el día más largo de mi vida.
+— El diecinueve de julio de 2019 — dijo Van Aert — fue el día más largo de mi vida.
 
 No hubo pausa dramática. No hubo voz quebrada. Solo la frase.
 
@@ -377,7 +377,7 @@ Solo la bicicleta y la carretera y el frío del Alto de Minas a las cinco de la 
 
 Al ochenta y seis.
 
-Al ritmo del corredor que tiene el Tour de France en cuarenta y cuatro días y que en el Alto de Minas de junio construye lo que en agosto va a necesitar.
+Al ritmo del corredor que tiene el Tour de France en nueve semanas y que en el Alto de Minas de junio construye lo que en agosto va a necesitar.
 
 ---
 

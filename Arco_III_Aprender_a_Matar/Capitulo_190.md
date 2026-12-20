@@ -40,7 +40,7 @@ La crono. Otra vez la crono.
 
 La diapositiva mostraba un gráfico con tres curvas: CdA actual, CdA proyectado con cambios de posición, CdA proyectado con cambios de equipo.
 
-— Empecemos por posición — dijo Rusconi. — Vamos a pasar dos semanas en el túnel de viento de Montmeló en enero. No una sesión de un día — dos semanas, con sesiones diarias, ajustando la posición milímetro a milímetro. Altura del manillar, ángulo del torso, posición de los brazos, anchura de las manos en las extensiones.
+— Empecemos por posición — dijo Rusconi. — Vamos a pasar dos semanas en el túnel de viento de Sion en enero. No una sesión de un día — dos semanas, con sesiones diarias, ajustando la posición milímetro a milímetro. Altura del manillar, ángulo del torso, posición de los brazos, anchura de las manos en las extensiones.
 
 — ¿Cuánto se puede ganar con eso?
 
@@ -98,13 +98,13 @@ La reunión terminó a las seis de la tarde. Afuera, Girona tenía la luz de nov
 
 ---
 
-*El primer viaje a Tenerife fue programado para enero. El túnel de viento de Montmeló, para la segunda quincena del mismo mes. Entre los dos, el plan de base aeróbica que Rusconi había diseñado en Girona durante noviembre y diciembre — el trabajo que en el ciclismo profesional nadie ve, que no produce resultados en ninguna carrera porque no hay carreras en diciembre, pero que construye el cuerpo que en julio va a decidir si dieciséis centésimas de CdA se convierten en doce o en veinte.*
+*El primer viaje a Tenerife fue programado para enero. El túnel de viento de Sion, para la segunda quincena del mismo mes. Entre los dos, el plan de base aeróbica que Rusconi había diseñado en Girona durante noviembre y diciembre — el trabajo que en el ciclismo profesional nadie ve, que no produce resultados en ninguna carrera porque no hay carreras en diciembre, pero que construye el cuerpo que en julio va a decidir si catorce milésimas de CdA se convierten en doce o en veinte.*
 
-*Era el tipo de trabajo que Hernando entendía mejor que la mayoría de los aficionados al ciclismo, porque era el mismo tipo de trabajo — sin audiencia, sin resultado inmediato, repetido día tras día — que él mismo había hecho durante cuarenta años, primero como corredor profesional y después como hombre en remisión que subía el Alto de Minas dos kilómetros más cada temporada.*
+*Era el tipo de trabajo que Hernando entendía mejor que la mayoría de los aficionados al ciclismo, porque era el mismo tipo de trabajo — sin audiencia, sin resultado inmediato, repetido día tras día — que él mismo había hecho durante cuarenta años, primero como corredor profesional y después como hombre en remisión que subía el Alto de Minas un minuto más rápido cada mes.*
 
 ---
 
-El miércoles quince de diciembre, Hernando salió de Laureles a las seis de la mañana con la bicicleta Specialized azul marino, el mismo modelo que Santi le había regalado el año de la remisión completa, y subió hacia el Alto de Minas por la carretera que conocía de memoria desde antes de que el ciclismo fuera su vida y mucho antes de que dejara de serlo.
+El miércoles quince de diciembre, Hernando salió de Laureles a las seis de la mañana con la bicicleta Specialized azul marino, la que Santi le había regalado el año de la remisión completa, y subió hacia el Alto de Minas por la carretera que conocía de memoria desde antes de que el ciclismo fuera su vida y mucho antes de que dejara de serlo.
 
 El aire de diciembre en Antioquia tenía una claridad específica — el cielo más limpio que en otros meses del año, las montañas del oriente antioqueño visibles hasta el horizonte, el frío de la madrugada que a las seis todavía no había cedido al calor del día.
 
@@ -114,41 +114,39 @@ Al kilómetro doce, el cuerpo empezó a pedir descanso.
 
 Hernando no se detuvo. Bajó el ritmo, cambió a un piñón más suave, siguió.
 
-Al kilómetro catorce — el mismo punto donde un año antes había tenido que parar —, siguió.
+Al kilómetro dieciséis — el mismo punto donde un año antes había tenido que parar —, siguió.
 
-Al kilómetro dieciséis — el punto de la semana anterior, el que le había contado a Santi por teléfono desde Lovaina —, siguió.
+Al kilómetro veinte miró el reloj por primera vez. Siguió.
 
-Al kilómetro diecisiete, el cuerpo dijo basta.
+En la cima, el cuerpo dijo basta.
 
 Hernando se detuvo al borde de la carretera, con la bicicleta apoyada contra una cerca de alambre de púas que separaba la carretera de un potrero, y respiró durante dos minutos mirando el valle que se abría hacia el oeste.
 
-Diecisiete kilómetros.
+Una hora treinta y uno.
 
-Un kilómetro más que la semana anterior.
+Un minuto menos que la semana anterior.
 
-El Alto de Minas tenía dieciocho kilómetros completos.
-
-No llegó a la cima ese día. Pero llegó un kilómetro más lejos que nunca desde la remisión, y eso, para un hombre que dos años antes no sabía si volvería a subir una bicicleta, era suficiente.
+No bajó de la hora y media ese día. Pero subió más rápido que nunca desde la remisión, y eso, para un hombre que dos años antes no sabía si volvería a subir a una bicicleta, era suficiente.
 
 Bajó del Alto de Minas con el sol ya alto, llegó a Laureles antes de las diez, y llamó a Santi desde la cocina con el café todavía caliente.
 
 ---
 
-— Diecisiete — dijo Hernando, sin saludo previo.
+— Una treinta y uno — dijo Hernando, sin saludo previo.
 
-— ¿Diecisiete qué?
+— ¿Una treinta y uno qué?
 
-— Kilómetros. Alto de Minas.
+— El Alto de Minas. Entero.
 
 Santi, que en ese momento estaba en Girona terminando una sesión de entrenamiento en rodillo — el invierno de base, sin carreras, el trabajo invisible que Rusconi había diseñado —, se quedó en silencio un segundo.
 
-— Un kilómetro más que la semana pasada.
+— Un minuto menos que la semana pasada.
 
-— Un kilómetro más.
+— Un minuto menos.
 
-— ¿Y el dieciocho?
+— ¿Y la hora y media?
 
-— El dieciocho lo intento la semana que viene. — Pausa. — O la que sigue. No hay prisa.
+— La hora y media la intento la semana que viene. — Pausa. — O la que sigue. No hay prisa.
 
 Santi sonrió, aunque Hernando no podía verlo.
 
@@ -156,7 +154,7 @@ Santi sonrió, aunque Hernando no podía verlo.
 
 — ¿Y tu invierno? — preguntó Hernando. — ¿Cómo va?
 
-Santi pensó en cómo resumir tres semanas de trabajo en rodillo, de sesiones con el preparador físico, de las primeras pruebas de posición que Rusconi había hecho en un túnel de viento improvisado en el gimnasio del equipo antes del viaje real a Montmeló en enero.
+Santi pensó en cómo resumir tres semanas de trabajo en rodillo, de sesiones con el preparador físico, de las primeras pruebas de posición que Rusconi había hecho en un túnel de viento improvisado en el gimnasio del equipo antes del viaje real a Sion en enero.
 
 — 0,218 — dijo finalmente.
 
@@ -186,7 +184,7 @@ Hernando procesó el número con la misma atención con que había procesado, me
 
 ---
 
-*En la habitación de Girona, esa noche, Santi sacó el cuaderno de tapas azules — el mismo que llevaba desde antes de la Strade Bianche de 2020, el que había llenado durante dos Giros, dos Tours, una Vuelta que no corrió, un Mundial, unos Juegos Olímpicos, dos Lombardias.*
+*En la habitación de Girona, esa noche, Santi sacó el cuaderno de tapas azules — el mismo que llevaba desde antes de la Strade Bianche de 2020, el que había llenado durante un Giro, dos Tours, una Vuelta a España, un Mundial, unos Juegos Olímpicos, un Lombardia.*
 
 *Fue a la última página escrita — la de Como, con la línea "Segunda vez" debajo de la fecha del Lombardia.*
 
@@ -200,9 +198,9 @@ Hernando procesó el número con la misma atención con que había procesado, me
 
 *Túnel de viento en enero. Tenerife en enero. El Tour en julio.*
 
-*Hernando subió diecisiete kilómetros del Alto de Minas hoy.*
+*Hernando subió el Alto de Minas hoy en una hora treinta y uno.*
 
-*Un kilómetro más que la semana pasada.*
+*Un minuto menos que la semana pasada.*
 
 *Dejó el bolígrafo sobre la página abierta y se quedó mirando el número un momento más antes de apagar la lámpara.*
 
@@ -210,7 +208,7 @@ Hernando procesó el número con la misma atención con que había procesado, me
 
 *No era la Navidad de Laureles. No era el olor a natilla y buñuelos que Carmen preparaba cada veinticuatro de diciembre. No era la misa de gallo con Hernando al lado, ni la pólvora en las calles del barrio, ni el partido de fútbol improvisado con los primos en la tarde del veinticinco.*
 
-*Era una habitación en Girona, un cuaderno de tapas azules, y un número que tenía que bajar ocho centésimas en seis meses.*
+*Era una habitación en Girona, un cuaderno de tapas azules, y un número que tenía que bajar ocho milésimas en seis meses.*
 
 *El invierno que cambia.*
 

@@ -118,11 +118,11 @@ Ferretti condujo el coche con Santi en el copiloto y Colombo atrás. Doscientos 
 
 La Côte de la Redoute primero — el hellingen al dieciséis por ciento en los primeros doscientos metros, dos kilómetros en total. En coche: insignificante. El domingo: el punto donde en los últimos tres años la carrera se había partido definitivamente.
 
-— Aquí — dijo Colombo — es donde Pogačar va a atacar. El año pasado lo vi en el televisor del hotel de Gante. El pelotón bajó el ritmo en el tramo al doce de antes de la Redoute porque estaban en el kilómetro doscientos treinta y nadie quería gastar. Y Pogačar, en el momento en que el pelotón bajó el ritmo, aceleró. No atacó — aceleró. Diez vatios más que el pelotón. Y esos diez vatios en el kilómetro doscientos treinta de la Redoute abrieron cincuenta metros en dos kilómetros.
+— Aquí — dijo Colombo — es donde Pogačar va a atacar. El año pasado lo vi en el televisor del hotel de Gante. El pelotón bajó el ritmo en el tramo al doce de antes de la Redoute porque estaban en el kilómetro doscientos doce y nadie quería gastar. Y Pogačar, en el momento en que el pelotón bajó el ritmo, aceleró. No atacó — aceleró. Diez vatios más que el pelotón. Y esos diez vatios en el kilómetro doscientos doce de la Redoute abrieron cincuenta metros en dos kilómetros.
 
 — Porque nadie respondió — dijo Santi.
 
-— Nadie podía — dijo Colombo. — La diferencia entre no poder y no querer es a veces una sola pedalada. Y en el kilómetro doscientos treinta de la Redoute, esa pedalada la tiene que dar el que va a ganar.
+— Nadie podía — dijo Colombo. — La diferencia entre no poder y no querer es a veces una sola pedalada. Y en el kilómetro doscientos doce de la Redoute, esa pedalada la tiene que dar el que va a ganar.
 
 La Roche aux Faucons después.
 
@@ -150,7 +150,7 @@ Santi se quedó de pie en ese punto durante treinta segundos.
 
 El silencio de las Ardenas — el coche de Ferretti detrás, los pájaros en los árboles, el viento suave que venía del Ourthe que corría cincuenta metros más abajo.
 
-El domingo, ese punto iba a tener aficionados en los márgenes, el sonido de los cencerros de los belgas en los hellingen, el comentarista en el pinganillo dando los splits. Iba a ser diferente. El cuerpo iba a tener doscientos cuarenta kilómetros encima.
+El domingo, ese punto iba a tener aficionados en los márgenes, el sonido de los cencerros de los belgas en los hellingen, el comentarista en el pinganillo dando los splits. Iba a ser diferente. El cuerpo iba a tener doscientos treinta kilómetros encima.
 
 Pero la curva iba a ser la misma.
 
@@ -196,9 +196,9 @@ El viernes fue para la bicicleta de crono.
 
 Santi subió el Rocacorba — la subida de entrenamiento de Girona que en cinco años de vivir en la ciudad había subido más veces que cualquier otro puerto en el mundo. El Rocacorba en posición de crono: los bloques de diez minutos con el codo en el ángulo del túnel de Sion, el sensor de Rusconi transmitiendo el CdA en tiempo real al portátil.
 
-0,220. Dos centésimas de lo que necesitaba.
+0,220. Dos milésimas de lo que necesitaba.
 
-Dos centésimas que al Tour de France quedaban cuatro meses.
+Dos milésimas, y nueve semanas para el Tour de France.
 
 El sábado fue descanso.
 
@@ -216,7 +216,7 @@ Santi lo bebió.
 
 Pensó en Pogačar.
 
-No en la táctica — en la carrera de noviembre, en el podcast con Julián. Lo que el esloveno había dicho — la frase que Julián había publicado en el transcripto, la que el diario Sport había resaltado en la portada del lunes siguiente: *Santi es el corredor que me hace tener más miedo de perder. Y cuando tengo miedo de perder, corro mejor.*
+No en la táctica — en la conversación de junio, en el podcast con Julián. Lo que el esloveno había dicho — la frase que Julián había publicado en el transcripto, la que el diario Sport había resaltado en la portada del lunes siguiente: *Santi es el corredor que me hace tener más miedo de perder. Y cuando tengo miedo de perder, corro mejor.*
 
 La frase de un corredor que no admitía el miedo como debilidad sino como combustible. Pogačar la había dicho sin la pausa de quien mide el efecto de sus palabras — apretando los labios un segundo antes de soltar la frase larga en inglés, como hacía siempre que buscaba la palabra exacta, y después diciéndola entera, sin editarse.
 

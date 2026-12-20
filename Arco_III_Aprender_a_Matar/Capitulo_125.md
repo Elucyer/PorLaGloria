@@ -191,9 +191,9 @@ El último kilómetro del Grand Colombier.
 
 Santi atacó de nuevo en el kilómetro dieciséis y ocho.
 
-Las doce pedaladas finales — el movimiento que en el cuaderno no tenía número sino instinto. Pogačar respondió en 2,8 segundos — más lento que el 2,4, el cuerpo que en los últimos metros del Grand Colombier daba lo que quedaba. Roglič ya no respondió — estabilizado a quince metros detrás del grupo de dos.
+Las doce pedaladas finales — el movimiento que en el cuaderno no tenía número sino instinto. Pogačar respondió en 2,8 segundos — más lento que el 2,4, el cuerpo que en los últimos metros del Grand Colombier daba lo que quedaba — y esta vez no volvió a la rueda: se quedó clavado en la última rampa. Roglič ya no respondió, unos metros detrás de su compatriota.
 
-En la cima del Grand Colombier: Santi primero. Pogačar segundo, a seis segundos. Roglič tercero, a veintinueve segundos del primero.
+En la cima del Grand Colombier: Santi primero. Pogačar segundo, a veintiséis segundos. Roglič tercero, a veintinueve segundos del primero.
 
 La segunda victoria de etapa de Santi en el Tour 2020.
 
@@ -202,14 +202,14 @@ El primer rompimiento real de los Alpes — no Roglič cediendo el Tour, sino Sa
 La GC al final de la decimoquinta etapa:
 - Santi: líder. **Maillot amarillo.**
 - Roglič: a 37 segundos.
-- Pogačar: a 52 segundos.
+- Pogačar: a 1 minuto y 12 segundos.
 - Richie Porte (Trek): a 2 minutos y 18 segundos.
 
 ---
 
-*En Laureles, a las cuatro y doce de la tarde de Colombia.*
+*En Laureles, a las diez y doce de la mañana de Colombia.*
 
-*El narrador: "¡El Grand Colombier! Señores, Santi Reyes gana el Grand Colombier — su segunda victoria de etapa en este Tour. Pogačar segundo, a seis. Roglič tercero, a veintinueve. La GC: Santi treinta y siete segundos sobre Roglič, cincuenta y dos sobre Pogačar. El líder del Tour de France 2020 tiene el maillot amarillo y acaba de ganar la etapa más dura de los Alpes. Faltan el Villard-de-Lans y el Col de la Loze, señores."*
+*El narrador: "¡El Grand Colombier! Señores, Santi Reyes gana el Grand Colombier — su segunda victoria de etapa en este Tour. Pogačar segundo, a veintiséis. Roglič tercero, a veintinueve. La GC: Santi treinta y siete segundos sobre Roglič, un minuto doce sobre Pogačar. El líder del Tour de France 2020 tiene el maillot amarillo y acaba de ganar la etapa más dura de los Alpes. Faltan el Villard-de-Lans y el Col de la Loze, señores."*
 
 *Hernando tenía el cuaderno abierto.*
 
@@ -217,9 +217,9 @@ La GC al final de la decimoquinta etapa:
 
 *Km 16,5: ataque Santi. Roglič: 4,1 → cede. Pogačar: 2,4. Km 16,8: segundo ataque. Pogačar: 2,8.*
 
-*Santi 1.º. Pogačar 2.º +6". Roglič 3.º +29".*
+*Santi 1.º. Pogačar 2.º +26". Roglič 3.º +29".*
 
-*GC: Santi +37" sobre Roglič, +52" sobre Pogačar.*
+*GC: Santi +37" sobre Roglič, +1:12 sobre Pogačar.*
 
 *Y debajo, con el lápiz:*
 

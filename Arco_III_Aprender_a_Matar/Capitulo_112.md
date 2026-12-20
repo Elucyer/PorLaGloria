@@ -22,7 +22,7 @@ Julián se lo dijo a Santi en la llamada de preparación, la noche antes de la g
 
 Santi: — El que ganó Froome.
 
-Julián: — El que Nairo debería haber ganado según todos los análisis de ese año. El Tour donde Nairo fue segundo a cuarenta y tres segundos y donde durante veinte años la pregunta que nadie le ha hecho directamente es qué pasó.
+Julián: — El que Nairo debería haber ganado según todos los análisis de ese año. El Tour donde Nairo fue segundo a cuatro minutos y veinte segundos, y la pregunta que en siete años nadie le ha hecho directamente es qué pasó.
 
 Santi: — ¿Y él lo quiere hablar?
 

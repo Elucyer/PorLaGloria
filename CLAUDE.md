@@ -60,7 +60,7 @@ Este repositorio no contiene código — es una novela en proceso de escritura. 
 ## Personajes principales
 
 - **Santiago "Santi" Reyes Cardona** — Protagonista. Nacido 14/02/2000, San José de la Montaña. Reservado, feroz, leal. Nunca dice más de lo necesario.
-- **Hernando Reyes** — El padre. Exgregario. Entra en la UCI en el Arco II (Giro 2019, víspera del Stelvio) y **sobrevive**; remisión completa en noviembre de 2020. Vivo y presente en toda la novela, con su cuaderno.
+- **Hernando Reyes** — El padre. Exgregario. Entra en la UCI en el Arco II (Giro 2019, víspera del Stelvio) y **sobrevive**; remisión completa en mayo de 2020 (confirmada en noviembre). Vivo y presente en toda la novela, con su cuaderno.
 - **Mariana Castañeda** — La fotógrafa bogotana. Entra en el Arco III (nov. 2022). No sabe de ciclismo — eso es exactamente lo que Santi necesita.
 - **Maurizio Ferretti** — Director deportivo italiano. Figura paterna real. **No muere en el Arco V** (plan viejo descartado).
 

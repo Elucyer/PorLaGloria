@@ -223,11 +223,11 @@ Solo en el sentido del corredor que no tiene a nadie en su rueda, que mira solo 
 
 Cruzó la línea con los brazos sin abrir. No fue un gesto deliberado — fue la consecuencia de un cuerpo que había gastado todo y que en los últimos metros no tenía nada que destinar a la celebración.
 
-Detrás, a doce segundos, Vincegaard. Detrás de Vingegaard, a otros cinco, Pogačar.
+Detrás, a cuatro segundos, Vingegaard. Detrás de Vingegaard, a otros dos, Pogačar. Con las bonificaciones de meta, doce segundos más sobre el esloveno.
 
 La clasificación general después de la E18:
 
-Santi líder. Pogačar a quince segundos. Vingegaard a veintisiete segundos.
+Santi líder. Pogačar a quince segundos. Vingegaard a treinta.
 
 *Lo que ese número significaba: que Santi llegaba a la crono de Libourne con quince segundos de ventaja sobre Pogačar. El mismo margen que, la noche anterior, había identificado como el mínimo para que el Tour todavía fuera posible.*
 
@@ -271,9 +271,9 @@ Pogačar fue el primero en hablar, antes de que nadie le preguntara. No esperó 
 
 — Reyes fue mejor hoy. Punto. — Pausa. — La crono no está perdida para mí. Pero Reyes fue mejor hoy, y no tengo ningún problema en decirlo así, en esta mesa, frente a todos.
 
-Vingegaard esperó su turno mirando la mesa, no a la cámara, los dedos quietos sobre la botella de agua que no había abierto. Cuando llegó la pregunta —¿cómo digería los nueve metros que Santi le había sacado en la subida final— se tomó el mismo tiempo de siempre antes de hablar, el tiempo que en danés habría sido normal y que en esa sala, frente a cuarenta micrófonos, se sentía como un cálculo.
+Vingegaard esperó su turno mirando la mesa, no a la cámara, los dedos quietos sobre la botella de agua que no había abierto. Cuando llegó la pregunta —¿cómo digería la ventaja que Santi le había sacado en la subida final— se tomó el mismo tiempo de siempre antes de hablar, el tiempo que en danés habría sido normal y que en esa sala, frente a cuarenta micrófonos, se sentía como un cálculo.
 
-— Estoy a veintisiete segundos. La crono puede hacer mucho. Sigo en el Tour.
+— Estoy a treinta segundos. La crono puede hacer mucho. Sigo en el Tour.
 
 Santi, preguntado si creía que podía ganar el Tour:
 
@@ -361,17 +361,17 @@ Santi buscó en la memoria.
 
 — Y llegué.
 
-— Y llegaste — repitió Hernando. — Con quince segundos de ventaja, en la víspera de la crono más importante de tu carrera. — Pausa. — Eso no es suerte. Es cuatro años de trabajo.
+— Y llegaste — repitió Hernando. — Con quince segundos de ventaja, a dos días de la crono más importante de tu carrera. — Pausa. — Eso no es suerte. Es cuatro años de trabajo.
 
-— Y mañana la crono.
+— Y pasado mañana la crono.
 
-— Y mañana la crono — confirmó Hernando. — Y yo voy a estar mirando desde acá. Como siempre.
+— Y pasado mañana la crono — confirmó Hernando. — Y yo voy a estar mirando. Como siempre.
 
 — Como siempre.
 
 La llamada terminó.
 
-Santi se quedó en la habitación del hotel de Pau, con las luces apagadas y la ventana entreabierta hacia la noche pirenaica de julio. La crono era pasado mañana — mañana era la E19, una etapa de transición, otro día de gestión y espera.
+Santi se quedó en la habitación del hotel de Pau, con las luces apagadas y la ventana entreabierta hacia la noche pirenaica de julio. Antes de la crono estaba todavía la E19, una etapa de transición, otro día de gestión y espera.
 
 Se quedó escuchando el aire que entraba por la ventana, más frío de lo que había sido en Saint-Lary-Soulan, con un olor distinto — menos montaña, más valle, el anuncio de que los Pirineos empezaban a quedar atrás. Las piernas, debajo de las sábanas, todavía latían con un pulso propio, ajeno a la voluntad, el eco de los últimos cuatro kilómetros repitiéndose en los músculos como una canción que el cuerpo no podía dejar de tararear.
 

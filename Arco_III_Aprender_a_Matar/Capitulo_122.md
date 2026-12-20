@@ -143,7 +143,7 @@ Hirschi a cuatro minutos y once segundos.
 
 ---
 
-*En Laureles, a las dos y veinte de la tarde de Colombia.*
+*En Laureles, a las nueve y veinte de la mañana de Colombia.*
 
 *El narrador: "Señores, entramos en la Marie-Blanque. Siete kilómetros y siete décimas al ocho y medio por ciento. El puerto más duro del día. Marc Hirschi todavía a más de cuatro minutos. El grupo de favoritos con los tres Corredores — Roglič, Pogačar, Santi Reyes — más Bernal, Landa, Mas, Yates, y un joven danés del Jumbo-Visma que lleva toda la tarde donde no debería estar: Jonas Vingegaard, veintitrés años, primer Tour de France. La Marie-Blanque va a decidir a quiénes les sobran cuatro minutos para cazar al suizo y a quiénes no."*
 
@@ -299,7 +299,7 @@ Pogačar tercero, a treinta y uno.
 
 ---
 
-*En Laureles, a las tres y cuarenta y dos de la tarde de Colombia.*
+*En Laureles, a las diez y doce de la mañana de Colombia.*
 
 *El narrador:*
 
@@ -323,7 +323,7 @@ El periodista de France 2:
 
 El periodista de *L'Équipe*:
 
-— Primož, cediste dieciocho segundos. ¿Cómo cambia el Tour?
+— Primož, cediste veinte segundos. ¿Cómo cambia el Tour?
 
 Roglič, con la economía de siempre, los ojos un instante en el ciclocomputador que un mecánico le había desmontado del manillar y le había puesto en la mano: — El Tour no termina en Laruns.
 
@@ -331,7 +331,7 @@ No agregó nada sobre los veinte segundos perdidos en el descenso ni sobre lo qu
 
 El periodista de *Sporza*:
 
-— Tadej, segundo en la etapa. ¿Santi Reyes es el favorito ahora?
+— Tadej, tercero en la etapa. ¿Santi Reyes es el favorito ahora?
 
 Pogačar: — Santi ganó la etapa más dura del día. Eso dice algo. — Pausa. — Pero el Tour tiene once etapas más. — Y agregó, sin que el periodista lo pidiera, con la generosidad verbal de quien prefiere reconocer al rival en voz alta antes de que se lo preguntan dos veces: — Atacó en la cima donde nadie más tenía piernas para responder. Eso no se entrena. Eso se nace con eso, o no.
 

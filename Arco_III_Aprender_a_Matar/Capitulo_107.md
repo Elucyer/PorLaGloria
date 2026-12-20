@@ -80,21 +80,21 @@ El lago seguía a la izquierda.
 
 ---
 
-El apartamento de Laureles, las tres de la tarde.
+El apartamento de Laureles, las ocho de la mañana.
 
-La diferencia en el televisor: *Reyes +1:08*. El narrador colombiano: *El campeón del mundo lleva noventa kilómetros solo. El grupo intenta reducir pero Santi Reyes no pierde ventaja. Esto, señores, es una demostración.*
+La diferencia en el televisor: *Reyes +1:08*. El narrador colombiano: *El campeón del mundo lleva veinticinco kilómetros solo. El grupo intenta reducir pero Santi Reyes no pierde ventaja. Esto, señores, es una demostración.*
 
 Hernando escribía.
 
 *km 187. Diferencia: 1:08. Grupo: Fuglsang/Valverde al frente. 12 km al Civiglio.*
 
-Llevaba dos horas en el sillón de la sala con el cuaderno sobre las rodillas. El café se había enfriado en la mesita. El cuarto ciclo de quimioterapia había terminado hacía tres semanas — el quinto empezaba en noviembre — y en las tardes donde la atención era total, el cuerpo de Hernando hacía la cosa que los cuerpos en recuperación hacen cuando la mente está en otra parte: procesar sin protestar. El dolor de espalda — el dolor residual post-tratamiento que el oncólogo llamaba *neuropatía periférica leve* — existía. Hernando lo sabía. No lo registraba como información relevante.
+Llevaba dos horas en el sillón de la sala con el cuaderno sobre las rodillas. El café se había enfriado en la mesita. El cuarto ciclo de quimioterapia había terminado hacía dos semanas — el quinto empezaba en noviembre — y en las horas donde la atención era total, el cuerpo de Hernando hacía la cosa que los cuerpos en recuperación hacen cuando la mente está en otra parte: procesar sin protestar. El dolor de espalda — el dolor residual post-tratamiento que el oncólogo llamaba *neuropatía periférica leve* — existía. Hernando lo sabía. No lo registraba como información relevante.
 
 La información relevante estaba en la pantalla.
 
 Carmen entró a la sala y se sentó en el sofá.
 
-No dijo nada. Había aprendido — en el año del Giro 2018, en el año del Giro 2019, en todos los años de las carreras grandes — que las tardes de la segunda mitad de una carrera importante eran las tardes del silencio compartido. Dos personas mirando la pantalla, la carrera que se desarrolla, el hijo que está a ocho mil kilómetros y que al mismo tiempo está exactamente ahí.
+No dijo nada. Había aprendido — en el año del Giro 2018, en el año del Giro 2019, en todos los años de las carreras grandes — que las horas de la segunda mitad de una carrera importante eran las horas del silencio compartido. Dos personas mirando la pantalla, la carrera que se desarrolla, el hijo que está a ocho mil kilómetros y que al mismo tiempo está exactamente ahí.
 
 Los tifosi en la carretera del lago en la pantalla — los que habían elegido el tramo del lago para ver la carrera, los solitarios con sus banderas y sus paraguas y sus teléfonos, los que estarían hablando durante años de la tarde en que vieron pasar al campeón del mundo solo en la carretera del lago con el jersey arcoíris.
 
@@ -146,15 +146,15 @@ La última hora de la carrera.
 
 El narrador colombiano en la transmisión: *Santi Reyes lleva ciento ochenta kilómetros al frente. Con el jersey arcoíris de campeón del mundo. En el monumento más hermoso del ciclismo. Y le falta el San Fermo.*
 
-Hernando escribió: *Cima Civiglio. +0:38 sobre Fuglsang. 21 km al final. Falta San Fermo. 3:40 pm.*
+Hernando escribió: *Cima Civiglio. +0:38 sobre Fuglsang. 21 km al final. Falta San Fermo. 3:40 pm en Como.*
 
 Los doce kilómetros entre el Civiglio y el San Fermo fueron los doce kilómetros del cálculo.
 
-El cálculo de Ferretti en el pinganillo: *Treinta y ocho sobre Fuglsang. En el descenso te va a recuperar ocho, diez. Llegás al San Fermo con treinta. Fuglsang puede subir el San Fermo en veintinueve minutos. Con treinta segundos de ventaja, si vos subís en veintisiete —*
+El cálculo de Ferretti en el pinganillo: *Treinta y ocho sobre Fuglsang. En el descenso te va a recuperar ocho, diez. Llegás al San Fermo con treinta. Fuglsang puede subir el San Fermo en once minutos y medio. Con treinta segundos de ventaja, si vos subís en once —*
 
 Rusconi habló antes de que Santi preguntara, la costumbre del que ya sabe qué número quiere el corredor.
 
-— El San Fermo te lo doy en veintisiete minutos. Veintiséis y medio si las piernas regalan algo.
+— El San Fermo te lo doy en once minutos. Diez y medio si las piernas regalan algo.
 
 — Entonces llego — dijo Santi.
 
@@ -194,7 +194,7 @@ Treinta y dos segundos en el kilómetro tres del San Fermo.
 
 *Subí a tu ritmo*, había dicho Ferretti. *No más.*
 
-El ritmo de Santi en el San Fermo a las tres y cincuenta y nueve de la tarde del doce de octubre de dos mil diecinueve era el ritmo del corredor que ha dado todo durante cinco horas y que en los últimos noventa kilómetros ha dado más. El ácido láctico en los muslos — el ardor que en los puertos del Lombardia tiene el nombre específico que los corredores italianos llaman *gambero*, el cangrejo que muerde desde adentro. Los pulmones al límite funcional. La frecuencia cardíaca en ciento setenta y tres.
+El ritmo de Santi en el San Fermo a las tres y cincuenta y nueve de la tarde del doce de octubre de dos mil diecinueve era el ritmo del corredor que ha dado todo durante cinco horas y que en los últimos ochenta kilómetros ha dado más. El ácido láctico en los muslos — el ardor que en los puertos del Lombardia tiene el nombre específico que los corredores italianos llaman *gambero*, el cangrejo que muerde desde adentro. Los pulmones al límite funcional. La frecuencia cardíaca en ciento setenta y tres.
 
 No era suficiente para sufrir.
 
@@ -202,7 +202,7 @@ Era exactamente suficiente para ganar.
 
 ---
 
-En Laureles, el narrador colombiano: *Santi Reyes en el San Fermo. Fuglsang a treinta segundos. Alaphilippe a cuarenta y cinco. El campeón del mundo puede ganar la Clásica de Lombardía. El primer colombiano en ganar el Lombardia. El primer campeón del mundo en ganar el Lombardia el mismo año de su título en —*
+En Laureles, el narrador colombiano: *Santi Reyes en el San Fermo. Fuglsang a treinta segundos. Alaphilippe a cuarenta y cinco. El campeón del mundo puede ganar la Clásica de Lombardía. El segundo colombiano en ganar el Lombardia, después de Chaves. El primer campeón del mundo en ganar el Lombardia con el arcoíris recién estrenado desde —*
 
 Hernando puso el lápiz sobre la mesita.
 
@@ -298,7 +298,7 @@ Hernando lo leyó una vez y lo cerró sin agregar nada — la primera entrada de
 
 Carmen seguía con la mano sobre su rodilla.
 
-Afuera, el parque de Laureles — la arboleda con las hojas del trópico que no caen porque en Medellín no hay otoño. El ruido de la ciudad. Las nubes de la tarde que en el Valle de Aburrá anunciaban la lluvia de las cinco.
+Afuera, el parque de Laureles — la arboleda con las hojas del trópico que no caen porque en Medellín no hay otoño. El ruido de la ciudad. Las nubes que en el Valle de Aburrá anunciaban lluvia antes del mediodía.
 
 El teléfono de Hernando vibró en la mesita.
 
@@ -336,7 +336,7 @@ Carmen le puso la mano a Hernando en el hombro.
 
 Él cerró el teléfono.
 
-Afuera empezó a llover — la lluvia de las cinco de la tarde de octubre en el Valle de Aburrá, la lluvia puntual del trópico que llega cuando dijo que iba a llegar.
+Afuera empezó a llover — la lluvia de octubre en el Valle de Aburrá, la lluvia del trópico que llega cuando dijo que iba a llegar.
 
 En Como, a ocho mil kilómetros, las hojas de octubre sobre el adoquín de la avenida del lago mojaban lentamente bajo la misma lluvia que llegaba desde el norte.
 

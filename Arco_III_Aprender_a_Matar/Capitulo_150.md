@@ -12,19 +12,19 @@ El túnel tenía capacidad para velocidades de hasta cien kilómetros por hora s
 
 Para el trabajo de posición en crono, Rusconi usaba cuarenta y cinco — la velocidad de crono en terreno llano del corredor profesional, la velocidad que los datos de las últimas tres temporadas de Santi mostraban como su velocidad de crucero en los tramos planos de las contrarrelojes.
 
-El miércoles tres de diciembre de 2020, a las nueve de la mañana, Santi entró al sótano del edificio B.
+El miércoles dos de diciembre de 2020, a las nueve de la mañana, Santi entró al sótano del edificio B.
 
 ---
 
 Rusconi llevaba cuatro semanas con los datos del Ézaro.
 
-Muros-Portosín a Mirador do Ézaro — los 33,7 kilómetros de la etapa 13 de la Vuelta a España, el 5 de noviembre de 2020. Los splits que el equipo había registrado en tiempo real y que Rusconi había descargado al portátil esa misma noche: el tiempo de Santi por cada kilómetro, la potencia, la cadencia, la velocidad, el coeficiente de resistencia aerodinámica calculado en tiempo real por el sensor del cuadro.
+Muros-Portosín a Mirador do Ézaro — los 33,7 kilómetros de la etapa 13 de la Vuelta a España, el 3 de noviembre de 2020. Los splits que el equipo había registrado en tiempo real y que Rusconi había descargado al portátil esa misma noche: el tiempo de Santi por cada kilómetro, la potencia, la cadencia, la velocidad, el coeficiente de resistencia aerodinámica calculado en tiempo real por el sensor del cuadro.
 
 Los datos del Ézaro decían lo mismo que los datos de La Planche en el Tour.
 
 Los mismos que los de la crono inicial de Niza.
 
-Los mismos que los de la CRI de Lieja del año anterior.
+Los mismos que los de la crono de Verona del año anterior.
 
 El problema de Santi en la contrarreloj no era la potencia — la potencia de Santi en los tramos de montaña era la potencia del corredor que en el Col de la Loze y en el Angliru y en el Veleta podía mantener vatios que los otros dos no podían. El problema era la posición.
 
@@ -156,7 +156,7 @@ Rusconi tecleó.
 
 Santi cerró los ojos.
 
-Veinte segundos en cuarenta kilómetros. En la crono del Tour de France 2022, que según el plan de Ferretti era en el recorrido de Rocamadour a cuarenta kilómetros — veinte segundos de diferencia respecto a Roglič o Vingegaard en el llano.
+Veinte segundos en cuarenta kilómetros. Entre las dos cronos del Tour de France 2021 había casi sesenta — veinte segundos, o más, de diferencia respecto a Roglič en el llano.
 
 Veinte segundos que en la GC de un Tour se volvían treinta porque los veinte segundos ganados en el llano liberades dos kilovatios que en la montaña posterior el corredor tiene disponibles.
 
@@ -182,7 +182,7 @@ El instrumento que en las contrarrelojes le costaba la GC — el instrumento que
 
 ---
 
-*En Laureles, el miércoles tres de diciembre.*
+*En Laureles, el miércoles dos de diciembre.*
 
 *Hernando en el balcón con el cuaderno.*
 
@@ -190,7 +190,7 @@ El instrumento que en las contrarrelojes le costaba la GC — el instrumento que
 
 *Escribió:*
 
-*3 de diciembre de 2020. Túnel de viento, Ginebra. Rusconi.*
+*2 de diciembre de 2020. Túnel de viento, Ginebra. Rusconi.*
 
 *El CdA de partida: 0,231. El objetivo al Tour: 0,218.*
 
@@ -214,14 +214,14 @@ El instrumento que en las contrarrelojes le costaba la GC — el instrumento que
 
 ---
 
-El sábado diecisiete de enero, Hernando llegó al kilómetro veintiuno.
+El sábado dieciséis de enero, Hernando llegó al kilómetro diecinueve.
 
 No envió mensaje.
 
 Esa tarde, en el balcón, abrió el cuaderno y escribió una sola línea:
 
-*17 de enero. Carretera Medellín-Bogotá. Km 21.*
+*16 de enero. Carretera Medellín-Bogotá. Km 19.*
 
-*La semana que viene: 22.*
+*La semana que viene: 20.*
 
 ---

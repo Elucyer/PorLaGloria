@@ -88,7 +88,7 @@ López a tres minutos y treinta y nueve segundos.
 
 El kilómetro uno del Col de la Loze.
 
-El 7% que en el papel era el gradiente de los puertos medios del Tour y que en el cuerpo de la séptima hora de carrera era otra cosa completamente.
+El 7% que en el papel era el gradiente de los puertos medios del Tour y que en el cuerpo de la sexta hora de carrera era otra cosa completamente.
 
 El gregario del Ineos cedió en el kilómetro dos.
 
@@ -229,7 +229,7 @@ Lo sabía.
 
 ---
 
-*En Laureles, a las tres y dieciséis de la tarde de Colombia.*
+*En Laureles, a las diez y dieciséis de la mañana de Colombia.*
 
 *El narrador:*
 
@@ -341,7 +341,7 @@ Santi no respondió.
 
 ---
 
-*En Laureles, a las tres y veintiséis de la tarde de Colombia.*
+*En Laureles, a las diez y veintiséis de la mañana de Colombia.*
 
 *El narrador había bajado la voz:*
 
@@ -413,7 +413,7 @@ Santi y Pogačar.
 
 Los dos solos.
 
-El silencio de los dos corredores que en el 10% de la séptima hora no tienen energía para las palabras. Solo el pedaleo y el gradiente y el cuerpo que en cada revolución de los pedales pregunta cuánto queda.
+El silencio de los dos corredores que en el 10% de la sexta hora no tienen energía para las palabras. Solo el pedaleo y el gradiente y el cuerpo que en cada revolución de los pedales pregunta cuánto queda.
 
 Dos coma dos kilómetros.
 
@@ -429,7 +429,7 @@ La brecha: once metros.
 
 Pogačar respondió en 4,1 segundos.
 
-El 4,1 — el número más lento de Tadej Pogačar en todo el Tour. El número que en la Marie-Blanque habría sido 1,7 y que en el kilómetro diecinueve y ocho del Col de la Loze, en la séptima hora de carrera, era 4,1.
+El 4,1 — el número más lento de Tadej Pogačar en todo el Tour. El número que en la Marie-Blanque habría sido 1,7 y que en el kilómetro diecinueve y ocho del Col de la Loze, en la sexta hora de carrera, era 4,1.
 
 Los once metros que Pogačar empezó a cerrar.
 
@@ -466,7 +466,7 @@ La GC al final de la decimoséptima etapa:
 
 ---
 
-*En Laureles, a las tres y cuarenta y ocho de la tarde de Colombia.*
+*En Laureles, a las diez y cuarenta y ocho de la mañana de Colombia.*
 
 *El narrador:*
 
@@ -600,7 +600,7 @@ Vingegaard asintió una sola vez, como si esa frase cerrara la cuenta del día, 
 
 El Col de la Loze. Tercera victoria de etapa del Tour de France. El puerto más alto del Tour 2020.
 
-Y el Tour — el Tour se decidiría en cuatro días en la crono de La Planche des Belles Filles. Un minuto y un segundo de ventaja sobre Roglič. La crono le iba a costar veinte segundos netos. Si todo salía según los modelos de Rusconi, ganaba el Tour por cuarenta y un segundos.
+Y el Tour — el Tour se decidiría en tres días en la crono de La Planche des Belles Filles. Un minuto y un segundo de ventaja sobre Roglič. La crono le iba a costar veinte segundos netos. Si todo salía según los modelos de Rusconi, ganaba el Tour por cuarenta y un segundos.
 
 Cuarenta y un segundos.
 

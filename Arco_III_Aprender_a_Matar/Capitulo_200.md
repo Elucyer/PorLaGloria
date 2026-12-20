@@ -89,7 +89,7 @@ Salcedo tomó la palabra desde la pantalla.
 
 — Menos que el año pasado —dijo Santi, sin que fuera una pregunta.
 
-— Diez por ciento menos —confirmó Salcedo—. Pero considerando que pasaste diez semanas sin competir por una fractura, que perdiste el Tour de Suiza, San Sebastián y la Vuelta completos, es un resultado mucho mejor de lo que cualquier proyección de junio hubiera anticipado. En junio, cuando hablamos por primera vez después de la cirugía, mi estimación más pesimista era de cuatro millones y medio.
+— Diez por ciento menos —confirmó Salcedo—. Pero considerando que te fracturaste la clavícula a tres semanas del Tour, que perdiste el Tour de Suiza, San Sebastián y la Vuelta completos, es un resultado mucho mejor de lo que cualquier proyección de junio hubiera anticipado. En junio, cuando hablamos por primera vez después de la cirugía, mi estimación más pesimista era de cuatro millones y medio.
 
 ---
 
@@ -129,7 +129,7 @@ Santi sonrió, sin decir nada más.
 
 — ¿Por qué? —preguntó Santi.
 
-— Porque demostraste algo que ningún contrato puede medir directamente —dijo Patiño—: que volviste al podio alto del Tour diecinueve días después de una cirugía. Eso le dice a cualquier equipo del pelotón que el riesgo de invertir en vos, incluso después de una lesión grave, es menor de lo que parece.
+— Porque demostraste algo que ningún contrato puede medir directamente —dijo Patiño—: que subiste al podio del Tour seis semanas después de una cirugía. Eso le dice a cualquier equipo del pelotón que el riesgo de invertir en vos, incluso después de una lesión grave, es menor de lo que parece.
 
 Duarte asintió.
 

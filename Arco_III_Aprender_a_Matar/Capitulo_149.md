@@ -1,12 +1,12 @@
 # POR LA GLORIA
 ## Arco III — Aprender a Matar
-### Capítulo 149 — La bicicleta nueva y el Alto de Minas (noviembre–diciembre de 2020)
+### Capítulo 149 — La bicicleta nueva y el Alto de Minas (noviembre de 2020)
 
 ---
 
-La bicicleta llegó al apartamento de Laureles el miércoles nueve de diciembre.
+La bicicleta llegó al apartamento de Laureles el miércoles dieciocho de noviembre.
 
-No una bicicleta de carrera profesional — Santi lo había pensado desde el día en que el Dr. Restrepo había dicho *bicicleta: sí*. La bicicleta de carrera profesional era el instrumento del corredor que compite, el que en el Tour de France lleva los vatímetros y los sensores y el cuadro de carbono que pesa 6,8 kilogramos exactos porque el reglamento de la UCI no permite menos.
+No una bicicleta de carrera profesional — Santi lo había pensado mucho antes de que el doctor Gustavo dijera *bicicleta: sí*. La bicicleta de carrera profesional era el instrumento del corredor que compite, el que en el Tour de France lleva los vatímetros y los sensores y el cuadro de carbono que pesa 6,8 kilogramos exactos porque el reglamento de la UCI no permite menos.
 
 No esa.
 
@@ -16,9 +16,9 @@ El color: azul marino.
 
 No el azul del FCV-WorldTour — el azul oscuro, casi negro, que en la luz de la mañana tenía un reflejo que cambiaba dependiendo del ángulo.
 
-Santi la había pedido en octubre, desde Bélgica, a través de Duarte, apenas salió del consultorio del Dr. Restrepo con la noticia de la remisión completa.
+Santi la había pedido en octubre, desde Bélgica, a través de Duarte, con la remisión de mayo en la cabeza y sin decirle nada a nadie. El permiso del médico había llegado un día antes que la caja.
 
-Duarte había coordinado con el distribuidor de Specialized en Medellín. El pedido tardó tres semanas en llegar.
+Duarte había coordinado con el distribuidor de Specialized en Medellín. El pedido tardó cuatro semanas en llegar.
 
 ---
 
@@ -244,7 +244,7 @@ Los dos en el mirador.
 
 Las bicicletas apoyadas en el barandal.
 
-El sol de diciembre sobre el valle.
+El sol de noviembre sobre el valle.
 
 Hernando tenía el aliento del esfuerzo — no el aliento del corredor que sale sin aire sino el aliento del esfuerzo sostenido de dieciséis kilómetros de subida en el cuerpo que en tres años no había subido nada.
 
@@ -326,9 +326,9 @@ Las montañas de siempre.
 
 ---
 
-El vuelo era el martes.
+El vuelo era el sábado.
 
-Ferretti había llamado el viernes veintisiete — el día antes del vuelo, cuando todavía era la semana de los últimos días de Colombia. El túnel de viento estaba reservado para el miércoles tres y el jueves cuatro de diciembre. Rusconi había procesado los datos de la crono del Ézaro — los 33,7 kilómetros, los splits, la pérdida de 31 segundos en el llano y la recuperación de 15 en la subida — y el modelo de posición nuevo estaba listo para probarse.
+Ferretti había llamado el viernes veintisiete — el día antes del vuelo, cuando todavía era la semana de los últimos días de Colombia. El túnel de viento estaba reservado para el miércoles dos y el jueves tres de diciembre. Rusconi había procesado los datos de la crono del Ézaro — los 33,7 kilómetros, los splits, la pérdida de 31 segundos en el llano y la recuperación de 15 en la subida — y el modelo de posición nuevo estaba listo para probarse.
 
 — El sábado — había dicho Ferretti. — Vuelo Medellín-Madrid, después Madrid-Ginebra. Rusconi te espera el miércoles a las nueve. Descansá el domingo, el lunes y el martes.
 
@@ -352,7 +352,7 @@ No hablaron de inmediato.
 
 El Valle de Aburrá abajo. Las luces de siempre.
 
-— El miércoles el túnel de viento — dijo Santi. — Tres de diciembre.
+— El miércoles el túnel de viento — dijo Santi. — Dos de diciembre.
 
 — Lo sé — dijo Hernando.
 
@@ -448,7 +448,7 @@ Debajo, después de un espacio:
 
 Cerró el cuaderno.
 
-El balcón de Laureles en la tarde de diciembre.
+El balcón de Laureles en la tarde de noviembre.
 
 El café que Carmen trajo sin que nadie lo pidiera.
 
@@ -456,7 +456,7 @@ Hernando lo tomó.
 
 Miró el valle.
 
-El olor del café antioqueño en la tarde de diciembre.
+El olor del café antioqueño en la tarde de noviembre.
 
 El olor de siempre.
 
@@ -464,7 +464,7 @@ El mismo de cuando Santi tenía ocho años y bajaban de la carretera a las siete
 
 El mismo olor.
 
-Cuarenta y dos años después.
+Doce años después.
 
 ---
 
@@ -490,16 +490,16 @@ Cuarenta y dos años después.
 
 *Cerró el cuaderno.*
 
-*El Valle de Aburrá en la noche de diciembre.*
+*El Valle de Aburrá en la noche de noviembre.*
 
 *El invierno que comenzaba.*
 
-*La crono en el túnel de viento en tres semanas.*
+*La crono en el túnel de viento en once días.*
 
 *Y el padre en la bicicleta azul marino el sábado siguiente.*
 
 *Las dos cosas al mismo tiempo.*
 
-*Eso era el diciembre de 2020.*
+*Eso era el final de 2020.*
 
 ---

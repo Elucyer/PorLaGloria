@@ -14,7 +14,7 @@
 
 Hernando se sentó en el balcón a las siete de la mañana.
 
-No el televisor todavía — el televisor empezaba con la transmisión a las dos de la tarde hora de Colombia, las diez de la mañana en Grenoble. Lo que había a las siete de la mañana era el Valle de Aburrá despertándose — el primer ruido del tráfico en la Avenida Nutibara abajo, la luz que en septiembre llegaba por el oriente del valle antes de que el sol superara el filo de las montañas, el café que Carmen había dejado en la mesita del balcón antes de que Hernando se levantara.
+No el televisor todavía — el televisor empezaba con la transmisión a las siete y media hora de Colombia, las dos y media de la tarde en los Alpes. Lo que había a las siete de la mañana era el Valle de Aburrá despertándose — el primer ruido del tráfico en la Avenida Nutibara abajo, la luz que en septiembre llegaba por el oriente del valle antes de que el sol superara el filo de las montañas, el café que Carmen había dejado en la mesita del balcón antes de que Hernando se levantara.
 
 El cuaderno sobre las rodillas.
 
@@ -28,7 +28,7 @@ Y el Col de la Loze.
 
 Hernando lo había dibujado cuatro veces en julio.
 
-Cinco veces en total — la quinta, la noche del veintiséis de agosto, víspera de Grand Départ, cuando el perfil ya lo sabía de memoria y lo dibujó de nuevo porque dibujar el Loze era la manera de entender el Loze que los datos no le daban.
+Cinco veces en total — la quinta, la noche del veintiocho de agosto, víspera de Grand Départ, cuando el perfil ya lo sabía de memoria y lo dibujó de nuevo porque dibujar el Loze era la manera de entender el Loze que los datos no le daban.
 
 El Valle de Aburrá fue llenándose de ruido.
 
@@ -50,10 +50,10 @@ La GC del Tour de France 2020 al inicio de la décimoseptima etapa:
 
 1. Santiago Reyes (FCV-WorldTour): líder. **Maillot amarillo.**
 2. Primož Roglič (Jumbo-Visma): a 37 segundos.
-3. Tadej Pogačar (UAE Team Emirates): a 52 segundos.
+3. Tadej Pogačar (UAE Team Emirates): a 1 minuto y 12 segundos.
 4. Richie Porte (Trek): a 2 minutos y 18 segundos.
 
-Treinta y siete segundos sobre Roglič. Cincuenta y dos sobre Pogačar. El número que Rusconi había calculado después de dos victorias de etapa y dieciséis días de Tour: la diferencia que Santi había construido en la Marie-Blanque y en el Grand Colombier, en cada ataque que los datos no habían predicho y que el cuerpo había ejecutado antes de lo planeado.
+Treinta y siete segundos sobre Roglič. Un minuto y doce sobre Pogačar. El número que Rusconi había calculado después de dos victorias de etapa y dieciséis días de Tour: la diferencia que Santi había construido en la Marie-Blanque y en el Grand Colombier, en cada ataque que los datos no habían predicho y que el cuerpo había ejecutado antes de lo planeado.
 
 Para ganar el Tour de France 2020, Santi necesitaba llegar a la crono de La Planche con más de veinticinco segundos sobre Roglič.
 
@@ -153,7 +153,7 @@ Clarke se quedó un segundo con la mano en la pared del pasillo, pensando la res
 
 Siguió por el pasillo sin esperar respuesta, el eco de sus pasos perdiéndose hacia el ascensor.
 
-Santi lo vio alejarse — los mismos pasos de siempre, la misma chaqueta del equipo, treinta y tres años y dieciséis Tours y la misma economía de movimiento que le había enseñado en los adoquines de Flandes cuando los dos eran otra cosa.
+Santi lo vio alejarse — los mismos pasos de siempre, la misma chaqueta del equipo, treinta y tres años y seis Tours y la misma economía de movimiento que le había enseñado en los adoquines de Flandes cuando los dos eran otra cosa.
 
 ---
 
@@ -181,15 +181,15 @@ La salida fue a las once y cuarenta y seis.
 
 ---
 
-*En Laureles, Hernando encendió el televisor a las dos de la tarde en punto.*
+*En Laureles, Hernando encendió el televisor a las siete y media de la mañana en punto.*
 
-*El narrador: "Señoras y señores, bienvenidos a la décimoseptima etapa del Tour de France 2020. Grenoble al Col de la Loze, 170 kilómetros. La Madeleine. Y el Loze. La GC antes de hoy: Santi Reyes líder del Tour, treinta y siete segundos sobre Roglič, cincuenta y dos sobre Pogačar. El colombiano de San José de la Montaña liderando el Tour de France. Pero faltan La Planche y la crono. Si Santi abre más hoy en el Loze, el Tour puede ser suyo. Colombia, señores — el Col de la Loze hoy."*
+*El narrador: "Señoras y señores, bienvenidos a la décimoseptima etapa del Tour de France 2020. Grenoble al Col de la Loze, 170 kilómetros. La Madeleine. Y el Loze. La GC antes de hoy: Santi Reyes líder del Tour, treinta y siete segundos sobre Roglič, un minuto doce sobre Pogačar. El colombiano de San José de la Montaña liderando el Tour de France. Pero faltan La Planche y la crono. Si Santi abre más hoy en el Loze, el Tour puede ser suyo. Colombia, señores — el Col de la Loze hoy."*
 
 *Hernando abrió el cuaderno.*
 
 *El bolígrafo en la mano.*
 
-*El café a las dos de la tarde de Medellín que en Grenoble era las diez de la noche del día anterior — el tiempo del Tour que en Laureles siempre iba seis horas atrás del tiempo de la carrera, el tiempo que en los diecisiete días del Tour Hernando había aprendido a procesar como el tiempo normal de las tres semanas.*
+*El café de las siete y media de la mañana en Medellín, que en los Alpes eran las dos y media de la tarde — el tiempo del Tour que en Laureles siempre iba siete horas adelante, el tiempo que en los diecisiete días del Tour Hernando había aprendido a procesar como el tiempo normal de las tres semanas.*
 
 *El Valle de Aburrá afuera.*
 

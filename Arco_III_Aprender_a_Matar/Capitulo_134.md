@@ -132,7 +132,7 @@ El café de la mañana de Laureles.
 
 El Valle de Aburrá abajo — el bus de la ruta 104 doblando por la esquina del parque, una moto de domicilios frenando en la acera de enfrente, dos señoras con las bolsas del mercado en la esquina.
 
-El corredor de veinte años que había ganado el Tour de France y el padre de cincuenta y uno que lo había seguido desde el balcón del cuarto piso — los dos mirando el mismo horizonte de siempre, las mismas montañas que cerraban el valle en todos los lados, el cielo de Medellín en septiembre que cuando no llovía tenía ese azul particular que en ninguna parte de los Alpes existía.
+El corredor de veinte años que había ganado el Tour de France y el padre de cincuenta que lo había seguido desde el balcón del cuarto piso — los dos mirando el mismo horizonte de siempre, las mismas montañas que cerraban el valle en todos los lados, el cielo de Medellín en septiembre que cuando no llovía tenía ese azul particular que en ninguna parte de los Alpes existía.
 
 ---
 
@@ -244,9 +244,9 @@ Los tres en la mesa del comedor — el café de la tarde del veinticinco de sept
 
 ---
 
-El sábado veintisiete, Santi subió la bicicleta por primera vez desde los Campos Elíseos.
+El sábado veintiséis, Santi subió la bicicleta por primera vez desde los Campos Elíseos.
 
-No la de carrera — la bicicleta de entrenamiento. El Alto de Minas desde Laureles, la salida a las seis de la mañana antes de que el calor del valle subiera, la carretera que desde el barrio de Floresta ascendía hacia el corregimiento de San Cristóbal y después tomaba los flancos del puerto.
+No la de carrera — la bicicleta de entrenamiento. El Alto de Minas desde Laureles, la salida a las seis de la mañana antes de que el calor del valle subiera, la carretera que cruzaba Itagüí hasta Caldas y después tomaba los flancos del puerto.
 
 El cuerpo al sesenta y cinco.
 
@@ -268,7 +268,7 @@ Los otros dos frenaron también.
 
 Santi se detuvo.
 
-Los tres lo miraron con la expresión de los dieciséis años que no saben qué decir cuando el ciclismo les pone al lado del corredor que tres días antes vieron en el podio de los Campos Elíseos con el maillot amarillo.
+Los tres lo miraron con la expresión de los dieciséis años que no saben qué decir cuando el ciclismo les pone al lado del corredor que seis días antes vieron en el podio de los Campos Elíseos con el maillot amarillo.
 
 — ¿Suben mucho el Minas? — dijo Santi.
 
@@ -284,7 +284,7 @@ Los tres se quedaron quietos en la carretera mirándolo alejarse — la figura d
 
 *En el balcón de Laureles, esa mañana, Hernando tomó el café de las seis.*
 
-*La bicicleta de Santi había salido veinte minutos antes — la había escuchado bajar por la escalera, la había escuchado cruzar la puerta del edificio, y desde el balcón había visto la luz trasera encenderse en la calle y moverse hacia el norte, hacia Floresta, hacia el Minas.*
+*La bicicleta de Santi había salido veinte minutos antes — la había escuchado bajar por la escalera, la había escuchado cruzar la puerta del edificio, y desde el balcón había visto la luz trasera encenderse en la calle y moverse hacia el sur, hacia Caldas, hacia el Minas.*
 
 *El cuaderno cerrado sobre las rodillas.*
 
@@ -296,7 +296,7 @@ Los tres se quedaron quietos en la carretera mirándolo alejarse — la figura d
 
 *Escribió:*
 
-*27 de septiembre de 2020. Volvió al Minas. El cuerpo necesita el puerto antes de necesitar el dato.*
+*26 de septiembre de 2020. Volvió al Minas. El cuerpo necesita el puerto antes de necesitar el dato.*
 
 *Cerró el cuaderno.*
 

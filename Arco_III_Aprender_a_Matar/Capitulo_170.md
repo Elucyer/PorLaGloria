@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco III — Aprender a Matar
-### Capítulo 170 — Los Dolomitas (Etapas 16–17, 22–23 de mayo de 2021)
+### Capítulo 170 — Los Dolomitas (Etapas 16–17, 24 y 26 de mayo de 2021)
 
 ---
 
@@ -97,7 +97,7 @@ Ferretti, sin embargo, no estaba relajado.
 
 La mesa se quedó en silencio un momento.
 
-— Eso es lo que dijiste en Lieja — dijo Colombo, mirando a Santi. — Que Pogačar te puso la mano en el hombro y te dijo "bien jugado". Acá pasó lo mismo, ¿no? Ustedes dos, dos semanas atrás, llegando exactamente iguales al Zoncolan. Y ahora esto.
+— Eso es lo que dijiste en Lieja — dijo Colombo, mirando a Santi. — Que Pogačar te puso la mano en el hombro y te dijo "bien jugado". Acá pasó lo mismo, ¿no? Ustedes dos, hace dos días, llegando exactamente iguales al Zoncolan. Y ahora esto.
 
 — No es lo mismo — dijo Santi.
 
@@ -162,25 +162,25 @@ Durante un kilómetro entero —el kilómetro más empinado del Bondone, con tra
 
 *Pero no era una repetición.*
 
-*Lo que las cámaras, otra vez, no podían mostrar con claridad: en el Zoncolan, dos días atrás, Bernal había estado a la rueda de Santi porque tenía la potencia para estarlo. Hoy, en el Bondone, Bernal estaba a la rueda de Santi porque su cuerpo todavía respondía al impulso de no rendirse — pero la potencia, los datos que Rusconi revisaría esa noche lo confirmarían, ya no estaba ahí. Era la diferencia entre un empate de fuerzas y un empate de voluntad. Y la voluntad, en una subida de doce kilómetros, solo alcanza para sostener lo que el cuerpo ya no puede.*
+*Lo que las cámaras, otra vez, no podían mostrar con claridad: en el Zoncolan, cuatro días atrás, Bernal había estado a la rueda de Santi porque tenía la potencia para estarlo. Hoy, en el Bondone, Bernal estaba a la rueda de Santi porque su cuerpo todavía respondía al impulso de no rendirse — pero la potencia, los datos que Rusconi revisaría esa noche lo confirmarían, ya no estaba ahí. Era la diferencia entre un empate de fuerzas y un empate de voluntad. Y la voluntad, en una subida de doce kilómetros, solo alcanza para sostener lo que el cuerpo ya no puede.*
 
 A siete kilómetros de meta —en el segundo tramo del catorce por ciento, donde la carretera salía momentáneamente del bosque y se abría a una vista panorámica de los Dolomitas que ningún corredor, en ese momento, estaba en condiciones de apreciar— Bernal cedió.
 
 No de golpe. No con un patinazo, ni un gesto visible de rendición. Simplemente, metro a metro, la distancia entre las dos bicicletas empezó a crecer — cinco metros, después diez, después veinte, sin que Bernal pudiera hacer nada para evitarlo.
 
-A la cima del Bondone, la diferencia era de un minuto.
+A la cima del Bondone, la diferencia era de un minuto y medio.
 
 Sumado a la ventaja ya existente de un minuto cuarenta y dos segundos, la GC, después de la etapa diecisiete, decía:
 
-Santi, líder, con dos minutos cuarenta y dos segundos sobre Bernal.
+Santi, líder, con tres minutos doce segundos sobre Bernal.
 
 *Pero el dato más importante de la jornada no estaba en la diferencia entre el primero y el segundo.*
 
 *Estaba en el tercero.*
 
-Yates, que había llegado a la meta del Bondone a un minuto cuarenta de Santi —el mismo tiempo, casi exacto, que Bernal había perdido el día anterior en Cortina—, vio cómo su posición en la GC pasaba de dos minutos cincuenta y cinco segundos a más de cuatro minutos respecto al líder.
+Yates, que había llegado a la meta del Bondone a un minuto cuarenta de Santi —el mismo tiempo, casi exacto, que Bernal había perdido dos días antes en Cortina—, vio cómo su posición en la GC pasaba de dos minutos cincuenta y cinco segundos a más de cuatro minutos y medio respecto al líder.
 
-*El Giro de Italia 2021, después de la etapa diecisiete, tenía una clasificación general que ningún corredor, ningún director deportivo, ningún periodista había anticipado dos semanas antes: un líder con casi tres minutos de ventaja sobre el segundo, y un segundo con más de un minuto sobre el tercero, que a su vez tenía más de cuatro minutos sobre el líder.*
+*El Giro de Italia 2021, después de la etapa diecisiete, tenía una clasificación general que ningún corredor, ningún director deportivo, ningún periodista había anticipado dos semanas antes: un líder con más de tres minutos de ventaja sobre el segundo, y un segundo con más de un minuto sobre el tercero.*
 
 *La diferencia generacional, de la que se había hablado en la carpa de prensa de Turín dos semanas antes —¿hay espacio para dos corredores del mismo nivel, al mismo tiempo?— acababa de responderse de una manera que nadie esperaba: sí lo había. Pero ese espacio, esa brecha entre los dos mejores y el resto del pelotón, era ahora tan grande que el resto del pelotón ya no formaba parte de la conversación.*
 
@@ -218,15 +218,15 @@ Más tarde, después de la cena, cuando la mayoría de los corredores ya se hab�
 
 — ¿Qué?
 
-— Que hace dos días, en el Zoncolan, vos dijiste que no había nada guardado. Que Bernal y vos estaban exactamente iguales.
+— Que hace cuatro días, en el Zoncolan, vos dijiste que no había nada guardado. Que Bernal y vos estaban exactamente iguales.
 
 — Y así era —dijo Santi.
 
-— Y hoy le sacaste un minuto en doce kilómetros.
+— Y hoy le sacaste minuto y medio en doce kilómetros.
 
 Santi se quedó pensando, la taza entre las manos, el vapor subiendo en el aire frío del comedor.
 
-— Las carreras de tres semanas son así —dijo finalmente—. Dos días pueden ser la misma carrera y carreras completamente distintas al mismo tiempo. El Zoncolan fue verdad cuando pasó. Esto también es verdad. No se contradicen.
+— Las carreras de tres semanas son así —dijo finalmente—. Cuatro días pueden ser la misma carrera y carreras completamente distintas al mismo tiempo. El Zoncolan fue verdad cuando pasó. Esto también es verdad. No se contradicen.
 
 — Suena a algo que diría tu papá —dijo Colombo.
 
@@ -238,7 +238,7 @@ Santi sonrió, mirando el fondo de la taza.
 
 Antes de dormir, Santi llamó a Hernando, como cada noche.
 
-— Dos minutos cuarenta y dos —dijo Hernando, sin esperar a que Santi dijera nada—. Lo escuché en la radio mientras cerraba la tienda.
+— Tres minutos doce —dijo Hernando, sin esperar a que Santi dijera nada—. Lo escuché en la radio mientras cerraba la tienda.
 
 — Sí.
 
@@ -252,11 +252,11 @@ Hernando se quedó callado un momento.
 
 — ¿Qué?
 
-— Que hace dos días yo te dije que lo raro, en este deporte, casi siempre termina siendo importante. Y tenía razón, pero no de la manera que pensé.
+— Que hace cuatro días yo te dije que lo raro, en este deporte, casi siempre termina siendo importante. Y tenía razón, pero no de la manera que pensé.
 
 — ¿Cómo así?
 
-— Pensé que lo raro era que ustedes dos llegaran iguales al Zoncolan. Y sí, eso fue raro. Pero lo más raro de todo —la voz de Hernando bajó, se hizo más reflexiva— es que dos días después, el mismo corredor que te igualó en la peor montaña del Giro, hoy te dejó ir sin pelear de más. Sin arriesgar una caída, sin hacer una locura para no perder tres minutos. Eso es lo raro, Santi. Que sepa cuándo pelear y cuándo no. A esa edad. Con esa presión.
+— Pensé que lo raro era que ustedes dos llegaran iguales al Zoncolan. Y sí, eso fue raro. Pero lo más raro de todo —la voz de Hernando bajó, se hizo más reflexiva— es que cuatro días después, el mismo corredor que te igualó en la peor montaña del Giro, hoy te dejó ir sin pelear de más. Sin arriesgar una caída, sin hacer una locura para no perder ese minuto y medio. Eso es lo raro, Santi. Que sepa cuándo pelear y cuándo no. A esa edad. Con esa presión.
 
 — ¿Eso es bueno?
 
@@ -278,6 +278,6 @@ La llamada terminó.
 
 *Faltaban cuatro etapas para Milán.*
 
-*Faltaban treinta y nueve días para el Tour de Francia.*
+*Faltaban treinta y un días para el Tour de Francia.*
 
 ---

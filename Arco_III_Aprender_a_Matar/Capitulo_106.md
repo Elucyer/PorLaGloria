@@ -1,8 +1,8 @@
 # POR LA GLORIA
 ## Arco III — Aprender a Matar
-### Capítulo 106 — Lombardia II: El ataque en el Ghisallo (Il Lombardia, km 91–170, 12 de octubre de 2019)
+### Capítulo 106 — Lombardia II: El ataque en el Ghisallo (Il Lombardia, km 138–187, 12 de octubre de 2019)
 
-*Il Lombardia 2019 — km 91 a 170. Madonna del Ghisallo y el tramo posterior. 179 corredores al inicio.*
+*Il Lombardia 2019 — km 138 a 187. Madonna del Ghisallo y el tramo posterior. 179 corredores al inicio.*
 
 ---
 
@@ -22,7 +22,7 @@ Van Aert estaba a ocho posiciones.
 
 Pogačar a doce. El esloveno con la cabeza ligeramente inclinada hacia el grupo de cabeza, los ojos entrecerrados contra el sol de la mañana lombarda — el gesto que Santi ya había visto en él en Yorkshire, el corredor que mide a los rivales antes de que la carrera le pida nada, como si memorizara posiciones para usarlas después.
 
-Alaphilippe — el francés del Deceuninck que era el especialista en los finales de clásica y que había ganado dos etapas del Tour ese verano — estaba a seis. Fuglsang — el danés del Astana, treinta y cuatro años, el corredor que había ganado la Flecha Valona en mayo — a cuatro.
+Alaphilippe — el francés del Deceuninck que era el especialista en los finales de clásica y que había ganado dos etapas del Tour ese verano — estaba a seis. Fuglsang — el danés del Astana, treinta y cuatro años, el corredor que había ganado la Lieja en abril — a cuatro.
 
 *Fuglsang va a atacar antes del Ghisallo*, había dicho Ferretti la noche anterior. *Alaphilippe va a atacar en el Civiglio. Van Aert va a ir con cualquiera que vaya. Pogačar todavía está aprendiendo cuándo irse.*
 
@@ -34,15 +34,15 @@ Alaphilippe — el francés del Deceuninck que era el especialista en los finale
 
 Hernando tenía el televisor encendido desde las tres. A las tres y cuatro puso el segundo café.
 
-La transmisión de Eurosport en el televisor de la sala — la transmisión en español del Lombardia que empezaba con el resumen de los primeros ciento cuarenta kilómetros y que en las tardes de las clásicas de otoño tenía el tono específico de los narradores de ciclismo italiano que hablan de la carrera como hablan de algo que existió antes de que ellos nacieran y que va a existir después de que mueran.
+La transmisión de Eurosport en el televisor de la sala — la transmisión en español del Lombardia que empezaba con el resumen de los primeros ciento cuarenta kilómetros y que en las mañanas colombianas de las clásicas de otoño tenía el tono específico de los narradores de ciclismo italiano que hablan de la carrera como hablan de algo que existió antes de que ellos nacieran y que va a existir después de que mueran.
 
 El cuaderno sobre la rodilla.
 
 El perfil del Ghisallo con la nota al margen — *hojas en el Ghisallo, precaución descenso* — y el lápiz listo.
 
-En la pantalla: la toma aérea del pelotón en el llano de la Brianza. Ciento setenta y nueve corredores en el kilómetro ciento treinta y ocho. La fuga a dos minutos y cincuenta. La carrera a noventa y cuatro kilómetros del final.
+En la pantalla: la toma aérea del pelotón en el llano de la Brianza. Ciento setenta y nueve corredores en el kilómetro ciento treinta y ocho. La fuga a dos minutos y cincuenta. La carrera a ciento cinco kilómetros del final.
 
-El narrador colombiano de la transmisión regional — el canal de televisión que tenía los derechos de la señal de Eurosport para Colombia — hablaba del jersey arcoíris. *Santi Reyes, campeón del mundo, busca su primera clásica de Monumentos. El Lombardia, la carrera de las hojas muertas, el monumento de otoño que ningún colombiano ha ganado. ¿Será esta tarde?*
+El narrador colombiano de la transmisión regional — el canal de televisión que tenía los derechos de la señal de Eurosport para Colombia — hablaba del jersey arcoíris. *Santi Reyes, campeón del mundo, busca su primera clásica de Monumentos. El Lombardia, la carrera de las hojas muertas, el monumento de otoño que solo un colombiano, Esteban Chaves, ha ganado. ¿Será hoy?*
 
 Hernando anotó en el cuaderno: *km 138. Pelotón compacto. Fuga a 2:50.*
 
@@ -74,7 +74,7 @@ No la fragmentación catastrófica — la fragmentación que siempre ocurre cuan
 
 Santi se colocó en el interior del grupo de favoritos.
 
-Treinta y dos corredores. Fuglsang al frente, marcando el ritmo — el danés que había subido el Ghisallo diecisiete veces en su carrera y que conocía cada metro. Valverde a la derecha de Fuglsang — el murciano con la experiencia de los treinta y nueve años sobre el Ghisallo, la posición del corredor que ha ganado este monumento y que en la subida tiene el ritmo del que sabe adónde va. Alaphilippe tres posiciones atrás, el francés pequeño con la posición en la bicicleta del corredor que nació para las subidas cortas y empinadas.
+Treinta y dos corredores. Fuglsang al frente, marcando el ritmo — el danés que había subido el Ghisallo diecisiete veces en su carrera y que conocía cada metro. Valverde a la derecha de Fuglsang — el murciano con la experiencia de los treinta y nueve años sobre el Ghisallo, la posición del corredor que ha perseguido este monumento toda la vida y que en la subida tiene el ritmo del que sabe adónde va. Alaphilippe tres posiciones atrás, el francés pequeño con la posición en la bicicleta del corredor que nació para las subidas cortas y empinadas.
 
 Nibali estaba a la izquierda de Santi.
 

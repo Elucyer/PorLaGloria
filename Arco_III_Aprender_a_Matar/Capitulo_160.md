@@ -14,7 +14,7 @@ La firma de dorsales en Maastricht, en la plaza frente al ayuntamiento de piedra
 
 El holandés en la calle — los aficionados del Limburgo que llegaban desde la madrugada para ver el inicio y que en el ciclismo holandés de la primavera tenían el comportamiento de un pueblo que ha entendido que el Amstel Gold Race es su clásica, que los hellingen del sur de Holanda son su terreno, y que el corredor que los conoce de memoria tiene una ventaja que ningún talento puede compensar del todo.
 
-Van Aert firmó el dorsal uno y la tribuna lo celebró — el belga del Jumbo que cuatro días antes había terminado el Flandes en segundo lugar, detrás de Van der Poel, y que venía al Amstel con la reputación del corredor más completo del pelotón en la primavera: el que puede ganar sprints, clásicas largas, etapas de montaña, contrarrelojes, una combinación que en el pelotón WorldTour solo ocurría una vez por generación y que en esta generación era Wout Van Aert.
+Van Aert firmó el dorsal uno y la tribuna lo celebró — el belga del Jumbo que dos semanas antes había terminado el Flandes en segundo lugar, detrás de Van der Poel, y que venía al Amstel con la reputación del corredor más completo del pelotón en la primavera: el que puede ganar sprints, clásicas largas, etapas de montaña, contrarrelojes, una combinación que en el pelotón WorldTour solo ocurría una vez por generación y que en esta generación era Wout Van Aert.
 
 Van der Poel firmó el dorsal dos — el holandés de Alpecin que en el Amstel tenía el factor local añadido a la potencia del corredor que había ganado la carrera dos veces en los últimos cuatro años y que en el Cauberg, la última subida, conocía cada centímetro de la carretera desde que tenía doce años y venía a ver el final con su padre.
 
@@ -30,7 +30,7 @@ Ferretti estaba esperando con el pinganillo nuevo — el sistema de comunicació
 
 Santi asintió.
 
-Lo sabía desde el año anterior, cuando había corrido el Amstel por segunda vez y había terminado octavo — el resultado del corredor que entiende el tipo de carrera pero que todavía no ha aprendido cuándo gastar y cuándo no.
+Lo sabía desde 2019, cuando había corrido el Amstel por primera vez y había terminado octavo — el resultado del corredor que entiende el tipo de carrera pero que todavía no ha aprendido cuándo gastar y cuándo no.
 
 Hoy era diferente.
 
@@ -50,7 +50,7 @@ Van Aert estaba en la posición tres del pelotón — detrás de dos gregarios d
 
 Van der Poel estaba cinco posiciones detrás de Van Aert — el holandés que en la carretera de su tierra tenía el gesto del corredor en su hábitat natural, que saludaba a los aficionados en las curvas lentas con la familiaridad del que los reconoce porque los ha visto en ese mismo punto los últimos diez años.
 
-Valverde, cuarenta años, estaba a la rueda de Van der Poel — el veterano del Movistar que había ganado el Amstel en 2006 y que en 2021 seguía corriendo la carrera con la elegancia del corredor que ya no espera ganar pero que tampoco se retira hasta que el cuerpo no tenga nada que dar.
+Valverde, cuarenta años, estaba a la rueda de Van der Poel — el veterano del Movistar que había sido dos veces segundo en el Amstel y que en 2021 seguía corriendo la carrera con la elegancia del corredor que ya no espera ganar pero que tampoco se retira hasta que el cuerpo no tenga nada que dar.
 
 Y los otros: Alaphilippe, el francés del Quick-Step que en las Ardenas tenía el perfil del corredor que explota en algún momento de la carrera y que ese momento era imprevisible porque el francés no calculaba, actuaba. Küng, el suizo del Groupama que en los hellingen era potente sin ser brillante — el tipo de corredor que en el podio aparecía sin que nadie lo hubiese señalado como favorito la mañana de la carrera.
 
@@ -290,7 +290,7 @@ La línea.
 
 Van Aert cruzó con cuatro metros sobre Santi.
 
-No el centímetro de la Strade — los cuatro metros del corredor que en el Cauberg tenía algo que nadie en ese pelotón tenía para ese final en ese día.
+No los once segundos de la Strade — los cuatro metros del corredor que en el Cauberg tenía algo que nadie en ese pelotón tenía para ese final en ese día.
 
 Wout van Aert ganó el Amstel Gold Race 2021.
 

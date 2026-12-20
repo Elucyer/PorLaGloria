@@ -1,12 +1,12 @@
 # POR LA GLORIA
 ## Arco III — Aprender a Matar
-### Capítulo 126 — Tour IX: Villard-de-Lans — Roglič en el límite (Etapa 16, 14 de septiembre de 2020)
+### Capítulo 126 — Tour IX: Villard-de-Lans — Roglič en el límite (Etapa 16, 15 de septiembre de 2020)
 
 ---
 
 *Etapa 16 del Tour de France 2020.*
 *La Tour-du-Pin — Villard-de-Lans, 164 kilómetros.*
-*14 de septiembre de dos mil veinte.*
+*15 de septiembre de dos mil veinte.*
 *Final: Col de la Croix (1.367 m, paso previo) — descenso 7 km a Villard-de-Lans (1.040 m).*
 
 ---
@@ -65,7 +65,7 @@ Los equipos subieron el ritmo.
 
 No el Ineos esta vez — el Jumbo-Visma. Los cuatro gregarios de Roglič que en el Col de la Croix hacían lo que el Ineos había hecho en el Puy Mary: el ritmo que seleccionaba, la velocidad que en los primeros cuatro kilómetros del 6% hacía a los cuarenta convertirse en dieciocho, en once, en ocho.
 
-Vidal cedió en el kilómetro tres del Colombier.
+Vidal cedió en el kilómetro tres de la Croix.
 
 No el kilómetro cuatro proyectado — el tres. El español de Vitoria que en la decimosexta etapa del Tour había llegado al tres porque el acumulado de dieciséis etapas era el acumulado que los gregarios de montaña sienten exactamente en el kilómetro donde ceden y que Vidal sintió en el tres del Col de la Croix con la exactitud que no necesitaba explicación.
 
@@ -123,7 +123,7 @@ El 4,6.
 
 El número más alto del Tour. Cuatro décimas más que el Grand Colombier. Roglič en el kilómetro nueve del Col de la Croix, después de catorce días de Tour, respondiendo en cuatro coma seis lo que al inicio respondía en dos coma ocho.
 
-Los cuatro coma seis que en el Col de la Loze — después del Glandon, el Télégraphe y el Galibier antes de la subida final — iban a ser lo que Rusconi había proyectado como 5,8 a 6,4.
+Los cuatro coma seis que en el Col de la Loze — después de la Madeleine, antes de la subida final — iban a ser lo que Rusconi había proyectado como 5,8 a 6,4.
 
 Roglič cerró los ocho metros.
 
@@ -179,9 +179,9 @@ La GC sin cambio.
 
 ---
 
-*En Laureles, a las tres y cuarenta y siete de la tarde de Colombia.*
+*En Laureles, a las diez y cuarenta y siete de la mañana de Colombia.*
 
-*El narrador: "Señoras y señores, Lennard Kämna gana en Villard-de-Lans en solitario. Los tres favoritos llegan juntos, sin diferencia. La GC se mantiene: Santi Reyes treinta y siete segundos sobre Roglič, cincuenta y dos sobre Pogačar. Mañana el Col de la Loze — la etapa más alta del Tour. Si Santi gana mañana, el Tour de France 2020 puede ser suyo aunque pierda tiempo en la crono de La Planche."*
+*El narrador: "Señoras y señores, Lennard Kämna gana en Villard-de-Lans en solitario. Los tres favoritos llegan juntos, sin diferencia. La GC se mantiene: Santi Reyes treinta y siete segundos sobre Roglič, un minuto doce sobre Pogačar. Mañana el Col de la Loze — la etapa más alta del Tour. Si Santi gana mañana, el Tour de France 2020 puede ser suyo aunque pierda tiempo en la crono de La Planche."*
 
 *Hernando cerró el cuaderno.*
 
@@ -191,13 +191,13 @@ La GC sin cambio.
 
 *Y debajo, con la letra más pequeña de las notas al margen:*
 
-*Mañana el Loze. El número del Loze no lo calcula Rusconi — lo calcula el Glandon y el Télégraphe y el Galibier antes de la cima. Los cuatro puertos. El cuarto 4,6 después de tres puertos es cuánto.*
+*Mañana el Loze. El número del Loze no lo calcula Rusconi — lo calcula la Madeleine antes de la cima. Los dos puertos. Ese 4,6 después de la Madeleine es cuánto.*
 
 *Hernando no respondió a su propia pregunta.*
 
 *Sabía que la respuesta era el Col de la Loze.*
 
-*Carmen trajo el café de las cuatro.*
+*Carmen trajo el segundo café.*
 
 *— ¿Cómo va?*
 
@@ -211,7 +211,7 @@ La GC sin cambio.
 
 *— El Loze.*
 
-*El Valle de Aburrá fuera del balcón. La tarde de septiembre de Medellín con sus luces encendiéndose.*
+*El Valle de Aburrá fuera del balcón. La mañana de septiembre de Medellín con el sol ya alto.*
 
 *Hernando abrió el cuaderno en la página del perfil del Col de la Loze — el perfil que había dibujado en julio, cuatro veces, antes de empezar el Tour. Los 21,5 kilómetros desde Les Allues. La cima a 2.304 metros. Los tramos al 11% entre los kilómetros dieciséis y diecinueve.*
 
@@ -229,7 +229,7 @@ Santi lo miró.
 
 Seis coma uno a seis coma nueve segundos de ventana.
 
-En el 8,5% del Col de la Loze, con el acumulado del Glandon, el Télégraphe y el Galibier en las piernas, seis segundos de ventana inicial podían ser veinte metros de brecha en diez pedaladas.
+En el 8,5% del Col de la Loze, con el acumulado de la Madeleine en las piernas, seis segundos de ventana inicial podían ser veinte metros de brecha en diez pedaladas.
 
 Veinte metros en el Col de la Loze que nadie iba a cerrar.
 
@@ -251,7 +251,7 @@ Rusconi: — Los tiempos de respuesta de Pogačar en el Col de la Croix: 1,8 en 
 
 Santi: — ¿En el Loze?
 
-Rusconi: — En el Loze, en el kilómetro doce — cuando la montaña lleva suficiente tiempo como para que el cuerpo esté al límite — la diferencia entre tus respuestas y las de Pogačar puede desaparecer o crecer. Depende de cuánto cueste el Glandon y el Télégraphe y el Galibier.
+Rusconi: — En el Loze, en el kilómetro doce — cuando la montaña lleva suficiente tiempo como para que el cuerpo esté al límite — la diferencia entre tus respuestas y las de Pogačar puede desaparecer o crecer. Depende de cuánto cueste la Madeleine.
 
 Santi asintió.
 

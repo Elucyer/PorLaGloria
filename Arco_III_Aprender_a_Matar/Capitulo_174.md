@@ -6,7 +6,7 @@
 
 *Etapas 1 y 2 del Tour de France 2021.*
 *Etapa 1 — Brest → Landerneau. 197,8 kilómetros. Desnivel acumulado: 3.418 metros. 26 de junio de dos mil veintiuno.*
-*Puertos E1: Côte de Bohal (cat. 4, 1,5 km al 6,0%, 91m D+, alt. 91m) · Côte de la Croix Neuve / Mûr-de-Bretagne (cat. 3, 2,0 km al 6,9%, 138m D+, alt. 293m) · Côte de la Fosse aux Loups (cat. 4, 1,6 km al 11,5%, 184m D+, alt. 228m — llegada en alto).*
+*Puertos E1: Côte de Bohal (cat. 4, 1,5 km al 6,0%, 91m D+, alt. 91m) · Côte de la Croix Neuve / Mûr-de-Bretagne (cat. 3, 2,0 km al 6,9%, 138m D+, alt. 293m) · Côte de la Fosse aux Loups (cat. 3, 3,0 km al 5,7%, 171m D+, alt. 180m — llegada en alto).*
 *Etapa 2 — Perros-Guirec → Mûr-de-Bretagne Guerlédan. 183,5 kilómetros. Desnivel acumulado: 2.900 metros. 27 de junio de dos mil veintiuno.*
 *Puertos E2: Côte de Cadoudal (cat. 4, 2,3 km al 5,8%, 134m D+, alt. 159m) · Mûr-de-Bretagne (cat. 3, 2,0 km al 6,9%, 138m D+, alt. 293m — llegada en alto, dos ascensos).*
 
@@ -28,7 +28,7 @@
 
 El vuelo desde Girona llegó a las once de la mañana.
 
-El autobús del equipo —el MercadoLibre-FCV en su nueva librea de temporada, el verde oscuro con el logo naranja del patrocinador principal que a Santi le seguía pareciendo demasiado llamativo pero que los de comunicación insistían era el más visible en las transmisiones de televisión— los llevó desde el aeropuerto de Brest-Bretagne por la Route nationale 165, la autopista que cruzaba la ría de Landerneau antes de bajar hacia el centro de la ciudad, en un trayecto de veinte minutos que Santi pasó mirando por la ventanilla.
+El autobús del equipo —el MercadoLibre-FCV en su nueva librea de temporada, el azul con el logo dorado del patrocinador principal que a Santi le seguía pareciendo demasiado llamativo pero que los de comunicación insistían era el más visible en las transmisiones de televisión— los llevó desde el aeropuerto de Brest-Bretagne por la Route nationale 165, la autopista que cruzaba la ría de Landerneau antes de bajar hacia el centro de la ciudad, en un trayecto de veinte minutos que Santi pasó mirando por la ventanilla.
 
 La ría del Elorn. El estuario donde el río se ensanchaba antes de encontrarse con la Rade de Brest —la bahía interior, una de las más grandes de Europa, casi cuarenta kilómetros de agua encerrada entre las dos penínsulas de la Bretaña: la Presqu'île de Crozon al sur, el Léon al norte. El agua era de un gris verdoso que en la luz de junio, con el cielo parcialmente cubierto, parecía casi negro en las partes donde la profundidad era mayor.
 
@@ -44,7 +44,7 @@ Santi tardó un momento en responder, buscando la palabra correcta.
 
 Colombo asintió, sin añadir nada. Era la palabra correcta.
 
-El hotel del equipo MercadoLibre-FCV era uno de los cuatro hoteles del centro de Brest que la organización del Tour había reservado para los dieciséis equipos de la carrera —un edificio de seis plantas frente al puerto comercial, con vistas a la Rade desde los pisos superiores y a la rue de Siam, la arteria principal de la ciudad reconstruida después de la Segunda Guerra Mundial, desde los inferiores. Brest había sido, durante la guerra, uno de los puertos más bombardeados de Europa occidental: los alemanes lo habían usado como base de submarinos, los aliados lo habían destruido para recuperarlo, y el resultado era una ciudad que a diferencia de la mayoría de los centros históricos bretones —Quimper, Vannes, Saint-Malo— no tenía nada anterior a 1945. Era una ciudad nueva sobre los cimientos de una ciudad destruida, y eso le daba un carácter particular: una cierta austeridad funcional, los bloques de granito y hormigón construidos con la urgencia de la posguerra, sin la ornamentación que el tiempo y la prosperidad añadían a las ciudades que no habían sido arrasadas.
+El hotel del equipo MercadoLibre-FCV era uno de los cuatro hoteles del centro de Brest que la organización del Tour había reservado para los veintitrés equipos de la carrera —un edificio de seis plantas frente al puerto comercial, con vistas a la Rade desde los pisos superiores y a la rue de Siam, la arteria principal de la ciudad reconstruida después de la Segunda Guerra Mundial, desde los inferiores. Brest había sido, durante la guerra, uno de los puertos más bombardeados de Europa occidental: los alemanes lo habían usado como base de submarinos, los aliados lo habían destruido para recuperarlo, y el resultado era una ciudad que a diferencia de la mayoría de los centros históricos bretones —Quimper, Vannes, Saint-Malo— no tenía nada anterior a 1945. Era una ciudad nueva sobre los cimientos de una ciudad destruida, y eso le daba un carácter particular: una cierta austeridad funcional, los bloques de granito y hormigón construidos con la urgencia de la posguerra, sin la ornamentación que el tiempo y la prosperidad añadían a las ciudades que no habían sido arrasadas.
 
 Santi lo pensó mientras dejaba la maleta en la habitación: que Brest era una ciudad que sabía lo que era empezar de cero. Y que, en ese sentido, era exactamente el tipo de lugar donde un Tour debía empezar.
 
@@ -62,7 +62,7 @@ Levantó la mano, una vez, sin sonreír — el gesto que en tres años se había
 
 Tres minutos después, el UAE Team Emirates subió al escenario.
 
-Pogačar fue el último en presentarse — el orden estaba calculado para dejar al ganador del año anterior para el final. Cuando el presentador dijo su nombre, el público del patio de armas produjo algo distinto a una ovación: algo más cercano a un rugido, el sonido específico del corredor que en dos años había ganado el Tour con veinte años, el Lombardía, el Lieja, la Tirreno, y que llegaba a Brest con la edad en la que otros corredores terminaban de entender cómo funciona el pelotón.
+Pogačar fue el último en presentarse — el orden estaba calculado para dejar para el final al corredor del que hablaban todas las portadas. Cuando el presentador dijo su nombre, el público del patio de armas produjo algo distinto a una ovación: algo más cercano a un rugido, el sonido específico del corredor que en dos años había ganado la Tirreno, había subido al podio del Tour en su primer intento, y que llegaba a Brest con la edad en la que otros corredores terminaban de entender cómo funciona el pelotón.
 
 Pogačar subió los brazos. Sonrió. Saludó con las dos manos.
 
@@ -82,7 +82,7 @@ Más tarde, en el pasillo del hotel, antes de la cena, Santi se cruzó con Vinge
 
 Vingegaard iba hacia el ascensor. Santi salía de su habitación.
 
-El danés era, en persona, sorprendentemente discreto para alguien que en el Ventoux había cruzado la meta con los brazos abiertos: un metro ochenta y cuatro de altura distribuidos en los sesenta kilos exactos del escalador puro, el pelo claro cortado corto, los ojos de un azul que en las fotografías iba a parecer, con los años, el detalle icónico del rostro. Pero en el pasillo del hotel de Brest, en una camiseta del Jumbo-Visma y con la expresión de alguien que había estado durmiendo, Vingegaard parecía, sobre todo, un corredor de veinticuatro años que todavía no sabía exactamente qué hacer con el nivel que tenía.
+El danés era, en persona, sorprendentemente discreto para alguien a quien media prensa ya apuntaba al podio: un metro ochenta y cuatro de altura distribuidos en los sesenta kilos exactos del escalador puro, el pelo claro cortado corto, los ojos de un azul que en las fotografías iba a parecer, con los años, el detalle icónico del rostro. Pero en el pasillo del hotel de Brest, en una camiseta del Jumbo-Visma y con la expresión de alguien que había estado durmiendo, Vingegaard parecía, sobre todo, un corredor de veinticuatro años que todavía no sabía exactamente qué hacer con el nivel que tenía.
 
 Vingegaard lo miró un segundo de más antes de asentir — la misma pausa que Santi ya había visto en el Veleta, en enero, cuando el danés todavía era solo un corredor del Jumbo sin nombre en el cuaderno. La mirada no preguntaba nada. Medía.
 
@@ -106,7 +106,7 @@ El director se quedó de pie, con la tablet en la mano, y habló durante doce mi
 
 No fue una charla táctica — para eso estaban los vídeos de análisis de Rusconi y las reuniones individuales de cada corredor con el equipo técnico. Fue otra cosa, algo que Ferretti hacía rara vez y que, cuando lo hacía, producía en la mesa ese tipo de silencio específico que no es incomodidad sino atención real.
 
-— Hace treinta y dos años — empezó Ferretti, sin mirar la tablet — yo tenía veintidós años y trabajaba de mecánico en un equipo amateur del Véneto. Ese año, el Tour de France llegó a los últimos veinte kilómetros con un corredor americano que iba a perder. Llevaba cuarenta y cinco segundos de desventaja sobre el líder francés en una crono de veinticuatro kilómetros. Todo el mundo había decidido el resultado. Yo vi la etapa en la televisión del taller, de pie, con las manos todavía sucias del trabajo de la mañana. — Pausa. — LeMond ganó el Tour por ocho segundos.
+— Hace treinta y dos años — empezó Ferretti, sin mirar la tablet — yo tenía veintidós años y trabajaba de mecánico en un equipo amateur del Véneto. Ese año, el Tour de France llegó a los últimos veinte kilómetros con un corredor americano que iba a perder. Llevaba cincuenta segundos de desventaja sobre el líder francés en una crono de veinticuatro kilómetros. Todo el mundo había decidido el resultado. Yo vi la etapa en la televisión del taller, de pie, con las manos todavía sucias del trabajo de la mañana. — Pausa. — LeMond ganó el Tour por ocho segundos.
 
 La mesa esperó.
 
@@ -158,9 +158,9 @@ Sin cojear. Sin gesto de dolor.
 
 *"Ese muchacho" — pensó Santi, sin querer pensarlo — "es tan duro como parece."*
 
-La carrera retomó. El pelotón llegó intacto en su orden, más o menos, a los últimos cuarenta kilómetros. La Côte de la Fosse aux Loups — el muro de entrada a Landerneau, dos kilómetros al cuatro por ciento con tramos del siete en la parte alta — se decidió de la manera que el ciclismo clásico francés decidía siempre las etapas de ese tipo: con un ataque temprano, en el kilómetro exacto donde el terreno cambiaba y la mayoría del pelotón todavía no había ajustado el ritmo.
+La carrera retomó. El pelotón llegó intacto en su orden, más o menos, a los últimos cuarenta kilómetros. La Côte de la Fosse aux Loups — el muro de entrada a Landerneau, tres kilómetros a casi el seis por ciento, con los tramos más duros abajo — se decidió de la manera que el ciclismo clásico francés decidía siempre las etapas de ese tipo: con un ataque temprano, en el kilómetro exacto donde el terreno cambiaba y la mayoría del pelotón todavía no había ajustado el ritmo.
 
-Julian Alaphilippe atacó a un kilómetro y medio de la cima. No había nadie que pudiera seguirlo — el belga estaba ese día en el estado que el ciclismo francés describía como *"en bonne forme"*, con una potencia explosiva en los dos primeros minutos de esfuerzo máximo que, a diferencia de un corredor de etapas, no tenía que administrar para las siguientes tres semanas porque Alaphilippe no ganaba Tours de tres semanas y él lo sabía tan bien como cualquiera.
+Julian Alaphilippe atacó a un kilómetro y medio de la cima. No había nadie que pudiera seguirlo — el francés estaba ese día en el estado que el ciclismo francés describía como *"en bonne forme"*, con una potencia explosiva en los dos primeros minutos de esfuerzo máximo que, a diferencia de un corredor de etapas, no tenía que administrar para las siguientes tres semanas porque Alaphilippe no ganaba Tours de tres semanas y él lo sabía tan bien como cualquiera.
 
 Cruzó la meta de Landerneau con las manos en alto. El sol había aparecido en los últimos kilómetros como si la Bretaña hubiera decidido, por una tarde, ser generosa.
 

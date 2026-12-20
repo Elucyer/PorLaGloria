@@ -79,23 +79,23 @@ Rusconi le había explicado el plan esa mañana, sobre una tablet que mostraba e
 
 — Que después de la crono, Pogačar lleva el amarillo con ventaja real y que la diferencia entre vos y él, antes de la montaña, es de treinta a cuarenta segundos que hay que recuperar. — Una pausa. — Ese es el número que tenemos que tener en la cabeza en las próximas dos semanas.
 
-Santi rodó la crono. Los primeros quince kilómetros pasaron en el estado que los cronometrómetros describen como "zona de potencia": no el esfuerzo máximo, que en veintisiete kilómetros no era sostenible, sino el nivel justo por debajo del umbral donde el cuerpo puede mantener la potencia sin degradarse. La posición aerodinámica — el bajo del manillar, la espalda plana, la cabeza metida entre los hombros — no era natural pero sí entrenada: dos años de trabajo en el túnel de viento de Girona que habían bajado su CdA de 0,237 a 0,224.
+Santi rodó la crono. Los primeros quince kilómetros pasaron en el estado que los cronometrómetros describen como "zona de potencia": no el esfuerzo máximo, que en veintisiete kilómetros no era sostenible, sino el nivel justo por debajo del umbral donde el cuerpo puede mantener la potencia sin degradarse. La posición aerodinámica — el bajo del manillar, la espalda plana, la cabeza metida entre los hombros — no era natural pero sí entrenada: dos años de trabajo en el túnel de viento de Sion que habían bajado su CdA de 0,237 a 0,224.
 
 El repecho en el kilómetro quince. Santi subió a 470 vatios durante ciento veinte segundos, que era exactamente lo que Rusconi había dicho. Sintió, en esos dos minutos, la diferencia entre la crono y la montaña: en la montaña, el esfuerzo máximo era un instrumento táctico, algo que se usaba en el momento correcto para hacer daño al rival. En la crono, era simplemente una ecuación.
 
 Los últimos siete kilómetros, con viento de costado.
 
-Cruzó la línea. El tiempo: treinta y cuatro minutos veintiocho segundos.
+Cruzó la línea. El tiempo: treinta y cuatro minutos veintiún segundos.
 
 Cuatro minutos después, Pogačar cruzó la misma línea. Su tiempo: treinta y tres minutos cincuenta y un segundos.
 
-*Treinta y siete segundos de diferencia.*
+*Treinta segundos de diferencia.*
 
 *Rusconi había dicho entre treinta y cuarenta. Treinta y siete era exactamente el centro del rango. Pero los números exactos, en el ciclismo, tenían una manera de volverse reales solo cuando aparecían en la pantalla — y cuando el número apareció en el autobús del MercadoLibre-FCV donde Ferretti, Rusconi, Colombo y los demás miembros del equipo seguían los resultados, el número tuvo un peso que los proyectos de Rusconi, por precisos que fueran, nunca tenían del todo hasta que se cumplían.*
 
-El Tour de France 2021, a partir de ese momento, tenía un líder con nombre y apellido: Tadej Pogačar, maillot amarillo, treinta y siete segundos sobre Santi, cuarenta y cinco sobre Vingegaard.
+El Tour de France 2021, a partir de ese momento, tenía un líder con nombre y apellido: Tadej Pogačar, maillot amarillo, treinta segundos sobre Santi, treinta y ocho sobre Vingegaard.
 
-En la zona de meta, cuando le preguntaron por el margen, Pogačar no se guardó nada. — Es un buen colchón —dijo, con la sonrisa que no le costaba nada mostrar incluso cuando hablaba de números que le convenían a él—. Pero treinta y siete segundos contra Santi en la montaña no son nada. Lo sé. Él lo sabe.
+En la zona de meta, cuando le preguntaron por el margen, Pogačar no se guardó nada. — Es un buen colchón —dijo, con la sonrisa que no le costaba nada mostrar incluso cuando hablaba de números que le convenían a él—. Pero treinta segundos contra Santi en la montaña no son nada. Lo sé. Él lo sabe.
 
 La brecha entre el tercero y el cuarto ya era, después de solo cinco etapas, suficientemente grande para que los comentaristas de Eurosport y los tres canales colombianos que cubrían el Tour empezaran a usar la misma frase, con variaciones: *"Esta ya es una carrera entre tres."*
 
@@ -103,13 +103,13 @@ La brecha entre el tercero y el cuarto ya era, después de solo cinco etapas, su
 
 Las etapas seis y siete pasaron para Santi con la textura específica de las etapas que no le pertenecen pero que hay que correr igual.
 
-La E6, Tours-Châteauroux: Cavendish ganó de nuevo — su segunda victoria del Tour, la número treinta y cuatro de su carrera en la carrera. El inglés llegó a la línea con el mismo gesto de siempre, el mismo esprint calculado, la misma exactitud que veintiún años de pelotón le habían dado. En el pasillo del hotel esa noche, Santi se cruzó con él brevemente — Cavendish iba en dirección opuesta, con una bolsa de hielo en el hombro derecho de la caída de la E1 que seguía molestando aunque no lo suficiente para dejarlo fuera del esprint.
+La E6, Tours-Châteauroux: Cavendish ganó de nuevo — su segunda victoria del Tour, la número treinta y dos de su vida en la carrera. El inglés llegó a la línea con el mismo gesto de siempre, el mismo esprint calculado, la misma exactitud que veintiún años de pelotón le habían dado. En el pasillo del hotel esa noche, Santi se cruzó con él brevemente — Cavendish iba en dirección opuesta, con una bolsa de hielo en el hombro derecho de la caída de la E1 que seguía molestando aunque no lo suficiente para dejarlo fuera del esprint.
 
 — Good race, Santi — dijo Cavendish, en inglés, sin detenerse.
 
 — Good race — respondió Santi, también en inglés, también sin detenerse.
 
-*Así era el Tour en los días de esprint: los corredores que vivían en mundos distintos dentro del mismo pelotón se cruzaban en los pasillos sin tener nada que decirse. Cavendish estaba en la carrera por el récord de Merckx — treinta y cuatro victorias de etapa en el Tour, una menos que las treinta y cinco del belga. Santi estaba en la carrera por el maillot amarillo. Los dos podían existir en el mismo Tour sin interferirse, como dos frecuencias distintas en la misma carretera.*
+*Así era el Tour en los días de esprint: los corredores que vivían en mundos distintos dentro del mismo pelotón se cruzaban en los pasillos sin tener nada que decirse. Cavendish estaba en la carrera por el récord de Merckx — treinta y cuatro victorias de etapa en el Tour, dos más que las suyas. Santi estaba en la carrera por el maillot amarillo. Los dos podían existir en el mismo Tour sin interferirse, como dos frecuencias distintas en la misma carretera.*
 
 La E7, Vierzon-Le Creusot, fue diferente. Doscientos cuarenta y nueve kilómetros — la etapa más larga del Tour — a través de la Sologne y el Morvan, dos regiones del interior de Francia donde el ciclismo llegaba una vez cada varios años y donde la gente salía a la carretera con la misma mezcla de entusiasmo rural y perplejidad que producía el Tour en los lugares que no eran destinos turísticos habituales de la carrera.
 
@@ -125,7 +125,7 @@ En el pelotón, controlado por los equipos de los sprinters, Santi rodó con Col
 
 — ¿Qué?
 
-— Que hace dos semanas estábamos en Milán, con el Giro ganado. Y ahora estamos acá, como si el Giro nunca hubiera pasado. — Colombo hizo un gesto vago hacia el pelotón. — El ciclismo no te deja procesar nada.
+— Que hace un mes estábamos en Milán, con el Giro ganado. Y ahora estamos acá, como si el Giro nunca hubiera pasado. — Colombo hizo un gesto vago hacia el pelotón. — El ciclismo no te deja procesar nada.
 
 — No es un deporte de procesar — dijo Santi. — Es un deporte de ir al siguiente.
 
@@ -135,11 +135,11 @@ Santi pensó la pregunta.
 
 — La noche de Milán — dijo finalmente. — Esa noche sí. Después, no. Porque si te quedás en lo que pasó, no ves lo que viene.
 
-— Y lo que viene ahora mismo es Pogačar con treinta y siete segundos.
+— Y lo que viene ahora mismo es Pogačar con treinta segundos.
 
 — Exactamente.
 
-Mohorič ganó la etapa con tres minutos de ventaja sobre el pelotón — una de esas victorias en solitario que en la historia del Tour parecen imposibles hasta que ocurren, y que después de ocurrir parecen inevitables porque el ciclismo siempre le otorga esa retroactividad a los hechos consumados. El pelotón llegó a Le Creusot mientras el sol empezaba a bajar sobre el Morvan. En la clasificación general, nada había cambiado: Pogačar con treinta y siete segundos sobre Santi. Cuarenta y cinco sobre Vingegaard. El resto del pelotón a más de un minuto.
+Mohorič ganó la etapa con tres minutos de ventaja sobre el pelotón — una de esas victorias en solitario que en la historia del Tour parecen imposibles hasta que ocurren, y que después de ocurrir parecen inevitables porque el ciclismo siempre le otorga esa retroactividad a los hechos consumados. El pelotón llegó a Le Creusot mientras el sol empezaba a bajar sobre el Morvan. En la clasificación general, nada había cambiado: Pogačar con treinta segundos sobre Santi. Treinta y ocho sobre Vingegaard. El resto del pelotón a más de un minuto.
 
 ---
 
@@ -161,7 +161,7 @@ La noche antes de que el Tour entrara en los Alpes, Ferretti reunió al equipo d
 
 Nadie dijo nada. No hacía falta.
 
-— El trabajo de esta semana fue llegar a este punto sin perder tiempo, sin caídas, sin ninguna crisis que no estuviera en los planes. — El director hizo una pausa. — Lo hicieron. Están exactamente donde tienen que estar: treinta y siete segundos detrás del líder, con diez etapas de montaña por delante. — Una última pausa. — Eso es suficiente para ganar el Tour si la montaña es lo que creemos que va a ser.
+— El trabajo de esta semana fue llegar a este punto sin perder tiempo, sin caídas, sin ninguna crisis que no estuviera en los planes. — El director hizo una pausa. — Lo hicieron. Están exactamente donde tienen que estar: treinta segundos detrás del líder, con seis etapas de montaña por delante. — Una última pausa. — Eso es suficiente para ganar el Tour si la montaña es lo que creemos que va a ser.
 
 *"Si".*
 
@@ -171,7 +171,7 @@ Santi llamó a Hernando a las diez de la noche, desde la habitación de Oyonnax.
 
 — Semana de esprint terminada — dijo Santi.
 
-— Vi las etapas — dijo Hernando. — Treinta y siete segundos de Pogačar.
+— Vi las etapas — dijo Hernando. — Treinta segundos de Pogačar.
 
 — Treinta y siete.
 

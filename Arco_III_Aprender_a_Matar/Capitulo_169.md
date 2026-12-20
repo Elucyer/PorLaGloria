@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco III — Aprender a Matar
-### Capítulo 169 — El Zoncolan (Etapa 14, 20 de mayo de 2021)
+### Capítulo 169 — El Zoncolan (Etapa 14, 22 de mayo de 2021)
 
 ---
 
@@ -14,9 +14,9 @@
 
 *Para Santi, el Zoncolan tenía un significado adicional, uno que ningún periodista italiano conocía y que él no había compartido con nadie del equipo excepto, brevemente, con Ferretti, la noche anterior.*
 
-*En 2019, cuando Hernando todavía vivía, padre e hijo habían visto juntos, por televisión, la etapa del Giro que subía al Zoncolan — la única vez que Hernando había dicho, en voz alta, viendo a los corredores sufrir en el muro de hormigón: "ese puerto no es para ganarlo. Es para sobrevivirlo. El que lo entiende así, gana."*
+*En 2014, cuando Santi tenía catorce años, padre e hijo habían visto juntos, por televisión, la etapa del Giro que subía al Zoncolan — la única vez que Hernando había dicho, en voz alta, viendo a los corredores sufrir en el muro de hormigón: "ese puerto no es para ganarlo. Es para sobrevivirlo. El que lo entiende así, gana."*
 
-*Dos años después, Santi iba a subirlo por primera vez en su carrera.*
+*Cuatro años después, en su primer Giro, Santi lo había subido. Ahora iba a subirlo otra vez, con el Giro entero en juego.*
 
 ---
 
@@ -170,7 +170,7 @@ Llamó a Hernando.
 
 Hernando se quedó callado un momento — el silencio que Santi reconocía, el de su padre buscando las palabras exactas, no las primeras que se le ocurrían.
 
-— Te acordás lo que te dije la vez que vimos esa subida juntos, hace dos años.
+— Te acordás lo que te dije la vez que vimos esa subida juntos, hace siete años.
 
 — Que no era para ganarla. Que era para sobrevivirla.
 

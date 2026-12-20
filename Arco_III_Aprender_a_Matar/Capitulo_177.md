@@ -85,7 +85,7 @@ Felipe tardó un momento en responder — la pausa del corredor que considera si
 
 Santi asintió, sin quitarle mérito ni añadirle dramatismo.
 
-— El descanso ayuda — dijo. — Mañana la etapa es de esprint. El martes es el Ventoux. Enfocáte en llegar al Ventoux bien.
+— El descanso ayuda — dijo. — Mañana la etapa es de esprint. El miércoles es el Ventoux. Enfocate en llegar al Ventoux bien.
 
 — ¿Qué tan duro es el Ventoux?
 
@@ -115,7 +115,7 @@ Santi no respondió de inmediato. Cuando habló, fue en el mismo tono neutro de 
 
 ---
 
-El martes 7 de julio, el pelotón salió de Sorgues — un pueblo del Vaucluse, plano, rodeado de viñedos y campos de lavanda — con el Ventoux visible en el horizonte desde los primeros kilómetros. La silueta característica: la cúspide blanca de roca sin vegetación, reconocible desde cuarenta kilómetros de distancia.
+El miércoles 7 de julio, el pelotón salió de Sorgues — un pueblo del Vaucluse, plano, rodeado de viñedos y campos de lavanda — con el Ventoux visible en el horizonte desde los primeros kilómetros. La silueta característica: la cúspide blanca de roca sin vegetación, reconocible desde cuarenta kilómetros de distancia.
 
 La etapa tenía ciento noventa y ocho kilómetros. El Ventoux aparecía dos veces en el perfil: primero por Bédoin, a los ciento cincuenta kilómetros de carrera, después por Malaucène en la llegada.
 
@@ -225,7 +225,7 @@ No era jactancia. Era, otra vez, el dato dicho en voz alta para que existiera en
 
 La clasificación general después de la E11:
 
-Pogačar, líder. Santi a treinta y cuatro segundos — sin cambios, porque las bonificaciones de Tignes y las de Ventoux se habían compensado. Vingegaard a cuarenta y cuatro segundos.
+Pogačar, líder. Santi a treinta y cuatro segundos — sin cambios, porque los dos segundos de bonificación que le había ganado a Pogačar en la meta los había cedido en el primer paso por la cima. Vingegaard a cuarenta y uno.
 
 *Tres semanas de Tour. Una semana transcurrida. El marcador, prácticamente donde estaba al final de la crono de Laval.*
 
@@ -251,7 +251,7 @@ Fue Clarke quien habló primero.
 
 Ferretti levantó la vista de su plato.
 
-— Mañana es la E12 — dijo. — Etapa de transición. Politt va a ganar si le dejamos la fuga. — Pausa. — El descanso dos está en seis días. Antes del descanso: Andorra. El Col du Portet. Luz-Ardiden.
+— Mañana es la E12 — dijo. — Etapa de transición. Politt va a ganar si le dejamos la fuga. — Pausa. — El descanso dos está en cinco días. Antes del descanso: Andorra. Después: el Col du Portet. Luz-Ardiden.
 
 El nombre de Luz-Ardiden hizo algo en la mesa — no un movimiento visible sino una especie de concentración colectiva, como si el aire se comprimiera levemente.
 

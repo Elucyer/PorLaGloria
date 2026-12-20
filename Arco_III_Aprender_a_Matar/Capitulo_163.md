@@ -32,11 +32,11 @@ Si Van Aert cerraba al mismo ritmo en la Roche aux Faucons, y la Roche aux Fauco
 
 Dieciséis segundos sobre Van Aert en la cima de la Roche aux Faucons.
 
-En los quince kilómetros de descenso hasta Liège — el recorrido final, la llegada en el Boulevard d'Avroy — Van Aert cerraba entre seis y ocho segundos por kilómetro en asfalto plano sobre un escalador solo.
+En los veinticinco kilómetros que quedaban hasta Liège — el recorrido final, la llegada en el Boulevard d'Avroy — Van Aert cerraba entre seis y ocho segundos por kilómetro en asfalto plano sobre un escalador solo.
 
 Los números no cuadraban.
 
-Si llegaba a la cima de la Roche con dieciséis segundos sobre Van Aert y el belga cerraba seis por kilómetro en quince kilómetros — noventa segundos de cierre potencial — Van Aert ganaba el Lieja.
+Si llegaba a la cima de la Roche con dieciséis segundos sobre Van Aert y el belga cerraba seis por kilómetro en veinticinco kilómetros — ciento cincuenta segundos de cierre potencial — Van Aert ganaba el Lieja.
 
 Los números no cuadraban a menos que la diferencia en la cima de la Roche aux Faucons fuera mucho mayor que dieciséis segundos.
 
@@ -406,7 +406,7 @@ El último hellingen del Lieja.
 
 *Detrás de los dos, Alaphilippe solo.*
 
-*El francés con el maillot arcoíris en la carretera del valle del Ourthe — el corredor que en la Roche aux Faucons había encontrado el límite del tramo al cinco sin poder responder al umbral constante de Santi y que ahora, a veinte segundos de los dos, tenía que decidir si perseguía con todo lo que tenía o llegaba al final de la carrera con menos que nada.*
+*El francés del Deceuninck en la carretera del valle del Ourthe — el corredor que en la Roche aux Faucons había encontrado el límite del tramo al cinco sin poder responder al umbral constante de Santi y que ahora, a veinte segundos de los dos, tenía que decidir si perseguía con todo lo que tenía o llegaba al final de la carrera con menos que nada.*
 
 *Alaphilippe eligió perseguir.*
 

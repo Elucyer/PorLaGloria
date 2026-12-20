@@ -23,7 +23,7 @@ Hernando estaba en el balcón.
 
 — Siempre escucha — dijo Santi.
 
-Julián asintió. En los cinco episodios anteriores, Hernando había estado en el balcón durante todas las grabaciones — con el cuaderno, con el café, con los auriculares puestos cuando la señal del bluetooth alcanzaba desde el comedor.
+Julián asintió. En los episodios que habían grabado en Laureles, Hernando había estado en el balcón durante toda la grabación — con el cuaderno, con el café, con los auriculares puestos cuando la señal del bluetooth alcanzaba desde el comedor.
 
 A las diez y cuarto, la pantalla del portátil mostró la conexión desde Bruselas.
 
@@ -141,7 +141,7 @@ El que te marca no puede ganar.
 
 **JULIÁN:** ¿Por qué Lieja?
 
-**MERCKX:** Porque en 1969 me habían descalificado del Giro por positivo en un control antidopaje. El positivo nunca se explicó bien — había dudas, había versiones diferentes. Pero la descalificación quedó. Y en 1971, en Lieja, gané con el pelotón entero detrás a más de cinco minutos. *(pausa)* Ese día no corrí para ganar la carrera. Corrí para que el ciclismo recordara lo que yo era. Son cosas diferentes.
+**MERCKX:** Porque en 1969 me habían descalificado del Giro por positivo en un control antidopaje. El positivo nunca se explicó bien — había dudas, había versiones diferentes. Pero la descalificación quedó. Y en 1971, en Lieja, llevaba más de cinco minutos solo y me hundí. Pintens me alcanzó al final. Le gané igual, en la pista. *(pausa)* Ese día no corrí para ganar la carrera. Corrí para que el ciclismo recordara lo que yo era. Son cosas diferentes.
 
 **JULIÁN:** ¿Cuál es la diferencia?
 

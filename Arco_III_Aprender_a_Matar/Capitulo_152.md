@@ -34,7 +34,7 @@ Santi esperó.
 
 ---
 
-La historia del FCV que el director ejecutivo presentó ese lunes no era la historia que Santi conocía — era la historia que existía en las carpetas de la directiva y que en la sala del hotel de Sierra Nevada apareció con números que Santi nunca había visto juntos en una sola pantalla.
+La historia del FCV que el director ejecutivo presentó ese viernes no era la historia que Santi conocía — era la historia que existía en las carpetas de la directiva y que en la sala del hotel de Sierra Nevada apareció con números que Santi nunca había visto juntos en una sola pantalla.
 
 En 2019, cuando el Élan Cycliste pasó a llamarse FCV-Procycling, el presupuesto del equipo era de ocho millones de euros — el nivel ProTeam, sostenido por el aporte del FCV más los patrocinadores históricos que el equipo belga había acumulado en doce años.
 
@@ -44,7 +44,7 @@ El crecimiento entre 2019 y 2020: seis millones en un año.
 
 El motivo: Santi.
 
-No como línea de presupuesto directa — como efecto multiplicador. El Giro 2019 había traído a Claro Colombia. El Mundial de Yorkshire había traído a Garmin. La Strade Bianche 2020 había cerrado un acuerdo con un fabricante de equipamiento belga. El Tour de France 2020 — la victoria del segundo colombiano consecutivo en ganar el Tour de France, un año después de Bernal — había desencadenado algo diferente.
+No como línea de presupuesto directa — como efecto multiplicador. El Giro 2019 había traído a Bancolombia. El Mundial de Yorkshire había puesto a Claro y a Garmin a hacer cuentas. La Strade Bianche 2020 había cerrado un acuerdo con un fabricante de equipamiento belga. El Tour de France 2020 — la victoria del segundo colombiano consecutivo en ganar el Tour de France, un año después de Bernal — había desencadenado algo diferente.
 
 No un patrocinador más.
 
@@ -170,7 +170,7 @@ Patiño y Santi hablaron esa noche. Los números que Patiño había construido c
 
 Dos millones y medio. Base anual.
 
-La cláusula de bonos, que Patiño rehízo por completo para el contrato nuevo — la anterior, escrita en 2019, ya no correspondía a lo que el equipo con presupuesto de veinticuatro millones podía exigir ni a lo que Santi, dos años después, podía pedir —, quedó escalonada por resultado en cada gran objetivo de la temporada:
+La cláusula de bonos, que Patiño rehízo por completo para el contrato nuevo — la anterior, escrita en 2019, ya no correspondía a lo que el equipo con presupuesto de treinta y dos millones podía exigir ni a lo que Santi, dos años después, podía pedir —, quedó escalonada por resultado en cada gran objetivo de la temporada:
 
 *Grand Tour: 400.000 € por victoria (1.º), 180.000 € por 2.º puesto, 90.000 € por 3.º puesto, 40.000 € por top 5, 15.000 € por top 10.*
 *Monumento: 150.000 € por victoria, 60.000 € por 2.º o 3.º puesto.*
@@ -238,7 +238,7 @@ Diego Patiño — el abogado de El Poblado, el consultorio jurídico de carpetas
 
 — ¿Cuándo hay que decidir? — dijo Santi.
 
-— El equipo firma el viernes — dijo Duarte. — Nuestro contrato puede ir la semana siguiente. Pero los dos son interdependientes — si uno sale, sale el otro.
+— El equipo firma el martes — dijo Duarte. — Nuestro contrato puede ir la semana siguiente. Pero los dos son interdependientes — si uno sale, sale el otro.
 
 ---
 
@@ -248,7 +248,7 @@ Santi no firmó ese lunes — Duarte había sido claro desde el inicio: nunca se
 
 ---
 
-El equipo firmó el acuerdo de naming con MercadoLibre el viernes veinticuatro en Waregem — el FCV y los representantes de Buenos Aires. Santi no estuvo. No era su contrato.
+El equipo firmó el acuerdo de naming con MercadoLibre el martes veintiséis en Waregem — el FCV y los representantes de Buenos Aires. Santi no estuvo. No era su contrato.
 
 El acuerdo personal se firmó el miércoles veintisiete de enero, en una notaría de Medellín.
 
@@ -286,7 +286,7 @@ El documento que Salcedo compartía pantalla era el documento que Santi nunca pe
 
 *Contrato FCV-WorldTour:* 2.430.000 euros (salario base + bonos de rendimiento por Tour, Flandes, etapas).
 
-La cláusula de rendimiento que Duarte había negociado en la renovación de agosto de 2019 decía: bono de 700.000 euros por victoria en Grand Tour, bono de 250.000 por victoria en Monumento, bono de 40.000 por etapa de Grand Tour ganada. En 2020: Tour de France + Tour de Flandes + cuatro etapas (tres del Tour + una de la Vuelta) = 700.000 + 250.000 + (4 × 40.000) = 1.110.000 euros en bonos sobre el salario base de 1.320.000.
+La cláusula de rendimiento que Duarte había negociado en la renovación de agosto de 2019 decía: bono de 700.000 euros por victoria en Grand Tour, bono de 250.000 por victoria en Monumento, bono de 40.000 por etapa de Grand Tour ganada. En 2020: Tour de France + Tour de Flandes + cinco etapas (tres del Tour + dos de la Vuelta) = 700.000 + 250.000 + (5 × 40.000) = 1.150.000 euros en bonos sobre el salario base de 1.280.000.
 
 *Bancolombia:* 250.000 euros (imagen en Colombia, apariciones en medios, campaña digital — contrato de tres años firmado en 2019, renovable).
 
@@ -354,13 +354,13 @@ Siempre era el Minas.
 
 *— El sábado pasado — dijo Hernando.*
 
-*— El sábado que viene voy con vos.*
+*— La próxima voy con vos.*
 
 *Del otro lado se oyó solo el ruido de fondo de la cocina de Laureles — una olla, el radio bajito — antes de que Hernando contestara.*
 
 *— Estás en Sierra Nevada.*
 
-*— Me voy el viernes. Están pasando cosas.*
+*— Bajo en febrero. Están pasando cosas.*
 
 *— ¿Qué cosas?*
 
@@ -390,7 +390,7 @@ Siempre era el Minas.
 
 *Una sola palabra. El peso de siempre.*
 
-*— El sábado — dijo Hernando. — Km 20 del Minas. Los dos.*
+*— En febrero — dijo Hernando. — La cima del Minas. Los dos.*
 
 *— Los dos — confirmó Santi.*
 

@@ -114,9 +114,9 @@ El monumento más antiguo del ciclismo. Doscientos cincuenta y ocho kilómetros 
 
 Rusconi puso el perfil en la pantalla.
 
-Los últimos cuarenta kilómetros. La Côte de la Redoute en el kilómetro doscientos doce — mil novecientos metros al 8,9%, el muro que en los años de la carrera había destruido más grupos de cabeza que ningún otro ascenso. La Côte des Forges. Y después, a quince kilómetros de la meta, la Côte de la Roche aux Faucons — mil trescientos metros al 11,1%, el ascenso que Rusconi había identificado como el momento de la carrera.
+Los últimos cuarenta kilómetros. La Côte de la Redoute en el kilómetro doscientos doce — mil novecientos metros al 8,9%, el muro que en los años de la carrera había destruido más grupos de cabeza que ningún otro ascenso. La Côte des Forges. Y después, a treinta kilómetros de la meta, la Côte de la Roche aux Faucons — cuatro kilómetros, los primeros ochocientos metros al cinco y el resto al once, el ascenso que Rusconi había identificado como el momento de la carrera.
 
-— La Roche aux Faucons es donde se decide — dijo Rusconi. — El que ataca ahí con ritmo sostenido llega a la Côte de Saint-Nicolas — ocho kilómetros antes de la meta — con el grupo roto. Y el que llega al Saint-Nicolas con el grupo roto gana Lieja.
+— La Roche aux Faucons es donde se decide — dijo Rusconi. — El que ataca ahí con ritmo sostenido llega a la Côte de Saint-Nicolas — el último ascenso antes de la meta — con el grupo roto. Y el que llega al Saint-Nicolas con el grupo roto gana Lieja.
 
 — ¿Cuántas veces lo ha ganado un corredor atacando en la Roche? — dijo Santi.
 
@@ -130,11 +130,11 @@ Los cuarenta kilómetros finales de Lieja eran exactamente lo que Rusconi había
 
 — ¿Rivales principales? — dijo Ferretti.
 
-— Pogačar si la corre. Alaphilippe. Valverde, siempre. Roglič si está bien de clásicas — el año pasado en el Amstel llegó cuarto, en Lieja llegó segundo. — Rusconi cerró el portátil de las estadísticas. — Y Vingegaard. El Jumbo lo puede poner en Lieja para probar si el danés aguanta el formato ardennés.
+— Pogačar si la corre. Alaphilippe. Valverde, siempre. Roglič si está bien de clásicas — el año pasado la ganó, dos semanas después del Tour. — Rusconi cerró el portátil de las estadísticas. — Y Vingegaard. El Jumbo lo puede poner en Lieja para probar si el danés aguanta el formato ardennés.
 
 — ¿Y aguanta? — dijo Santi.
 
-— En el Veleta aguantó dos kilómetros al ritmo de Santi — dijo Rusconi. — La Roche aux Faucons dura dos minutos. — Pausa. — El formato le conviene menos que los puertos largos. Pero no descartarlo.
+— En el Veleta aguantó dos kilómetros al ritmo de Santi — dijo Rusconi. — La Roche aux Faucons dura diez. — Pausa. — El formato le conviene menos que los puertos largos. Pero no descartarlo.
 
 ---
 
@@ -178,7 +178,7 @@ Egan Bernal. El corredor del Ineos que en 2019 había ganado el Tour de France a
 
 — Roglič probablemente no corre el Giro. El Jumbo lo tiene para el Tour. — Rusconi cerró la diapositiva. — Con Roglič fuera, Vingegaard tampoco. El Jumbo concentra en julio.
 
-La E21 del Giro 2021 era la contrarreloj final de treinta kilómetros en Milán — el mismo circuito que en 2018 había servido para que Chris Froome remontara tres minutos en cuarenta y nueve kilómetros, la crono más famosa del Giro moderno. En 2021 el circuito era más corto pero el principio era el mismo: quien llegara a Milán con ventaja de montaña tenía el margen para absorber la crono.
+La E21 del Giro 2021 era la contrarreloj final de treinta kilómetros en Milán — el mismo final que en 2017 le había dado el Giro a Dumoulin el último día, cuando salió cuarto y terminó de rosa. El principio era el de siempre: quien llegara a Milán con ventaja de montaña tenía el margen para absorber la crono.
 
 Con el CdA en 0,224: ocho segundos de déficit sobre el mejor especialista en treinta kilómetros.
 
@@ -216,7 +216,7 @@ No era una pregunta. Era la frase del corredor que entiende lo que implica.
 
 Rusconi puso el perfil del Tour 2021 en la pantalla.
 
-El Tour arrancaba en Bretaña el veintiséis de junio con una etapa llana hasta Landerneau, con el Côte de la Fosse aux Loups en la llegada — un ascenso de dos kilómetros que en el pelotón de las primeras etapas servía para el primer test de las piernas. No el momento de Santi. El momento de los sprinters que querían el maillot amarillo antes de la primera crono.
+El Tour arrancaba en Bretaña el veintiséis de junio con una etapa llana hasta Landerneau, con la Côte de la Fosse aux Loups en la llegada — un ascenso de tres kilómetros que en el pelotón de las primeras etapas servía para el primer test de las piernas. No el momento de Santi. El momento de los sprinters que querían el maillot amarillo antes de la primera crono.
 
 — La E5 — dijo Rusconi. — Changé-Laval. Veintisiete kilómetros. CRI individual en terreno completamente llano. Sin ascensos, sin curvas. El kilómetro uno al kilómetro veintisiete en línea recta con el viento del Atlántico.
 
@@ -266,7 +266,7 @@ Ferretti puso la diapositiva.
 
 No la había preparado Rusconi — la había preparado él mismo, con los datos del COI y el recorrido oficial que el Comité Olímpico Colombiano había enviado en octubre.
 
-— La prueba de ruta sale de Musashinodai el veinticuatro de julio — dijo Ferretti. — Doscientos treinta y cuatro kilómetros. Termina en el Fuji International Speedway, en la falda del Monte Fuji. El último ascenso: veintiún kilómetros. Temperatura prevista en julio en Tokio: entre treinta y seis y cuarenta grados.
+— La prueba de ruta sale de Musashinodai el veinticuatro de julio — dijo Ferretti. — Doscientos treinta y cuatro kilómetros. Termina en el Fuji International Speedway, en la falda del Monte Fuji. El último ascenso: trece kilómetros y medio al ocho por ciento. Temperatura prevista en julio en Tokio: entre treinta y seis y cuarenta grados.
 
 Santi miró la pantalla.
 
@@ -294,7 +294,7 @@ Era la lógica del deportista que lleva dos compromisos en el mismo cuerpo: el d
 
 — ¿Pogačar va a los Juegos? — dijo Santi.
 
-— Probablemente — dijo Rusconi. — Eslovenia lo convoca siempre. Si viene del Tour en el estado en que llegó a Tokio en el calendario real, el recorrido del Fuji le conviene.
+— Probablemente — dijo Rusconi. — Eslovenia lo convoca siempre. Si sale del Tour como suele salir, el recorrido del Fuji le conviene.
 
 — ¿Van Aert?
 
@@ -342,7 +342,7 @@ El Civiglio — cuatro kilómetros al 9,7%, a veinticinco kilómetros de la lleg
 
 — ¿Pogačar?
 
-— Pogačar todavía no ha ganado el Lombardia. En 2020 atacó en el Sormano y llegó segundo, a metro y medio de Santi. — Rusconi hizo una pausa. — En 2021, si viene de la Vuelta, llega con el cuerpo más cargado. Si no viene de la Vuelta, es el rival más peligroso. — Otra pausa. — En el Muro di Sormano se ve quién tiene las piernas de octubre.
+— Pogačar todavía no ha ganado el Lombardia. En 2019 vio irse a Santi en el Ghisallo y no fue detrás. No va a volver a pasar. — Rusconi hizo una pausa. — En 2021, si viene de la Vuelta, llega con el cuerpo más cargado. Si no viene de la Vuelta, es el rival más peligroso. — Otra pausa. — En el Muro di Sormano se ve quién tiene las piernas de octubre.
 
 ---
 
@@ -432,9 +432,9 @@ Salió.
 
 *Se oyó el chasquido del encendedor de Hernando antes de la respuesta — el padre que todavía fumaba uno al día, el de después de la cena, contra todo lo que Carmen le decía.*
 
-*— El sábado pasado llegué al veinte — dijo Hernando.*
+*— El sábado pasado llegué al veintiuno — dijo Hernando.*
 
-*Dos kilómetros de la cima.*
+*Un kilómetro para la cima.*
 
 *— Bien — dijo Santi.*
 

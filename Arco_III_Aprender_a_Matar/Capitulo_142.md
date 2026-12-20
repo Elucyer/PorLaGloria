@@ -14,7 +14,7 @@
 
 La mañana de la etapa 6 amaneció con la primera nevada de la Vuelta.
 
-No la nieve de la llegada — la nieve de la noche anterior que había dejado los flancos del Pirineo con la capa blanca visible desde el hotel de Biescas donde el equipo FCV-WorldTour había pasado el día de descanso. Los picos con la nieve que en octubre en el Pirineo aragonés llegaba antes de lo que el turismo esperaba y exactamente cuando el ciclismo lo necesitaba.
+No la nieve de la llegada — la nieve de la noche anterior que había dejado los flancos del Pirineo con la capa blanca visible desde el hotel de Biescas donde el equipo FCV-WorldTour había pasado la noche. Los picos con la nieve que en octubre en el Pirineo aragonés llegaba antes de lo que el turismo esperaba y exactamente cuando el ciclismo lo necesitaba.
 
 El briefing de la mañana fue a las ocho.
 
@@ -22,7 +22,7 @@ Ferretti con el tablet. Los ocho corredores de la Vuelta. Luca Arnheim no estaba
 
 — La etapa de hoy — dijo Ferretti — tiene tres puertos. El Petralba, el Cotefablo, y el Formigal. Los dos primeros son de preparación — el pelotón los va a usar para seleccionar y para medir. El Formigal es la carrera. — Pausa. — El Formigal tiene 26,7 kilómetros. Los primeros 22 kilómetros al 3,39% de media — terreno de rodador en pendiente moderada, donde los equipos van a trabajar y van a controlar. Los últimos 3,8 kilómetros al 6,8%, con la llegada a 1.790 metros en Aramón Formigal. — Pausa. — Ese tramo final es el Formigal. Ahí se decide.
 
-Rusconi desde el fondo: — Los datos de ayer. El cuerpo está al noventa. Subió dos puntos en el día de descanso.
+Rusconi desde el fondo: — Los datos de ayer. El cuerpo está al noventa. Subió tres puntos en cinco días.
 
 Al noventa.
 
@@ -112,7 +112,7 @@ El danés que en el kilómetro veintidós cedió — no el cuerpo que se rompe s
 
 Roglič tomó la cabeza.
 
-No dijo nada al pasar a la cabeza del grupo — ni una mirada a los otros cuatro, ni el gesto de quien necesita anunciar que manda. Simplemente puso el ritmo, la economía del corredor que ya ha ganado esta carrera dos veces y que no necesita gastar energía en gestos.
+No dijo nada al pasar a la cabeza del grupo — ni una mirada a los otros cuatro, ni el gesto de quien necesita anunciar que manda. Simplemente puso el ritmo, la economía del corredor que ya ha ganado esta carrera y que no necesita gastar energía en gestos.
 
 Los cinco restantes — Roglič, Carapaz, Mas, Santi, Carthy — en el kilómetro veintidós del Formigal, con 3,8 kilómetros al 6,8% hasta la estación de Aramón.
 
@@ -132,11 +132,11 @@ Santi respondió al mismo nivel de Roglič.
 
 Al noventa.
 
-El cuerpo al noventa en el último tramo del Formigal — la diferencia que en el Col de la Loze no existía porque el Loze era otra carrera con otro cuerpo, pero que en Formigal existía porque el cuerpo había tenido el descanso del día de descanso y la semana de adaptación.
+El cuerpo al noventa en el último tramo del Formigal — la diferencia que en el Col de la Loze no existía porque el Loze era otra carrera con otro cuerpo, pero que en Formigal existía porque el cuerpo solo había tenido la semana de adaptación.
 
 Al kilómetro dos del tramo final, Carapaz atacó.
 
-El ecuatoriano — el corredor que venía de ganar el Giro de Italia hacía menos de un mes, el campeón vigente, con el estilo diferente: Carapaz el que ataca en el momento de la carrera donde el rival está al límite y donde el kilómetro extra de pendiente hace lo que ningún ataque puede hacer por sí solo.
+El ecuatoriano — el corredor que en la Vuelta corría por fin para sí mismo, con el estilo diferente: Carapaz el que ataca en el momento de la carrera donde el rival está al límite y donde el kilómetro extra de pendiente hace lo que ningún ataque puede hacer por sí solo.
 
 Mas no respondió.
 
@@ -154,7 +154,7 @@ Los últimos 1,8 kilómetros del Formigal: Roglič, Carapaz, Santi.
 
 Tres corredores.
 
-El esloveno que había ganado la Vuelta dos veces. El ecuatoriano que había ganado el Giro. El colombiano que había ganado el Tour y el Flandes.
+El esloveno que había ganado la última Vuelta. El ecuatoriano que todavía no había ganado ninguna grande. El colombiano que había ganado el Tour y el Flandes.
 
 El mismo tipo de carrera que en el Tour de France se llamaba la carnicería de los tres tiburones — pero en el Formigal con un carácter diferente: no el Col de la Loze con sus 21 kilómetros al 8,5%, sino el sprint de montaña de los últimos 1,8 kilómetros al 6,8% donde la potencia corta era el idioma.
 
@@ -228,7 +228,7 @@ La primera etapa de la Vuelta a España 2020.
 
 Roglič cruzó tres segundos después.
 
-No buscó la cámara. Se quitó los guantes despacio, dedo por dedo, la mirada baja — el gesto del corredor que pierde una etapa por tres segundos y lo procesa como un dato más, sin la necesidad de explicarlo a nadie. Había ganado dos Vueltas. Sabía que tres segundos en la etapa 6 no son nada si el cálculo de las dieciocho etapas sigue siendo suyo.
+No buscó la cámara. Se quitó los guantes despacio, dedo por dedo, la mirada baja — el gesto del corredor que pierde una etapa por tres segundos y lo procesa como un dato más, sin la necesidad de explicarlo a nadie. Había ganado la última Vuelta. Sabía que tres segundos en la etapa 6 no son nada si el cálculo de las dieciocho etapas sigue siendo suyo.
 
 Carapaz a seis segundos. Llegó sonriendo a pesar del esfuerzo, sacudiendo la cabeza con el gesto de quien reconoce que el otro fue mejor hoy sin que eso le quite el sueño.
 
@@ -238,7 +238,7 @@ Carapaz a seis segundos. Llegó sonriendo a pesar del esfuerzo, sacudiendo la ca
 
 En la zona de llegada, con la manta térmica encima y el termómetro marcando 1°C, Rusconi llegó con el tablet.
 
-— La GC. — Rusconi mostró los números. — Santi: gana tres segundos a Roglič, seis a Carapaz. GC acumulada: Roglič 0:00. Santi: -8". Carapaz: -10". — Pausa. — Con la bonificación de la llegada en alto, la diferencia real es de cinco segundos con Roglič.
+— La GC. — Rusconi mostró los números. — Santi: gana tres segundos a Roglič, seis a Carapaz. GC acumulada: Roglič 0:00. Santi: -8". Carapaz: -10". — Pausa. — Con las bonificaciones y el redondeo de los jueces, la diferencia oficial es de cinco segundos con Roglič.
 
 Cinco segundos de desventaja sobre Roglič en la clasificación general.
 
@@ -254,7 +254,7 @@ El gesto del director deportivo italiano que en veinte años de ciclismo había 
 
 ---
 
-*En Laureles, a las tres y cuarenta de la tarde de Colombia.*
+*En Laureles, a las once y cuarenta de la mañana de Colombia.*
 
 *El narrador: "¡Santi Reyes gana la etapa 6 de la Vuelta a España en Aramón Formigal! El campeón del Tour de France y del Tour de Flandes gana en los Pirineos aragoneses. Roglič segundo. Carapaz tercero. La clasificación general: Roglič líder por cinco segundos sobre Santi. La Vuelta tiene doce etapas más. ¡Colombia, Colombia!"*
 

@@ -51,7 +51,7 @@ El polaco del Ineos — el corredor que en el Tour 2020 había trabajado como gr
 
 El pelotón de los favoritos dejó ir la fuga.
 
-Los tres Corredores en el interior, los equipos rodeando a los líderes, el ritmo de los puertos medios que en el Tour de la tercera semana era el ritmo que el cuerpo negociaba con la cabeza: cuánto gastar cuando el día de mañana es la crono de La Planche.
+Los tres Corredores en el interior, los equipos rodeando a los líderes, el ritmo de los puertos medios que en el Tour de la tercera semana era el ritmo que el cuerpo negociaba con la cabeza: cuánto gastar cuando lo que viene en dos días es la crono de La Planche.
 
 ---
 
@@ -89,7 +89,7 @@ Los tres Corredores llegaron juntos.
 
 En la línea, antes de que los soigneurs los rodearan, Pogačar le dijo algo a Roglič en esloveno — la lengua que entre los dos era el idioma de las cosas que no necesitaban traducirse para el resto del pelotón. Roglič no respondió, la cara fija en algún punto del asfalto, la mano ya en el bolsillo trasero buscando el ciclocomputador para desmontarlo él mismo antes de que el mecánico llegara. Pogačar se encogió de hombros, se giró hacia Santi y repitió en inglés, como si quisiera que también él lo escuchara:
 
-— Mañana la crono lo dice todo. Hoy solo confirmamos que seguimos vivos.
+— Pasado mañana la crono lo dice todo. Hoy solo confirmamos que seguimos vivos.
 
 Lo dijo sin la sonrisa esta vez — la frase salió seria, los labios apretados antes de cada palabra, el corredor que sabía que el día siguiente era el único que importaba.
 
@@ -97,7 +97,7 @@ La GC sin cambio.
 
 ---
 
-*En Laureles, a las cuatro y ocho de la tarde de Colombia.*
+*En Laureles, a las diez y ocho de la mañana de Colombia.*
 
 *El narrador: "Etapa 18, señores. Kwiatkowski gana en La Roche-sur-Foron. Los tres favoritos llegan juntos. La GC sin cambio: Santi Reyes líder con un minuto y un segundo sobre Roglič, un minuto dieciséis sobre Pogačar. Mañana la penúltima etapa. Y pasado mañana — la crono de La Planche. Si Santi aguanta cuarenta y un segundos en treinta y seis kilómetros, gana el Tour de France 2020."*
 

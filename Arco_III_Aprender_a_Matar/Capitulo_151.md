@@ -22,7 +22,7 @@ El cuerpo que construye la posición mientras construye el motor.
 
 ---
 
-El martes veintiocho de enero, el encuentro.
+El martes veintiséis de enero, el encuentro.
 
 Santi subía el Veleta solo — los dos gregarios habían terminado su serie en el kilómetro catorce y habían bajado según el plan. Rusconi en el carro de apoyo, doscientos metros detrás.
 
@@ -46,7 +46,7 @@ Santi siguió subiendo.
 
 ---
 
-El jueves treinta, la segunda vez.
+El jueves veintiocho, la segunda vez.
 
 Santi estaba en el kilómetro doce del Veleta, en el bloque de posición de crono — la cabeza en el ángulo, el cuello sosteniéndolo, el reloj de Rusconi contando el minuto siete de diez — cuando el Jumbo-Visma apareció detrás.
 
@@ -118,7 +118,7 @@ Rusconi llegó con el carro.
 
 Rusconi miró el carro del Jumbo-Visma aparcado doscientos metros más arriba.
 
-— Vingegaard — dijo Rusconi. — Jonas Vingegaard. El que fue segundo en el Tour del año pasado.
+— Vingegaard — dijo Rusconi. — Jonas Vingegaard. El que trabajó para Roglič en la Vuelta.
 
 Santi asintió.
 
@@ -136,15 +136,15 @@ No dijo nada.
 
 *Escribió:*
 
-*28 ene 2021. Veleta. Corredor Jumbo-Visma al mismo ritmo. 2 km. No miró.*
+*26 ene 2021. Veleta. Corredor Jumbo-Visma al mismo ritmo. 2 km. No miró.*
 
-*30 ene. Veleta km 12–17. Mismo corredor. Mismo ritmo 2 km. Incremento ×1: tardó 2", cerró. Incremento ×2: cede 8m, cierra en 20 pedaladas. Ritmo propio al km 17.*
+*28 ene. Veleta km 12–17. Mismo corredor. Mismo ritmo 2 km. Incremento ×1: tardó 2", cerró. Incremento ×2: cede 8m, cierra en 20 pedaladas. Ritmo propio al km 17.*
 
 *Debajo:*
 
 *Vingegaard. Jonas Vingegaard. 24 años. Jumbo-Visma.*
 
-*2.º Tour 2020.*
+*Gregario de Roglič en la Vuelta 2020. No por mucho tiempo.*
 
 *No miró.*
 

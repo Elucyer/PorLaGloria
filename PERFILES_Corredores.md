@@ -48,7 +48,7 @@ Usar este documento como fuente única para características físicas, estilo de
 - **Físico actual**: Hombros anchos del exciclista, cintura que ha cambiado con los años. Manos de trabajador.
 - **Carácter**: Economía emocional extrema. Expresa el afecto en gestos fijos (ir a buscarlos a la terminal, poner el teléfono boca abajo para esconder la emoción, cuatro monedas en el bolsillo). Dice cosas simples que no lo son.
 - **Trabajo**: Distribuidora (inventario, logística). Trabaja algunos martes hasta las diez.
-- **Salud**: Cáncer de pulmón diagnosticado en mayo de 2018, operado en junio. Recaída en abril de 2019; entra en la UCI del Pablo Tobón Uribe la víspera del Stelvio (27 de mayo de 2019) y **sobrevive**. Remisión completa en noviembre de 2020. Vuelve a montar en bicicleta en diciembre de 2020.
+- **Salud**: Cáncer de pulmón diagnosticado en mayo de 2018, operado en junio. Recaída en abril de 2019; entra en la UCI del Pablo Tobón Uribe la víspera del Stelvio (27 de mayo de 2019) y **sobrevive**. Remisión completa en mayo de 2020 (confirmada en noviembre). Vuelve a montar en bicicleta el 21 de noviembre de 2020.
 - **Residencia**: Apartamento en Floresta, Medellín.
 
 ### Carmen Reyes (née Cardona)
@@ -288,7 +288,7 @@ Fichajes del invierno 2025-26, financiados por las renovaciones de patrocinio co
 - **Equipo**: Movistar Team (2019–)
 - **Tipo**: Escalador puro. Ligero, económico. Especialista en Grand Tours de tres semanas. Buena resistencia a la fatiga acumulada.
 - **Resultados clave**: Vuelta a España top 3 múltiples años. Tour de France top 5.
-- **Rol en Arco III**: Rival recurrente de Santi en la Vuelta 2021. Cede definitivamente en Sierra Nevada. Aparece en el podio de Vuelta como 3.º.
+- **Rol en Arco III**: Rival de Santi en la Vuelta 2020, que termina 3.º a 48" de Roglič. (La Vuelta 2021 se eliminó del arco.)
 - **Carácter**: Corredor serio, poco mediático. El tipo de rival que no hace declaraciones previas sino que responde en la montaña.
 
 ---

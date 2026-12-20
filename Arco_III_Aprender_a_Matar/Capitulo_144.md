@@ -1,18 +1,18 @@
 # POR LA GLORIA
 ## Arco III — Aprender a Matar
-### Capítulo 144 — El Moncalvillo (Etapa 8, 29 de octubre de 2020)
+### Capítulo 144 — El Moncalvillo (Etapa 8, 28 de octubre de 2020)
 
 ---
 
 *Etapa 8 de la Vuelta a España 2020.*
 *Logroño — Alto de Moncalvillo, 164,6 kilómetros.*
-*29 de octubre de dos mil veinte.*
+*28 de octubre de dos mil veinte.*
 *Puerto final: Alto de Moncalvillo (14 km / 6,2%, rampas máximas al 12%).*
 *Temperatura: 11°C. Seco.*
 
 ---
 
-A las ocho de la mañana del hotel de Logroño, el Dr. Casado hizo la evaluación de cuarenta y ocho horas.
+A las ocho de la mañana del hotel de Logroño, el Dr. Casado hizo la evaluación de la mañana siguiente.
 
 El hombro derecho: el rango de movimiento igual que la noche del Artziniega. El dolor en la abducción por encima de los noventa grados: persistente. La prueba de tracción del manillar — el médico sostuvo resistencia mientras Santi jalaba hacia abajo simulando el movimiento del sprint de montaña — produjo el dolor agudo en el deltoides medial que los dos esperaban.
 
@@ -20,7 +20,7 @@ El hombro derecho: el rango de movimiento igual que la noche del Artziniega. El 
 
 — Sigo — dijo Santi.
 
-La cadera: el hematoma del trocánter mayor había descendido durante la noche. La zona visible bajo la piel — la coloración morada que en el costado derecho de la pelvis mostraba el daño del golpe — había aumentado de tamaño: el hematoma que en las primeras veinticuatro horas se concentraba se expandía en las siguientes cuarenta y ocho a medida que la sangre buscaba los planos tisulares.
+La cadera: el hematoma del trocánter mayor había descendido durante la noche. La zona visible bajo la piel — la coloración morada que en el costado derecho de la pelvis mostraba el daño del golpe — había aumentado de tamaño: el hematoma que en las primeras veinticuatro horas se concentraba empezaba a expandirse a medida que la sangre buscaba los planos tisulares.
 
 El dolor en pedaleo: cinco sobre diez en llano, tres sobre diez en subida.
 
@@ -58,7 +58,7 @@ En Laureles, Hernando tenía el cuaderno abierto desde las nueve de la mañana.
 
 La televisión. El narrador.
 
-— *Etapa 8 de la Vuelta a España 2020. Logroño al Alto de Moncalvillo. Ciento sesenta y cuatro kilómetros con llegada en alto. La gran pregunta de hoy es Santiago Reyes Cardona. El colombiano cayó en el Artziniega hace cuarenta y ocho horas — hombro derecho y cadera. El FCV-WorldTour confirmó que corre. Pero el Moncalvillo es la primera montaña real de la Vuelta después de Formigal. Vamos a saber hoy si la caída dejó algo más que los moretones visibles.*
+— *Etapa 8 de la Vuelta a España 2020. Logroño al Alto de Moncalvillo. Ciento sesenta y cuatro kilómetros con llegada en alto. La gran pregunta de hoy es Santiago Reyes Cardona. El colombiano cayó en el Artziniega hace veinticuatro horas — hombro derecho y cadera. El FCV-WorldTour confirmó que corre. Pero el Moncalvillo es la primera montaña real de la Vuelta después de Formigal. Vamos a saber hoy si la caída dejó algo más que los moretones visibles.*
 
 Carmen trajo el café de las diez.
 
@@ -68,7 +68,7 @@ No se sentó.
 
 Hernando escribió en el cuaderno: *E8. Moncalvillo. 14 km / 6,2%. GC: Roglič +0. Santi +5". Carapaz +10".*
 
-Debajo: *Cuarenta y ocho horas post-caída. Primera montaña real.*
+Debajo: *Veinticuatro horas post-caída. Primera montaña real.*
 
 ---
 

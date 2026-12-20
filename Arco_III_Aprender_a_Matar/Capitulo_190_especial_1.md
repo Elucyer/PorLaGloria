@@ -10,11 +10,11 @@
 
 ---
 
-Era la segunda vez que Pogačar se sentaba frente al micrófono de Julián Estrada. La primera había sido en noviembre de 2020, en el episodio que el propio Julián consideraba, sin necesidad de que nadie se lo discutiera, el que había convertido *Aprender a Matar* de un podcast de nicho colombiano en algo que el pelotón europeo escuchaba.
+Era la segunda vez que Pogačar se sentaba frente al micrófono de Julián Estrada. La primera había sido en junio de 2020, en el episodio que el propio Julián consideraba, sin necesidad de que nadie se lo discutiera, el que había convertido *Aprender a Matar* de un podcast de nicho colombiano en algo que el pelotón europeo escuchaba.
 
 Once meses después, las circunstancias eran distintas en todos los sentidos posibles.
 
-En noviembre de 2020, Pogačar llegaba al podcast como el corredor de veintidós años que en su primer Tour de France había terminado tercero, a cincuenta segundos del amarillo, con la crono de La Planche des Belles Filles todavía fresca en la memoria del pelotón. Santi llegaba como el campeón de ese Tour, y en el episodio había dicho la frase que se hizo viral: *Pogačar es el corredor que me obliga a ser mejor de lo que soy normalmente.*
+En junio de 2020, Pogačar llegaba al podcast como el corredor de veintiún años que todavía no había corrido un Tour de France y del que el pelotón entero hablaba como si ya hubiera ganado uno. Santi llegaba como el campeón del Giro y del Mundial, y en el episodio había dicho la frase que se hizo viral: *Pogačar es el corredor que me obliga a ser mejor de lo que soy normalmente.*
 
 En octubre de 2021, los dos llegaban al episodio con el resultado invertido en el detalle pero no en el fondo: Pogačar había ganado el Tour 2021 por dos segundos — la diferencia más pequeña en la historia moderna de la carrera —, y once días antes, en Il Lombardia, Santi le había ganado un sprint de dos por ocho.
 
@@ -44,7 +44,7 @@ Al minuto doce, Julián cambió de tema.
 
 Pogačar lo pensó.
 
-— En Luz-Ardiden — dijo—. Cuando Santi atacó a cuatro kilómetros de la cima y nos sacó doce segundos a Vingegaard y diecisiete a mí, pensé: esto se va a decidir en la crono. — Pausa—. Hasta ese momento yo todavía pensaba que podía sacar la diferencia en montaña. Después de Luz-Ardiden entendí que no. Que la montaña iba a ser un intercambio de segundos, no una diferencia decisiva.
+— En Luz-Ardiden — dijo—. Cuando Santi atacó a cuatro kilómetros de la cima y nos sacó cuatro segundos a Vingegaard y seis a mí, pensé: esto se va a decidir en la crono. — Pausa—. Hasta ese momento yo todavía pensaba que podía sacar la diferencia en montaña. Después de Luz-Ardiden entendí que no. Que la montaña iba a ser un intercambio de segundos, no una diferencia decisiva.
 
 — ¿Y la crono?
 
@@ -52,7 +52,7 @@ Pogačar lo pensó.
 
 — Quince segundos — dijo Julián.
 
-— Quince segundos — confirmó Pogačar—. Casi exacto a lo que yo necesitaba. Si hubiera sido dieciséis, hoy el maillot amarillo lo tiene él.
+— Quince segundos — confirmó Pogačar—. Casi exacto a lo que yo necesitaba. Con dieciocho, hoy el maillot amarillo lo tiene él.
 
 Santi: — ¿Pensaste en eso durante la crono?
 

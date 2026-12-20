@@ -17,7 +17,7 @@
 
 *A dos mil doscientos quince metros de altitud, el cuerpo trabaja con un diecisiete por ciento menos de oxígeno que a nivel del mar. Los músculos que en el Ventoux —a mil novecientos metros— todavía podían producir su potencia relativa máxima, en el Portet encuentran un techo que la fisiología establece de manera inapelable: el aire más fino modifica el umbral, modifica la capacidad de sostener un esfuerzo, modifica el margen entre lo que el atleta puede hacer y lo que el atleta puede aguantar.*
 
-*Los corredores que tienen los mejores ratios de eficiencia a alta altitud son, históricamente, los que nacieron y entrenaron en montaña. Los colombianos, los ecuatorianos, los peruanos que crecieron a más de dos mil metros sobre el nivel del mar y que llegaron al pelotón europeo con pulmones calibrados para la altura. Santiago Reyes Cardona había nacido a mil ochocientos metros en San José de la Montaña y había pasado los primeros dieciséis años de su vida entrenando en carreteras que regularmente superaban los dos mil quinientos.*
+*Los corredores que tienen los mejores ratios de eficiencia a alta altitud son, históricamente, los que nacieron y entrenaron en montaña. Los colombianos, los ecuatorianos, los peruanos que crecieron a más de dos mil metros sobre el nivel del mar y que llegaron al pelotón europeo con pulmones calibrados para la altura. Santiago Reyes Cardona había nacido en San José de la Montaña, por encima de los dos mil metros, y había crecido en carreteras que regularmente superaban los dos mil quinientos.*
 
 *El Portet era, en un sentido muy real, su tipo de puerto.*
 
@@ -43,7 +43,7 @@ En el autobús hacia la salida, Ferretti se sentó al lado de Santi por primera 
 
 Santi esperó.
 
-— En 1989 — dijo Ferretti — LeMond perdía el Tour por cincuenta segundos antes de la última crono. Cincuenta segundos, con una crono de veinticuatro kilómetros por delante. Todo el mundo decía que era imposible. LeMond salió y ganó la crono por ocho segundos. Ganó el Tour por ocho segundos.
+— En 1989 — dijo Ferretti — LeMond perdía el Tour por cincuenta segundos antes de la última crono. Cincuenta segundos, con una crono de veinticuatro kilómetros por delante. Todo el mundo decía que era imposible. LeMond salió y ganó la crono por cincuenta y ocho segundos. Ganó el Tour por ocho segundos.
 
 — Me lo contaste antes del primer Tour — dijo Santi.
 
@@ -111,25 +111,25 @@ Santi a cuatro metros de Pogačar.
 
 Pogačar a dos metros de Vingegaard.
 
-A dos kilómetros de la cima, los cuatro metros se habían convertido en cinco. Pogačar no había podido cerrar — el esloveno había respondido al ataque de Santi pero no había podido igualar el ritmo sostenido.
+A dos kilómetros de la cima, los cuatro metros se habían convertido en quince. Pogačar no había podido cerrar — el esloveno había respondido al ataque de Santi pero no había podido igualar el ritmo sostenido. Vingegaard lo pasó sin mirarlo y siguió solo, detrás de Santi.
 
 *Los datos de Rusconi confirmarían después: que en los cuatro kilómetros del muro final del Portet, Santi promedió 6,71 W/kg. Pogačar, 6,52. Vingegaard, 6,63. La diferencia en potencia relativa — veinte vatios entre Santi y Pogačar — fue, en esa pendiente y a esa altitud, lo suficiente para construir tiempo real.*
 
-A un kilómetro de la cima, con los aficionados apretados en los bordes de la carretera pirenaica formando el pasillo de color y ruido que el Tour generaba en todas sus cimas pero que en el Portet, por la estrechez de la carretera, era especialmente claustrofóbico y especialmente intenso, la diferencia entre Santi y Pogačar era de ocho metros. Diez. Doce.
+A un kilómetro de la cima, con los aficionados apretados en los bordes de la carretera pirenaica formando el pasillo de color y ruido que el Tour generaba en todas sus cimas pero que en el Portet, por la estrechez de la carretera, era especialmente claustrofóbico y especialmente intenso, la diferencia entre Santi y Pogačar era de cincuenta metros. Setenta. Noventa.
 
 Santi no miró atrás.
 
-Lo había aprendido en el primer Giro, en 2018, en el Zoncolan: mirar atrás en los últimos kilómetros de una subida cuesta vatios que en ese punto del esfuerzo no te puedes permitir perder. La información de dónde está el rival te la da el oído — el ruido de los aficionados, que siempre aumenta cuando el perseguidor se acerca y disminuye cuando la diferencia crece.
+Lo había aprendido en el primer Giro, en 2018: mirar atrás en los últimos kilómetros de una subida cuesta vatios que en ese punto del esfuerzo no te puedes permitir perder. La información de dónde está el rival te la da el oído — el ruido de los aficionados, que siempre aumenta cuando el perseguidor se acerca y disminuye cuando la diferencia crece.
 
 El ruido no aumentó.
 
-Santi cruzó la cima del Col du Portet con tres segundos de ventaja sobre Pogačar. Vingegaard a cuatro segundos del esloveno — siete del primero.
+Santi cruzó la cima del Col du Portet con siete segundos de ventaja sobre Vingegaard. Pogačar, el maillot amarillo abierto hasta el pecho, llegó a veintitrés.
 
-*Tres segundos. En el ciclismo profesional, tres segundos es una diferencia que se mide en centímetros en la carretera — la distancia entre dos ruedas, básicamente, nada que ver con los cómodas distancias con que los ganadores de etapa en escapadas solitarias llegan a la meta. Pero tres segundos en bonificaciones de etapa, sumados a los ocho de diferencia de Andorra, modificaban la clasificación general de manera significativa.*
+*Veintitrés segundos. Más los seis que separan la bonificación del primero de la del tercero. Veintinueve en total, para un corredor que había salido esa mañana con veintiséis de desventaja. La resta la hizo todo el mundo en la zona de meta al mismo tiempo.*
 
 La clasificación general después de la E17:
 
-Santi líder. Tres segundos sobre Pogačar. Vingegaard a dieciséis segundos.
+Santi líder. Tres segundos sobre Pogačar. Vingegaard a veintidós segundos.
 
 *Por primera vez en el Tour de France 2021, el maillot amarillo no era de Pogačar.*
 
@@ -137,17 +137,17 @@ Santi líder. Tres segundos sobre Pogačar. Vingegaard a dieciséis segundos.
 
 En la zona de meta del Portet — el espacio reducido al final de la carretera de montaña, con las carpas de la organización apretadas entre el borde de la carretera y la ladera de la montaña — la confusión de los primeros minutos fue mayor de lo habitual.
 
-Los cronómetros de la organización tardaron cuarenta y cinco segundos en confirmar los tiempos oficiales. Cuarenta y cinco segundos en que Santi estaba de pie en la zona de llegada sin saber exactamente si había ganado la etapa o si Pogačar, en la confusión del sprint final, había llegado en el mismo segundo.
+Los cronómetros de la organización tardaron cuarenta y cinco segundos en confirmar los tiempos oficiales. Cuarenta y cinco segundos en que Santi estaba de pie en la zona de llegada sabiendo que había ganado la etapa y sin saber si alcanzaba para lo otro.
 
 Después llegó la confirmación en la pantalla de la meta:
 
 1. Santiago Reyes (MercadoLibre-FCV) — etapa
-2. Tadej Pogačar (UAE Team Emirates) +0:03
-3. Jonas Vingegaard (Jumbo-Visma) +0:07
+2. Jonas Vingegaard (Jumbo-Visma) +0:07
+3. Tadej Pogačar (UAE Team Emirates) +0:23
 
 Y debajo:
 
-*Clasificación general: 1. Reyes (MercadoLibre-FCV). 2. Pogačar (UAE) +0:03. 3. Vingegaard (JV) +0:16.*
+*Clasificación general: 1. Reyes (MercadoLibre-FCV). 2. Pogačar (UAE) +0:03. 3. Vingegaard (JV) +0:22.*
 
 Santi leyó los números en la pantalla con la misma expresión con que leía cualquier dato en cualquier tablet: sin gesto visible de emoción, con la concentración del corredor que procesa información y extrae conclusiones.
 
@@ -183,7 +183,7 @@ La tercera pregunta fue para Vingegaard: ¿podía ganar el Tour?
 
 El danés tardó dos segundos.
 
-— Reyes tiene tres segundos. Yo tengo dieciséis. La crono es larga. Sigo en el Tour.
+— Reyes tiene tres segundos. Yo tengo veintidós. La crono es larga. Sigo en el Tour.
 
 La conferencia terminó. Los tres se levantaron simultáneamente, un gesto involuntario que los fotógrafos captaron y que en las páginas de los periódicos al día siguiente aparecería con distintos títulos, todos variaciones de la misma idea: tres corredores, tres equipos, un Tour que todavía no sabía quién lo iba a ganar.
 

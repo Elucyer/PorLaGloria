@@ -22,7 +22,7 @@ Santi hizo todo.
 
 Lo hizo con la economía de movimientos del corredor que sabe que la temporada de las obligaciones es también una temporada que tiene duración, que a las seis semanas de noviembre-diciembre tiene el primero de enero del otro lado, y que el tres de enero hay un vuelo a Sierra Nevada.
 
-La cena en Bogotá fue el doce de noviembre — el salón del Ministerio del Deporte en el centro de la ciudad, doscientas personas, el presidente de la Federación con el discurso que duraba veinte minutos y que Santi escuchó de pie con la misma atención que daba a todos los discursos que no eran los datos de Rusconi. Habló dos minutos al final: las palabras de agradecimiento que eran las palabras correctas y verdaderas y breves. El fotógrafo oficial. Los medios. El vino que Santi no bebió porque era veintiuno de noviembre y todavía tenía el cuerpo del corredor en recuperación.
+La cena en Bogotá fue el doce de noviembre — el salón del Ministerio del Deporte en el centro de la ciudad, doscientas personas, el presidente de la Federación con el discurso que duraba veinte minutos y que Santi escuchó de pie con la misma atención que daba a todos los discursos que no eran los datos de Rusconi. Habló dos minutos al final: las palabras de agradecimiento que eran las palabras correctas y verdaderas y breves. El fotógrafo oficial. Los medios. El vino que Santi no bebió porque era noviembre y todavía tenía el cuerpo del corredor en recuperación.
 
 Volvió a Medellín esa noche.
 
@@ -60,7 +60,7 @@ El local de la calle 58 en Floresta era el local de siempre: las bicicletas colg
 
 Al lado de la foto del Giro: la foto del Mundial de Yorkshire. El jersey arcoíris en el Jenkin Road.
 
-Al lado de las dos: una foto más pequeña, en blanco y negro, que Santi no había visto antes. Ospina con un corredor joven — el Ospina de treinta y cinco años y el corredor que Santi no reconoció.
+Al lado de las dos: una foto más pequeña, en blanco y negro, que Santi no había visto antes. Un corredor joven que Santi no reconoció.
 
 — ¿Quién es? — dijo Santi.
 
@@ -70,11 +70,11 @@ Ospina miró la foto.
 
 Santi la miró.
 
-Hernando a los treinta y cinco años. El mismo pelo que tenía ahora — más oscuro, sin el blanco del tratamiento. La misma postura sobre la bicicleta del corredor que sabe lo que hace. El número de corredor en el pecho. El paisaje de fondo: una montaña colombiana, los eucaliptos, el asfalto húmedo.
+Hernando a los veinticuatro años. El mismo pelo que tenía ahora — más oscuro, sin el blanco del tratamiento. La misma postura sobre la bicicleta del corredor que sabe lo que hace. El número de corredor en el pecho. El paisaje de fondo: una montaña colombiana, los eucaliptos, el asfalto húmedo.
 
 — No sabía que tenías esta foto.
 
-— Tengo muchas que vos no has visto — dijo Ospina. — Tu padre corrió conmigo seis años. — Pausa. — Cuando fue un corredor correcto que nunca llegó a ser el corredor que podría haber sido. Y eso es diferente.
+— La encontré hace un mes en el archivo de la Liga — dijo Ospina. — Tu padre nunca me la mencionó. — Pausa. — Fue un corredor correcto que nunca llegó a ser el corredor que podría haber sido. Y eso es diferente.
 
 Santi tomó el café.
 
@@ -162,7 +162,7 @@ Cincuenta y tres por ciento.
 
 Era la misma palabra de siempre.
 
-Pero en el consultorio del Pablo Tobón de noviembre de dos mil diecinueve, con el quinto ciclo completado y la radioterapia de enero como el siguiente paso, *bien* tenía un peso específico que en los veinte meses desde el primer diagnóstico no había tenido todavía.
+Pero en el consultorio del Pablo Tobón de diciembre de dos mil diecinueve, con el quinto ciclo completado y la radioterapia de enero como el siguiente paso, *bien* tenía un peso específico que en los veinte meses desde el primer diagnóstico no había tenido todavía.
 
 ---
 

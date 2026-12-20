@@ -28,11 +28,11 @@ Santi lo miró.
 
 — ¿Cuándo es?
 
-— El diecisiete. El seguimiento trimestral.
+— El diecisiete. El seguimiento.
 
-El seguimiento trimestral de Hernando — la cita que desde la operación en la Clínica Las Américas de 2018 y el inicio de la quimioterapia en 2019 se repetía cada tres meses: los análisis de sangre, la tomografía, la revisión del oncólogo que en cada cita decía el número que describía el estado del tumor.
+El seguimiento de Hernando — la cita que desde el diagnóstico de 2018 se había repetido cada tres meses: los análisis de sangre, la tomografía, la revisión del oncólogo que en cada cita decía el número que describía el estado del tumor.
 
-En la última cita, en agosto — mientras Santi estaba en el Tour — el oncólogo había dicho *reducción del 83%*. El tumor que en tres años de tratamiento había pasado de la masa del diagnóstico inicial al 17% que quedaba.
+En la cita de mayo, después de la radioterapia, el oncólogo había dicho *remisión completa*. El tumor que en dos años de tratamiento había pasado de la masa del diagnóstico inicial a no aparecer en la imagen.
 
 El diecisiete de noviembre.
 
@@ -122,7 +122,7 @@ Y entraron.
 
 ---
 
-El lunes diecisiete de noviembre, el Hospital Pablo Tobón Uribe.
+El martes diecisiete de noviembre, el Hospital Pablo Tobón Uribe.
 
 La consulta externa de oncología en el tercer piso del edificio B — el pasillo con las sillas de espera, el olor a hospital que en los tres años de tratamiento de Hernando la familia había aprendido a reconocer sin reacción, el televisor de la sala de espera con el noticiero de la mañana sin volumen.
 

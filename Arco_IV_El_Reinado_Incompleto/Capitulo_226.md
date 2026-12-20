@@ -8,7 +8,7 @@
 
 ---
 
-La crono de Combloux, más corta que la legendaria crono de Libourne que había decidido el Tour de 2021 por apenas catorce segundos, pero con un perfil igual de exigente: los primeros catorce kilómetros prácticamente llanos junto al valle del Arve, seguidos de un repecho final de ocho kilómetros al seis por ciento de media hacia la localidad de montaña que le daba nombre a la etapa, combinando exactamente los dos tipos de esfuerzo que Rusconi había trabajado durante todo el año: la posición aerodinámica pura del llano, y la potencia sostenida de un falso llano de montaña.
+La crono de Combloux, más corta que la legendaria crono de Libourne que había decidido el Tour de 2021 por apenas diecisiete segundos, pero con un perfil igual de exigente: los primeros catorce kilómetros prácticamente llanos junto al valle del Arve, seguidos de un repecho final de ocho kilómetros al seis por ciento de media hacia la localidad de montaña que le daba nombre a la etapa, combinando exactamente los dos tipos de esfuerzo que Rusconi había trabajado durante todo el año: la posición aerodinámica pura del llano, y la potencia sostenida de un falso llano de montaña.
 
 Santi se despertó esa mañana con una calma que él mismo describió, más tarde, como "la más extraña de toda mi carrera, considerando lo que estaba en juego". Desayunó con el equipo, repasó mentalmente cada metro del recorrido que había estudiado durante meses, y llegó a la zona de salida con el tiempo justo, evitando deliberadamente cualquier exceso de espera que pudiera generar ansiedad innecesaria.
 

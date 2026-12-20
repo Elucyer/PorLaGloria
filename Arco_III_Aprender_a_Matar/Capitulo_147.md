@@ -1,13 +1,13 @@
 # POR LA GLORIA
 ## Arco III — Aprender a Matar
-### Capítulo 147 — La Covatilla y Madrid (Etapas 17–21, 6–8 de noviembre de 2020)
+### Capítulo 147 — La Covatilla y Madrid (Etapas 17–18, 7–8 de noviembre de 2020)
 
 ---
 
 *Etapas finales de la Vuelta a España 2020.*
 *Etapa 17: Sequeros — La Covatilla, 178,2 kilómetros (15 km / 5,2%, cima a 1.960 m).*
-*Etapa 21: Hipódromo de la Zarzuela — Cibeles, 125,1 kilómetros.*
-*6–8 de noviembre de dos mil veinte.*
+*Etapa 18: Hipódromo de la Zarzuela — Cibeles, 125,1 kilómetros.*
+*7 y 8 de noviembre de dos mil veinte.*
 
 ---
 
@@ -19,7 +19,7 @@ Tres minutos y diez segundos sobre Roglič con cinco etapas. Carthy a un minuto 
 
 Lo que Ferretti y Santi hablaron esa noche fue otra cosa.
 
-— La Covatilla — dijo Ferretti. — Etapa diecisiete. El último puerto grande. Quince kilómetros al 5,2%. El cuerpo va a estar al ochenta y ocho para entonces. El hombro: dos semanas post-caída, probablemente al tres.
+— La Covatilla — dijo Ferretti. — Etapa diecisiete. El último puerto grande. Quince kilómetros al 5,2%. El cuerpo va a estar al ochenta y ocho para entonces. El hombro: semana y media post-caída, probablemente al tres.
 
 Santi escuchó.
 
@@ -41,9 +41,9 @@ Santi asintió, sin decir más.
 
 ---
 
-Las cuatro etapas entre el Ézaro y la Covatilla fueron las etapas de la recuperación silenciosa.
+Las tres etapas entre el Ézaro y la Covatilla fueron las etapas de la recuperación silenciosa.
 
-El cuerpo que en la segunda semana de noviembre procesaba la acumulación de tres semanas de carrera más el daño de la caída del Artziniega.
+El cuerpo que en la primera semana de noviembre procesaba la acumulación de tres semanas de carrera más el daño de la caída del Artziniega.
 
 El hombro derecho: semana y media post-caída, el dolor en tracción bajó de cuatro a dos y medio. La abducción completa sin dolor. El músculo que en el tiempo de las etapas de transición encontraba lo que en el Moncalvillo y el Angliru no había podido encontrar: la recuperación que el movimiento continuo del pedaleo en el llano aceleraba.
 
@@ -81,7 +81,7 @@ Quince kilómetros al 5,2%.
 
 El narrador:
 
-— *Al pie de la Covatilla. El pelotón captura a los escapados. Los equipos se organizan. El Jumbo-Visma no necesita ganar la etapa — Roglič protege la maglia roja. El Ineos va a intentar con Carapaz. El EF con Carthy. Y el FCV — el equipo de Santi Reyes — ¿qué hace el FCV hoy en la Covatilla?*
+— *Al pie de la Covatilla. El pelotón captura a los escapados. Los equipos se organizan. El Jumbo-Visma no necesita ganar la etapa — Roglič protege el maillot rojo. El Ineos va a intentar con Carapaz. El EF con Carthy. Y el FCV — el equipo de Santi Reyes — ¿qué hace el FCV hoy en la Covatilla?*
 
 El FCV hizo lo que Ferretti había dicho la noche del Ézaro.
 
@@ -105,7 +105,7 @@ El kilómetro diez de la Covatilla.
 
 Carapaz atacó.
 
-El ecuatoriano — el ganador del Giro 2019, el corredor que en la Vuelta 2020 había llevado la maglia roja cuatro etapas antes de que Roglič la tomara y que en la Covatilla buscaba el premio de consolación del que termina segundo en la GC: la etapa de montaña, el nombre en el palmarés.
+El ecuatoriano — el líder del Ineos, el corredor que en la Vuelta 2020 había sido el único en seguirle la rueda a Roglič casi todos los días y que en la Covatilla buscaba el premio de consolación del que termina segundo en la GC: la etapa de montaña, el nombre en el palmarés.
 
 Cinco corredores respondieron: Roglič, Mas, Carthy, Santi, Gaudu.
 
@@ -229,7 +229,7 @@ Carapaz llegó tres segundos después.
 
 Carthy a cuatro.
 
-Mas a once.
+Mas a once. Roglič a veintiuno.
 
 El narrador:
 
@@ -241,9 +241,9 @@ En Laureles.
 
 Hernando escribió.
 
-*E17. Covatilla. Santi gana. Carapaz +3". Carthy +4". Mas +11".*
+*E17. Covatilla. Santi gana. Carapaz +3". Carthy +4". Mas +11". Roglič +21".*
 
-*GC final antes de Madrid: Roglič +0. Carapaz +28". Mas +55". Carthy +1:35. Santi quinto +3:07.*
+*GC final antes de Madrid: Roglič +0. Carapaz +13". Mas +48". Carthy +1:21. Santi quinto +2:49.*
 
 Debajo:
 
@@ -259,15 +259,15 @@ Carmen:
 
 — Ganó — confirmó Hernando, el bolígrafo todavía suspendido sobre la página.
 
-Y por primera vez en los veintidós días de la Vuelta a España 2020, Hernando sonrió.
+Y por primera vez en los veinte días de la Vuelta a España 2020, Hernando sonrió.
 
 ---
 
-**Etapa 21 — Cibeles**
+**Etapa 18 — Cibeles**
 
 El ocho de noviembre.
 
-La etapa veintiuno de la Vuelta a España 2020 fue la etapa del desfile.
+La etapa dieciocho de la Vuelta a España 2020 fue la etapa del desfile.
 
 El pelotón desde el Hipódromo de la Zarzuela hasta la Plaza de Cibeles — el circuito de Madrid que en el calendario de la Vuelta era el circuito de la coronación, el recorrido que el pelotón hacía con la misma solemnidad relajada del Tour en los Campos Elíseos: el champagne en los primeros kilómetros, las fotografías del pelotón, los equipos reunidos alrededor de sus campeones.
 
@@ -275,17 +275,17 @@ Roglič de rojo.
 
 La segunda Vuelta a España del esloveno — el corredor que en la crono y en la montaña había dominado la carrera con excepción de Formigal y la Covatilla, los dos momentos donde Santi había dicho algo. En el podio final, Roglič levantó el trofeo sin el grito que otros campeones reservaban para Madrid — el brazo alzado dos segundos, la foto de rigor, y después la mirada hacia el suelo, hacia las flores que alguien le había puesto en las manos. La economía de siempre. Ganar la Vuelta dos veces consecutivas no le había cambiado la cara — seguía siendo el mismo hombre que en el Tour de France hablaba poco y que ahora, en la victoria, hablaba todavía menos.
 
-Carapaz de blanco — el segundo de la clasificación general.
+Carapaz con los colores del Ineos — el segundo de la clasificación general.
 
-Mas de verde — el tercero.
+Mas de blanco, el mejor joven — el tercero.
 
-Carthy con el maillot blanco del mejor joven.
+Carthy con el rosa de su equipo — el cuarto.
 
-Santi en el maillot del FCV-WorldTour — el quinto de la clasificación general, el corredor que no tenía ningún maillot de clasificación pero que en la entrada a la Plaza de Cibeles llegó con el cuerpo del hombre que en veintiún etapas y una caída y el hombro al siete y la crono del Ézaro había terminado.
+Santi en el maillot del FCV-WorldTour — el quinto de la clasificación general, el corredor que no tenía ningún maillot de clasificación pero que en la entrada a la Plaza de Cibeles llegó con el cuerpo del hombre que en dieciocho etapas y una caída y el hombro al siete y la crono del Ézaro había terminado.
 
 El narrador:
 
-— *¡El pelotón de la Vuelta a España 2020 entra a la Plaza de Cibeles! Veintiún etapas, tres mil trescientos kilómetros. Primož Roglič campeón por segunda vez. Carapaz segundo. Mas tercero. Y aquí, en el pelotón, Santiago Reyes Cardona. Quinto de la clasificación general. El corredor que en el kilómetro noventa y cuatro del Artziniega cayó al asfalto, se levantó y pedaleó sesenta y cinco kilómetros hasta la llegada. El corredor que en el Moncalvillo perdió el podio en la segunda rampa al doce por ciento cuando el hombro no respondió. El corredor que en el Angliru aguantó treinta y cinco segundos sobre el ganador con el hombro a siete sobre diez. El corredor que en la Covatilla — la última montaña de la Vuelta — ganó la etapa. Santi Reyes en Cibeles. Quinto. El Tour de France, el Tour de Flandes y el quinto de la Vuelta a España. Eso es el año 2020 de Santiago Reyes Cardona.*
+— *¡El pelotón de la Vuelta a España 2020 entra a la Plaza de Cibeles! Dieciocho etapas, casi dos mil novecientos kilómetros. Primož Roglič campeón por segunda vez. Carapaz segundo. Mas tercero. Y aquí, en el pelotón, Santiago Reyes Cardona. Quinto de la clasificación general. El corredor que en el kilómetro noventa y cuatro del Artziniega cayó al asfalto, se levantó y pedaleó sesenta y cinco kilómetros hasta la llegada. El corredor que en el Moncalvillo perdió el podio en la segunda rampa al doce por ciento cuando el hombro no respondió. El corredor que en el Angliru aguantó treinta y cinco segundos sobre el ganador con el hombro a siete sobre diez. El corredor que en la Covatilla — la última montaña de la Vuelta — ganó la etapa. Santi Reyes en Cibeles. Quinto. El Tour de France, el Tour de Flandes y el quinto de la Vuelta a España. Eso es el año 2020 de Santiago Reyes Cardona.*
 
 ---
 
@@ -321,7 +321,7 @@ El apretón de manos del ciclismo — el gesto que en el pelotón profesional di
 
 En el carro del regreso al hotel, Ferretti al lado.
 
-El director deportivo italiano que en veintiún etapas de la Vuelta había tomado las decisiones del equipo con la frialdad del hombre que sabe separar la emoción del análisis.
+El director deportivo italiano que en dieciocho etapas de la Vuelta había tomado las decisiones del equipo con la frialdad del hombre que sabe separar la emoción del análisis.
 
 Esta vez no separó.
 
@@ -377,13 +377,13 @@ Hernando procesó.
 
 Santi no respondió de inmediato.
 
-El hotel de Madrid. La habitación. El maillot del FCV-WorldTour colgado en la silla — el maillot de los veintiún días que olía a los veintiún días.
+El hotel de Madrid. La habitación. El maillot del FCV-WorldTour colgado en la silla — el maillot de los veinte días que olía a los veinte días.
 
 — Y la crono — dijo Santi.
 
 — Y la crono — dijo Hernando.
 
-Una pausa larga, del tamaño de los veintiún días que los dos acababan de cruzar.
+Una pausa larga, del tamaño de los veinte días que los dos acababan de cruzar.
 
 — Bien — dijo Hernando.
 
@@ -403,9 +403,9 @@ Santi no respondió con palabras. Colgó, y en el gesto de bajar el teléfono ya
 
 *Escribió:*
 
-*8 de noviembre de 2020. Etapa 21. Cibeles. FIN.*
+*8 de noviembre de 2020. Etapa 18. Cibeles. FIN.*
 
-*GC final: Roglič 1.º. Carapaz 2.º +28". Mas 3.º +55". Carthy 4.º +1:35. Santi 5.º +3:07.*
+*GC final: Roglič 1.º. Carapaz 2.º +13". Mas 3.º +48". Carthy 4.º +1:21. Santi 5.º +2:49.*
 
 *La temporada: Tour de France 1.º. Tour de Flandes 1.º. Vuelta a España 5.º.*
 

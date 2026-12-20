@@ -74,7 +74,7 @@ Los veintiocho corredores del echelon volando por la carretera de Provenza a 54 
 
 ---
 
-A las once de la mañana en Medellín, Hernando encendió el televisor.
+A las ocho de la mañana en Medellín, Hernando encendió el televisor.
 
 El narrador: *"Señoras y señores, el Tour de France tiene un problema en la tercera etapa: el mistral. El viento de Provenza ha roto el pelotón en dos. El echelon delantero tiene a Roglič, tiene a Santi Reyes, tiene a Pogačar. El pelotón principal está a dos minutos y pico. ¿Qué significa esto? Significa que si el grupo del frente llega con esos dos minutos, hay corredores que en el día tres del Tour ya perdieron el Tour."*
 
@@ -170,19 +170,19 @@ Santi escuchó.
 
 Anotó en el cuaderno: *Echelon E3. Los que quedan: Roglič, Pogačar, Santi, Yates, Buchmann. Bernal pierde terreno.*
 
-Debajo: *Mañana: Gap-Orcières-Merlette. El primer número real.*
+Debajo: *Mañana: Sisteron-Orcières-Merlette. El primer número real.*
 
 ---
 
 La noche antes de Orcières-Merlette.
 
-Santi en la habitación del hotel de Gap.
+Santi en la habitación del hotel de Sisteron.
 
 No dormía todavía — eran las diez y cuarto de la noche y el cuerpo del corredor después de cuatro días de Tour todavía tenía la activación del trabajo acumulado que en la décima hora de la noche tardaba en convertirse en el sueño que el cuerpo necesitaba.
 
 El cuaderno abierto.
 
-El perfil de la cuarta etapa: Gap — Orcières-Merlette, 157 kilómetros. Los últimos 7 kilómetros al 7,5% hacia la cima de la estación de esquí a 1.838 metros de altitud. La primera llegada en alto del Tour 2020. La primera vez que los tres iban a estar en la misma montaña con algo real en juego.
+El perfil de la cuarta etapa: Sisteron — Orcières-Merlette, 157 kilómetros. Los últimos 7 kilómetros al 7,5% hacia la cima de la estación de esquí a 1.838 metros de altitud. La primera llegada en alto del Tour 2020. La primera vez que los tres iban a estar en la misma montaña con algo real en juego.
 
 Santi dibujó el perfil del ascenso final con el lápiz.
 
@@ -202,7 +202,7 @@ La primera vez que los números iban a ser reales.
 
 Puso el cuaderno boca abajo.
 
-A las once de la noche de Colombia, en Laureles, Hernando había dibujado el mismo perfil dos horas antes en el cuaderno azul oscuro.
+A las cuatro de la tarde de Colombia, en Laureles, Hernando había dibujado el mismo perfil dos horas antes en el cuaderno azul oscuro.
 
 Los mismos 7 kilómetros.
 
@@ -222,6 +222,6 @@ Lo que los datos no podían predecir era en qué kilómetro exacto iba a decidir
 
 Probablemente el cinco.
 
-Afuera, en la calle del hotel de Gap, un perro ladraba a algo que nadie más oía. Santi apagó la luz de la mesa de noche y se quedó mirando el techo, contando en la oscuridad los kilómetros que le faltaban para saber si su padre, a siete mil kilómetros de distancia y dos husos horarios atrás, tenía razón otra vez.
+Afuera, en la calle del hotel, un perro ladraba a algo que nadie más oía. Santi apagó la luz de la mesa de noche y se quedó mirando el techo, contando en la oscuridad los kilómetros que le faltaban para saber si su padre, a siete mil kilómetros de distancia y siete horas atrás, tenía razón otra vez.
 
 ---

@@ -140,7 +140,7 @@ Ferretti no insistió.
 
 ---
 
-En el séptimo paso por el Wijnpersberg, el grupo de cuatro se convirtió en grupo de cinco: un corredor del Bahrain-Victorious — el danés Matej Mohorič, que había entrado en el grupo principal en el séptimo circuito después de recuperar desde atrás con un trabajo de tempo extraordinario durante el llano — se unió a los cuatro en la coronación.
+En el séptimo paso por el Wijnpersberg, el grupo de cuatro se convirtió en grupo de cinco: un corredor del Bahrain-Victorious — el esloveno Matej Mohorič, que había entrado en el grupo principal en el séptimo circuito después de recuperar desde atrás con un trabajo de tempo extraordinario durante el llano — se unió a los cuatro en la coronación.
 
 Cinco corredores.
 
@@ -182,7 +182,7 @@ Alaphilippe aguantó.
 
 Pogačar aguantó, a dos metros.
 
-Mohorič cedió en cuatrocientos metros — el danés que había hecho un trabajo heroico para llegar a este grupo pero que en el Wijnpersberg al doce por ciento, contra Van Aert a fondo, tenía un techo que el esfuerzo no podía superar.
+Mohorič cedió en cuatrocientos metros — el esloveno que había hecho un trabajo heroico para llegar a este grupo pero que en el Wijnpersberg al doce por ciento, contra Van Aert a fondo, tenía un techo que el esfuerzo no podía superar.
 
 Santi aguantó.
 
@@ -338,7 +338,7 @@ Higuita negó con la cabeza levemente — el gesto del corredor que dice "no hay
 
 *Un año. Doce meses. El arcoíris otra vez en los hombros.*
 
-Pogačar, en el cuarto lugar entre los corredores que esperaban detrás de la tarima, le gritó algo desde lejos, sin micrófono, solo para que Santi lo escuchara entre el ruido de la Grand-Place:
+Pogačar, entre los corredores que esperaban detrás de la tarima, le gritó algo desde lejos, sin micrófono, solo para que Santi lo escuchara entre el ruido de la Grand-Place:
 
 — Tercero acá, segundo en el Tour. ¡Algún día te voy a ganar algo importante de verdad!
 
@@ -430,19 +430,19 @@ Una pausa larga.
 
 — ¿Cuánto?
 
-— Hasta el kilómetro dieciséis.
+— Hasta arriba. Una hora treinta y seis.
 
-Santi recordó el número. El año anterior, después de la remisión, Hernando había llegado al kilómetro catorce. En Tokio, Hernando le había dicho que llegó al dieciséis.
+Santi recordó el número. En febrero, la primera vez que Hernando había vuelto a la cima, había tardado una hora cuarenta y dos.
 
-— Dos más — dijo Santi.
+— Seis menos — dijo Santi.
 
-— Dos más.
+— Seis menos.
 
-— El Alto de Minas tiene dieciocho kilómetros.
+— Se puede bajar de la hora y media.
 
-— Lo sé — dijo Hernando, y se rió bajito, sin alegría completa, el sonido de un hombre que mide su cuerpo en kilómetros de asfalto. — El año que viene, completo.
+— Lo sé — dijo Hernando, y se rió bajito, sin alegría completa, el sonido de un hombre que mide su cuerpo en minutos de asfalto. — Antes de que se acabe el año.
 
-La llamada terminó con la promesa de siempre. Santi se quedó en la habitación de Lovaina, con las piernas elevadas, la moqueta vieja bajo los pies descalzos y el olor a cerveza que subía todavía del lobby, el jersey arcoíris sobre la silla y el cuerpo que pedía sueño, pensando en un alto de montaña de Antioquia donde un hombre de cincuenta y un años subía dos kilómetros más cada temporada, despacio, como quien negocia con el tiempo en lugar de pelear contra él.
+La llamada terminó con la promesa de siempre. Santi se quedó en la habitación de Lovaina, con las piernas elevadas, la moqueta vieja bajo los pies descalzos y el olor a cerveza que subía todavía del lobby, el jersey arcoíris sobre la silla y el cuerpo que pedía sueño, pensando en un alto de montaña de Antioquia donde un hombre de cincuenta y un años subía cada semana un poco más rápido, sin prisa, como quien negocia con el tiempo en lugar de pelear contra él.
 
 Trece días para Como.
 

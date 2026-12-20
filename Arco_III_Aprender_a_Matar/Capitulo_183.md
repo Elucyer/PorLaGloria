@@ -14,7 +14,7 @@
 
 *La prueba en ruta masculina de los Juegos Olímpicos de Tokio fue, de todas las carreras que componían el verano de 2021, la más difícil de anticipar.*
 
-*No porque el recorrido fuera técnicamente impredecible — el perfil, con la subida al Fuji como llegada en alto, claramente favorecía a los escaladores puros sobre los rodadores y los sprinters. Sino porque la prueba olímpica llegaba seis días después del Tour de France, en agosto, con el calor de Japón en su punto más alto del año, y con los corredores de la clasificación general — exactamente los favoritos para la medalla de oro — con veintiún días de Grand Tour en las piernas.*
+*No porque el recorrido fuera técnicamente impredecible — el perfil, con la subida al Fuji como llegada en alto, claramente favorecía a los escaladores puros sobre los rodadores y los sprinters. Sino porque la prueba olímpica llegaba seis días después del Tour de France, a finales de julio, con el calor de Japón en su punto más alto del año, y con los corredores de la clasificación general — exactamente los favoritos para la medalla de oro — con veintiún días de Grand Tour en las piernas.*
 
 *Seis días no recuperan tres semanas.*
 
@@ -50,9 +50,9 @@ Higuita asintió. Había aprendido que cuando Santi decía "creo que es suficien
 
 ---
 
-Los primeros ciento cincuenta kilómetros de la prueba olímpica corrieron a una velocidad que en una carrera por etapas habrían sido de transición pero que en un día de ciento ochenta kilómetros en el Japón de julio producía en los corredores un desgaste diferente: el calor acumulado en cada kilómetro, la humedad que hacía que la ropa nunca estuviera del todo seca, el efecto compuesto de un ambiente que los cuerpos europeos procesaban con más dificultad que los sudamericanos o los asiáticos.
+Los primeros ciento cincuenta kilómetros de la prueba olímpica corrieron a una velocidad que en una carrera por etapas habrían sido de transición pero que en un día de doscientos treinta y cuatro kilómetros en el Japón de julio producía en los corredores un desgaste diferente: el calor acumulado en cada kilómetro, la humedad que hacía que la ropa nunca estuviera del todo seca, el efecto compuesto de un ambiente que los cuerpos europeos procesaban con más dificultad que los sudamericanos o los asiáticos.
 
-Varios favoritos cedieron en los primeros puertos — no por falta de capacidad en condiciones normales, sino por la combinación específica del calor, la humedad, y el Tour de tres semanas en las piernas. Adam Yates, que había llegado a Tokio después del Giro donde había quedado tercero, tuvo que frenar el ritmo en el Kagosaka. Tom Dumoulin, que había anunciado su regreso al ciclismo de alto nivel, cedió en el Mikuni.
+Varios favoritos cedieron en los primeros puertos — no por falta de capacidad en condiciones normales, sino por la combinación específica del calor, la humedad, y el Tour de tres semanas en las piernas. Simon Yates, que había llegado a Tokio después del Giro donde había quedado tercero, tuvo que frenar el ritmo en el Kagosaka. Tom Dumoulin, que había anunciado su regreso al ciclismo de alto nivel, cedió en el Mikuni.
 
 Pogačar cayó.
 
@@ -114,7 +114,7 @@ No fue el ataque calculado del Tour — no había Rusconi por la radio diciéndo
 
 El medidor: 6,52 W/kg.
 
-A Carapaz le costó cuatro segundos cerrar — el ecuatoriano todavía con piernas frescas del Tour que no había corrido, pero ya sin la reacción inmediata de cinco kilómetros atrás.
+A Carapaz le costó cuatro segundos cerrar — el ecuatoriano todavía con piernas frescas del Giro que no había corrido, pero ya sin la reacción inmediata de cinco kilómetros atrás.
 
 Los cuatro segundos fueron suficientes para que Santi abriera tres metros. El calor de Japón en la cara, la carretera del Fuji subiendo al once por ciento, el cuerpo produciendo algo que en cualquier análisis de fatiga acumulada no tendría que estar disponible.
 
@@ -152,7 +152,7 @@ En la fila de espera de la zona de corredores, Higuita observaba la ceremonia co
 
 ---
 
-La llamada a Hernando se produjo a las siete de la tarde, hora de Japón — que en Medellín eran las cinco de la mañana del día siguiente, porque el horario de Tokio respecto a Colombia era de catorce horas.
+La llamada a Hernando se produjo a las siete de la tarde, hora de Japón — que en Medellín eran las cinco de la mañana del mismo día, porque el horario de Tokio respecto a Colombia era de catorce horas.
 
 Hernando respondió al primer tono.
 

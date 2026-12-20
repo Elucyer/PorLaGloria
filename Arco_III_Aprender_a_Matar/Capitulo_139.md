@@ -58,7 +58,7 @@ En el carro hacia el hotel del equipo en Gante, Ferretti habló.
 
 Santi asintió, mirando el parabrisas empañado por la diferencia de temperatura entre el aire de afuera y la calefacción del carro.
 
-— La Vuelta: el equipo sale hacia Irún el domingo. El bus sale a las seis de la mañana.
+— La Vuelta: el equipo sale hacia Irún el lunes. El bus sale a las seis de la mañana.
 
 — Dos días entre Flandes y la salida de la Vuelta.
 

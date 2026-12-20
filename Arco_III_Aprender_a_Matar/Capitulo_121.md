@@ -12,7 +12,7 @@
 
 ---
 
-La reunión técnica del equipo fue a las nueve de la mañana en la sala del hotel de Gap.
+La reunión técnica del equipo fue a las nueve de la mañana en la sala del hotel de Sisteron.
 
 Ferretti con el tablet. Los ocho corredores en la mesa. Rusconi junto a la ventana con el portátil.
 
@@ -32,7 +32,7 @@ Vidal anotó en el teléfono.
 
 — Echavarría va como apoyo de Vidal — dijo Ferretti. — Si Vidal cede antes de lo proyectado, Echavarría cubre. — Pausa. — El objetivo de hoy no es ganar la etapa. Es llegar al kilómetro seis con el depósito que el kilómetro seis necesita.
 
-Echavarría anotó la palabra *apoyo* en el cuaderno con el bolígrafo, sin que nadie le preguntara por qué la anotaba. Apoyo de Vidal. No el segundo hombre de montaña — el respaldo del segundo hombre. Era un paso atrás de lo que había imaginado en diciembre, cuando Ferretti lo llamó para confirmarle el lugar en el Tour, y un paso adelante de donde había estado el día anterior en la Strade Bianche, cuando ni siquiera había llegado a ser el respaldo de nadie. Echavarría había aprendido en dos temporadas de WorldTour que el trabajo de un gregario joven no se medía en kilómetros de relevo sino en la distancia entre lo que el equipo le pedía hoy y lo que le iba a pedir el año que viene si hacía bien lo de hoy.
+Echavarría anotó la palabra *apoyo* en el cuaderno con el bolígrafo, sin que nadie le preguntara por qué la anotaba. Apoyo de Vidal. No el segundo hombre de montaña — el respaldo del segundo hombre. Era un paso atrás de lo que había imaginado en diciembre, cuando Ferretti lo llamó para confirmarle el lugar en el Tour, y un paso adelante de donde había estado un mes antes en la Strade Bianche, cuando ni siquiera había llegado a ser el respaldo de nadie. Echavarría había aprendido en dos temporadas de WorldTour que el trabajo de un gregario joven no se medía en kilómetros de relevo sino en la distancia entre lo que el equipo le pedía hoy y lo que le iba a pedir el año que viene si hacía bien lo de hoy.
 
 Santi no había hablado.
 
@@ -130,7 +130,7 @@ Roglič en el grupo — cuarto, detrás del tren del Ineos. El amarillo virtual 
 
 ---
 
-A las dos y cuarenta de la tarde de Colombia, en el apartamento de Laureles.
+A las nueve y cuarenta de la mañana de Colombia, en el apartamento de Laureles.
 
 El narrador: *"Señoras y señores, estamos en el kilómetro dos del ascenso a Orcières-Merlette. La primera llegada en alto del Tour de France 2020. El grupo de veintiún corredores. Santi Reyes en el grupo — ojo al jersey arcoíris en el interior, señores, Santi guardando, Santi esperando el momento que él sabe cuándo llega. Roglič al frente de la GC. Pogačar en el grupo. Y los Alpes del Sur con su silencio y su altura y sus siete kilómetros al siete y medio que en el Tour de France valen lo que no vale ninguna otra cosa."*
 
@@ -285,7 +285,7 @@ El narrador: *"¡Orcières-Merlette! La primera batalla del Tour de France 2020 
 
 ---
 
-Tres y veintidós de la tarde en Colombia.
+Diez y veintidós de la mañana en Colombia.
 
 Hernando cerró el cuaderno.
 

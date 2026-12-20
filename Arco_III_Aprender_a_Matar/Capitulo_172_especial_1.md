@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco III — Aprender a Matar
-### Capítulo 167 — Especial 1: Aprender a Matar, Ep. 8 — Alberto Contador (grabado el 4 de junio de 2021)
+### Capítulo 172 — Especial 1: Aprender a Matar, Ep. 8 — Alberto Contador (grabado el 4 de junio de 2021)
 
 ---
 
@@ -12,17 +12,17 @@
 
 La lista de victorias de Contador en el encabezado del episodio era tan larga que Julián la tuvo que partir en dos líneas.
 
-Era el episodio ocho del podcast. Hasta ese momento, los invitados habían sido tres colombianos activos, un murciano de casi cuarenta años todavía corriendo, el duo Pogačar-Van Aert que había convertido el episodio cinco en el más escuchado de la historia del formato latinoamericano del ciclismo, el más grande de todos los tiempos en el seis, y el navarro de los cinco Tours en el siete que había generado un millón cuatrocientas mil reproducciones en cuarenta y ocho horas.
+Era el episodio ocho del podcast. Hasta ese momento, los invitados habían sido tres colombianos activos, un murciano de cuarenta años todavía corriendo, el duo Pogačar-Van Aert que había convertido el episodio cinco en el más escuchado de la historia del formato latinoamericano del ciclismo, el más grande de todos los tiempos en el seis, y el navarro de los cinco Tours en el siete que había generado un millón cuatrocientas mil reproducciones en cuarenta y ocho horas.
 
 Contador era diferente a todos ellos.
 
-No por los números — la lista era la lista, y la lista hablaba sola. Sino porque Contador era el corredor que en la memoria colectiva del ciclismo de la primera década del siglo veintiuno representaba algo específico que ninguno de los otros invitados representaba: el ataque desde lejos. El pistolero. El corredor que en el Arcalis del 2007 había liquidado a Rasmussen con el tipo de aceleración que en la montaña del Tour no se ve dos veces por temporada, que en Verbier del 2009 había destruido el grupo de favoritos en novecientos metros de subida al nueve por ciento, que en el Mortirolo de 2015 había atacado solo a cuarenta y siete kilómetros de la meta y había llegado primero con más de tres minutos sobre el segundo.
+No por los números — la lista era la lista, y la lista hablaba sola. Sino porque Contador era el corredor que en la memoria colectiva del ciclismo de la primera década del siglo veintiuno representaba algo específico que ninguno de los otros invitados representaba: el ataque desde lejos. El pistolero. El corredor que en el Plateau de Beille del 2007 le había ganado a Rasmussen con el tipo de aceleración que en la montaña del Tour no se ve dos veces por temporada, que en Verbier del 2009 había destruido el grupo de favoritos en novecientos metros de subida al nueve por ciento, que en el Mortirolo de 2015, después de un pinchazo, había remontado solo casi un minuto y había dejado al Giro sin aire.
 
 El corredor que atacaba antes de lo previsto.
 
 Siempre antes de lo previsto.
 
-Julián lo había contactado la semana después del Lieja con una propuesta específica: grabar después del Giro, cuando Santi hubiera terminado la carrera y estuviera en la ventana de recuperación antes del Tour. El episodio del Lieja era una razón. Pero la razón más importante era otra — Contador era el único invitado del podcast que había ganado el Giro y el Tour en años consecutivos, que sabía exactamente qué le hacía el cuerpo de un Grand Tour al cuerpo que en veinte días tenía que empezar otro.
+Julián lo había contactado la semana después del Lieja con una propuesta específica: grabar después del Giro, cuando Santi hubiera terminado la carrera y estuviera en la ventana de recuperación antes del Tour. El episodio del Lieja era una razón. Pero la razón más importante era otra — Contador era el último corredor que había ido en serio por el doblete, el que sabía exactamente qué le hacía el cuerpo de un Grand Tour al cuerpo que en tres semanas tenía que empezar otro.
 
 Contador había respondido en dos horas.
 
@@ -34,7 +34,7 @@ Su segundo Giro. El primero había sido el de 2019, el del Stelvio, el del Pablo
 
 Cuatro días después de la llegada a Milán, Santi estaba sentado frente al micrófono del podcast en el apartamento de Girona.
 
-Las piernas todavía con el ácido de veintidós etapas en ellas.
+Las piernas todavía con el ácido de veintiuna etapas en ellas.
 
 ---
 
@@ -102,13 +102,13 @@ La risa de Julián. Breve, genuina.
 
 Al minuto treinta y uno, Julián fue al doble.
 
-— Alberto, ganaste el Giro en 2008, 2011 y 2015. En 2008 corriste el Tour también. En otros años intentaste el doble. Santi acaba de ganar su segundo Giro y en veintidós días empieza el Tour. ¿Qué sabe el cuerpo en esos veintidós días que la cabeza todavía no sabe?
+— Alberto, ganaste el Giro en 2008, 2011 y 2015. En 2011 y en 2015 corriste el Tour también, buscando el doble. Santi acaba de ganar su segundo Giro y en veintidós días empieza el Tour. ¿Qué sabe el cuerpo en esos veintidós días que la cabeza todavía no sabe?
 
 Contador: — Sabe que está vacío. — Pausa. — El problema del doble Giro-Tour es que el corredor termina el Giro con la forma más alta del año — el pico de forma que tres semanas de Grand Tour producen — y confunde ese pico con energía disponible para el Tour. No es lo mismo. — Pausa. — El pico de forma del Giro es la forma que tiene el cuerpo cuando ha gastado todo lo que tenía para el Giro. No es un depósito lleno. Es un depósito perfectamente calibrado para la carrera que acaba de terminar.
 
 Julián: — ¿Y en el Tour ese depósito sirve?
 
-— Depende de lo que hagas en los veintidós días. — Pausa. — En el 2008, cometí el error de creer que la forma del Giro se transfería directa al Tour. Entrené demasiado en el período de transición. Llegué al Tour con el cuerpo que todavía estaba procesando el Giro y encima con el cansancio de dos semanas de preparación extra. — Pausa. — Ese Tour lo perdí antes de empezarlo.
+— Depende de lo que hagas en los veintidós días. — Pausa. — En el 2015, cometí el error de creer que la forma del Giro se transfería directa al Tour. Entrené demasiado en el período de transición. Llegué al Tour con el cuerpo que todavía estaba procesando el Giro y encima con el cansancio de dos semanas de preparación extra. — Pausa. — Ese Tour lo perdí antes de empezarlo.
 
 Santi: — ¿Qué tendría que hacer distinto?
 
@@ -116,7 +116,7 @@ Santi: — ¿Qué tendría que hacer distinto?
 
 Julián: — ¿Lo hiciste así en algún año?
 
-— En el 2011 — dijo Contador. — Ese año seguí el protocolo correcto. Gané el Giro, descansé diez días, hice dos semanas de trabajo específico, llegué al Tour con el cuerpo regenerado. — Pausa. — Y en la primera etapa del Tour ese año me sancionaron con el caso del clembuterol y perdí el Giro que había ganado. — Una pausa larga. — Así que el año en que mejor gestioné el doble es también el año del que menos quiero hablar.
+— En el 2011 — dijo Contador. — Ese año seguí el protocolo correcto. Gané el Giro, descansé diez días, hice dos semanas de trabajo específico, llegué al Tour con el cuerpo regenerado. — Pausa. — Y en la primera etapa del Tour me caí. Y al invierno siguiente me sancionaron por el caso del clembuterol y perdí el Giro que había ganado. — Una pausa larga. — Así que el año en que mejor gestioné el doble es también el año del que menos quiero hablar.
 
 La risa de Julián fue incómoda — la risa del periodista que acaba de abrir sin querer una puerta que el invitado no había abierto nunca.
 
@@ -224,7 +224,7 @@ Antes de colgar, Contador añadió algo que no había dicho en ninguna entrevist
 
 — Pogačar — dijo Contador. — Lo veo correr y me veo a mí mismo en el 2007. El mismo timing de ataque. El mismo instinto de ir cuando la carrera dice que es demasiado pronto. — Pausa. — En el 2007 yo era el Pogačar de ahora y el corredor que me ganó el sentido táctico ese año fue Rasmussen, que atacó antes que yo en el Aubisque y que me obligó a reaccionar en lugar de decidir. — Pausa. — La Roche aux Faucons fue eso: vos atacaste antes que él y lo obligaste a reaccionar. En el Tour, si reproducís eso — si en la montaña atacás antes de que él espere, no cuando él espera — la clasificación general la controlás vos.
 
-Santi pensó, sin decirlo en el micrófono, en lo que Pogačar le había dicho en el boulevard de Liège trece días antes — el esloveno apretando los labios un segundo antes de la frase, buscando la palabra exacta en inglés, y después diciéndola sin filtro: *bien jugado*. Ningún otro rival se la decía así, tan entera, sin guardarse nada de la derrota.
+Santi pensó, sin decirlo en el micrófono, en lo que Pogačar le había dicho en el boulevard de Liège cuarenta días antes — el esloveno apretando los labios un segundo antes de la frase, buscando la palabra exacta en inglés, y después diciéndola sin filtro: *bien jugado*. Ningún otro rival se la decía así, tan entera, sin guardarse nada de la derrota.
 
 Silencio de Santi.
 

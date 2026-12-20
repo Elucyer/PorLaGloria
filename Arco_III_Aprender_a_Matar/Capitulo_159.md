@@ -14,7 +14,7 @@ El lunes después de la Strade Bianche, Ferretti llamó desde Ginebra.
 
 Santi estaba en el hotel de Siena — las piernas en alto contra la pared, el teléfono sobre el pecho, el techo de la habitación italiana con la moldura del siglo XIX que miraba sin verla.
 
-— La crono del domingo — dijo Ferretti sin preámbulo. — Tienes que ganar el tiempo en la montaña porque en la crono lo vas a perder. El Tirreno tiene Prati di Tivo el jueves. Ahí hay que atacar.
+— La crono del último día — dijo Ferretti sin preámbulo. — Tienes que ganar el tiempo en la montaña porque en la crono lo vas a perder. El Tirreno tiene Prati di Tivo el sábado. Ahí hay que atacar.
 
 — ¿Cuándo decide?
 
@@ -48,7 +48,7 @@ Pogačar estaba en la carrera con cuatro corredores del UAE — el gregario ital
 
 Santi lo registró.
 
-Y registró también los movimientos del esloveno en los primeros repechos de la segunda etapa — los Apeninos centrales que aparecían como relieves intermedios antes del gran puerto del jueves. Pogačar subía los repechos en la posición uno, siempre, marcando el ritmo sin que nadie se lo pidiera. No el gesto agresivo del que quiere demostrar — el hábito del corredor que en las subidas encuentra su ritmo natural y ese ritmo resulta ser el ritmo que el pelotón tiene que seguir o soltarse.
+Y registró también los movimientos del esloveno en los primeros repechos de la segunda etapa — los Apeninos centrales que aparecían como relieves intermedios antes del gran puerto del sábado. Pogačar subía los repechos en la posición uno, siempre, marcando el ritmo sin que nadie se lo pidiera. No el gesto agresivo del que quiere demostrar — el hábito del corredor que en las subidas encuentra su ritmo natural y ese ritmo resulta ser el ritmo que el pelotón tiene que seguir o soltarse.
 
 El ritmo del que manda porque puede, no porque quiere mostrar que puede.
 
@@ -84,13 +84,13 @@ El sesenta por ciento de Pogačar era el ochenta y cinco por ciento de casi cual
 
 Santi lo procesó sin decirlo.
 
-El jueves.
+El sábado.
 
 El Prati di Tivo.
 
 ---
 
-El jueves llegó con nubes desde el Adriático y lluvia en la mañana que paró dos horas antes de la salida.
+El sábado llegó con nubes desde el Adriático y lluvia en la mañana que paró dos horas antes de la salida.
 
 La carretera mojada que en el descenso técnico hacia la base del Prati di Tivo dejaba las curvas con el coeficiente de fricción reducido — la condición que en las clásicas del norte era el estado habitual y que en los Apeninos de marzo aparecía como advertencia: cuidado en la bajada, la última bajada antes del puerto final.
 
@@ -104,7 +104,7 @@ Van Aert a su izquierda.
 
 Santi dos posiciones detrás, en la rueda de Colombo.
 
-Colombo que había controlado el trabajo de los últimos treinta kilómetros — el venezolano de Bérgamo que llevaba tres años como primer gregario de Santi y que sabía mejor que nadie cuándo el corredor que protegía necesitaba silencio y cuándo necesitaba instrucción. Hoy, los últimos treinta kilómetros, silencio. El trabajo de Colombo era llegar al kilómetro cero del Prati di Tivo con Santi en la posición correcta.
+Colombo que había controlado el trabajo de los últimos treinta kilómetros — el veterano de Bérgamo que llevaba tres años como primer gregario de Santi y que sabía mejor que nadie cuándo el corredor que protegía necesitaba silencio y cuándo necesitaba instrucción. Hoy, los últimos treinta kilómetros, silencio. El trabajo de Colombo era llegar al kilómetro cero del Prati di Tivo con Santi en la posición correcta.
 
 Lo había hecho.
 
@@ -126,7 +126,7 @@ Los primeros tres kilómetros — el tramo al seis por ciento — pasaron con Po
 
 No el ritmo de la carrera. El ritmo del corredor que en los primeros kilómetros de puerto largo pone la cadencia que les dice al resto: esto es lo que hay que aguantar para llegar juntos a los tres últimos kilómetros.
 
-El GC del Tirreno después de tres etapas: todos en cero. La etapa del jueves era la primera jornada de montaña real y el que atacara primero establecía el marco del resto de la carrera.
+El GC del Tirreno después de tres etapas: todos en cero. La etapa del sábado era la primera jornada de montaña real y el que atacara primero establecía el marco del resto de la carrera.
 
 Pogačar atacó en el kilómetro tres y medio.
 
@@ -302,7 +302,7 @@ Santi rodó esas dos etapas en la rueda de Colombo sin hablar.
 
 Calculó.
 
-Dos segundos de déficit sobre Pogačar. La crono de diez kilómetros el domingo. En diez kilómetros planos con viento del noroeste, Pogačar — con su CdA actual y con el trabajo del invierno — le sacaba aproximadamente cuatro segundos.
+Dos segundos de déficit sobre Pogačar. La crono de diez kilómetros el martes. En diez kilómetros planos con viento del noroeste, Pogačar — con su CdA actual y con el trabajo del invierno — le sacaba aproximadamente cuatro segundos.
 
 Cuatro más dos: seis y ocho décimas de GC final.
 
@@ -316,7 +316,7 @@ El número que en la carretera real, en el Puerto di Tivo y en el viento del Adr
 
 La séptima etapa — la contrarreloj de diez kilómetros en San Benedetto del Tronto.
 
-La ciudad adriática con el cielo gris del domingo de marzo — las nubes que no eran lluvia sino la neblina del mar que en la costa de las Marcas en primavera aparecía con la regularidad de lo que el mar siempre hace en esa estación.
+La ciudad adriática con el cielo gris del martes de marzo — las nubes que no eran lluvia sino la neblina del mar que en la costa de las Marcas en primavera aparecía con la regularidad de lo que el mar siempre hace en esa estación.
 
 Viento del noroeste a dieciséis kilómetros por hora.
 
@@ -368,13 +368,13 @@ La línea.
 
 El brazo que no se levantó — en las cronocontrarrelojes Santi nunca levantaba el brazo al llegar porque en las cronocontrarrelojes el resultado llegaba tres minutos después, cuando salía el líder, y hasta entonces el tiempo era provisorio.
 
-El tiempo de Santi: veintitrés minutos y cuarenta y dos segundos.
+El tiempo de Santi: once minutos y cuarenta y dos segundos.
 
 Esperó.
 
 Tres minutos después, Pogačar cruzó la línea.
 
-El tiempo de Pogačar: veintitrés minutos y treinta y siete segundos y dos décimas.
+El tiempo de Pogačar: once minutos y treinta y siete segundos y dos décimas.
 
 Cuatro segundos y ocho décimas.
 
@@ -430,7 +430,7 @@ Santi tomó la botella de recuperación.
 
 — ¿Cuántos meses?
 
-— Cuatro. Exactamente cuatro — dijo Ferretti. — El Tour arranca el diecisiete de junio.
+— Cuatro. Exactamente cuatro — dijo Ferretti. — El Tour arranca el veintiséis de junio.
 
 Los dos miraron el Adriático.
 
@@ -444,7 +444,7 @@ Santi lo procesó.
 
 El CdA. Los cuatro meses. El Tour.
 
-— Amstel Gold Race en dos semanas — dijo Ferretti. — Después Lieja. Después el campo base final antes del Tour.
+— Amstel Gold Race en un mes — dijo Ferretti. — Después Lieja. Después el campo base final antes del Tour.
 
 — Amstel — dijo Santi.
 

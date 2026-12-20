@@ -34,7 +34,7 @@ La ruta terminó en un mirador sobre el oriente de la ciudad, un punto que Santi
 
 — ¿Qué es esto? —preguntó Santi, bajando de la bicicleta.
 
-— El lugar donde tu abuelo, mi papá, me enseñó a andar en bicicleta —dijo Hernando—. Tenía yo seis años. Vinimos un domingo, con una bicicleta prestada del vecino, y me soltó acá mismo, en esa bajada.
+— El lugar donde tu abuelo, mi papá, me enseñó a andar en bicicleta —dijo Hernando—. Tenía yo seis años. Habíamos bajado del pueblo a visitar a una tía, un domingo, con una bicicleta prestada, y me soltó acá mismo, en esa bajada.
 
 Santi miró la bajada que Hernando señalaba —suave, corta, sin nada de especial salvo lo que la memoria le había puesto encima.
 
@@ -88,7 +88,7 @@ Hernando asintió, sirviéndose más sopa.
 
 — ¿Eso te asusta, pensando en lo que me pasó este año?
 
-— Me asustó en junio —dijo Hernando—. Ahora no. Ahora pienso que tuviste la mejor atención médica posible, el mejor plan de recuperación posible, y que volviste a competir en el Tour de France diecinueve días después de una cirugía. Eso, en mis años, habría sido imposible. —Pausa—. El deporte cambió. Por suerte, para bien.
+— Me asustó en junio —dijo Hernando—. Ahora no. Ahora pienso que tuviste la mejor atención médica posible, el mejor plan de recuperación posible, y que volviste a competir en el Tour de France tres semanas después de una cirugía. Eso, en mis años, habría sido imposible. —Pausa—. El deporte cambió. Por suerte, para bien.
 
 Carmen, desde la cocina, agregó algo sin que nadie le preguntara directamente.
 

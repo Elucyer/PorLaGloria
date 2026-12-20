@@ -175,7 +175,7 @@ El silencio de dos hombres que en el ciclismo hablan el mismo idioma sin necesid
 
 *Debajo, una línea más corta:*
 
-*El sábado 13 de febrero: km 19.*
+*El sábado 13 de febrero: km 21.*
 
 *Dejó el lápiz sobre la página abierta y no lo cerró todavía.*
 

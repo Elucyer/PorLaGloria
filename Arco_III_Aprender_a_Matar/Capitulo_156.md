@@ -4,27 +4,27 @@
 
 ---
 
-La idea había empezado en octubre, en el vuelo de regreso del Tour.
+La idea había empezado en septiembre, en el vuelo de regreso del Tour.
 
 No el día de París —ese día no había espacio para nada que no fuera el maillot amarillo y el teléfono que no paraba y la voz de Julián pidiendo diez minutos para el podcast de cierre de temporada. La idea llegó después, en el vuelo largo, en la fila de la ventanilla, con el Atlántico abajo y nueve horas por delante y la cabeza de Santi haciendo lo que la cabeza de Santi hacía cuando el cuerpo estaba quieto: ordenar.
 
-Ferretti le había explicado los números del contrato nuevo en Ginebra, en la misma reunión donde habló del CdA y del invierno y del plan del 2021. Santi había escuchado la cifra, había asentido, y no había sentido nada parecido a lo que sintió cuando Hernando le levantó la mano en los Campos Elíseos.
+Después habían llegado los números del contrato nuevo. Santi había escuchado la cifra, había asentido, y no había sentido nada parecido a lo que sintió cuando leyó el *bien* de Hernando en el autobús, al pie de La Planche.
 
 El dinero, para Santi, nunca había sido el objetivo. Pero el dinero era, por primera vez en la vida de la familia, una herramienta que existía.
 
 Y Santi sabía exactamente para qué quería usar la primera parte de esa herramienta.
 
-Tenía catorce años la primera vez que pasó frente a una de esas casas de Laureles —las de dos pisos, con antejardín, con el árbol sembrado hacía décadas— en la bicicleta heredada, camino al entrenamiento de la mañana, todavía oscuro, todavía con frío. No recordaba haber pensado nada elaborado. Solo una frase corta, la clase de frase que un niño de catorce años se dice a sí mismo sin saber que la va a recordar veinte años después: *algún día*.
+Tenía catorce años la primera vez que pasó frente a una de esas casas de Laureles —las de dos pisos, con antejardín, con el árbol sembrado hacía décadas— en la bicicleta heredada, camino al entrenamiento de la mañana, todavía oscuro, todavía con frío. No recordaba haber pensado nada elaborado. Solo una frase corta, la clase de frase que un niño de catorce años se dice a sí mismo sin saber que la va a recordar siete años después: *algún día*.
 
-No para él. Eso lo supo siempre, con la misma claridad con que sabía leer una pendiente. Para Carmen, que llevaba treinta años subiendo y bajando escaleras de edificios ajenos. Para Hernando, que después de cuarenta años de bicicleta y dos cánceres todavía vivía en un cuarto piso sin ascensor que en los meses malos de la recuperación había sido una montaña más.
+No para él. Eso lo supo siempre, con la misma claridad con que sabía leer una pendiente. Para Carmen, que llevaba casi diez años subiendo y bajando escaleras de edificios ajenos. Para Hernando, que después de cuarenta años de bicicleta y un cáncer todavía vivía en un cuarto piso sin ascensor que en los meses malos de la recuperación había sido una montaña más.
 
-Llamó a Duarte el sábado veintiuno, el día que bajó del Minas con Hernando.
+Llamó a Duarte el domingo veintiuno, el día que bajó del Minas con Hernando.
 
 — Necesito que averigües algo — dijo Santi—. Casas. En Laureles. De las viejas, de dos pisos, con patio. Que estén en venta.
 
 Duarte no preguntó para quién.
 
-El domingo, Duarte tenía cuatro direcciones. El lunes veintidós por la mañana, antes de que Carmen y Hernando se despertaran, Santi había ido solo a ver tres. La cuarta la vio desde la calle, sin bajarse del carro, y supo —con la misma certeza rápida y silenciosa con que sabía cuándo un ataque iba a funcionar antes de lanzarlo— que era esa.
+Esa misma noche, Duarte tenía cuatro direcciones. El lunes veintidós por la mañana, antes de que Carmen y Hernando se despertaran, Santi había ido solo a ver tres. La cuarta la vio desde la calle, sin bajarse del carro, y supo —con la misma certeza rápida y silenciosa con que sabía cuándo un ataque iba a funcionar antes de lanzarlo— que era esa.
 
 Llamó al agente desde el carro. Cerró el trato esa misma tarde — precio, fecha de escritura, condiciones. Patiño recibió el precontrato esa noche y lo llamó a las diez con tres observaciones menores y ningún problema de fondo. La escritura se firmó al día siguiente en la notaría del centro, con Duarte como apoderado porque Santi no iba a aparecer en ninguna notaría de Medellín sin que la foto saliera en El Colombiano antes del mediodía.
 
@@ -92,7 +92,7 @@ Pero Santi, desde la puerta, vio lo que Hernando hizo cuando llegó al centro de
 
 Carmen siguió de largo. Cruzó la sala hacia el fondo, hacia un comedor con piso de madera vieja y una claraboya pequeña que dejaba caer un cuadro de luz justo sobre donde habría de ir la mesa. Después la cocina —amplia, con una ventana sobre el lavaplatos que daba al patio trasero— y Carmen se detuvo ahí más tiempo que en cualquier otro cuarto, con la mano apoyada en el borde de la encimera, mirando hacia afuera.
 
-El patio era pequeño pero real: tierra, no baldosa. Un muro bajo de ladrillo al fondo, una manguera enrollada que el dueño anterior había dejado olvidada en una esquina, espacio de sobra para las matas que Carmen llevaba treinta años cultivando en materas de plástico en patios ajenos y balcones que nunca habían sido suficientes.
+El patio era pequeño pero real: tierra, no baldosa. Un muro bajo de ladrillo al fondo, una manguera enrollada que el dueño anterior había dejado olvidada en una esquina, espacio de sobra para las matas que Carmen llevaba años cultivando en materas de plástico en patios ajenos y balcones que nunca habían sido suficientes.
 
 — Aquí —dijo Carmen, casi para sí misma—. Aquí sí caben.
 
@@ -172,7 +172,7 @@ Hernando sí —el sueño del hombre que ese día había cargado una llave nueva
 
 Pensó en las escaleras.
 
-No las de la casa nueva, que todavía no había subido más de dos veces. Las otras —las que había subido durante treinta años, primero en el edificio de la familia Uribe en El Poblado, después en el de los Mejía en Laureles, después en tres edificios distintos de Belén que ya ni recordaba bien en qué orden, limpiando casas que no eran la suya, oyendo conversaciones de familias que no eran la suya, aprendiendo a querer matas en balcones que tampoco eran los suyos porque a alguien había que cuidarlas y a Carmen Cardona, desde niña, las plantas que nadie más quería cuidar se le entregaban solas, sin que ella las buscara.
+No las de la casa nueva, que todavía no había subido más de dos veces. Las otras —las que había subido durante casi diez años, primero en el edificio de la familia Uribe en El Poblado, después en el de los Mejía en Laureles, después en tres edificios distintos de Belén que ya ni recordaba bien en qué orden, limpiando casas que no eran la suya, oyendo conversaciones de familias que no eran la suya, aprendiendo a querer matas en balcones que tampoco eran los suyos porque a alguien había que cuidarlas y a Carmen Cardona, desde niña, las plantas que nadie más quería cuidar se le entregaban solas, sin que ella las buscara.
 
 Nunca le había molestado el trabajo. Eso era lo que nadie entendía cuando le preguntaban, con esa lástima mal disimulada de la gente que cree que limpiar las escaleras de la casa de otro es necesariamente una humillación. No lo era. Era un oficio, como el de Hernando con los inventarios de la distribuidora, como el de Santi con la bicicleta. Lo que sí le había costado —lo que todavía, a los cuarenta y nueve años, en una cama nueva en un apartamento viejo, le apretaba el pecho un poco al pensarlo— era la cuenta exacta de cuántas tardes de las tardes de Santi de niño se le habían ido subiendo escaleras ajenas en vez de estar en la suya.
 

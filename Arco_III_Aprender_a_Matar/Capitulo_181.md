@@ -41,7 +41,7 @@ Rusconi lo esperaba en el comedor.
 
 Santi asintió.
 
-— Una cosa — dijo Rusconi, cuando Santi ya estaba levantándose para tomar más café. — La crono de Laval: Pogačar promedió 52,4 kilómetros por hora. 430 vatios normalizados. Con su CdA de 0,201, eso lo proyecta en treinta kilómetros a... — Rusconi hizo el cálculo de memoria, o lo tenía tan ensayado que parecía de memoria — cuarenta y seis minutos y treinta segundos. Más o menos.
+— Una cosa — dijo Rusconi, cuando Santi ya estaba levantándose para tomar más café. — La crono de Laval: Pogačar promedió 430 vatios normalizados. Con su CdA de 0,201 y el viento que anuncian para mañana, eso lo proyecta en treinta kilómetros a... — Rusconi hizo el cálculo de memoria, o lo tenía tan ensayado que parecía de memoria — cuarenta y seis minutos y treinta segundos. Más o menos.
 
 Santi lo miró.
 
@@ -51,7 +51,7 @@ Santi lo miró.
 
 — Estamos en la tercera semana del Tour.
 
-— En la tercera semana del Tour, con la fatiga acumulada, proyectamos que el máximo es alrededor del noventa y cuatro por ciento del frescos. Lo que da 422 vatios.
+— En la tercera semana del Tour, con la fatiga acumulada, proyectamos que el máximo es alrededor del noventa y cuatro por ciento del que tenías fresco. Lo que da 422 vatios.
 
 Silencio.
 
@@ -69,11 +69,11 @@ Santi procesó eso.
 
 — ¿Y si corro al noventa y seis?
 
-— Pierdes diez segundos. Quince de ventaja menos diez: ganas el Tour por cinco.
+— Perdés diez segundos. Quince de ventaja menos diez: ganás el Tour por cinco.
 
 — ¿Y al noventa y ocho?
 
-— Pierdes seis. Ganas por nueve.
+— Perdés seis. Ganás por nueve.
 
 — ¿Y si supero mi máximo?
 

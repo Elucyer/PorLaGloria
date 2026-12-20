@@ -1,12 +1,12 @@
 # POR LA GLORIA
 ## Arco III — Aprender a Matar
-### Capítulo 171 — Los últimos días (Etapas 18–20, 24–26 de mayo de 2021)
+### Capítulo 171 — Los últimos días (Etapas 18–20, 27–29 de mayo de 2021)
 
 ---
 
 *Hay una etapa, en cada Giro de Italia, que la prensa llama "de transición" y que los corredores llaman, entre ellos, con una palabra menos elegante pero más exacta: "de cobro". La etapa de cobro es la que un equipo, después de semanas de trabajo invisible, se permite finalmente perseguir para sí —no para la general, que ya está decidida, sino para el palmarés personal de un gregario que lleva años sacrificando sus propias oportunidades por las de otro.*
 
-*Las etapas dieciocho, diecinueve y veinte del Giro de Italia 2021 fueron, para casi todo el pelotón, etapas de cobro. Para Santi y para el MercadoLibre-FCV, fueron algo más simple: los últimos tres días de administrar una ventaja de dos minutos cuarenta y dos segundos antes de la crono final de Milán.*
+*Las etapas dieciocho, diecinueve y veinte del Giro de Italia 2021 fueron, para casi todo el pelotón, etapas de cobro. Para Santi y para el MercadoLibre-FCV, fueron algo más simple: los últimos tres días de administrar una ventaja de tres minutos doce segundos antes de la crono final de Milán.*
 
 *Pero "administrar una ventaja" no significa "no hacer nada". Y lo que pasó en esos tres días —aunque ninguno alterara la clasificación general de manera significativa— terminó de definir el carácter de este Giro tanto como el Zoncolan o el Bondone.*
 
@@ -71,7 +71,7 @@ La etapa diecinueve, ciento setenta y seis kilómetros entre Abbiategrasso y Alp
 
 *En cualquier Giro "normal" —es decir, en un Giro donde la diferencia entre el primero y el segundo se midiera en segundos, no en minutos— la etapa diecinueve habría sido una de las más esperadas de toda la carrera: el último puerto, la última oportunidad de atacar antes de la crono decisiva. En el Giro de 2021, sin embargo, la etapa diecinueve llegó con una pregunta distinta flotando sobre el pelotón: ¿iba Bernal a atacar?*
 
-*No por la posibilidad —remota, casi nula— de recuperar dos minutos cuarenta y dos segundos en una sola subida de nueve kilómetros. Sino por algo más simple, algo que tenía que ver con el orgullo, con la manera en que un corredor quiere ser recordado al final de una carrera que ha perdido.*
+*No por la posibilidad —remota, casi nula— de recuperar tres minutos doce segundos en una sola subida de nueve kilómetros. Sino por algo más simple, algo que tenía que ver con el orgullo, con la manera en que un corredor quiere ser recordado al final de una carrera que ha perdido.*
 
 La respuesta llegó a tres kilómetros de la cima.
 
@@ -89,7 +89,7 @@ No para perseguir a Bernal —Ferretti, por radio, se lo había dejado claro ant
 
 Bernal cruzó la meta en solitario, con los brazos levantados —su primera victoria de etapa en el Giro 2021, después de haber sido, durante dos semanas, el corredor más cerca de Santi en cada etapa de montaña sin ganar ninguna.
 
-Santi llegó cuarenta segundos después, dentro de un grupo reducido, sin ceder tiempo significativo en la GC más allá de esos cuarenta segundos —que, sumados a los dos minutos cuarenta y dos previos, dejaban la diferencia en dos minutos dos segundos antes de la crono final.
+Santi llegó diecisiete segundos después, dentro de un grupo reducido, sin ceder en la GC más que esos diecisiete segundos —que, restados a los tres minutos doce previos, dejaban la diferencia en dos minutos cincuenta y cinco segundos antes de la crono final.
 
 *El gesto de Ferretti —dejar ganar a Bernal una etapa que no cambiaba nada en la general— fue, para algunos analistas italianos, una muestra de respeto. Para otros, una decisión puramente pragmática: no arriesgar nada, en el penúltimo día de montaña, por una etapa que no valía la pena perseguir.*
 
@@ -97,7 +97,7 @@ Santi llegó cuarenta segundos después, dentro de un grupo reducido, sin ceder 
 
 En la línea de meta, después de cruzarla, Bernal esperó.
 
-Cuando Santi llegó, cuarenta segundos después, Bernal —todavía con la respiración entrecortada, el sudor cubriéndole la cara— le extendió la mano.
+Cuando Santi llegó, diecisiete segundos después, Bernal —todavía con la respiración entrecortada, el sudor cubriéndole la cara— le extendió la mano.
 
 — Gracias —dijo Bernal, en español.
 
@@ -142,7 +142,7 @@ La mesa se quedó en silencio un momento más.
 
 — Ese muchacho —dijo Ferretti finalmente, retomando la cena— va a ganar muchas carreras grandes en su vida.
 
-— Ya ganó una —dijo Colombo—. El Giro de 2019. Y le falta poco para la segunda.
+— Ya ganó una —dijo Colombo—. El Tour de 2019. Y le falta poco para la segunda.
 
 — No me refiero a eso —dijo Ferretti—. Me refiero a lo que acaba de hacer. Levantarse de una mesa de un equipo rival, después de perder un Giro por casi tres minutos, y decir lo que dijo. Eso no se entrena. Eso se tiene o no se tiene.
 

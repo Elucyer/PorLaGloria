@@ -54,7 +54,7 @@ Algunos de los periodistas sonrieron.
 
 El moderador pasó a la siguiente mano levantada — el periodista de *Cycling Weekly*, el británico que cubrió el Mundial de Yorkshire y que en dos años había seguido a Santi con la atención del periodista que detecta antes que los demás que algo importante está pasando.
 
-— Santiago, en el podcast con Nairo Quintana, él dijo que el miedo al tiempo llega cuando le quedan cinco años de carrera y todavía no ha ganado lo que quería. Vos tenés veinte años, ya ganaste el Giro dos veces, el Mundial y el Lombardia. ¿Cuál es el objetivo que todavía no has ganado y que sentís que necesitás ganar?
+— Santiago, en el podcast con Nairo Quintana, él dijo que el miedo al tiempo llega cuando le quedan cinco años de carrera y todavía no ha ganado lo que quería. Vos tenés veinte años, ya ganaste el Giro, el Mundial y el Lombardia. ¿Cuál es el objetivo que todavía no has ganado y que sentís que necesitás ganar?
 
 El silencio de Santi fue el silencio de la respuesta que no necesita elaboración.
 
@@ -542,7 +542,7 @@ Santi respondió en inglés también:
 
 El esloveno asintió.
 
-Y entonces, a pesar de los cuarenta y cuatro segundos que acababa de perder, a pesar del sudor blanco de sal seca en la cara y el calor de cinco horas de carrera, se le escapó la sonrisa — la misma sonrisa breve e involuntaria que el ataque en el Ghisallo le había sacado un año antes, sin haber corrido siquiera esa carrera, solo de oír contarla. Era una sonrisa que no tenía nada que ver con perder bien. Tenía que ver con que la cosa que acababa de pasar le parecía, sinceramente, interesante.
+Y entonces, a pesar de los cuarenta y cuatro segundos que acababa de perder, a pesar del sudor blanco de sal seca en la cara y el calor de cinco horas de carrera, se le escapó la sonrisa — la misma sonrisa breve e involuntaria que el ataque en el Ghisallo le había sacado un año antes, cuando lo vio irse y no fue detrás. Era una sonrisa que no tenía nada que ver con perder bien. Tenía que ver con que la cosa que acababa de pasar le parecía, sinceramente, interesante.
 
 Era el tipo de respuesta que en el mundo del ciclismo dice más que cualquier explicación táctica: *I know* como confirmación de que el ataque en el dos y medio no fue el error del corredor que atacó antes de tiempo, sino la decisión exacta del corredor que leyó la diferencia entre el plan y el momento y eligió el momento.
 

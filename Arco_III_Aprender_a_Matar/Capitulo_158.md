@@ -42,7 +42,7 @@ Y antes de bajarla, antes de girarse hacia donde esperaba Colombo, miró hacia d
 
 Pogačar lo miraba.
 
-Los dos a quince metros. El presentador hablando. La tribuna aplaudiendo. Y los dos mirándose con la calma específica de los corredores que en noviembre, en un podcast grabado en Medellín con Julián Estrada como moderador, habían dicho en voz alta lo que el pelotón sabía desde hacía un año: que la guerra era entre ellos, que el Tour de France de 2021 iba a resolverse entre los dos, y que cada carrera antes del Tour era una batalla en esa guerra.
+Los dos a quince metros. El presentador hablando. La tribuna aplaudiendo. Y los dos mirándose con la calma específica de los corredores que en junio, en un podcast grabado a distancia con Julián Estrada como moderador, habían dicho en voz alta lo que el pelotón sabía desde hacía un año: que la guerra era entre ellos, que el Tour de France de 2021 iba a resolverse entre los dos, y que cada carrera antes del Tour era una batalla en esa guerra.
 
 Pogačar asintió, apenas.
 
@@ -148,7 +148,7 @@ En el kilómetro noventa, Santi estaba en la posición dos del grupo — detrás
 
 No era casual.
 
-Desde el tercer sector, Santi había notado algo en el patrón de posición de Pogačar: el esloveno siempre buscaba estar a su rueda. No a la rueda de Van Aert — a la suya. Como si en la cabeza de Pogačar la referencia de la carrera no fuera el grupo sino Santi específicamente, como si el esloveno estuviera diciendo con cada metro de posición lo mismo que había dicho en el podcast de noviembre con la voz directa del corredor que no necesita metáforas:
+Desde el tercer sector, Santi había notado algo en el patrón de posición de Pogačar: el esloveno siempre buscaba estar a su rueda. No a la rueda de Van Aert — a la suya. Como si en la cabeza de Pogačar la referencia de la carrera no fuera el grupo sino Santi específicamente, como si el esloveno estuviera diciendo con cada metro de posición lo mismo que había dicho en el podcast de junio con la voz directa del corredor que no necesita metáforas:
 
 *Vos sos el que tengo que batir. No ellos. Vos.*
 
@@ -190,7 +190,7 @@ Pogačar tiró — los turnos cortos del esloveno, veinte segundos, treinta, nun
 
 Santi tiró.
 
-Y en cada turno, cuando Santi pasaba a la posición de frente y Pogačar se colocaba a su rueda, Santi sentía algo que no tenía nombre exacto en el diccionario del ciclismo pero que era reconocible: la presencia del rival que te estudia, que mide cada pedalada tuya con la precisión del analista que en noviembre en el podcast dijo en voz alta que eras el obstáculo entre él y todo lo que quería ganar.
+Y en cada turno, cuando Santi pasaba a la posición de frente y Pogačar se colocaba a su rueda, Santi sentía algo que no tenía nombre exacto en el diccionario del ciclismo pero que era reconocible: la presencia del rival que te estudia, que mide cada pedalada tuya con la precisión del analista que en junio en el podcast dijo en voz alta que eras el obstáculo entre él y todo lo que quería ganar.
 
 ---
 

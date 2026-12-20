@@ -1,34 +1,34 @@
 # POR LA GLORIA
 ## Arco III — Aprender a Matar
-### Capítulo 145 — Farrapona y el Angliru (Etapas 11–12, 1–3 de noviembre de 2020)
+### Capítulo 145 — Farrapona y el Angliru (Etapas 11–12, 31 de octubre y 1 de noviembre de 2020)
 
 ---
 
 *Etapa 11 de la Vuelta a España 2020.*
 *Villaviciosa — Alto de la Farrapona, 170,7 kilómetros.*
-*1 de noviembre de dos mil veinte.*
+*31 de octubre de dos mil veinte.*
 *Puerto final: Alto de la Farrapona (13,4 km / 6,5%, rampas máximas al 14%).*
 
 *Etapa 12 de la Vuelta a España 2020.*
 *La Robla — Alto de l'Angliru, 109,6 kilómetros.*
-*3 de noviembre de dos mil veinte.*
+*1 de noviembre de dos mil veinte.*
 *Puerto final: Alto de l'Angliru (12,5 km / 10,1%, rampas máximas al 23,5%).*
 
 ---
 
-Entre el Moncalvillo y la Farrapona hubo dos etapas de transición y un día de descanso.
+Entre el Moncalvillo y la Farrapona hubo dos etapas de transición.
 
-El día de descanso del dos de noviembre en Oviedo.
+La noche del treinta de octubre, en el hotel de Villaviciosa.
 
-El Dr. Casado, la evaluación de la mañana: el hombro derecho había mejorado. El dolor en la tracción: de seis a cuatro y medio. La abducción: sin dolor hasta los ciento diez grados. El hematoma de la cadera: en resolución — la coloración bajo la piel había pasado del morado oscuro al amarillo verdoso del hematoma que se reabsorbe, el dolor en pedaleo de subida: dos sobre diez.
+El Dr. Casado, la evaluación del día: el hombro derecho había mejorado. El dolor en la tracción: de seis a cuatro y medio. La abducción: sin dolor hasta los ciento diez grados. El hematoma de la cadera: en resolución — la coloración bajo la piel empezaba a pasar del morado oscuro al amarillo verdoso del hematoma que se reabsorbe, el dolor en pedaleo de subida: dos sobre diez.
 
-El cuerpo que en diez días post-caída estaba cerrando el daño.
+El cuerpo que tres días después de la caída estaba cerrando el daño.
 
 No cerrado.
 
 Cerrando.
 
-— Farrapona mañana — dijo Ferretti en la reunión del día de descanso. — Trece kilómetros al 6,5% con rampas al 14%. El mismo perfil que el Moncalvillo en el tramo final. — Pausa. — La diferencia es que el hombro está mejor. Cuatro y medio contra seis. Puede ser suficiente para responder.
+— Farrapona mañana — dijo Ferretti en la reunión de la noche. — Trece kilómetros al 6,5% con rampas al 14%. El mismo perfil que el Moncalvillo en el tramo final. — Pausa. — La diferencia es que el hombro está mejor. Cuatro y medio contra seis. Puede ser suficiente para responder.
 
 Rusconi desde el fondo:
 
@@ -76,7 +76,7 @@ Santi lo sintió diferente al Moncalvillo.
 
 El hombro — la evaluación involuntaria que el corredor hace en los primeros pedaleos del puerto antes de que la pendiente exija la tracción completa. Cuatro sobre diez. No cuatro y medio. Cuatro.
 
-El descanso había ayudado.
+Las dos etapas suaves habían ayudado.
 
 El Groupama-FDJ puso el ritmo en los primeros cinco kilómetros — David Gaudu el gregario que en la Farrapona jalaba para el equipo que buscaba el triunfo de etapa.
 
@@ -92,7 +92,7 @@ El hombro: cuatro sobre diez sostenido. La cadera: dos sobre diez. Los números 
 
 El narrador:
 
-— *Nueve corredores en la Farrapona. Santi Reyes sigue en el grupo. Lo vemos. A diferencia del Moncalvillo, el colombiano lleva las rampas intermedias con más fluidez. ¿Es el hombro? ¿El descanso? Nos acercamos a las rampas del catorce por ciento en los últimos tres kilómetros.*
+— *Nueve corredores en la Farrapona. Santi Reyes sigue en el grupo. Lo vemos. A diferencia del Moncalvillo, el colombiano lleva las rampas intermedias con más fluidez. ¿Es el hombro? ¿Son los dos días tranquilos? Nos acercamos a las rampas del catorce por ciento en los últimos tres kilómetros.*
 
 ---
 
@@ -164,7 +164,7 @@ Debajo:
 
 *El cuerpo empezó a volver.*
 
-*Mañana: descanso. Pasado mañana: el Angliru.*
+*Mañana: el Angliru.*
 
 ---
 
@@ -384,13 +384,13 @@ No iba a recuperar el podio hoy.
 
 Pero iba a terminar el Angliru.
 
-El corredor que en el Moncalvillo había llegado un minuto cuarenta y seis después y que en el Angliru iba a llegar treinta y cinco segundos después — el cuerpo que en diez días post-caída había recuperado suficiente para que la diferencia en el puerto más duro de la Vuelta fuera treinta y cinco segundos y no dos minutos.
+El corredor que en el Moncalvillo había llegado un minuto cuarenta y seis después y que en el Angliru iba a llegar treinta y cinco segundos después — el cuerpo que cinco días después de la caída había recuperado suficiente para que la diferencia en el puerto más duro de la Vuelta fuera treinta y cinco segundos y no dos minutos.
 
-Carthy ganó la etapa — el galés del EF que en el Angliru subió mejor que Roglič y Carapaz en los últimos dos kilómetros y que cruzó la línea con los brazos abiertos en el maillot blanco del mejor joven.
+Carthy ganó la etapa — el galés del EF que en el Angliru subió mejor que Roglič y Carapaz en los últimos dos kilómetros y que cruzó la línea con los brazos abiertos en el maillot rosa de su equipo.
 
 Roglič segundo. Carapaz tercero. Mas cuarto.
 
-Roglič, al cruzar, ni siquiera buscó la diferencia en el reloj. Sabía el número antes de que el cronómetro lo confirmara — la maglia roja seguía siendo suya, y eso era el único dato que en el Angliru le importaba de verdad.
+Roglič, al cruzar, ni siquiera buscó la diferencia en el reloj. Sabía el número antes de que el cronómetro lo confirmara — el maillot rojo seguía siendo suyo, y eso era el único dato que en el Angliru le importaba de verdad.
 
 Carapaz esperó a Santi en la zona de meta, todavía con las piernas temblando del esfuerzo, y cuando lo vio llegar treinta y cinco segundos después, fue hacia él antes que hacia su propio equipo.
 
@@ -418,9 +418,9 @@ Santi: +2:08.
 
 Quinto.
 
-A cuatro segundos del podio en el Carthy.
+A un minuto y veintiséis segundos del podio.
 
-Catorce etapas y la crono del Ézaro todavía por delante.
+Seis etapas, con la crono del Ézaro, todavía por delante.
 
 ---
 

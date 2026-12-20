@@ -22,13 +22,13 @@ Julián lo anotó y no dijo nada más. Era exactamente la pregunta correcta y Ju
 
 Santi no le tenía ese tipo de respeto a nadie.
 
-Era el tipo de cosa que Julián había aprendido en cuatro episodios del podcast: que Santi hacía las preguntas que los demás orbitaban sin hacer, con la misma naturalidad con que atacaba en el kilómetro dos y medio del Monte Sante Marie cuando el plan decía cinco. Sin aviso. Sin gentileza innecesaria. Con la precisión del que sabe que la pregunta correcta en el momento correcto abre lo que diez preguntas correctas en el momento incorrecto no abren.
+Era el tipo de cosa que Julián había aprendido en cuatro episodios del podcast: que Santi hacía las preguntas que los demás orbitaban sin hacer, con la misma naturalidad con que había atacado en el Stelvio un kilómetro después de donde lo esperaban todos. Sin aviso. Sin gentileza innecesaria. Con la precisión del que sabe que la pregunta correcta en el momento correcto abre lo que diez preguntas correctas en el momento incorrecto no abren.
 
 ---
 
 La conexión fue desde Murcia.
 
-Valverde en el jardín de la casa — se notaba en el audio: el fondo de exterior, los pájaros, el sonido del viento suave del sur de España que en mayo tenía el calor del verano que en Murcia llegaba antes que en el resto del país. Treinta y nueve años, cuatro Lieja, el Mundial de 2018, diecisiete temporadas en el pelotón. La voz del murciano que en las entrevistas tenía la cercanía del hombre que nunca aprendió a construir una distancia entre él y el que le preguntaba.
+Valverde en el jardín de la casa — se notaba en el audio: el fondo de exterior, los pájaros, el sonido del viento suave del sur de España que en mayo tenía el calor del verano que en Murcia llegaba antes que en el resto del país. Cuarenta años, cuatro Lieja, el Mundial de 2018, diecisiete temporadas en el pelotón. La voz del murciano que en las entrevistas tenía la cercanía del hombre que nunca aprendió a construir una distancia entre él y el que le preguntaba.
 
 Julián abrió con lo obvio para llegar a lo real:
 
@@ -94,11 +94,11 @@ La pregunta directa. La pregunta sin anestesia.
 
 Valverde no vaciló.
 
-— El Tour de France — dijo. — Lo intenté muchas veces. El mejor resultado fue el segundo en el Giro de 2009 y los top ten del Tour. Pero el Tour nunca fue mío. — Pausa. — A los treinta y nueve años ya sé que el Tour no va a ser mío.
+— El Tour de France — dijo. — Lo intenté muchas veces. El mejor resultado fue el tercero de 2015. Pero el Tour nunca fue mío. — Pausa. — A los cuarenta años ya sé que el Tour no va a ser mío.
 
 Julián: — ¿Te duele?
 
-— Me dolió a los veintiocho. A los treinta y nueve ya no. — Pausa. — El Tour requiere un tipo de corredor que no soy — el escalador puro que en la crono pierde menos de dos minutos en cuarenta kilómetros. Yo pierdo más. Y los dos minutos de la crono son los dos minutos que en el Tour no se recuperan ni con todo el Tourmalet. — Pausa. — No es falta de trabajo. Es que hay cosas que el cuerpo tiene o no tiene. Y aceptarlo no es rendición — es liberación.
+— Me dolió a los veintiocho. A los cuarenta ya no. — Pausa. — El Tour requiere un tipo de corredor que no soy — el escalador puro que en la crono pierde menos de dos minutos en cuarenta kilómetros. Yo pierdo más. Y los dos minutos de la crono son los dos minutos que en el Tour no se recuperan ni con todo el Tourmalet. — Pausa. — No es falta de trabajo. Es que hay cosas que el cuerpo tiene o no tiene. Y aceptarlo no es rendición — es liberación.
 
 Santi: — ¿Cuándo lo aceptaste?
 

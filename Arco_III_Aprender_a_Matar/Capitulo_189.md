@@ -22,8 +22,8 @@ La última página de la mitad derecha decía:
 *Temporada 2021:*
 
 *Strade Bianche: 1.º*
-*Tirreno-Adriatico: 1.º*
-*Amstel Gold Race: 2.º (Pogačar 1.º)*
+*Tirreno-Adriatico: 2.º (Pogačar 1.º)*
+*Amstel Gold Race: 2.º (Van Aert 1.º)*
 *Lieja-Bastogna-Lieja: 1.º (Pogačar 2.º)*
 *Giro de Italia: 1.º (+2:48 sobre Bernal)*
 *Tour de France: 2.º (Pogačar 1.º, +0:02)*
@@ -53,13 +53,13 @@ Hernando lo sabía porque Santi se lo había dicho en la llamada de después del
 
 *0,224 frente a 0,201.*
 
-*Dieciséis centésimas. En una crono de treinta kilómetros: diecisiete segundos. Dieciséis en Libourne.*
+*Veintitrés milésimas. En una crono de treinta kilómetros: diecisiete segundos.*
 
 Hernando cerró el cuaderno y fue a preparar el café.
 
 ---
 
-En la cocina de Laureles — la cocina con la ventana que daba al jardín interior del edificio, donde en octubre el árbol de aguacate que el vecino del primer piso había plantado diez años atrás todavía tenía hojas verdes aunque el resto del jardín oliera a la temporada que cambiaba —, Hernando esperó que el café hirviera y pensó en los números.
+En la cocina de la casa de Laureles — la cocina con la ventana que daba al patio, donde en octubre el aguacate del vecino asomaba por encima del muro con las hojas todavía verdes aunque el resto del patio oliera a la temporada que cambiaba —, Hernando esperó que el café hirviera y pensó en los números.
 
 No era un técnico. No había estudiado aerodinámica ni biomecánica ni ciencia del deporte más allá de lo que un exgregario de los años noventa aprendía en los cuarenta años que siguieron al retiro, escuchando podcasts y leyendo los análisis que antes no existían y que ahora llenaban el espacio entre las carreras.
 
@@ -167,7 +167,7 @@ Lo segundo que el cuaderno decía era la comparación con Pogačar, en los puert
 
 *Tour E17 Col du Portet: Santi 6,58 W/kg (ataque, 4 km). Pogačar: est. 6,44 W/kg. Diferencia: +0,14.*
 *Tour E18 Luz-Ardiden: Santi 6,41 W/kg (ataque, 4 km). Pogačar: est. 6,24 W/kg. Diferencia: +0,17.*
-*Tour E20 CRI Libourne: Santi 46:02 (proyección con CdA 0,224). Pogačar: 45:44. Diferencia: -18".*
+*Tour E20 CRI Libourne: Santi 46:01 (con CdA 0,224). Pogačar: 45:44. Diferencia: -17".*
 
 Lo tercero que el cuaderno decía, en la última página, era una proyección:
 
@@ -199,15 +199,15 @@ El invierno había empezado.
 
 *El alto de Minas estaba allá arriba, invisible en la noche, en la dirección que sabía sin necesidad de verlo.*
 
-*Kilómetro dieciséis.*
+*Una hora treinta y seis.*
 
-*El miércoles siguiente, si las piernas aguantaban, intentaba el diecisiete.*
+*El miércoles siguiente, si las piernas aguantaban, intentaba una hora treinta y cinco.*
 
 *El invierno en Medellín no era el invierno de Girona — no había frío, no había lluvia constante, no había la oscuridad temprana de los días cortos del norte de Europa. El invierno en Medellín era la temporada que cambiaba de lluvia a seco, la temporada donde los aguacates del árbol del vecino caían y las tardes se volvían más largas y los ciclistas del barrio salían más tarde porque el sol se iba más tarde.*
 
 *No era el invierno que hacía el Tour.*
 
-*Pero era el invierno donde un hombre de cincuenta y un años, con un año de remisión completa en el cuerpo y una bicicleta nueva Specialized azul marino que pesaba siete kilos y que a veces todavía le parecía demasiado buena para él, preparaba el siguiente.*
+*Pero era el invierno donde un hombre de cincuenta y un años, con más de un año de remisión completa en el cuerpo y una bicicleta nueva Specialized azul marino que pesaba siete kilos y que a veces todavía le parecía demasiado buena para él, preparaba el siguiente.*
 
 *Siempre el siguiente.*
 

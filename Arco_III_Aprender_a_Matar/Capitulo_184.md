@@ -45,8 +45,9 @@ Escribió:
 *Temporada 2021:*
 
 *Strade Bianche: ganada.*
-*Tirreno-Adriatico: ganado.*
-*Lieja-Bastogna-Lieja: 2.º (Pogačar ganó).*
+*Tirreno-Adriatico: 2.º (Pogačar ganó).*
+*Amstel Gold Race: 2.º (Van Aert ganó).*
+*Lieja-Bastogna-Lieja: ganada.*
 *Giro de Italia: ganado. +2:48 sobre Bernal.*
 *Tour de France: 2.º. Pogačar ganó por 2".*
 *Juegos Olímpicos de Tokio: medalla de oro.*
@@ -67,9 +68,9 @@ Debajo de la lista, escribió:
 
 *Pogačar CdA: 0,201. Vingegaard CdA: 0,207. Yo: 0,224.*
 
-*En Libourne: -14" en 30 km.*
+*En Libourne: -17" en 30 km.*
 
-*En una crono de 40 km (Rocamadour, Tour 2022): proyección -19".*
+*En una crono de 40 km (Rocamadour, Tour 2022): proyección -22".*
 
 *Margen necesario en montaña antes de la crono: +20" sobre Vingegaard. +25" sobre Pogačar.*
 
@@ -153,7 +154,7 @@ Caminaron hacia el coche sin más preámbulo. El aeropuerto de Madrid en agosto 
 
 — Lo sé.
 
-— El Lombardia tres semanas después.
+— El Lombardia dos semanas después.
 
 — Lo sé.
 
@@ -179,11 +180,11 @@ Ferretti asintió.
 
 Ferretti lo miró de reojo.
 
-— Del CdA — confirmó. — Y del Tour 2022. — Otra pausa. — Tenés quince meses.
+— Del CdA — confirmó. — Y del Tour 2022. — Otra pausa. — Tenés once meses.
 
-— Quince meses para 0,014.
+— Once meses para 0,014.
 
-— Quince meses para 0,014 — repitió Ferretti. — Si es posible, lo hacemos. Si no es posible, buscamos otra manera.
+— Once meses para 0,014 — repitió Ferretti. — Si es posible, lo hacemos. Si no es posible, buscamos otra manera.
 
 — ¿Y si no hay otra manera?
 

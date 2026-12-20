@@ -198,13 +198,13 @@ Santi, líder, con dos segundos sobre Bernal. Yates, tercero, a quince segundos.
 
 Dos segundos.
 
-En ciento veintiséis años de historia del Giro de Italia, pocas veces dos corredores habían llegado al primer día de descanso tan cerca el uno del otro y con tanto en juego.
+En ciento doce años de historia del Giro de Italia, pocas veces dos corredores habían llegado al primer día de descanso tan cerca el uno del otro y con tanto en juego.
 
 El lunes diecisiete de mayo era el primer descanso.
 
 El martes dieciocho, el Giro entraba en los Apeninos.
 
-Y el jueves veinte, en la etapa catorce, el Giro llegaba al Zoncolan.
+Y el sábado veintidós, en la etapa catorce, el Giro llegaba al Zoncolan.
 
 *Nada de lo que pasó en esta primera semana — ni la crono de Turín, ni el esprint de Yates, ni los nueve centésimas de Cattolica, ni la frase de Bernal que dio la vuelta al mundo — iba a importar, en términos de la historia que se estaba escribiendo, tanto como lo que estaba a punto de pasar en una montaña de Friuli cuya pendiente media de casi el doce por ciento no le había perdonado nunca a nadie un solo error.*
 

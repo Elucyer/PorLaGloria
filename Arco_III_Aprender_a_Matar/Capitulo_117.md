@@ -34,7 +34,7 @@ Ferretti abrió.
 
 — La Strade Bianche. — Miró a Duchêne.
 
-Duchêne proyectó los datos. La pantalla con los vatios del Monte Sante Marie, los splits de la crono de apertura, el comparativo con Pogačar y Van Aert.
+Duchêne proyectó los datos. La pantalla con los vatios del Monte Sante Marie, los splits del llano final, el comparativo con Pogačar y Van Aert.
 
 — El ataque fue en el kilómetro dos y medio — dijo Duchêne. — El plan era el cinco. — Miró a Santi con la brevedad del que registra un hecho sin emitir juicio. — En el kilómetro dos y medio, Santi leyó que Alaphilippe estaba en el límite. Atacó antes de lo planeado. Funcionó.
 
@@ -48,7 +48,7 @@ Clarke asintió — la asimilación rápida del veterano que ha escuchado sufici
 
 — Pogačar hace lo mismo, pero lo dice en voz alta apenas termina la carrera — agregó Clarke. — Se lo escuché a un periodista esloveno después de una etapa: «vi que dudaba, así que ataqué». Sin estrategia de prensa, sin protegerse. — Pausa. — Roglič jamás diría eso. Roglič ni siquiera diría que dudó.
 
-— La crono de apertura — continuó Duchêne. — Santi: cuarto, a 28 segundos de Van Aert. En el Monte Sante Marie, ganó con 44 segundos sobre Pogačar. — Pausa. — El mismo patrón que en todas las carreras. La montaña da. La crono quita.
+— El último llano hasta Siena — continuó Duchêne. — Santi: cuarto tiempo, a 28 segundos del de Van Aert. En el Monte Sante Marie, ganó con 44 segundos sobre Pogačar. — Pausa. — El mismo patrón que en todas las carreras. La montaña da. El llano quita.
 
 Broeckx: — En el Tour la crono quita más.
 
@@ -289,21 +289,21 @@ El plan en el cuaderno de Santi — el cuaderno del Tour de France que empezaba 
 
 Rusconi llegó a la sesión de crono del bloque final con dos cronos marcadas en rojo en el calendario impreso, no en la pantalla — decía que el papel lo obligaba a pensar antes de hablar.
 
-La primera, explicó sin que Santi preguntara, era la del día doce: veintisiete kilómetros de Sisteron a Orcières-Merlette, con veinte de montaña al final. No una crono plana — una crono de montaña, donde la ventaja de Santi sobre el cronómetro puro se sostenía.
+La primera, explicó sin que Santi preguntara, era la del primer día: ocho kilómetros y medio en Niza, con una rampa al final. No una crono para ganar — una crono para no perder más de quince segundos.
 
 La segunda era distinta, y ahí sí esperó la pregunta de Santi antes de seguir.
 
 — ¿Y la de La Planche?
 
-— Kilómetro veinte del Tour. Treinta y seis kilómetros, final en montaña al diecisiete por ciento. — Rusconi giró el portátil sobre la mesa para que Santi viera las dos curvas superpuestas. — Ahí la diferencia con los especialistas se reduce, porque la pendiente favorece tu perfil. El problema sigue siendo el llano de los primeros veintiún kilómetros.
+— Etapa veinte del Tour. Treinta y seis kilómetros, los últimos seis en montaña, al ocho y medio y con una rampa al veinticuatro. — Rusconi giró el portátil sobre la mesa para que Santi viera las dos curvas superpuestas. — Ahí la diferencia con los especialistas se reduce, porque la pendiente favorece tu perfil. El problema sigue siendo el llano de los primeros treinta kilómetros.
 
-Santi miró la curva del llano, la pendiente suave que en el gráfico no parecía nada y que en la carretera real eran cuarenta, cincuenta segundos regalados a Roglič si el esloveno tenía el día perfecto. En los últimos quince kilómetros de montaña los recuperaría todos, y treinta más.
+Santi miró la curva del llano, la pendiente suave que en el gráfico no parecía nada y que en la carretera real eran cuarenta, cincuenta segundos regalados a Roglič si el esloveno tenía el día perfecto. En los últimos seis kilómetros de montaña recuperaría veinte, quizás treinta.
 
-— Entonces el balance es a favor.
+— Entonces puede ser a favor.
 
 Rusconi tardó en responder, como si quisiera que la condición pesara tanto como la conclusión.
 
-— A favor si llegás a la crono con la ventaja acumulada en las etapas de montaña. Con un minuto de margen en la GC, ganás la crono por treinta segundos. Con menos de cuarenta, Roglič puede ganar el Tour ahí mismo.
+— A favor si llegás a la crono con la ventaja acumulada en las etapas de montaña. Con un minuto de margen en la GC, ganás el Tour por treinta segundos. Con menos de cuarenta, Roglič puede ganar el Tour ahí mismo.
 
 Santi anotó.
 
@@ -417,7 +417,7 @@ Santi no respondió de inmediato.
 
 Santi colgó.
 
-El cuaderno sobre la cama del hotel de Niza — el hotel del Gran Départ, la ciudad de la Costa Azul donde el Tour de France 2020 empezaba mañana con la primera etapa de ciento ochenta y seis kilómetros hacia Niza Promenade, el prólogo sin contrarreloj, la primera etapa de tránsito que en el ciclismo francés tenía el nombre específico de *étape de mise en jambes* — la etapa para poner las piernas.
+El cuaderno sobre la cama del hotel de Niza — el hotel del Gran Départ, la ciudad de la Costa Azul donde el Tour de France 2020 empezaba mañana con ocho kilómetros y medio contra el reloj, la etapa corta que en el ciclismo francés tenía el nombre específico de *mise en jambes* — la que sirve para poner las piernas.
 
 Mañana el Tour.
 

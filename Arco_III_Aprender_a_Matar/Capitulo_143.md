@@ -174,7 +174,7 @@ El hombro derecho con el dolor de la contusión que en el primer pedaleo era tol
 
 Ferretti:
 
-— La etapa tiene sesenta y cinco kilómetros. El grupo ya salió. Tenés catorce corredores esperándote para pacear hasta la llegada. — Pausa. — ¿Seguís?
+— La etapa tiene sesenta y cinco kilómetros. El grupo ya salió. Tenés siete compañeros esperándote para pacear hasta la llegada. — Pausa. — ¿Seguís?
 
 Santi miró la carretera.
 
@@ -184,7 +184,7 @@ El asfalto mojado. El descenso que continuaba otros cuatro kilómetros. El pelot
 
 El narrador:
 
-— *Santi Reyes vuelve a la bicicleta. El colombiano va a continuar. El FCV-WorldTour tiene ocho corredores esperándolo para ayudarlo a llegar a Villanueva de Valdegovía. Esto es el ciclismo: caerse y volver a montar. Santi Reyes, segundo de la clasificación general de la Vuelta a España, vuelve a pedalear en el kilómetro 94 del Artziniega.*
+— *Santi Reyes vuelve a la bicicleta. El colombiano va a continuar. El FCV-WorldTour tiene siete corredores esperándolo para ayudarlo a llegar a Villanueva de Valdegovía. Esto es el ciclismo: caerse y volver a montar. Santi Reyes, segundo de la clasificación general de la Vuelta a España, vuelve a pedalear en el kilómetro 94 del Artziniega.*
 
 ---
 
@@ -214,7 +214,7 @@ Esperó.
 
 ---
 
-Los catorce corredores del FCV-WorldTour que esperaron a Santi en el descenso del Artziniega pedalearon durante cuarenta y seis kilómetros con el líder lesionado al centro del grupo — la formación del equipo alrededor del corredor protegido que en la táctica del ciclismo profesional se llamaba el "muro" y que en la carretera vasca del 27 de octubre era el muro que le daba a Santi el tiempo de evaluar el daño mientras el cuerpo todavía tenía el calor del esfuerzo.
+Los siete corredores del FCV-WorldTour que esperaron a Santi en el descenso del Artziniega pedalearon durante sesenta y cinco kilómetros con el líder lesionado al centro del grupo — la formación del equipo alrededor del corredor protegido que en la táctica del ciclismo profesional se llamaba el "muro" y que en la carretera vasca del 27 de octubre era el muro que le daba a Santi el tiempo de evaluar el daño mientras el cuerpo todavía tenía el calor del esfuerzo.
 
 Al llegar al llano, el dolor bajó de seis a cuatro.
 
@@ -274,7 +274,7 @@ Procesó.
 
 El Dr. Casado lo miró.
 
-— Puedo decirte que el cuerpo tiene fractura o no. No hay fractura. — Pausa. — Lo que no puedo decirte es cómo va a responder el hombro en el Moncalvillo en cuarenta y ocho horas. La contusión del deltoides en el movimiento de tracción del manillar al atacar en montaña es el punto crítico. Cuando estás al límite y jalás el manillar con ambos brazos, el derecho va a protestar.
+— Puedo decirte que el cuerpo tiene fractura o no. No hay fractura. — Pausa. — Lo que no puedo decirte es cómo va a responder el hombro en el Moncalvillo en veinticuatro horas. La contusión del deltoides en el movimiento de tracción del manillar al atacar en montaña es el punto crítico. Cuando estás al límite y jalás el manillar con ambos brazos, el derecho va a protestar.
 
 Santi asintió.
 
@@ -346,7 +346,7 @@ Escribió:
 
 *Cadera: hematoma trocánter mayor. Sin fractura. Dos semanas resolución completa.*
 
-*El Moncalvillo en cuarenta y ocho horas.*
+*El Moncalvillo en veinticuatro horas.*
 
 Debajo, con la letra más pequeña:
 

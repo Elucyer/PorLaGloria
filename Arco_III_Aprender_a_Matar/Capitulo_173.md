@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco III — Aprender a Matar
-### Capítulo 173 — La transición (31 de mayo - 25 de junio de 2021)
+### Capítulo 173 — La transición (31 de mayo - 22 de junio de 2021)
 
 ---
 
@@ -85,7 +85,7 @@ A los diez días de Milán, Santi viajó a Tignes, en los Alpes franceses, para 
 
 En Tignes, Colombo y Clarke acompañaron a Santi —los mismos dos gregarios que habían estado con él en el Giro, ahora compartiendo también la preparación específica del Tour, una decisión de Ferretti basada en algo simple: la confianza que se había construido entre los tres durante tres semanas de carrera no se podía replicar de un día para otro con otros corredores.
 
-Una tarde, después de un entrenamiento de seis horas que había incluido la subida completa al Col de l'Iseran —uno de los puertos más altos de los Alpes, que el Tour 2021 iba a incluir en su recorrido—, los tres se sentaron en la terraza del hotel, con vista a los glaciares todavía cubiertos de nieve a pesar de ser junio.
+Una tarde, después de un entrenamiento de seis horas que había incluido la subida completa al Col de l'Iseran —uno de los puertos más altos de los Alpes, que el Tour había subido en 2019, el día que Bernal se puso de amarillo—, los tres se sentaron en la terraza del hotel, con vista a los glaciares todavía cubiertos de nieve a pesar de ser junio.
 
 — ¿Sabés qué es lo más raro de todo esto? —dijo Clarke, repitiendo, sin saberlo, casi exactamente la misma pregunta que le había hecho a Santi semanas antes, en Sega di Ala.
 
@@ -124,7 +124,7 @@ Clarke y Santi chocaron sus vasos con el de Colombo.
 ---
 
 
-El veinticinco de junio, Santi voló de Girona a Brest, en Bretaña, donde el Tour de Francia 2021 iba a tomar la salida dos días después.
+El veintidós de junio, Santi voló de Girona a Brest, en Bretaña, donde el Tour de Francia 2021 iba a tomar la salida cuatro días después.
 
 Esa noche, en el hotel, llamó a Hernando.
 
@@ -188,7 +188,7 @@ Cerró la cortina y se acostó.
 
 *En 2021, un Santi de veintiún años había llegado a Milán, ganador por segunda vez, con una ventaja de casi tres minutos sobre el corredor más fuerte que el ciclismo colombiano había producido después de él —y, en lugar de preguntarse si pertenecía a ese nivel, se preguntaba, simplemente, qué frase iba a escribir la historia sobre lo que estaba a punto de pasar en Francia.*
 
-*Faltaban dos días para la salida de Brest.*
+*Faltaban cuatro días para la salida de Brest.*
 
 *Faltaban tres semanas para saber si Pogačar, Vingegaard y Santi iban a confirmar, en la carretera, lo que ya se rumoreaba en cada carpa de prensa de Europa: que el ciclismo mundial, durante la próxima década, iba a tener tres nombres, y que esos tres nombres estaban a punto de subirse, juntos, al podio más importante del calendario.*
 

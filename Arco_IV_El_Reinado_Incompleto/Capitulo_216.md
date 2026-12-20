@@ -70,7 +70,7 @@ Hernando se quedó callado un momento, procesando el dato con la misma atención
 
 — ¿Suficiente para qué, exactamente?
 
-— Para no perder por catorce segundos otra vez, como en 2021 —dijo Santi—. Para ganar, de una vez por todas, sin que la crono final decida en mi contra como ya pasó una vez.
+— Para no perder por diecisiete segundos otra vez, como en 2021 —dijo Santi—. Para ganar, de una vez por todas, sin que la crono final decida en mi contra como ya pasó una vez.
 
 Hernando anotó en el cuaderno, con una letra que esa noche temblaba un poco más de la emoción contenida, algo que Santi notó incluso a través del teléfono por el ritmo distinto del bolígrafo sobre el papel.
 

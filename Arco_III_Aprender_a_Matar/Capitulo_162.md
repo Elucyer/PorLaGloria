@@ -78,7 +78,7 @@ Santi lo vio desde diez metros antes de que la carrera arrancara.
 
 Pogačar miraba hacia adelante — la carretera, no el pelotón, no los otros corredores. El gesto del corredor que en el momento previo al inicio ya está dentro de la carrera aunque la carrera no haya empezado. No había sonrisa todavía — esa aparecía después, en la carretera, cuando algo en la propia carrera le gustaba. En la salida solo estaba la concentración, sin la cara puesta para nadie.
 
-Alaphilippe al lado de Pogačar — el maillot arcoíris del Campeón del Mundo, el francés que en las Ardenas tenía una versión de sí mismo que no aparecía en otras partes del calendario. Van Aert detrás, en la segunda fila.
+Alaphilippe al lado de Pogačar — el francés que en las Ardenas tenía una versión de sí mismo que no aparecía en otras partes del calendario. Van Aert detrás, en la segunda fila.
 
 Santi buscó la posición cuatro — detrás de Colombo, con el campo de visión suficiente para ver a Pogačar y a Alaphilippe y a Van Aert sin que ningún cuerpo los tapara.
 
@@ -116,11 +116,11 @@ El Lieja iba a decir si ese techo era suficientemente bajo para que el ataque co
 
 El kilómetro treinta — los primeros Côtes de las Ardenas.
 
-El Wanne, el Saint-Roch — los hellingen del primer tercio del Lieja que en el pelotón de ciento ochenta y cuatro corredores no servían para seleccionar sino para calentar, para que el cuerpo encontrara el ritmo de los Apeninos belgas, para que los corredores de llano que habían salido de Liège con la esperanza de aguantar hasta la mitad empezaran a entender que no iba a ser posible.
+El Wanne, el Saint-Roch — los hellingen del primer tercio del Lieja que en el pelotón de ciento ochenta y cuatro corredores no servían para seleccionar sino para calentar, para que el cuerpo encontrara el ritmo de las Ardenas belgas, para que los corredores de llano que habían salido de Liège con la esperanza de aguantar hasta la mitad empezaran a entender que no iba a ser posible.
 
 Santi los subió en la posición cuatro.
 
-Detrás de Colombo — el venezolano de Bérgamo que en las Ardenas había aprendido a subir los hellingen al ritmo del corredor que protege, al ritmo que no gasta la energía del equipo en las subidas irrelevantes sino que la guarda para los hellingen que sí importan.
+Detrás de Colombo — el veterano de Bérgamo que en las Ardenas había aprendido a subir los hellingen al ritmo del corredor que protege, al ritmo que no gasta la energía del equipo en las subidas irrelevantes sino que la guarda para los hellingen que sí importan.
 
 El Wanne: tres kilómetros al cinco. Fácil.
 
@@ -206,7 +206,7 @@ El tempo del UAE en los últimos treinta kilómetros: cuarenta y siete kilómetr
 
 Santi sostenía trescientos setenta.
 
-La diferencia la pagaba Colombo — el venezolano que en la punta durante los turnos de posición sostenía los cuarenta y siete del UAE con el tipo de trabajo del gregario que sabe que su función no es ganar tiempo sino no perderlo.
+La diferencia la pagaba Colombo — el veterano que en la punta durante los turnos de posición sostenía los cuarenta y siete del UAE con el tipo de trabajo del gregario que sabe que su función no es ganar tiempo sino no perderlo.
 
 Cinco kilómetros antes de la Redoute, Colombo cedió.
 
@@ -340,7 +340,7 @@ Pogačar, Alaphilippe, Santi.
 
 Los tres que después de la Redoute quedaban en condiciones de ganar el Lieja.
 
-Rodaron a ritmo alto — cuarenta y cinco por hora en el llano de los Apeninos belgas, con el viento lateral del poniente que en ese tramo llegaba desde los Alpes de la Ardena y que en la bicicleta se sentía como el trabajo de mantener la línea recta mientras el viento empujaba hacia el arcén.
+Rodaron a ritmo alto — cuarenta y cinco por hora en el llano de las Ardenas belgas, con el viento lateral del poniente que en ese tramo llegaba desde las alturas y que en la bicicleta se sentía como el trabajo de mantener la línea recta mientras el viento empujaba hacia el arcén.
 
 Santi en la posición tres — detrás de Pogačar y de Alaphilippe, el que tiraba menos pero que en la posición tres tenía el campo de visión de los dos.
 
@@ -378,11 +378,11 @@ Y los tres sabiendo que en la curva derecha del kilómetro uno de la Roche aux F
 
 Ferretti en el pinganillo, a cuatro kilómetros de la Roche:
 
-— Van Aert a veintiuno segundos. Persigue, cierra. — Pausa. — Si lleváis veinte segundos en la cima de la Roche aux Faucons, Van Aert no alcanza en los quince kilómetros al Lieja.
+— Van Aert a veintiuno segundos. Persigue, cierra. — Pausa. — Si lleváis veinte segundos en la cima de la Roche aux Faucons, Van Aert no alcanza en los veinticinco kilómetros hasta Lieja.
 
 Veinte segundos.
 
-En la Roche aux Faucons con el ataque del umbral constante que Rusconi había calculado el jueves — si el patrón funcionaba, si el cuerpo respondía después de doscientos cuarenta y cuatro kilómetros — la ventaja sobre el que cedía era de veinte a treinta segundos.
+En la Roche aux Faucons con el ataque del umbral constante que Rusconi había calculado el jueves — si el patrón funcionaba, si el cuerpo respondía después de doscientos veintiocho kilómetros — la ventaja sobre el que cedía era de veinte a treinta segundos.
 
 Veinte segundos sobre Van Aert.
 

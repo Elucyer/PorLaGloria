@@ -99,7 +99,7 @@ Fue en el Koppenberg donde la carrera cambió de cara.
 
 Julian Alaphilippe del Deceuninck-Quick Step atacó en la base.
 
-El francés campeón del mundo — el corredor con el maillot arcoíris que en el pelotón professional era la señal de que el portador era el mejor del mundo en ese momento — arrancó desde la posición doce del grupo de favoritos con el ataque limpio del corredor que en las clásicas flamencas sabe que hay que atacar antes de donde el puerto es más difícil porque si atacás en el metro más difícil ya es demasiado tarde.
+El francés arrancó desde la posición doce del grupo de favoritos con el ataque limpio del corredor que en las clásicas flamencas sabe que hay que atacar antes de donde el puerto es más difícil porque si atacás en el metro más difícil ya es demasiado tarde.
 
 Van der Poel respondió en 1,3 segundos.
 
@@ -145,7 +145,7 @@ Van der Poel, que iba segundo, vio el movimiento de Van Aert y corrió a la dere
 
 Alaphilippe, que iba cuarto, no tuvo espacio.
 
-La caída de Alaphilippe fue la imagen que en los días siguientes iba a aparecer en todas las crónicas del Flandes 2020: el campeón del mundo lanzado por encima del manillar en la curva del descenso del Taaienberg, el maillot arcoíris sobre el asfalto de la carretera flamenca, el corredor que en el aire duró dos segundos que parecieron más.
+La caída de Alaphilippe fue la imagen que en los días siguientes iba a aparecer en todas las crónicas del Flandes 2020: el francés lanzado por encima del manillar en la curva del descenso del Taaienberg, el maillot azul del Deceuninck sobre el asfalto de la carretera flamenca, el corredor que en el aire duró dos segundos que parecieron más.
 
 Alaphilippe quedó en la carretera.
 
@@ -165,7 +165,7 @@ Dos mil quinientos metros al 5%, con los dos primeros kilómetros sinuosos por l
 
 Los tres — Van der Poel, Van Aert y Santi — llegaron al Kruisberg con veintidós segundos sobre el grupo perseguidor.
 
-Rusconi por el pinganillo: — Santi. Van der Poel y Van Aert en el Kruisberg. Ventaja sobre perseguidor: 22 segundos. Paterberg 1 en el km 192. Kwaremont 3 en el km 226. Paterberg 2 en el km 230. — Pausa. — Hay que decidir.
+Rusconi por el pinganillo: — Santi. Van der Poel y Van Aert en el Kruisberg. Ventaja sobre perseguidor: 22 segundos. Kwaremont 3 en el km 226. Paterberg 2 en el km 230. — Pausa. — Hay que decidir.
 
 La decisión que en el hotel de Gante la noche anterior Santi había dejado sin responder.
 
@@ -183,9 +183,9 @@ Catorce kilómetros para la decisión.
 
 ---
 
-El segundo Kwaremont llegó en el kilómetro 188.
+El tercer Kwaremont llegó en el kilómetro 226.
 
-La segunda vez del mismo muro — los 2.200 metros con el pavé al principio y el 11,6% al final — pero con el cuerpo distinto. No el cuerpo del kilómetro 120 sino el cuerpo de doscientos kilómetros encima, el que ha pasado por el Koppenberg y el Steenbeekdries y el Taaienberg y el Kruisberg y que en el segundo Kwaremont tiene que decidir cuánto reservar para el Paterberg que viene en cuatro kilómetros.
+La tercera vez del mismo muro — los 2.200 metros con el pavé al principio y el 11,6% al final — pero con el cuerpo distinto. No el cuerpo del kilómetro 120 sino el cuerpo de más de doscientos kilómetros encima, el que ha pasado por el Koppenberg y el Steenbeekdries y el Taaienberg y el Kruisberg y que en el último Kwaremont tiene que decidir cuánto reservar para el Paterberg que viene en cuatro kilómetros.
 
 Van der Poel aceleró en el tramo final del Kwaremont — los seiscientos metros al 11,6% donde el neerlandés del Alpecin tenía el estilo del corredor de potencia que en la pendiente alta convierte los vatios en metros sobre los rivales.
 
@@ -199,7 +199,7 @@ Ventaja sobre el perseguidor: 58 segundos.
 
 ---
 
-Cuatro kilómetros entre el segundo Kwaremont y el segundo Paterberg.
+Cuatro kilómetros entre el último Kwaremont y el último Paterberg.
 
 Los cuatro kilómetros del descenso técnico hacia la base del Paterberg — la carretera que en Flandes oriental bajaba por los flancos de los muros de manera que en la bicicleta de carretera la velocidad en el descenso era la velocidad del corredor que domina la técnica del descenso, no la velocidad del que tiene miedo al asfalto mojado.
 
@@ -231,7 +231,7 @@ No en el análisis — en el cuerpo.
 
 El mismo idioma que en el Col de la Loze del kilómetro once había dicho *ahora* tres kilómetros antes de lo que el plan decía.
 
-El cuerpo del corredor de veintitres años que en el Alto de Minas de San José de la Montaña había aprendido a las seis de la mañana que el puerto no tiene manual.
+El cuerpo del corredor de veinte años que en el Alto de Minas había aprendido a las seis de la mañana que el puerto no tiene manual.
 
 *Ahora.*
 
@@ -447,7 +447,7 @@ La misma palabra de siempre. El mismo peso distinto cada vez.
 
 ---
 
-*En el balcón de Laureles, a las cinco y cuarenta de la tarde de Colombia.*
+*En Laureles, a las nueve y cuarenta de la mañana de Colombia.*
 
 *El narrador de la señal internacional: "¡Santi Reyes gana el Tour de Flandes 2020! El primer colombiano en la historia de la carrera. El primer escalador en años en ir solo por el Paterberg y aguantar el llano hasta Oudenaarde. Van der Poel y Van Aert a diecisiete segundos. ¡Santi Reyes, el campeón del Tour de France, el campeón del Flandes!"*
 

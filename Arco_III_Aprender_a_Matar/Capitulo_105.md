@@ -3,17 +3,17 @@
 ### Capítulo 105 — Lombardia I: La carrera de las hojas muertas (Il Lombardia, Bérgamo–Como, 12 de octubre de 2019)
 
 *Il Lombardia 2019. Bérgamo → Como. 243 km.*
-*Madonna del Ghisallo (km 91, alt. 754 m): primeros 4 km al 4%, últimos 4 km al 7,5%. Civiglio (km 213, alt. 607 m): 6 km al 9%. San Fermo della Battaglia (km 234, alt. 409 m): a 9 km de meta, el puerto decisivo.*
+*Madonna del Ghisallo (km 158, alt. 754 m): primeros 4 km al 4%, últimos 4 km al 7,5%. Civiglio (km 213, alt. 607 m): 6 km al 9%. San Fermo della Battaglia (km 234, alt. 409 m): a 9 km de meta, el puerto decisivo.*
 
 ---
 
-El once de octubre llegó a Bergamo con el jersey arcoíris en la bolsa.
+El ocho de octubre llegó a Bergamo con el jersey arcoíris en la bolsa.
 
 No lo sacó hasta la mañana de la carrera — los tres días previos en el hotel del equipo fueron los días del reconocimiento, del descanso, de los últimos ajustes de una temporada que ya era la mejor de la historia del ciclismo colombiano y que a los diecinueve años de Santiago Reyes Cardona todavía tenía una carrera por delante. La Clásica de Lombardía. Doscientos cuarenta y tres kilómetros. Bergamo, el lago, los puertos del otoño que en el ciclismo italiano tienen el nombre de los meses que los rodean: octubre, la Madonna del Ghisallo, las hojas sobre el asfalto.
 
 El reconocimiento fue el miércoles.
 
-Ferretti en el asiento delantero del coche del equipo, Rusconi al volante, Santi solo en la parte trasera con el cuaderno. El primer puerto: la Madonna del Ghisallo, el kilómetro noventa y uno de la etapa, ocho kilómetros al cinco coma siete por ciento. No el puerto más duro del recorrido — el Civiglio era más corto y más empinado, el San Fermo della Battaglia cerraba la carrera a nueve kilómetros de Como. El Ghisallo era el puerto que el ciclismo italiano había convertido en templo: la capilla a la orilla de la carretera con las bicicletas de los grandes campeones colgadas del techo como ofrendas. Coppi. Bartali. Merckx. Indurain.
+Ferretti en el asiento delantero del coche del equipo, Rusconi al volante, Santi solo en la parte trasera con el cuaderno. El primer puerto: la Madonna del Ghisallo, el kilómetro ciento cincuenta y ocho de la carrera, ocho kilómetros al cinco coma siete por ciento. No el puerto más duro del recorrido — el Civiglio era más corto y más empinado, el San Fermo della Battaglia cerraba la carrera a nueve kilómetros de Como. El Ghisallo era el puerto que el ciclismo italiano había convertido en templo: la capilla a la orilla de la carretera con las bicicletas de los grandes campeones colgadas del techo como ofrendas. Coppi. Bartali. Merckx. Indurain.
 
 Santi lo subió en el coche sin decir nada.
 
@@ -35,7 +35,7 @@ La miró con la atención del corredor que mira las herramientas de los que estu
 
 Salió.
 
-Ferretti estaba en el mirador con el lago abajo — el Lago di Como de octubre con la luz gris de la tarde que llegaba desde los Alpes suizos y que convertía el agua en un metal opaco, sin reflejos. Las montañas al fondo. La capilla a la izquierda. El asfalto que bajaba hacia Magreglio y que en doce horas iba a estar cubierto de corredores del pelotón más duro de la temporada.
+Ferretti estaba en el mirador con el lago abajo — el Lago di Como de octubre con la luz gris de la tarde que llegaba desde los Alpes suizos y que convertía el agua en un metal opaco, sin reflejos. Las montañas al fondo. La capilla a la izquierda. El asfalto que bajaba hacia Magreglio y que en tres días iba a estar cubierto de corredores del pelotón más duro de la temporada.
 
 — ¿El Civiglio? — dijo Santi.
 
@@ -53,7 +53,7 @@ El viento del lago llegó frío — el frío de los Alpes que en octubre ya no e
 
 En Laureles, a las cuatro de la tarde del miércoles, Hernando abrió el cuaderno nuevo.
 
-No el cuaderno de la temporada — ese era el cuaderno de las carreras, el cuaderno de Santi que Hernando llenaba con los perfiles y los datos y los tiempos de cada carrera grande que el hijo corriera. Este era un cuaderno nuevo, comprado esa mañana en la papelería de la esquina de la ochenta con la avenida El Poblado, de tapa dura azul oscuro, cien hojas, el mismo tipo de cuaderno que Hernando había comprado para el Giro de 2018 y para el Giro de 2019 y para el Mundial de Yorkshire.
+No el cuaderno de la temporada — ese era el cuaderno de las carreras, el cuaderno de Santi que Hernando llenaba con los perfiles y los datos y los tiempos de cada carrera grande que el hijo corriera. Este era un cuaderno nuevo, comprado esa mañana en la papelería de la esquina de la ochenta con la avenida Nutibara, de tapa dura azul oscuro, cien hojas, el mismo tipo de cuaderno que Hernando había comprado para el Giro de 2018 y para el Giro de 2019 y para el Mundial de Yorkshire.
 
 El cuaderno del Il Lombardia.
 
@@ -89,7 +89,7 @@ Escribió en el margen: *Hojas en el Ghisallo. Precaución descenso.*
 
 El cuarto ciclo de quimioterapia había terminado hace diez días.
 
-El cuerpo de Hernando en el miércoles de octubre tenía el peso específico del cuerpo que ha pasado por cuatro ciclos de quimioterapia y que está en la fase de recuperación post-tratamiento: más ligero que en agosto, con más energía que en septiembre, pero todavía con la fatiga residual que el oncólogo llamaba *síndrome post-quimio* y que en el vocabulario de Hernando se llamaba *el cuerpo que todavía procesa*. Se cansaba antes. Las mañanas eran lentas. Pero a las cuatro de la tarde, con el café y el cuaderno y la Clásica de Lombardía a dieciséis horas, estaba presente.
+El cuerpo de Hernando en el miércoles de octubre tenía el peso específico del cuerpo que ha pasado por cuatro ciclos de quimioterapia y que está en la fase de recuperación post-tratamiento: más ligero que en agosto, con más energía que en septiembre, pero todavía con la fatiga residual que el oncólogo llamaba *síndrome post-quimio* y que en el vocabulario de Hernando se llamaba *el cuerpo que todavía procesa*. Se cansaba antes. Las mañanas eran lentas. Pero a las cuatro de la tarde, con el café y el cuaderno y la Clásica de Lombardía a tres días, estaba presente.
 
 Completamente presente.
 
@@ -117,7 +117,7 @@ Lo puso sobre la silla.
 
 Abrió el cuaderno.
 
-La última entrada era del veintinueve de septiembre: *Yorkshire. Primero.* Debajo, en la tarde del martes anterior al Lombardia, había escrito el perfil de la carrera con sus propias notas: los kilómetros, las altitudes, los puntos de inflexión. Al final de la página: *El Ghisallo, km 91. Civiglio, km 213. San Fermo, km 234. La carrera empieza en el San Fermo.*
+La última entrada era del veintinueve de septiembre: *Yorkshire. Primero.* Debajo, en la tarde del martes anterior al Lombardia, había escrito el perfil de la carrera con sus propias notas: los kilómetros, las altitudes, los puntos de inflexión. Al final de la página: *El Ghisallo, km 158. Civiglio, km 213. San Fermo, km 234. La carrera empieza en el San Fermo.*
 
 Debajo de esa línea, escribió:
 
@@ -151,7 +151,7 @@ Era la primera vez que lo usaba en carrera desde Yorkshire — el primer día de
 
 En la primera fila de la Piazza Cittadella, los corredores que tenían a Santi al lado lo miraron.
 
-No todos. No con la atención larga del análisis. Con la atención rápida del escalador que en el primer kilómetro de pelotón ya está calibrando quién está a qué distancia y qué significa esa distancia. Fuglsang — el danés del Astana, el mismo que había ganado la Flecha Valona en mayo — estaba dos posiciones a la derecha con la cara del corredor que ha corrido el Ghisallo diecisiete veces y que sabe exactamente lo que viene. Valverde — el murciano de treinta y nueve años del Movistar, el corredor que había ganado esta misma carrera en dos mil dieciséis — estaba tres posiciones atrás. Santi lo vio en el espejo del coche del equipo: los ojos de Valverde en los suyos durante un segundo. El reconocimiento sin palabras del pelotón, el lenguaje del ciclismo que no necesita presentaciones.
+No todos. No con la atención larga del análisis. Con la atención rápida del escalador que en el primer kilómetro de pelotón ya está calibrando quién está a qué distancia y qué significa esa distancia. Fuglsang — el danés del Astana, el mismo que había ganado la Lieja en abril — estaba dos posiciones a la derecha con la cara del corredor que ha corrido el Ghisallo diecisiete veces y que sabe exactamente lo que viene. Valverde — el murciano de treinta y nueve años del Movistar, el corredor que había sido tres veces segundo en esta misma carrera — estaba tres posiciones atrás. Santi lo vio en el espejo del coche del equipo: los ojos de Valverde en los suyos durante un segundo. El reconocimiento sin palabras del pelotón, el lenguaje del ciclismo que no necesita presentaciones.
 
 Alaphilippe, el francés del Deceuninck, estaba cuatro posiciones atrás. Lo había visto en Yorkshire — habían competido en el mismo Mundial dos semanas antes. Aquí, en la Piazza Cittadella de Bergamo, el jersey arcoíris de Santi y la presencia de Alaphilippe eran los dos datos que el pelotón procesaba antes de que la bandera bajara.
 

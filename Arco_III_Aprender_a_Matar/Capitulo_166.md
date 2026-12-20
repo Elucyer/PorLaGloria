@@ -40,7 +40,7 @@ El director que en las victorias importantes prefería escuchar al equipo que ha
 
 Santi comió.
 
-El menú belga del restaurante de las Ardenas — la anguila al estilo de la región, las patatas fritas de las friteries de Liège, la carne de los Apeninos belgas que en el menú aparecía con el nombre en valón que nadie de la mesa entendió pero que cuando llegó al plato era exactamente lo que el cuerpo de seis horas de Ardenas necesitaba.
+El menú belga del restaurante de las Ardenas — la anguila al estilo de la región, las patatas fritas de las friteries de Liège, la carne de las Ardenas que en el menú aparecía con el nombre en valón que nadie de la mesa entendió pero que cuando llegó al plato era exactamente lo que el cuerpo de seis horas de Ardenas necesitaba.
 
 Proteína.
 
@@ -204,17 +204,17 @@ Respondió.
 
 — Santiaguito.
 
-La voz de Rodrigo Torres — el compañero de colegio de San José de la Montaña que ahora trabajaba en la ferretería de su tío en Itagüí, el que en enero en la visita a Colombia había estado en la mesa de la cooperativa con don Octavio y con los otros viejos y que evidentemente había conseguido el número de alguna manera que Santi prefirió no preguntar.
+La voz de Rodrigo Torres — el compañero de colegio de San José de la Montaña que llevaba la ferretería de su tío don Octavio en la esquina del parque y que evidentemente había conseguido el número de alguna manera que Santi prefirió no preguntar.
 
 — Rodrigo.
 
-— Vi todo, hermano. Todo el final. El sprint ese. La foto finish. — Pausa. — Aquí en el barrio se armó la vuelta.
+— Vi todo, hermano. Todo el final. El sprint ese. La foto finish. — Pausa. — Aquí en el pueblo se armó la vuelta.
 
 — ¿La vuelta?
 
-— El señor Torres puso la tele en la puerta de la ferretería. Tenía el cable de extensión desde adentro. — Rodrigo se rió. — El cable tan largo que alguien casi se tropezó y los que estaban en la acera lo pisaron dos veces. Pero la tele quedó. — Otra pausa. — Y cuando pusieron el nombre de usted en el speaker de allá de Lieja, hermano. El barrio completo.
+— Mi papá puso la tele en la puerta de la ferretería. Tenía el cable de extensión desde adentro. — Rodrigo se rió. — El cable tan largo que alguien casi se tropezó y los que estaban en la acera lo pisaron dos veces. Pero la tele quedó. — Otra pausa. — Y cuando pusieron el nombre de usted en el speaker de allá de Lieja, hermano. El pueblo completo.
 
-Santi imaginó al señor Torres — el padre de Rodrigo, el hombre que había tenido el tumor de pulmón operable, que lo habían operado en el Pablo Tobón Uribe y que había vuelto a trabajar, que seguía en Itagüí, que ponía el cable de extensión en la puerta de la ferretería para que el barrio entero viera la tele en la tarde del domingo.
+Santi imaginó al señor Torres — el padre de Rodrigo, el hombre que había tenido el tumor de pulmón operable, que lo habían operado en el Pablo Tobón Uribe y que había vuelto a trabajar en la cooperativa, que tendía el cable de extensión en la puerta de la ferretería de su cuñado para que el pueblo entero viera la tele en la mañana del domingo.
 
 El señor Torres que en el 2017, cuando Santi era el corredor del equipo continental que nadie en Colombia conocía todavía, le había dicho en la mesa de la cooperativa que su hijo seguía su carrera desde el colegio.
 

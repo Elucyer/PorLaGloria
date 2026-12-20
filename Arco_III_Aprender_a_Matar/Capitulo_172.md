@@ -8,7 +8,7 @@
 
 *Pero certificar no es lo mismo que no importar.*
 
-*Para Egan Bernal, la crono de Milán era la última oportunidad de la temporada de demostrar algo: que la diferencia de dos minutos dos segundos no reflejaba la totalidad de lo que había sido capaz de hacer en este Giro. Para Santi, era distinto. Era, simplemente, la última hora de un mes de mayo que había empezado en la Piazza Castello de Turín, con una conversación de periodistas discutiendo si había espacio en el ciclismo para dos fenómenos del mismo país al mismo tiempo, y que terminaba, ahora, con la respuesta escrita en la clasificación general.*
+*Para Egan Bernal, la crono de Milán era la última oportunidad de la temporada de demostrar algo: que la diferencia de dos minutos cincuenta y cinco segundos no reflejaba la totalidad de lo que había sido capaz de hacer en este Giro. Para Santi, era distinto. Era, simplemente, la última hora de un mes de mayo que había empezado en la Piazza Castello de Turín, con una conversación de periodistas discutiendo si había espacio en el ciclismo para dos fenómenos del mismo país al mismo tiempo, y que terminaba, ahora, con la respuesta escrita en la clasificación general.*
 
 *Sí lo había.*
 
@@ -29,7 +29,7 @@ En la zona técnica del MercadoLibre-FCV, montada junto al punto de salida en Se
 
 Rusconi cerró el tablet, sonriendo —una sonrisa poco habitual en él, reservada para los momentos en que el resultado de un cálculo, por una vez, no tenía ninguna consecuencia práctica.
 
-— Tenés dos minutos dos segundos de ventaja —dijo Rusconi—. Aunque Bernal te saque los siete segundos que proyectamos, vas a ganar el Giro por... —hizo una pausa, como si el cálculo mereciera ser dicho en voz alta, despacio— por un minuto cincuenta y cinco segundos.
+— Tenés dos minutos cincuenta y cinco segundos de ventaja —dijo Rusconi—. Aunque Bernal te saque los siete segundos que proyectamos, vas a ganar el Giro por... —hizo una pausa, como si el cálculo mereciera ser dicho en voz alta, despacio— por dos minutos cuarenta y ocho segundos.
 
 *Algo que en ese momento, en la zona técnica de Senago, nadie dijo en voz alta pero que todos —Rusconi, Ferretti, el propio Santi— sabían: el número final, fuera el que fuera, dependía de un solo factor. De cuánto, exactamente, Bernal fuera capaz de recortar en esos treinta kilómetros. Y ese número, fuera cual fuera, iba a convertirse, en las próximas veinticuatro horas, en la cifra que todos los medios de Italia y de Colombia repetirían como el resumen de este Giro.*
 
@@ -52,34 +52,34 @@ A las 14:47, Santi tomó la salida.
 ---
 
 
-*Lo que hizo Santi en esos treinta kilómetros entre Senago y Milán no fue, en ningún momento, "rodar tranquilo". Hay algo que merece ser dicho: lo que hizo Santi en esos treinta kilómetros entre Senago y Milán no fue, en ningún momento, "rodar tranquilo". Fue, en cambio, exactamente lo contrario —y la razón de eso tiene que ver con algo que Ferretti había mencionado, sin insistir demasiado, en la charla técnica de la mañana.*
+*Lo que hizo Santi en esos treinta kilómetros entre Senago y Milán no fue, en ningún momento, "rodar tranquilo". Fue, en cambio, exactamente lo contrario —y la razón de eso tiene que ver con algo que Ferretti había mencionado, sin insistir demasiado, en la charla técnica de la mañana.*
 
 *"Nadie se acuerda de las crono que se ganan con ventaja", había dicho Ferretti. "Pero todos se acuerdan de las que se pierden por descuido."*
 
 Santi rodó la crono de Milán como si todavía estuviera en juego algo. No porque lo estuviera —sino porque, en algún punto de los últimos tres años, había dejado de saber correr de otra manera.
 
-En el primer intermedio, a los quince kilómetros, su tiempo era el segundo mejor del día, a tres segundos del de Filippo Ganna —el especialista italiano de crono, que ya había completado su recorrido más de una hora antes, en la salida temprana reservada a los corredores fuera de la clasificación general.
+En el primer intermedio, a los quince kilómetros, su tiempo era el tercero del día, a cinco segundos del de Filippo Ganna —el especialista italiano de crono, que ya había completado su recorrido más de una hora antes, en la salida temprana reservada a los corredores fuera de la clasificación general.
 
-En el repecho —los dos kilómetros al cuatro por ciento, donde el CdA dejaba de ser el factor dominante y la potencia pura tomaba el control— Santi recuperó parte del terreno perdido frente a Ganna, situándose, en el segundo intermedio, a un segundo del italiano.
+En el repecho —los dos kilómetros al cuatro por ciento, donde el CdA dejaba de ser el factor dominante y la potencia pura tomaba el control— Santi recuperó parte del terreno perdido frente a Ganna, situándose, en el segundo intermedio, a cuatro segundos del italiano.
 
 En los últimos trece kilómetros —el tramo de viento de costado, donde la posición aerodinámica y la elección de material marcaban la diferencia más fina— Santi mantuvo el ritmo sin fisuras.
 
-Cruzó la línea de meta, frente al Duomo de Milán, con el segundo mejor tiempo del día, a dos segundos de Ganna.
+Cruzó la línea de meta, frente al Duomo de Milán, con el tercer mejor tiempo del día, a nueve segundos de Ganna.
 
-*Dos segundos de Filippo Ganna —el campeón del mundo de la especialidad, el corredor cuyo trabajo, ese mismo año, consistía exclusivamente en cronometradas— en una crono de treinta kilómetros, después de tres semanas de Giro, con el maillot rosa sobre los hombros y nada que defender salvo el orgullo.*
+*Nueve segundos de Filippo Ganna —el campeón del mundo de la especialidad, el corredor cuyo trabajo, ese mismo año, consistía exclusivamente en cronometradas— en una crono de treinta kilómetros, después de tres semanas de Giro, con el maillot rosa sobre los hombros y nada que defender salvo el orgullo.*
 
-En la zona de meta, Ferretti, Rusconi y todo el staff del MercadoLibre-FCV esperaban junto a la pantalla gigante, donde el tiempo de Santi ya estaba registrado como provisionalmente el segundo mejor de la jornada.
+En la zona de meta, Ferretti, Rusconi y todo el staff del MercadoLibre-FCV esperaban junto a la pantalla gigante, donde el tiempo de Santi acababa de aparecer en el tercer puesto de la jornada.
 
-Faltaba Bernal.
+En el segundo estaba Bernal.
 
 ---
 
 
-Bernal había salido nueve minutos después de Santi —el orden de salida de la crono final, de atrás hacia adelante según la clasificación general, garantizaba que el líder y su perseguidor más cercano completaran el recorrido con apenas unos minutos de diferencia, lo suficiente para que ambos resultados estuvieran disponibles casi al mismo tiempo.
+Bernal había salido tres minutos antes que Santi —la crono final se corre de atrás hacia adelante según la clasificación general, y el líder sale siempre el último— y había cruzado la meta cuando a Santi todavía le faltaba el último tramo. Por radio nadie le había dicho nada: no hacía falta.
 
 En la zona de meta del MercadoLibre-FCV, los corredores que ya habían terminado —Colombo, Clarke, Dumont, todos los que habían hecho su propia crono mucho antes, sin presión, simplemente para terminar el Giro— se habían reunido alrededor de la pantalla, junto con Santi, todavía con el maillot de crono puesto, el sudor secándose en el aire fresco de la tarde milanesa.
 
-— Quince kilómetros —dijo Rusconi, leyendo los tiempos intermedios de Bernal a medida que aparecían—. Bernal, en el primer intermedio... —Rusconi hizo una pausa, calculando— dos segundos por delante de tu tiempo en el mismo punto.
+— Quince kilómetros —dijo Rusconi, repasando en la tablet los tiempos intermedios—. Bernal, en el primer intermedio... —Rusconi hizo una pausa, calculando— dos segundos por delante de tu tiempo en el mismo punto.
 
 — ¿Dos segundos en quince kilómetros? —preguntó Colombo.
 
@@ -87,15 +87,15 @@ En la zona de meta del MercadoLibre-FCV, los corredores que ya habían terminado
 
 El repecho.
 
-— Bernal en el repecho... —Rusconi siguió los números en su pantalla— recupera otro segundo. Tres segundos de ventaja sobre vos, en el segundo intermedio.
+— Bernal en el repecho... —Rusconi siguió los números en su pantalla— gana otro segundo. Tres segundos de ventaja sobre vos, en el segundo intermedio.
 
-*Algo que, en ese momento, en la zona de meta, nadie decía en voz alta pero que todos sentían: la tensión, mínima como era, no tenía nada que ver con el resultado del Giro —que nada podía cambiar— y todo que ver con algo más simple, casi infantil, algo que sobrevivía en cualquier corredor profesional sin importar cuánto estuviera en juego: la curiosidad de saber quién, en igualdad de condiciones, en el día de hoy, era más rápido.*
+*Algo que, en ese momento, en la zona de meta, nadie decía en voz alta pero que todos sentían: la tensión, mínima como era, no tenía nada que ver con el resultado del Giro —que ya nada podía cambiar— y todo que ver con algo más simple, casi infantil, algo que sobrevivía en cualquier corredor profesional sin importar cuánto estuviera en juego: la curiosidad de saber quién, en igualdad de condiciones, en el día de hoy, era más rápido.*
 
 Los últimos trece kilómetros.
 
-El tiempo de llegada de Bernal apareció en la pantalla.
+Rusconi levantó la vista hacia la pantalla grande, donde los dos tiempos de llegada estaban uno encima del otro.
 
-Segundo mejor tiempo del día —superando el tiempo de Santi por siete segundos exactos.
+Bernal, segundo del día. Siete segundos exactos mejor que Santi.
 
 *Siete segundos.*
 
@@ -103,27 +103,13 @@ Segundo mejor tiempo del día —superando el tiempo de Santi por siete segundos
 
 La GC final del Giro de Italia 2021:
 
-Santi, ganador, con dos minutos cuarenta y dos segundos de ventaja sobre Bernal —los dos minutos dos segundos previos a la crono, menos los siete segundos que Bernal había recortado, más los cuarenta y siete segundos que en realidad correspondían a la diferencia exacta acumulada hasta ese punto.
-
-*La cifra exacta: la ventaja de Santi antes de la crono final era de dos minutos dos segundos. Bernal recortó siete. La diferencia final, por lo tanto, era de un minuto cincuenta y cinco segundos.*
-
-*Pero esa no fue la cifra que apareció, oficialmente, en la clasificación general final del Giro de Italia 2021.*
-
-*Porque hubo un detalle más —uno que, en la euforia de la transmisión en directo, casi nadie notó hasta que los números oficiales se publicaron esa noche.*
-
-En la etapa diecinueve —la del último puerto, donde Bernal había ganado la etapa con el "ataque de prestigio" que Ferretti había decidido no perseguir— Bernal había sumado diez segundos de bonificación por la victoria.
-
-Pero en esa misma etapa, Santi, llegando dentro del grupo perseguidor, había sumado cuatro segundos de bonificación por una posición de paso intermedio que Rusconi, revisando los datos esa noche, descubrió que el equipo no había contabilizado correctamente en su seguimiento informal de la GC durante la carrera.
-
-La diferencia neta, una vez aplicadas todas las bonificaciones acumuladas durante las tres semanas —un cálculo que solo los números oficiales de la organización, publicados después de la crono, podían certificar con exactitud— no era de un minuto cincuenta y cinco segundos.
-
-Era de dos minutos cuarenta y ocho segundos.
+Santi, ganador, con dos minutos cuarenta y ocho segundos de ventaja sobre Bernal: los dos minutos cincuenta y cinco previos a la crono, menos los siete que Bernal había recortado.
 
 *Dos minutos cuarenta y ocho segundos.*
 
 *Casi tres minutos.*
 
-*La cifra que, en los días siguientes, aparecería en cada titular, en cada portada, en cada resumen de temporada: Santi Reyes gana el Giro de Italia 2021 por 2:48 sobre Egan Bernal —el margen más amplio entre el primero y el segundo en un Giro de Italia desde hacía más de una década, en una carrera donde, apenas dos semanas antes, en el Zoncolan, los mismos dos corredores habían cruzado la meta con una diferencia de tiempo de exactamente cero.*
+*La cifra que, en los días siguientes, aparecería en cada titular, en cada portada, en cada resumen de temporada: Santi Reyes gana el Giro de Italia 2021 por 2:48 sobre Egan Bernal —el margen más amplio entre el primero y el segundo en un Giro de Italia desde el de Nairo en 2014, en una carrera donde, apenas ocho días antes, en el Zoncolan, los mismos dos corredores habían cruzado la meta con una diferencia de tiempo de exactamente cero.*
 
 ---
 
@@ -136,7 +122,7 @@ Egan Bernal, segundo, a 2:48.
 
 Simon Yates, tercero, a 4:17.
 
-*La cifra de Yates —cuatro minutos diecisiete segundos— terminó siendo, sin que nadie lo planeara así, el dato que mejor resumía lo que este Giro había significado. En 2018, Yates había llevado la maglia rosa trece días y la había perdido por casi cuatro minutos en una sola etapa. En 2021, Yates terminaba tercero, a más de cuatro minutos del ganador —pero esta vez, esos cuatro minutos no eran un colapso. Eran, simplemente, la distancia entre el podio y dos corredores que estaban corriendo, literalmente, en otra categoría.*
+*La cifra de Yates —cuatro minutos diecisiete segundos— terminó siendo, sin que nadie lo planeara así, el dato que mejor resumía lo que este Giro había significado. En 2018, Yates había llevado la maglia rosa trece días y la había perdido en una sola etapa, la del Finestre. En 2021, Yates terminaba tercero, a más de cuatro minutos del ganador —pero esta vez, esos cuatro minutos no eran un colapso. Eran, simplemente, la distancia entre el podio y dos corredores que estaban corriendo, literalmente, en otra categoría.*
 
 *La brecha generacional de la que se había hablado en Turín, tres semanas antes, ya no era una hipótesis de periodistas aburridos en una carpa de prensa. Era un hecho, escrito en la clasificación general, con números.*
 
@@ -161,11 +147,11 @@ Bernal lo miró un momento, procesando la frase —y después sonrió, una sonri
 
 *En Milán: detrás de las vallas de la zona de prensa, a cuarenta metros del podio, con la fachada gótica del Duomo iluminada por el sol de la tarde a sus espaldas.*
 
-Hernando y Carmen habían llegado a Milán el martes anterior —el primer viaje de los dos juntos a un Giro completo, financiado por Duarte sin que Santi lo pidiera, con la lógica simple que Duarte le había explicado por teléfono: *si esto se decide en la crono final, quiero que tu papá lo vea desde la calle, no desde la sala de la casa.* Habían visto el Bondone desde una pantalla en el hotel de Trento, una semana antes, sin que Santi supiera que estaban en Italia —la sorpresa que Duarte había guardado hasta el último momento, coordinada con Carmen durante semanas sin que Hernando dijera una palabra de más en las llamadas con su hijo.
+Hernando y Carmen habían llegado a Italia el martes anterior —el primer viaje de los dos juntos a un Giro, financiado por Duarte sin que Santi lo pidiera, con la lógica simple que Duarte le había explicado por teléfono: *si esto se decide en la crono final, quiero que tu papá lo vea desde la calle, no desde la sala de la casa.* Habían visto el Bondone desde una pantalla en el hotel de Trento, cuatro días antes, sin que Santi supiera que estaban en Italia —la sorpresa que Duarte había guardado hasta el último momento, coordinada con Carmen durante semanas sin que Hernando dijera una palabra de más en las llamadas con su hijo, ni siquiera la noche del Bondone, cuando le contó que estaba cerrando la tienda.
 
 Habían visto la crono entera desde la zona de prensa, con las acreditaciones que el equipo de comunicaciones del FCV había gestionado para ellos —Hernando con un café que se enfrió en su mano sin que lo tocara, los ojos fijos en la pantalla gigante que retransmitía los tiempos intermedios, durante los treinta minutos que había durado el recorrido de Santi.
 
-Cuando el tiempo final apareció en pantalla —y, unos minutos después, cuando los números oficiales confirmaron la cifra de dos minutos cuarenta y ocho segundos—, Hernando se quedó en silencio durante un momento largo.
+Cuando el tiempo final apareció en pantalla —y, unos segundos después, cuando la general confirmó la cifra de dos minutos cuarenta y ocho segundos—, Hernando se quedó en silencio durante un momento largo.
 
 Carmen, a su lado, lo observó.
 
@@ -173,17 +159,17 @@ Carmen, a su lado, lo observó.
 
 Hernando no respondió de inmediato. Cuando lo hizo, su voz sonaba distinta —no la voz seca, lacónica, de siempre, sino algo más suave, casi sorprendido de sí mismo.
 
-— Casi tres minutos —dijo Hernando, sin apartar la vista de la tarima donde estaban montando el podio frente al Duomo—. En 2019, cuando ganó por primera vez, fue por segundos. Hace dos semanas, en esa montaña rara, llegó empatado con el otro muchacho. —Hernando negó con la cabeza, lentamente—. Y hoy, casi tres minutos.
+— Casi tres minutos —dijo Hernando, sin apartar la vista de la tarima donde estaban montando el podio frente al Duomo—. En 2019, cuando ganó por primera vez, fue por segundos. Hace una semana, en esa montaña rara, llegó empatado con el otro muchacho. —Hernando negó con la cabeza, lentamente—. Y hoy, casi tres minutos.
 
 — ¿Y eso qué significa? —preguntó Carmen.
 
 Hernando se quedó pensando, los ojos todavía en la tarima, donde los organizadores ya colocaban la espiral de plata del Trofeo Senza Fine sobre el atril.
 
-— Significa —dijo Hernando finalmente— que ya no estamos hablando del mismo corredor que ganó en 2018.
+— Significa —dijo Hernando finalmente— que ya no estamos hablando del mismo corredor que ganó en 2019.
 
 — ¿Es mejor?
 
-— No es solo mejor —dijo Hernando—. Es distinto. En 2018, ganaba carreras. Hoy... —Hernando buscó la palabra, y cuando la encontró, la dijo despacio, como si quisiera asegurarse de que era la correcta— hoy está empezando a ganarlas de una manera que la gente va a recordar dentro de cincuenta años. No por el resultado. Por cómo lo hizo.
+— No es solo mejor —dijo Hernando—. Es distinto. En 2019, ganaba carreras. Hoy... —Hernando buscó la palabra, y cuando la encontró, la dijo despacio, como si quisiera asegurarse de que era la correcta— hoy está empezando a ganarlas de una manera que la gente va a recordar dentro de cincuenta años. No por el resultado. Por cómo lo hizo.
 
 Carmen le tomó la mano.
 

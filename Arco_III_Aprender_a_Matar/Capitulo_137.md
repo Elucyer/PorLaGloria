@@ -18,7 +18,7 @@ Hernando estaba en el balcón.
 
 La primera carpeta tenía el nombre de Claro Colombia en la portada.
 
-— Claro — dijo Duarte, abriendo la carpeta. — La propuesta es un contrato de imagen de dos años, 2021 y 2022. Campaña nacional de publicidad, redes sociales, apariciones institucionales cuatro veces al año. — Pausa. — El número que ofrecen está dentro de lo que esperábamos para un campeón del Tour.
+— Claro — dijo Duarte, abriendo la carpeta. — La propuesta es un contrato de imagen de dos años, desde este mismo mes. La cuota de 2020 la pagan entera. Campaña nacional de publicidad, redes sociales, apariciones institucionales cuatro veces al año. — Pausa. — El número que ofrecen está dentro de lo que esperábamos para un campeón del Tour.
 
 Santi leyó el primer párrafo del contrato.
 

@@ -86,7 +86,7 @@ La sonrisa de Santi cambió de registro — la sonrisa distinta, más privada, q
 
 *Doscientos setenta kilómetros antes del Poggio, la carrera había sido, según las propias palabras de Santi en la cena de esa noche, "la cosa más aburrida y necesaria del calendario": el pelotón rodando a un ritmo controlado por la Riviera de Liguria, el mar a la izquierda durante horas, los pueblos costeros pasando uno detrás de otro con los mismos balcones, las mismas terrazas, los mismos aficionados agitando banderas que el pelotón apenas registraba a cuarenta kilómetros por hora.*
 
-*El Capo Berta. El Capo Mele. El Capo Cervo — los tres pequeños puertos costeros que en cualquier otra carrera serían protagonistas y que en la Sanremo eran apenas un trámite de selección, suficiente para que los sprinters puros empezaran a sufrir pero no para que decidieran nada.*
+*El Capo Mele. El Capo Cervo. El Capo Berta — los tres pequeños puertos costeros que en cualquier otra carrera serían protagonistas y que en la Sanremo eran apenas un trámite de selección, suficiente para que los sprinters puros empezaran a sufrir pero no para que decidieran nada.*
 
 *Y después, a falta de nueve kilómetros, el Poggio di Sanremo.*
 
@@ -94,7 +94,7 @@ La sonrisa de Santi cambió de registro — la sonrisa distinta, más privada, q
 
 — Van der Poel atacó primero —dijo Santi—. Como siempre. Es el corredor más peligroso del mundo en ese tipo de terreno, donde hace falta explosividad pura en una pendiente que no es brutal pero que es constante. Lo seguí. Detrás venía Alaphilippe, que también respondió.
 
-*El Poggio: tres kilómetros setecientos metros, pendiente media del trece por ciento — no, eso es exagerado, la pendiente media real es de un ocho por ciento, pero la sensación en las piernas después de doscientos ochenta kilómetros la hace sentir mucho más dura de lo que el papel dice. Carretera estrecha entre los olivares, curvas cerradas, el mar visible a la derecha en los tramos donde los árboles se abren.*
+*El Poggio: tres kilómetros setecientos metros, una pendiente media que en el papel no llega al cuatro por ciento, con un tramo al ocho que después de doscientos ochenta kilómetros las piernas sienten como el doble. Carretera estrecha entre los olivares, curvas cerradas, el mar visible a la derecha en los tramos donde los árboles se abren.*
 
 *Van der Poel atacó al pie, con el gesto explosivo que lo caracterizaba — el cuerpo entero inclinado hacia adelante sobre el manillar, la cadencia disparada en los primeros cien metros. Santi respondió en la misma curva. Alaphilippe, dos segundos después, con menos potencia pero con la inteligencia táctica de pegarse a la rueda de Santi en lugar de intentar su propio ataque.*
 
@@ -338,11 +338,11 @@ El cambio de tono en la voz de Santi fue evidente incluso en la grabación. Juli
 
 Santi tomó aire — el tipo de respiración que precede a una historia que el cuerpo todavía recuerda físicamente, no solo en la memoria.
 
-— El treinta de mayo terminó el Giro, en Verona —dijo Santi—. El plan era diez días de descanso completo en Medellín y después volver a Girona para empezar la preparación específica del Tour. Volví a Girona el siete de junio.
+— El veintinueve de mayo terminó el Giro, en Verona —dijo Santi—. El plan era una semana de descanso completo en Medellín y después volver a Girona para empezar la preparación específica del Tour. Volví a Girona el siete de junio.
 
 — ¿Y la caída fue cuándo?
 
-— El nueve de junio —dijo Santi—. Un martes. Salida de entrenamiento normal, con Colombo, por la carretera de Sant Hilari, una ruta que había hecho cientos de veces desde que llegué a Girona a los diecinueve años.
+— El nueve de junio —dijo Santi—. Un jueves. Salida de entrenamiento normal, con Colombo, por la carretera de Sant Hilari, una ruta que había hecho cientos de veces desde que llegué a Girona a los diecinueve años.
 
 — ¿Qué pasó exactamente?
 
@@ -392,11 +392,11 @@ Santi se quedó en silencio un momento.
 
 — ¿Cuánto tiempo sin bicicleta? —preguntó Julián.
 
-— Diez días sin ningún tipo de ejercicio —dijo Santi—. Después, rodillo estático, sin carga en los brazos, solo piernas, durante dos semanas más. La bicicleta de carretera la retomé a los veintitrés días de la caída.
+— Dos días sin ningún tipo de ejercicio —dijo Santi—. Después, rodillo estático, sin carga en los brazos, solo piernas. La bicicleta de carretera la retomé a los doce días de la caída.
 
 — Eso te dejaba, ¿cuánto tiempo antes del Tour?
 
-— Diecinueve días —dijo Santi—. Diecinueve días entre la primera salida en bicicleta de carretera y el Grand Départ en Copenhague.
+— Diecinueve días —dijo Santi—. Diecinueve días entre la primera sesión en el rodillo y el Grand Départ en Copenhague.
 
 — ¿Qué decía Ferretti de eso?
 
@@ -450,9 +450,9 @@ Santi se quedó en silencio un momento.
 
 — ¿Y el Alpe d'Huez?
 
-— El Alpe d'Huez fue distinto —dijo Santi, y por primera vez en el episodio algo parecido a una sonrisa volvió a su cara—. Ahí recuperé el maillot amarillo. Me paré en los pedales en la curva catorce — la curva de los holandeses, donde la grada se llena de gente vestida de naranja desde temprano — y saqué cuarenta y cinco segundos a Vingegaard en la cima.
+— El Alpe d'Huez fue distinto —dijo Santi, y por primera vez en el episodio algo parecido a una sonrisa volvió a su cara—. Ahí recuperé el maillot amarillo. Me paré en los pedales en la curva catorce, mucho antes de la curva de los holandeses, donde la grada se llena de gente vestida de naranja desde temprano, y saqué cuarenta y cinco segundos a Vingegaard en la cima.
 
-*El Alpe d'Huez: veintiún curvas numeradas, cada una con el nombre de un ganador de etapa en la cima del puerto pintado sobre el asfalto, trece coma dos kilómetros al ocho coma uno por ciento de media, la subida más mítica del calendario por la cantidad de público —más de un millón de personas, según las estimaciones de la organización ese año— que la convertía en un pasillo humano interminable, con la curva dieciséis, la de los holandeses, reconocible por el mar naranja de aficionados que llevaban acampando ahí desde tres días antes.*
+*El Alpe d'Huez: veintiún curvas numeradas, cada una con el nombre de un ganador de etapa en la cima del puerto pintado sobre el asfalto, trece coma dos kilómetros al ocho coma uno por ciento de media, la subida más mítica del calendario por la cantidad de público —más de un millón de personas, según las estimaciones de la organización ese año— que la convertía en un pasillo humano interminable, con la curva siete, la de los holandeses, reconocible por el mar naranja de aficionados que llevaban acampando ahí desde tres días antes.*
 
 *Santi atacó en la curva catorce, ocho kilómetros antes de la cima, levantándose del sillín en un gesto que las cámaras de televisión captaron desde un helicóptero y que se convirtió, esa misma noche, en la imagen más repetida de todo el Tour: el cuerpo entero balanceándose con una potencia que parecía contradecir todo lo que se había especulado sobre su recuperación.*
 
@@ -468,11 +468,11 @@ Santi se quedó en silencio un momento.
 
 *Hautacam: trece coma seis kilómetros al siete coma ocho por ciento, en los Pirineos, una subida sin tregua que Vingegaard atacó a seis kilómetros de la cima con una potencia que, según los datos que Rusconi compartiría meses después en una entrevista técnica, alcanzó los 6,8 W/kg sostenidos durante más de quince minutos — un número que en cualquier año anterior Santi habría podido igualar, y que ese día, con el hombro todavía en proceso de recuperación completa, no pudo.*
 
-*Perdió cuarenta segundos en la subida. Suficiente para que Vingegaard recuperara el maillot amarillo y construyera, además, un colchón que en cualquier crono posterior iba a ser determinante.*
+*Perdió cuarenta segundos en la subida. Suficiente para que Vingegaard recuperara el maillot amarillo. Por tres segundos.*
 
 — ¿Por cuánto llegaste a la crono final?
 
-— A cuarenta y cinco segundos de Vingegaard —dijo Santi—. Pogačar estaba a un minuto veintidós.
+— A tres segundos de Vingegaard —dijo Santi—. Pogačar estaba a catorce.
 
 — Rocamadour. Cuarenta kilómetros de crono. El terreno donde, en teoría, el invierno entero había trabajado para que llegaras competitivo.
 
@@ -482,11 +482,11 @@ Santi asintió, despacio.
 
 *La crono de Rocamadour: cuarenta kilómetros entre Lacapelle-Marival y la villa medieval de Rocamadour, construida sobre un acantilado en el Dordoña, con un perfil ondulado que exigía cambios constantes de ritmo y posición — exactamente el tipo de terreno donde la fortaleza del torso, no solo de las piernas, determinaba el resultado final.*
 
-*Santi salió dos minutos antes que Vingegaard, según el orden de salida invertido por la clasificación general. En el primer intermedio, a quince kilómetros, ya perdía ocho segundos respecto al ritmo necesario para mantener la diferencia. En el segundo intermedio, a treinta kilómetros, la pérdida era de veintidós segundos — el hombro, después de treinta minutos en la posición agresiva de la crono, empezando a fallar en la transmisión de potencia exactamente como Rusconi había temido.*
+*Santi salió dos minutos antes que Vingegaard, según el orden de salida invertido por la clasificación general. En el primer intermedio, a quince kilómetros, ya perdía seis segundos respecto al danés. En el segundo intermedio, a treinta kilómetros, la pérdida era de dieciocho segundos — el hombro, después de treinta minutos en la posición agresiva de la crono, empezando a fallar en la transmisión de potencia exactamente como Rusconi había temido.*
 
 — ¿Qué tiempo hiciste? —preguntó Julián.
 
-— Cuarenta y seis minutos diecinueve segundos —dijo Santi—. Vingegaard hizo cuarenta y cinco cincuenta y uno. Pogačar hizo cuarenta y seis cero ocho.
+— Cuarenta y seis minutos dieciséis segundos —dijo Santi—. Vingegaard hizo cuarenta y cinco cincuenta y uno. Pogačar hizo cuarenta y cinco cuarenta y ocho.
 
 — Entonces perdiste el podio alto por...
 
@@ -606,7 +606,7 @@ Santi pensó la respuesta más tiempo del habitual.
 
 — ¿Eso te asusta?
 
-— Me hace más cuidadoso —dijo Santi—. No es lo mismo que asustarme. Es entender que el plan perfecto del invierno puede desaparecer en un martes de junio, en una curva, por un perro que nadie vio venir. Y que aun así, hay que seguir haciendo planes perfectos. Porque la alternativa —no planear nada, por miedo a que se rompa— es peor.
+— Me hace más cuidadoso —dijo Santi—. No es lo mismo que asustarme. Es entender que el plan perfecto del invierno puede desaparecer en un jueves de junio, en una curva, por un perro que nadie vio venir. Y que aun así, hay que seguir haciendo planes perfectos. Porque la alternativa —no planear nada, por miedo a que se rompa— es peor.
 
 — ¿Algo más que quieras agregar, antes de cerrar?
 

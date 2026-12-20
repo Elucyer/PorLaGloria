@@ -26,7 +26,7 @@
 
 ---
 
-A las dos de la tarde del diecisiete de julio, el primer corredor de la clasificación general de la E20 — el último de los que salían en la crono, el que sale último porque lleva el maillot de lanterne rouge o porque está en el último puesto de quienes importan en ese momento — salió de la rampa de Libourne.
+A las dos de la tarde del diecisiete de julio, el primer corredor de la E20 — el último de la clasificación general, la lanterne rouge, porque las cronos se corren al revés — salió de la rampa de Libourne.
 
 Santi no lo vio. Santi estaba en la camioneta de calentamiento del equipo — el vehículo acondicionado que las escuadras WorldTour llevaban al Tour de France específicamente para que los corredores pudieran calentar en rodillo con temperatura estable antes de las cronos — con los auriculares puestos y el medidor en pantalla, siguiendo el protocolo de calentamiento que Rusconi había diseñado para la crono: cuarenta minutos de rodillo con tres bloques de cinco minutos al umbral de potencia y cuatro series de un minuto al 120% del umbral.
 
@@ -50,7 +50,7 @@ Santi asintió.
 
 — ¿Y Vingegaard?
 
-— Vingegaard está a veintisiete segundos. Aunque gane la crono, no gana el Tour — a menos que gane la crono por más de veintisiete segundos, que implicaría que correría 47 minutos y fracción. Eso no ha pasado en los últimos diez años. — Pausa. — Vingegaard no es la variable. Pogačar es la variable.
+— Vingegaard está a treinta segundos. Para ganar el Tour tendría que sacártelos en treinta kilómetros, y llega más cansado que ustedes dos. — Pausa. — Vingegaard no es la variable. Pogačar es la variable.
 
 El mecánico ajustó las zapatillas de Santi. Rusconi revisó el medidor por última vez. Felipe Ríos, que había entrado a la camioneta a los cuatro y cuarenta y ocho sin decir nada, estaba de pie al fondo con la expresión del corredor que quiere decir algo y no sabe cómo.
 
@@ -80,7 +80,7 @@ El medidor: 440 vatios normalizados. Cuatro más de lo que Rusconi había proyec
 
 En el kilómetro ocho, la radio:
 
-— Pogačar en el control del kilómetro diez: cuatro minutos cincuenta y dos segundos. Proyección para el final: cuarenta y cinco minutos cincuenta y ocho.
+— Pogačar en el control del kilómetro diez: catorce minutos cincuenta y dos segundos. Proyección para el final: cuarenta y cinco minutos cincuenta y ocho.
 
 Santi procesó el número. Cuarenta y cinco minutos cincuenta y ocho segundos para Pogačar. La proyección de Rusconi para él era cuarenta y seis minutos y catorce segundos — dieciséis segundos más lento.
 
@@ -94,15 +94,15 @@ El medidor cayó a 432 vatios con el viento de cara — la pérdida de potencia 
 
 En el kilómetro catorce, la radio:
 
-— Pogačar en el control del kilómetro quince: siete minutos diecisiete segundos. Proyección final actualizada: cuarenta y cinco minutos cincuenta y uno.
+— Pogačar en el control del kilómetro quince: veintidós minutos diecisiete segundos. Proyección final actualizada: cuarenta y cinco minutos cincuenta y uno.
 
 Siete segundos más rápido que la proyección inicial. El viento no había afectado a Pogačar tanto como los números sugerían — o el esloveno había encontrado una posición aerodinámica que compensaba el viento de cara mejor de lo esperado.
 
-La ventaja de Santi al inicio de la crono era de quince segundos. Pogačar iba proyectado a terminar cuarenta y seis segundos más rápido que lo que Rusconi había proyectado para Santi.
+La ventaja de Santi al inicio de la crono era de quince segundos. Pogačar iba proyectado a terminar veintitrés segundos más rápido que lo que Rusconi había proyectado para Santi.
 
-La diferencia entre esos dos números — cuarenta y seis menos quince — era treinta y un segundos.
+La diferencia entre esos dos números — veintitrés menos quince — era ocho segundos.
 
-Si la proyección se cumplía, Pogačar ganaría el Tour por treinta y un segundos.
+Si la proyección se cumplía, Pogačar ganaría el Tour por ocho segundos.
 
 Santi escuchó el número de la radio. No cambió nada.
 
@@ -118,7 +118,7 @@ El cuerpo había encontrado algo que Rusconi no había calculado.
 
 En el kilómetro veintidós, la radio:
 
-— Pogačar en el control del kilómetro veintitrés: dieciséis minutos cuarenta y dos segundos. Proyección final actualizada: cuarenta y cinco minutos cuarenta y siete.
+— Pogačar en el control del kilómetro veintitrés: treinta y cuatro minutos doce segundos. Proyección final actualizada: cuarenta y cinco minutos cuarenta y siete.
 
 Santi procesó el número en dos décimas de segundo — el tiempo que el cerebro necesitaba para hacer el cálculo que las manos no podían hacer porque las manos estaban en el manillar:
 
@@ -148,13 +148,13 @@ La ventaja de Santi al inicio era de quince segundos.
 
 Si terminaba en cuarenta y seis minutos y cero segundos — dieciséis segundos más lento que Pogačar — perdía el Tour por un segundo.
 
-Si terminaba en cuarenta y cinco minutos y cincuenta y nueve — diecisiete segundos más lento — ganaba el Tour por un segundo.
+Si terminaba en cuarenta y cinco minutos y cincuenta y ocho — catorce segundos más lento — ganaba el Tour por un segundo.
 
 Tres kilómetros.
 
-El cuerpo, en ese momento, hizo lo que el cuerpo hace cuando lleva dieciocho días de Tour, cuando ha subido el Portet y Luz-Ardiden y el Ventoux doble y el Spandelles y el Tourmalet y todas las etapas que precedieron esas cimas: calculó lo que quedaba en el depósito y lo ofreció.
+El cuerpo, en ese momento, hizo lo que el cuerpo hace cuando lleva veinte etapas de Tour, cuando ha subido el Portet y Luz-Ardiden y el Ventoux doble y el Spandelles y el Tourmalet y todas las etapas que precedieron esas cimas: calculó lo que quedaba en el depósito y lo ofreció.
 
-El medidor: 458 vatios. Once más que el máximo registrado. El cuerpo en un estado que Rusconi, después, llamaría "supracompensación de fin de Tour" — el fenómeno específico de los corredores que han entrenado para llegar al límite absoluto en los últimos kilómetros de la carrera más importante del año, y que en ese límite encuentran, a veces, algo que los números no anticipaban.
+El medidor: 458 vatios. Nueve más que el máximo registrado. El cuerpo en un estado que Rusconi, después, llamaría "supracompensación de fin de Tour" — el fenómeno específico de los corredores que han entrenado para llegar al límite absoluto en los últimos kilómetros de la carrera más importante del año, y que en ese límite encuentran, a veces, algo que los números no anticipaban.
 
 Los últimos dos kilómetros: la entrada a Saint-Émilion, la carretera que subía por la loma final hacia el pueblo histórico, con los aficionados en los bordes y el sonido de los altavoces y el olor específico de los viñedos en julio.
 
@@ -166,15 +166,15 @@ La meta.
 
 ---
 
-*El cronómetro oficial de la organización del Tour de France registró el tiempo de Santiago Reyes Cardona en la etapa 20, la contrarreloj individual de Libourne a Saint-Émilion, en cuarenta y cinco minutos y cincuenta y ocho segundos.*
+*El cronómetro oficial de la organización del Tour de France registró el tiempo de Santiago Reyes Cardona en la etapa 20, la contrarreloj individual de Libourne a Saint-Émilion, en cuarenta y seis minutos y un segundo.*
 
 *El tiempo de Tadej Pogačar en la misma etapa: cuarenta y cinco minutos y cuarenta y cuatro segundos.*
 
-*Diferencia: catorce segundos.*
+*Diferencia: diecisiete segundos.*
 
 *La ventaja de Santi en la clasificación general antes de la crono era de quince segundos sobre Pogačar.*
 
-*Quince menos catorce: uno.*
+*Diecisiete menos quince: dos.*
 
 *Santiago Reyes Cardona llegó segundo en el Tour de France 2021.*
 
@@ -184,7 +184,7 @@ La meta.
 
 En la zona de meta de Saint-Émilion — el espacio reducido al final de la carretera del pueblo histórico, con las carpas de la organización bajo los castaños y el olor del vino de Burdeos en el aire de julio — Santi recibió el tiempo oficial de Rusconi, que lo esperaba con la tablet.
 
-Cuarenta y cinco cincuenta y ocho.
+Cuarenta y seis cero uno.
 
 Segundo por dos.
 
@@ -200,7 +200,7 @@ Santi no respondió. Pogačar tampoco esperó respuesta — se dio la vuelta hac
 
 Ferretti llegó desde el coche del equipo.
 
-— Corregiste la proyección — dijo el director, en un tono que era a la vez el reconocimiento y la consternación. — Ibas a perder por dieciséis. Perdiste por dos.
+— Corregiste la proyección — dijo el director, en un tono que era a la vez el reconocimiento y la consternación. — Ibas a perder por ocho. Perdiste por dos.
 
 — Pero perdí — dijo Santi.
 
@@ -208,7 +208,7 @@ Ferretti llegó desde el coche del equipo.
 
 Silencio.
 
-— Hiciste cuarenta y cinco cincuenta y ocho — dijo Ferretti. — Con las piernas de veintiún días de Tour. Es el mejor tiempo en crono larga de tu carrera.
+— Hiciste cuarenta y seis cero uno — dijo Ferretti. — Con las piernas de veintiún días de Tour. Es el mejor tiempo en crono larga de tu carrera.
 
 — Pogačar hizo cuarenta y cinco cuarenta y cuatro.
 
@@ -220,7 +220,7 @@ Santi asintió despacio.
 
 — Mañana, París — confirmó Ferretti. — Y el podio. Y los Champs-Élysées.
 
-*Vingegaard, en la crono, había terminado a cuatro minutos y tres segundos de Pogačar — un colapso que nadie en el pelotón había anticipado de esa magnitud, aunque los datos de fatiga acumulada del danés en las últimas etapas lo hacían comprensible en retrospectiva. El Tour de France 2021 terminó con una diferencia entre el primero y el tercero que era cuatro veces mayor que la diferencia entre el primero y el segundo.*
+*Vingegaard, en la crono, había terminado a cuatro minutos y tres segundos de Pogačar — un colapso que nadie en el pelotón había anticipado de esa magnitud, aunque los datos de fatiga acumulada del danés en las últimas etapas lo hacían comprensible en retrospectiva. El Tour de France 2021 terminó con más de cuatro minutos entre el primero y el tercero, y con dos segundos entre el primero y el segundo.*
 
 ---
 
@@ -256,7 +256,7 @@ Colombo asintió.
 
 Fue suficiente.
 
-Santi fue a buscar a Hernando y a Carmen al hotel del equipo en Libourne — los dos habían llegado a Francia diez días antes, para la última semana de Pirineos, con el mismo arreglo silencioso que Duarte había organizado en el Giro: acreditaciones de la organización, habitación en el hotel del staff, ningún aviso a Santi hasta que ya estaban en suelo francés.
+Santi fue a buscar a Hernando y a Carmen al hotel del equipo en Libourne — los dos habían aterrizado en Burdeos ese mismo mediodía, después de cerrar la tienda y salir derecho para el aeropuerto, con el mismo arreglo silencioso que Duarte había organizado en el Giro: acreditaciones de la organización, habitación en el hotel del staff, ningún aviso a Santi hasta que ya estaban en suelo francés.
 
 Hernando no dijo nada cuando Santi entró al lobby del hotel. Esperó, de pie, con Carmen a su lado.
 
@@ -274,7 +274,7 @@ Silencio largo entre los tres.
 
 — ¿Qué?
 
-— Hiciste cuarenta y cinco cincuenta y ocho en la crono.
+— Hiciste cuarenta y seis cero uno en la crono.
 
 — Lo sé.
 
@@ -312,7 +312,7 @@ La conversación terminó ahí, en el lobby del hotel, sin necesidad de colgar n
 
 *No fue una sorpresa. Van Aert había ganado dos etapas en este Tour — Le Grand-Bornand y el sprint de París — y su posición de gregario de lujo de Vingegaard no le había impedido encontrar, en los días apropiados, los momentos en que el corredor que realmente era podía salir a la carretera sin que nadie lo viera venir.*
 
-*El sprint de los Champs-Élysées fue el de siempre: los trenes de los equipos de sprinters construyendo posición en los últimos cinco kilómetros de los circuitos, los ciento noventa metros finales de adoquines bajo el arco del triunfo, Van Aert saliendo a ciento cincuenta metros con la misma velocidad que en Le Grand-Bornand, tercera victoria de etapa del belga en el Tour 2021.*
+*El sprint de los Champs-Élysées fue el de siempre: los trenes de los equipos de sprinters construyendo posición en los últimos cinco kilómetros de los circuitos, los ciento noventa metros finales de adoquines bajo el arco del triunfo, Van Aert saliendo a ciento cincuenta metros con la misma velocidad que en Le Grand-Bornand, segunda victoria de etapa del belga en el Tour 2021.*
 
 ---
 
@@ -326,7 +326,7 @@ Veintiún etapas. Tres semanas. El Portet. Luz-Ardiden. El Ventoux doble. Tignes
 
 El cuerpo cruzó la meta de los Champs-Élysées en algún lugar del pelotón de los favoritos — sin tiempo medido, sin clasificación de etapa que le importara, con el cronómetro de la clasificación general ya congelado en el resultado de Libourne — y Santi levantó la vista al arco del triunfo que en la tarde de julio de 2021 estaba exactamente donde siempre había estado, enorme y gris, con el peso de doscientos años de historia de Francia sobre la piedra.
 
-Primera vez en los Champs-Élysées.
+Segunda vez en los Champs-Élysées.
 
 Segundo en el Tour de France.
 
@@ -336,11 +336,11 @@ A dos segundos.
 
 El podio de París fue bajo el arco del triunfo, en la tarima que la organización montaba en la meta de los Champs-Élysées cada año desde que el Tour terminaba en esa avenida.
 
-Pogačar primero: el maillot amarillo, la copa del Tour de France que en ese momento era de él por segunda vez consecutiva, el esloveno de veintidós años que había ganado el Tour más igualado en años por dos segundos y que en la tarima sonreía con la sonrisa de quien sabe que ganó pero también sabe lo que ese margen significa.
+Pogačar primero: el maillot amarillo, la copa del Tour de France que en ese momento era de él por primera vez, el esloveno de veintidós años que había ganado el Tour más igualado en años por dos segundos y que en la tarima sonreía con la sonrisa de quien sabe que ganó pero también sabe lo que ese margen significa.
 
-Santi segundo: el maillot blanco del mejor joven — que en este Tour correspondía a Pogačar, pero que la organización prestaba al segundo de la general para el podio cuando el ganador era también el mejor joven — no, en realidad Santi subió al podio con el maillot del equipo, el azul y dorado del MercadoLibre-FCV, que en las fotografías del podio de París aparecería como el color del corredor que estuvo a dos segundos de ganar el Tour.
+Santi segundo: el maillot del equipo, el azul y dorado del MercadoLibre-FCV, que en las fotografías del podio de París aparecería como el color del corredor que estuvo a dos segundos de ganar el Tour.
 
-Vingegaard tercero: el maillot blanco del mejor joven — el danés, también de veinticuatro años, que había terminado el Tour a cuatro minutos del ganador después del colapso de la crono.
+Vingegaard tercero: el amarillo y negro del Jumbo-Visma — el danés de veinticuatro años que había terminado el Tour a cuatro minutos del ganador después del colapso de la crono.
 
 *Lo que las fotografías del podio de París del Tour de France 2021 muestran y lo que no muestran.*
 
@@ -382,7 +382,7 @@ Vingegaard tercero: el maillot blanco del mejor joven — el danés, también de
 
 Dos días después del Tour, en el vuelo de París a Barcelona, Santi abrió el cuaderno en el asiento del avión.
 
-Fue al último apunte — el de la noche de Luz-Ardiden, las tres líneas que había escrito antes de dormir.
+Fue al último apunte — el de la noche de Luz-Ardiden, las líneas que había escrito antes de dormir.
 
 Leyó:
 
@@ -390,7 +390,7 @@ Leyó:
 
 *Tengo que correr la mejor crono de mi vida.*
 
-Debajo de esas tres líneas, añadió:
+Debajo de esas dos líneas, añadió:
 
 *Libourne. Segundo. A dos segundos.*
 

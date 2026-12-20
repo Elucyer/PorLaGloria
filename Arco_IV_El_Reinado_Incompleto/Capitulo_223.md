@@ -115,6 +115,6 @@ Hernando sonrió, anotando en el cuaderno la frase completa, palabra por palabra
 
 — Buenas noches —dijo Hernando—. Descansá. Pirineos en dos días.
 
-Colgó el teléfono y se quedó un momento mirando hacia la ventana del hotel, donde todavía se veían, a lo lejos, los últimos destellos de los fuegos artificiales sobre el valle, un recordatorio extraño de que, incluso en medio de la batalla deportiva más intensa de su carrera, el resto del mundo seguía celebrando sus propias cosas, ajeno por completo a los catorce segundos que dos años atrás habían cambiado su vida, y a los que todavía faltaban por decidirse en esa misma montaña francesa.
+Colgó el teléfono y se quedó un momento mirando hacia la ventana del hotel, donde todavía se veían, a lo lejos, los últimos destellos de los fuegos artificiales sobre el valle, un recordatorio extraño de que, incluso en medio de la batalla deportiva más intensa de su carrera, el resto del mundo seguía celebrando sus propias cosas, ajeno por completo a los diecisiete segundos que dos años atrás habían cambiado su vida, y a los que todavía faltaban por decidirse en esa misma montaña francesa.
 
 ---

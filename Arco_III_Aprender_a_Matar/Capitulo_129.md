@@ -34,13 +34,13 @@ La línea se quedó otra vez quieta, distinta a la primera pausa — el padre y 
 
 — Al setenta y ocho.
 
-— ¿Y la crono en cuatro días?
+— ¿Y la crono en tres días?
 
 — Al setenta y ocho más lo que el descanso dé.
 
 Hernando lo procesó.
 
-El corredor que llega al Loze al setenta y ocho y que en cuatro días necesita el noventa para la crono de La Planche — el tiempo que en el cuerpo del escalador de veintitrés años es suficiente o no es suficiente dependiendo de lo que los cuatro días entre el Loze y La Planche hagan al cuerpo.
+El corredor que llega al Loze al setenta y ocho y que en tres días necesita el noventa para la crono de La Planche — el tiempo que en el cuerpo del escalador de veinte años es suficiente o no es suficiente dependiendo de lo que los tres días entre el Loze y La Planche hagan al cuerpo.
 
 — El Loze te costó — dijo Hernando.
 
@@ -68,11 +68,11 @@ Santi tardó.
 
 — ¿Cuánto mejor?
 
-— El modelo dice que en los treinta kilómetros del llano me gana quince segundos. En La Planche los recupero todos y le gano veinte más.
+— El modelo dice que en los treinta kilómetros del llano me gana quince segundos. En La Planche los recupero todos y le gano cinco más.
 
 Hernando lo calculó en la cabeza.
 
-+1:01 sobre Pogačar antes de la crono. Pogačar gana 15s en el llano, Santi recupera 20s en La Planche → Santi gana a Pogačar en la crono por 5s. Neto: +1:01 + 5s = +1:06 de margen final sobre Pogačar.
+Un minuto dieciséis sobre Pogačar antes de la crono. Quince segundos que se iban en el llano, veinte que volvían en la subida. Al final quedaba más de lo que había al principio.
 
 — Ganás el Tour — dijo Hernando.
 
@@ -160,7 +160,7 @@ La última cosa que Santi escribió antes de apagar la luz:
 
 Apagó la luz.
 
-El Tour de France 2020 en cuatro días.
+El Tour de France 2020 en tres días.
 
 ---
 
@@ -182,6 +182,6 @@ El Tour de France 2020 en cuatro días.
 
 *Esta noche no había lluvia.*
 
-*Cuatro días.*
+*Tres días.*
 
 ---

@@ -48,7 +48,7 @@ En el kilómetro seis, Hernando habló.
 
 Santi lo miró de costado.
 
-La cima del Minas. Los veintidós kilómetros completos. El hombre que en diciembre había llegado al dieciséis y que en doce semanas había subido seis kilómetros más.
+La cima del Minas. Los veintidós kilómetros completos. El hombre que en noviembre había llegado al dieciséis y que en trece semanas había subido seis kilómetros más.
 
 — ¿Cuánto tardaste? — dijo Santi.
 

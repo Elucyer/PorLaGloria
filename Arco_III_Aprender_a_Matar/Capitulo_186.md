@@ -100,7 +100,7 @@ Era la pregunta que nadie en la prensa hacía porque nadie en la prensa fuera de
 
 — ¿Sigue en remisión?
 
-— Sigue en remisión. Sube el Alto de Minas. Llegó al kilómetro dieciséis esta semana.
+— Sigue en remisión. Sube el Alto de Minas. Esta semana, en una hora treinta y seis.
 
 Julián asintió despacio.
 
@@ -144,7 +144,7 @@ Santi lo miró.
 
 Ferretti asintió.
 
-— Bergamo en doce días — dijo. — Salís mañana a Girona. Rusconi tiene un plan de recuperación y ajuste para la semana. Nada de esfuerzo máximo hasta el jueves. El viernes, si los datos lo dicen, hacés una salida de simulación de Il Lombardia.
+— Bergamo en trece días — dijo. — Salís mañana a Girona. Rusconi tiene un plan de recuperación y ajuste para la semana. Nada de esfuerzo máximo hasta el jueves. El viernes, si los datos lo dicen, hacés una salida de simulación de Il Lombardia.
 
 — ¿Y si los datos no lo dicen?
 
@@ -170,9 +170,9 @@ Santi entró sin decir nada más. No hacía falta.
 
 *Santi durmió ocho horas sin moverse.*
 
-*En Medellín, a cuatro horas de diferencia y a nueve mil kilómetros, Hernando apagó la televisión a las once de la noche — había visto la repetición completa de la carrera, el ataque en el Wijnpersberg, la ceremonia del podio — y fue a buscar el cuaderno donde anotaba los resultados de Santi.*
+*En Medellín, a siete horas de diferencia y a nueve mil kilómetros, Hernando apagó la televisión a las once de la noche — había visto la repetición completa de la carrera, el ataque en el Wijnpersberg, la ceremonia del podio — y fue a buscar el cuaderno donde anotaba los resultados de Santi.*
 
-*Era el mismo tipo de cuaderno que el suyo — tapas azules, páginas cuadriculadas. Lo había comprado en la librería del barrio el año que Santi ganó su primer Giro, porque necesitaba un lugar donde los números estuvieran ordenados y no en hojas sueltas que terminaban mezcladas con los recibos y los papeles del médico.*
+*Era el mismo tipo de cuaderno que el suyo — tapas verdes en vez de azules, páginas cuadriculadas. Lo había comprado en la librería del barrio el año del primer Giro de Santi, porque necesitaba un lugar donde los números estuvieran ordenados y no en hojas sueltas que terminaban mezcladas con los recibos y los papeles del médico.*
 
 *Escribió:*
 
@@ -184,7 +184,7 @@ Santi entró sin decir nada más. No hacía falta.
 
 *Dos arcoíris.*
 
-*Dejó el cuaderno abierto sobre la mesa de noche, la tapa azul hacia arriba, y apagó la luz sin terminar de mirarlo. Afuera, un perro del vecindario ladraba dos veces y se callaba, y el ventilador del techo seguía girando despacio en la oscuridad de Laureles.*
+*Dejó el cuaderno abierto sobre la mesa de noche, la tapa verde hacia arriba, y apagó la luz sin terminar de mirarlo. Afuera, un perro del vecindario ladraba dos veces y se callaba, y el ventilador del techo seguía girando despacio en la oscuridad de Laureles.*
 
 ---
 

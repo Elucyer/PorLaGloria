@@ -68,13 +68,13 @@ El segundo colombiano en ganar el Tour, dos años seguidos: en 2019 había sido 
 
 Santi subió al podio más alto.
 
-No levantó los brazos de golpe — los levantó despacio, como el corredor que todavía está procesando que la carrera terminó y que el resultado es el resultado. Los brazos abiertos, el maillot amarillo, el jersey arcoíris que llevaba debajo visible en las mangas, el fondo del Sena y la Torre Eiffel detrás del podio.
+No levantó los brazos de golpe — los levantó despacio, como el corredor que todavía está procesando que la carrera terminó y que el resultado es el resultado. Los brazos abiertos, el maillot amarillo, las bandas del arcoíris en el borde de las mangas, el fondo del Sena y la Torre Eiffel detrás del podio.
 
 El público de los Campos Elíseos — reducido, con mascarillas, con el aforo del protocolo pandémico — aplaudió con las palmas sobre la tela, un sonido apagado que se perdía rápido en el espacio abierto de la plaza, el aplauso más sordo de la historia del podio del Tour de France, el aplauso del año que había sido.
 
 ---
 
-*En Laureles, a las tres y doce de la tarde de Colombia.*
+*En Laureles, a las doce y doce del mediodía de Colombia.*
 
 *Hernando encendió el televisor para el podio.*
 
@@ -98,7 +98,7 @@ El público de los Campos Elíseos — reducido, con mascarillas, con el aforo d
 
 *Carmen lo miró.*
 
-*Era la misma respuesta de siempre. Pero esta vez Hernando no estaba mirando el cuaderno — estaba mirando el Valle de Aburrá por la ventana del balcón, las montañas, el cielo de Medellín a las tres de la tarde que en septiembre tenía el azul que en el invierno de los Alpes no existe.*
+*Era la misma respuesta de siempre. Pero esta vez Hernando no estaba mirando el cuaderno — estaba mirando el Valle de Aburrá por la ventana del balcón, las montañas, el cielo de Medellín al mediodía que en septiembre tenía el azul que en el invierno de los Alpes no existe.*
 
 ---
 
@@ -108,7 +108,7 @@ Sus dos compañeros de redacción habían salido. No le importó —prefería ve
 
 Cuando terminó el himno, Julián se levantó del sofá y fue al cuarto.
 
-En el armario, detrás de la ropa de invierno que en Bogotá nunca terminaba de guardar porque siempre hacía el mismo frío templado de todos los meses, estaba el tubo de cartón que había traído de Medellín en julio de 2017, cuando se fue a estudiar. Lo abrió. El afiche de Nairo Quintana —el del maillot de puntos del Tour 2014, comprado con la plata de dos meses de mesada en una tienda de deportes de la avenida Oriental— todavía conservaba el doblez de los tres años que pasó enrollado, primero en el cuarto de la pensión de la calle 45, después en este apartamento.
+En el armario, detrás de la ropa de invierno que en Bogotá nunca terminaba de guardar porque siempre hacía el mismo frío templado de todos los meses, estaba el tubo de cartón que había traído de Medellín en julio de 2017, cuando se fue a estudiar. Lo abrió. El afiche de Nairo Quintana —el del maillot de puntos del Tour 2013, comprado con la plata de dos meses de mesada en una tienda de deportes de la avenida Oriental— todavía conservaba el doblez de los tres años que pasó enrollado, primero en el cuarto de la pensión de la calle 45, después en este apartamento.
 
 Lo había guardado para un día. Nunca le dijo a Santi cuál.
 

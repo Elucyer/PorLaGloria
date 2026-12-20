@@ -48,7 +48,7 @@ Santi lo pensó.
 
 — No —dijo.
 
-— Desde que te fuiste a Girona a los diecinueve años —dijo Hernando—. Trece años.
+— Desde que te fuiste a Girona a los diecinueve años —dijo Hernando—. Cuatro años.
 
 La frase se quedó en la mesa un momento, sin que nadie la llenara con nada más.
 

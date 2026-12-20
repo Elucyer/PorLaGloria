@@ -86,7 +86,7 @@ La GC al inicio de la etapa 20:
 
 *En Laureles, el dieciocho de septiembre a las cuatro de la tarde.*
 
-*El narrador: "Etapa 19 del Tour de France 2020, señores. Kragh Andersen gana su segunda etapa. Los favoritos llegan juntos. La GC: Santi Reyes líder con un minuto y un segundo sobre Roglič, un minuto dieciséis sobre Pogačar. Mañana la crono de La Planche des Belles Filles. Si Santi aguanta cuarenta y un segundos, gana el Tour de France 2020. El primer colombiano en ganar el Tour desde Bernal en 2019. Colombia — mañana es el día."*
+*El narrador: "Etapa 19 del Tour de France 2020, señores. Kragh Andersen gana su segunda etapa. Los favoritos llegan juntos. La GC: Santi Reyes líder con un minuto y un segundo sobre Roglič, un minuto dieciséis sobre Pogačar. Mañana la crono de La Planche des Belles Filles. Si Santi aguanta cuarenta y un segundos, gana el Tour de France 2020. El segundo colombiano en ganar el Tour, un año después de Bernal. Colombia — mañana es el día."*
 
 *Hernando apagó el televisor a los veinte minutos de la transmisión de la etapa.*
 

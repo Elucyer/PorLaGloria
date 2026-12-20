@@ -10,7 +10,7 @@ Santi durmió las primeras cuatro horas y las últimas dos. Las del medio las pa
 
 Y pensando en Pogačar.
 
-No en táctica — todavía no. En el podcast de noviembre, en lo que el esloveno había dicho con la naturalidad del corredor que no diferencia entre lo que piensa y lo que dice porque en el pelotón WorldTour las dos cosas son la misma:
+No en táctica — todavía no. En el podcast de junio, en lo que el esloveno había dicho con la naturalidad del corredor que no diferencia entre lo que piensa y lo que dice porque en el pelotón WorldTour las dos cosas son la misma:
 
 *Santi es el corredor que me hace tener más miedo de perder. Y cuando tengo miedo de perder, corro mejor.*
 
@@ -28,7 +28,7 @@ Julián había preguntado: *¿Pogačar?*
 
 Y Santi había asentido.
 
-Pogačar, cuando dijo lo suyo en el podcast de noviembre, no lo había dicho con la elegancia calculada de los corredores que llevan años entrenados por sus agentes de prensa. Lo había dicho en inglés con el acento esloveno marcado, apretando los labios un segundo antes de cada frase larga — el gesto de quien busca la palabra exacta en un idioma que no es el suyo porque le importa decir lo que piensa con precisión, no decir algo que suene bien. Esa pausa breve, ese segundo de calibrar, era lo más cercano a una estrategia de prensa que el esloveno tenía. Y no era estrategia. Era honestidad con frenos de mano.
+Pogačar, cuando dijo lo suyo en el podcast de junio, no lo había dicho con la elegancia calculada de los corredores que llevan años entrenados por sus agentes de prensa. Lo había dicho en inglés con el acento esloveno marcado, apretando los labios un segundo antes de cada frase larga — el gesto de quien busca la palabra exacta en un idioma que no es el suyo porque le importa decir lo que piensa con precisión, no decir algo que suene bien. Esa pausa breve, ese segundo de calibrar, era lo más cercano a una estrategia de prensa que el esloveno tenía. Y no era estrategia. Era honestidad con frenos de mano.
 
 La cámara lo había captado.
 
@@ -40,11 +40,11 @@ Los diarios del lunes de toda Europa habían citado el clip.
 
 *Pogačar: "Reyes es el corredor que me hace tener más miedo de perder."*
 
-Los dos titulares que en noviembre de dos mil veinte habían convertido el Tour de France de 2021 en la carrera más esperada del año sin haber comenzado todavía.
+Los dos titulares que en junio de dos mil veinte habían anunciado un Tour, y que después de ese Tour habían convertido el siguiente en la carrera más esperada del año sin haber comenzado todavía.
 
 ---
 
-Girona en marzo — el frío seco de la tramontana bajando desde los Pirineos, el cielo gris claro de la Costa Brava antes de que el sol terminara de subir sobre el Canigó. Santi conocía ese frío desde los diecinueve años, cuando llegó por primera vez al apartamento de la calle Ciutadans con dos maletas y el contrato del FCV-Procycling firmado hacía tres semanas. En ese momento Girona le había parecido una ciudad pequeña y fría que olía a piedra mojada y a café de los bares del Barri Vell. Cuatro años después seguía siendo eso — pero era también la ciudad donde sabía cómo funcionaba cada semáforo de la carretera de los Àngels y qué tramo del Rocacorba tenía el viento de cola cuando soplaba del norte.
+Girona en marzo — el frío seco de la tramontana bajando desde los Pirineos, el cielo gris claro de la Costa Brava antes de que el sol terminara de subir sobre el Canigó. Santi conocía ese frío desde los diecinueve años, cuando llegó por primera vez al apartamento de la calle Ciutadans con dos maletas y el contrato del FCV-Procycling firmado hacía tres semanas. En ese momento Girona le había parecido una ciudad pequeña y fría que olía a piedra mojada y a café de los bares del Barri Vell. Dos años después seguía siendo eso — pero era también la ciudad donde sabía cómo funcionaba cada semáforo de la carretera de los Àngels y qué tramo del Rocacorba tenía el viento de cola cuando soplaba del norte.
 
 Recogió el carro en el parking del aeropuerto — el Jeep Wrangler negro que Duarte había gestionado para la temporada europea, el mismo modelo que el de Medellín porque Santi no veía razón para cambiar lo que funcionaba. Cargó las dos maletas en el maletero. Condujo hacia el norte, por la AP-7, con el sol todavía bajo sobre el mar a la derecha y los Pirineos en la lejanía izquierda, cubiertos de nieve hasta la mitad.
 
@@ -66,7 +66,7 @@ Carretera de los Àngels primero. Doce kilómetros de subida moderada hacia el s
 
 El cuerpo estaba bien.
 
-No el bien del corredor que acaba de llegar de tres semanas de Colombia con las piernas descansadas — ese tipo de bien era engañoso, el bien del músculo sin estímulo que confundía el reposo con la forma. Era el bien del corredor que había entrenado en Colombia con Rusconi online, que había subido la carretera con Hernando el sábado anterior y que en el vuelo había dormido seis horas.
+No el bien del corredor que acaba de llegar de Colombia con las piernas descansadas — ese tipo de bien era engañoso, el bien del músculo sin estímulo que confundía el reposo con la forma. Era el bien del corredor que había entrenado en Colombia con Rusconi online, que había subido la carretera con Hernando el domingo anterior y que en el vuelo había dormido seis horas.
 
 El Rocacorba después — los trece kilómetros al norte de Girona, el puerto donde los datos de potencia eran los más limpios porque la carretera no tenía tráfico y el viento era predecible. Santi lo subió en cuarenta y siete minutos, con la cadencia alta y el pulso en el rango aeróbico, sin forzar, sin mirar el tiempo hasta llegar a la cima.
 
@@ -154,13 +154,13 @@ Colombo no decía Pogačar por nombre — lo llamaba *el esloveno* en el tono qu
 
 — ¿Cuántas veces lo corriste contra él? — dijo Colombo.
 
-— Dos Tour de France. El Tirreno del año pasado. El Giro en el diecinueve.
+— Un Tour de France. La Strade de agosto.
 
-— ¿Y clásicas?
+— ¿Y una primavera entera?
 
 — Ninguna.
 
-— Esta es la primera clásica de temporada donde los dos estáis en la misma lista. — Colombo miró el paisaje de la Toscana. — En la Strade, en el Tirreno, en el Amstel, en el Lieja. Todo el bloque de la primavera.
+— Esta es la primera temporada donde los dos estáis en todas las listas. — Colombo miró el paisaje de la Toscana. — En la Strade, en el Tirreno, en el Amstel, en el Lieja. Todo el bloque de la primavera.
 
 — El Tour también.
 
@@ -170,7 +170,7 @@ Santi no respondió.
 
 La guerra.
 
-La misma palabra que Julián había usado en el podcast de noviembre — *se declararon la guerra directa* — con la naturalidad del periodista que encontró la frase correcta para lo que los dos corredores habían dicho sin usar esa palabra.
+La misma palabra que Julián había usado en el podcast de junio — *se declararon la guerra directa* — con la naturalidad del periodista que encontró la frase correcta para lo que los dos corredores habían dicho sin usar esa palabra.
 
 La guerra era el Tour.
 
@@ -196,7 +196,7 @@ Santi se quedó de pie en el inicio de la rampa.
 
 La miró.
 
-Pensó en el Monteciaponi — el sector donde Rusconi decía que la carrera se abría. Pensó en Santa Bárbara. Pensó en Pogačar a un metro, el esloveno que en el podcast de noviembre había dicho *cuando tengo miedo de perder, corro mejor* y que en la Strade Bianche del sábado iba a tener ese combustible disponible en las piernas.
+Pensó en el Monteciaponi — el sector donde Rusconi decía que la carrera se abría. Pensó en Santa Bárbara. Pensó en Pogačar a un metro, el esloveno que en el podcast de junio había dicho *cuando tengo miedo de perder, corro mejor* y que en la Strade Bianche del sábado iba a tener ese combustible disponible en las piernas.
 
 No pensó en ganar.
 

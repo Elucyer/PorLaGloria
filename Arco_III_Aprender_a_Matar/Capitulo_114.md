@@ -8,7 +8,7 @@ El quince de mayo, el gobierno colombiano abrió un corredor aéreo limitado par
 
 Ferretti llamó a Santi el dieciséis.
 
-— Podés volver — dijo. — Si querés. Las condiciones en Colombia para entrenar al aire libre son mejores que en España ahora. — Pausa. — Y Rusconi dice que el cuerpo necesita carretera real. Dos meses en el rodillo son suficientes.
+— Podés volver — dijo. — Si querés. Las condiciones en Colombia para entrenar al aire libre son mejores que en España ahora. — Pausa. — Y Rusconi dice que el cuerpo necesita carretera real. Tres meses en el rodillo son suficientes.
 
 — ¿El Tour?
 
@@ -108,7 +108,7 @@ No el salir de la carretera europea — el salir de Laureles en la oscuridad de 
 
 Santi era el único corredor de alto rendimiento en el Alto de Minas a las cinco y cuatro de la madrugada.
 
-El alto de siete kilómetros al siete por ciento — el puerto de la adolescencia, el primer puerto que había subido en los años del Boquerón y Las Palmas, el puerto donde a los quince años había empezado a destruir las marcas de los juveniles de la región. El asfalto de la madrugada con la luz de la frontera del día que en los Andes aparece antes en el cielo y llega al asfalto después — la luz que primero es el cielo gris y que después es la carretera gris y que a los seis kilómetros de la subida es el sol que asoma sobre el Cerro El Volador y que convierte el paisaje del valle en el paisaje de siempre: Medellín abajo, los barrios en las laderas, el sonido de la ciudad que despierta.
+El alto de veintidós kilómetros, con los primeros siete al siete por ciento — el puerto de la adolescencia, el primer puerto que había subido en los años del Boquerón y Las Palmas, el puerto donde a los quince años había empezado a destruir las marcas de los juveniles de la región. El asfalto de la madrugada con la luz de la frontera del día que en los Andes aparece antes en el cielo y llega al asfalto después — la luz que primero es el cielo gris y que después es la carretera gris y que a los seis kilómetros de la subida es el sol que asoma sobre el Cerro El Volador y que convierte el paisaje del valle en el paisaje de siempre: Medellín abajo, los barrios en las laderas, el sonido de la ciudad que despierta.
 
 Tres meses de rodillo.
 
@@ -164,9 +164,9 @@ En mayo grabaron con Alejandro Valverde — el murciano de treinta y nueve años
 
 En junio grabaron con Tadej Pogačar.
 
-El esloveno de veinte años — el mismo que en la Vuelta a España 2019 había quedado tercero general a los veinte años en su primer Grand Tour, el corredor que en Yorkshire había estado en el mismo pelotón que Santi el día del Mundial, y que Rusconi había identificado desde septiembre como la variable más difícil de analizar porque su perfil de esfuerzo no seguía los patrones convencionales.
+El esloveno de veintiún años — el mismo que en la Vuelta a España 2019 había quedado tercero general a los veinte años en su primer Grand Tour, el corredor que en Yorkshire había estado en el mismo pelotón que Santi el día del Mundial, y que Rusconi había identificado desde septiembre como la variable más difícil de analizar porque su perfil de esfuerzo no seguía los patrones convencionales.
 
-El episodio con Pogačar duró cuarenta y siete minutos y fue el episodio donde Santi habló más. No porque Julián lo empujara — porque Pogačar le hacía las preguntas de vuelta. El esloveno que no esperaba que Santi preguntara y que cuando Santi preguntaba respondía con la misma precisión que le devolvía otra pregunta.
+El episodio con Pogačar duró una hora y cuarenta y un minutos y fue el episodio donde Santi habló más. No porque Julián lo empujara — porque Pogačar le hacía las preguntas de vuelta. El esloveno que no esperaba que Santi preguntara y que cuando Santi preguntaba respondía con la misma precisión que le devolvía otra pregunta.
 
 Al final del episodio, Pogačar:
 
@@ -192,7 +192,7 @@ Julián, al fondo: — ¿Lo tendrá en cuenta para qué?
 
 Pogačar, con la sonrisa implícita del que ya dijo demasiado: — Para la próxima vez que corramos juntos.
 
-El episodio se subió el dieciocho de junio. Trescientas cuarenta mil reproducciones en la primera semana.
+El episodio se subió el veintiuno de junio. Quinientas treinta mil reproducciones en la primera semana.
 
 *Aprender a Matar* ya no era un podcast de ciclismo colombiano.
 
