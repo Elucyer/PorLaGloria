@@ -10,7 +10,7 @@
 
 Las mañanas, desde el accidente, habían adquirido una coreografía nueva que Santi todavía no terminaba de aceptar del todo: despertar despacio, sin moverse de golpe, comprobar primero si el dolor sordo de las costillas se había instalado otra vez durante la noche, y solo después, con el mismo cuidado con que antes ajustaba la posición sobre una bicicleta de crono, incorporarse en la cama evitando cualquier torsión brusca de la columna.
 
-Mariana, que dormía a su lado desde que se había mudado de forma más permanente a Medellín, ya conocía la rutina de memoria: se despertaba un poco antes, sin necesidad de que él se lo pidiera, y le ayudaba a ponerse el corsé ortopédico, una pieza rígida de plástico y velcro que le ceñía el torso desde la cintura hasta debajo de las axilas y que Santi, en sus peores momentos, había llegado a llamar "la jaula".
+Mariana, que seguía en Medellín desde el verano y dormía a su lado casi todas las noches, ya conocía la rutina de memoria: se despertaba un poco antes, sin necesidad de que él se lo pidiera, y le ayudaba a ponerse el corsé ortopédico, una pieza rígida de plástico y velcro que le ceñía el torso desde la cintura hasta debajo de las axilas y que Santi, en sus peores momentos, había llegado a llamar "la jaula".
 
 — ¿Listo? —preguntó Mariana, esa mañana de principios de enero, sosteniendo el corsé abierto para que él pudiera meter los brazos.
 
@@ -62,7 +62,7 @@ Santi escuchó la frase sin que ninguna parte visible de su cuerpo reaccionara, 
 
 La noticia, recibida con la misma calma que Santi había aprendido a proyectar frente a los médicos, se quebró apenas subieron al carro de vuelta a Laureles.
 
-— No puedo seguir así —dijo Santi, con una frustración que llevaba semanas conteniendo, la voz subiendo de volumen más de lo habitual—. Seis meses con esta cosa puesta, y ahora me dicen que faltan dos más. Eso son ocho meses, Hernando. Casi un año entero de mi vida en un corsé, sin poder dormir de costado, sin poder agacharme para atarme los zapatos sin ayuda.
+— No puedo seguir así —dijo Santi, con una frustración que llevaba semanas conteniendo, la voz subiendo de volumen más de lo habitual—. Seis meses con esta cosa puesta, y ahora me dicen que faltan dos más. Eso son ocho meses, papá. Casi un año entero de mi vida en un corsé, sin poder dormir de costado, sin poder agacharme para atarme los zapatos sin ayuda.
 
 Hernando, manejando en silencio durante varios minutos, finalmente habló sin apartar la vista de la carretera, dejando que el silencio inicial absorbiera parte de la intensidad del estallido de su hijo.
 
@@ -150,7 +150,7 @@ Esa misma mañana, antes del mediodía, sonó el teléfono de la casa —el fijo
 
 — Es Rodrigo —dijo.
 
-Rodrigo Torres, el amigo de infancia de San José de la Montaña, el que trabajaba en la ferretería de su tío Octavio en Itagüí desde que Santi tenía memoria, llamaba cada pocas semanas desde el accidente, siempre con el mismo tono directo y sin rodeos que lo caracterizaba desde niños.
+Rodrigo Torres, el amigo de infancia de San José de la Montaña, el que llevaba la ferretería de su tío Octavio, ahora en Itagüí, llamaba cada pocas semanas desde el accidente, siempre con el mismo tono directo y sin rodeos que lo caracterizaba desde niños.
 
 — ¿Cómo va la jaula? —preguntó Rodrigo, refiriéndose al corsé con la misma falta de delicadeza con que se referían a todo entre ellos.
 
@@ -244,9 +244,9 @@ Hablaron durante horas, de cosas que no tenían nada que ver con el accidente ni
 
 ---
 
-Llamó a Hernando ya pasada la una de la madrugada de ese mismo día, algo que no hacía nunca a esa hora. Hernando contestó al segundo timbrazo, sin ningún rastro de sueño en la voz.
+Bajó a la cocina ya pasada la una de la madrugada de ese mismo día, algo que no hacía nunca a esa hora. Hernando estaba ahí, con la luz de la estufa prendida y una taza de agua de panela entre las manos, sin ningún rastro de sueño en la cara.
 
-— Imaginé que ibas a llamar esta noche —dijo Hernando, antes de que Santi alcanzara a explicar nada—. ¿Cómo estás?
+— Imaginé que ibas a bajar esta noche —dijo Hernando, antes de que Santi alcanzara a explicar nada—. ¿Cómo estás?
 
 — Mal —admitió Santi, sin la necesidad de proyectar fortaleza que aplicaba frente a casi todos los demás—. Tuve una crisis esta noche. La peor desde el accidente.
 

@@ -1,10 +1,10 @@
 # POR LA GLORIA
 ## Arco IV — El Reinado Incompleto
-### Capítulo 247 — Florencia (29 de junio de 2024)
+### Capítulo 247 — Florencia (27-29 de junio de 2024)
 
 ---
 
-*Florencia, Italia. 29 de junio de dos mil veinticuatro.*
+*Florencia, Italia. 27-29 de junio de dos mil veinticuatro.*
 
 ---
 
@@ -31,7 +31,7 @@ En la cabina de la RAI, instalada frente al Duomo para la ocasión, Bettini y Ca
 
 El reconocimiento de la primera etapa, una jornada accidentada por las colinas de la Toscana con final en Rimini, confirmó lo que Rusconi había anticipado en Sierra Nevada: el terreno de los primeros días no daría tregua a ningún favorito, obligando a un nivel de atención constante desde el primer kilómetro.
 
-— Nada de etapas de transición este año —comentó Geraint Thomas, durante el reconocimiento, observando el perfil de las primeras cinco etapas en la pantalla del autobús del equipo—. Vamos a llegar a la primera semana de descanso ya con kilómetros de sufrimiento real en las piernas.
+— Nada de etapas de transición este año —comentó Geraint Thomas, durante el reconocimiento, observando el perfil de las primeras cinco etapas en la pantalla del autobús de su equipo—. Vamos a llegar al primer día de descanso ya con kilómetros de sufrimiento real en las piernas.
 
 Esa noche, en la cena del equipo, Ferretti repasó la estrategia general para la primera semana, con un tono más cauteloso que en cualquier año anterior.
 
@@ -82,7 +82,7 @@ Esa noche, Santi llamó a Mariana desde el hotel de Rimini, con el mar Adriátic
 
 — ¿Vas a venir, como prometiste en Laureles? —preguntó Santi.
 
-— Ya tengo el vuelo reservado para la última semana, junto con tus papás —dijo Mariana—. Vamos a estar ahí para los Pirineos y para París, lo que sea que pase en el medio.
+— Ya tengo el vuelo reservado para la última semana, junto con tus papás —dijo Mariana—. Vamos a estar ahí para los Pirineos y para Niza, lo que sea que pase en el medio.
 
 — Eso me da una razón más para llegar bien a esas etapas —dijo Santi, sonriendo, sin saber todavía cuánto peso iba a tener esa frase en pocas semanas.
 
@@ -114,11 +114,11 @@ Vingegaard, presente otra vez en el Tour después de haber descansado durante to
 
 — Ya lo dije en marzo —comentó el danés, en una breve entrevista después de la primera etapa—. Iba a ser interesante verlos a los dos destrozarse en mayo, mientras yo llegaba fresco a julio. Hasta ahora, la primera parte de esa predicción se cumplió. Vamos a ver qué pasa con la segunda.
 
-Más tarde esa noche, ya en la habitación, Santi revisó una vez más el itinerario de viaje que Duarte había confirmado para Hernando, Carmen y Mariana: llegada a Francia diez días después, justo a tiempo para los Pirineos, con alojamiento reservado cerca de la zona de meta de Saint-Lary-Soulan y un permiso especial, gestionado por el equipo, para acceso a la cima del Tourmalet durante la etapa.
+Más tarde esa noche, ya en la habitación, Santi revisó una vez más el itinerario de viaje que Duarte había confirmado para Hernando, Carmen y Mariana: llegada a Francia tres semanas después, justo a tiempo para los Pirineos, con alojamiento reservado cerca de la zona de meta de Saint-Lary-Soulan y un permiso especial, gestionado por el equipo, para acceso a la subida del Tourmalet durante la etapa.
 
 Le envió una captura de pantalla del itinerario a Mariana, con un mensaje breve.
 
-*Santi: Ya está todo confirmado. Diez días más y los tengo ahí, en persona.*
+*Santi: Ya está todo confirmado. Tres semanas más y los tengo ahí, en persona.*
 
 *Mariana: No puedo esperar. Va a ser surreal, verte subir esas montañas en vivo, después de un año entero viéndolo solo por pantalla.*
 

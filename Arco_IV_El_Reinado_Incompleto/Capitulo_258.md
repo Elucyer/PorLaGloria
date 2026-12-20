@@ -26,7 +26,7 @@ Santi pensó la respuesta, dándole vueltas al tenedor sin comer.
 
 Hernando, al escuchar esa misma preocupación unos días después, propuso una solución que reflejaba toda una vida pensando en el ciclismo no solo como deporte sino como algo profundamente personal.
 
-— Vamos a hacerlo en un lugar donde el miedo no tenga espacio para crecer —dijo Hernando—. El Alto de Minas. El mismo lugar donde yo volví a pedalear después de la quimioterapia. El mismo lugar donde aprendiste a andar en bicicleta de niño, en la piedra del abuelo.
+— Vamos a hacerlo en un lugar donde el miedo no tenga espacio para crecer —dijo Hernando—. El Alto de Minas. El mismo lugar donde yo volví a pedalear después de la quimioterapia.
 
 — ¿Por qué ahí específicamente? —preguntó Santi, aunque ya sospechaba la respuesta.
 
@@ -43,6 +43,54 @@ Los tres días entre el permiso médico y la salida planeada se llenaron de una 
 — Dejá que Koen se preocupe a su manera —dijo Hernando, sin dejar de revisar—. Después de lo que pasó, nadie en este equipo va a dejar nada al azar otra vez, ni siquiera en un paseo de diez kilómetros.
 
 Mariana, mientras tanto, preparó su propia logística: cargó la cámara, revisó que el carro tuviera gasolina suficiente para seguir a Santi y Hernando a baja velocidad durante todo el recorrido, y le pidió a Carmen que preparara algo especial para después, "para celebrar, sea como sea que termine la mañana".
+
+---
+
+El sábado, la víspera, Santi le pidió a Mariana que lo dejara un rato en Floresta.
+
+El último niño de la escuela acababa de irse. Felipe Ríos estaba solo en el taller, colgando bicicletas, y al verlo entrar señaló con la cabeza hacia el fondo.
+
+— Ospina está almorzando.
+
+— No vine por Ospina —dijo Santi.
+
+Felipe colgó la bicicleta que tenía en las manos y esperó.
+
+— En Girona, en el puente, te dije que no sabía qué era eso —dijo Santi.
+
+— Me acuerdo.
+
+— Ya sé qué es.
+
+Felipe no dijo que lo sentía. Corrió unas cajas del banco de madera de la ventana para que cupieran los dos, y se sentaron mirando la calle 58.
+
+— ¿Dónde lo sentís? —preguntó.
+
+— En las manos —dijo Santi, después de un rato—. Agarro el manillar en el garaje, con la bicicleta quieta, y ya las tengo cerradas.
+
+— ¿Le contaste a alguien?
+
+— A Mariana. A mi papá. Pero ellos no estuvieron en una bajada de esas.
+
+Felipe asintió.
+
+— ¿Se pasa? —preguntó Santi.
+
+— A mí no se me pasó —dijo Felipe—. Pero yo no quería volver. Vos sí. Es otra cosa.
+
+— ¿Y si no se pasa?
+
+— Aflojás. Se te vuelven a cerrar. Aflojás otra vez. —Felipe se encogió de hombros—. A los pelados les funciona. A los grandes también, pero les da más pena.
+
+Santi se rió, por primera vez en toda la semana.
+
+— Y no le digás a nadie que vas bien si no vas bien —dijo Felipe—. Yo corrí un Tour entero diciendo "cansado, pero bien". Vos me preguntaste, en Nîmes. Te tendría que haber dicho ahí.
+
+— Yo te tendría que haber preguntado otra vez.
+
+Afuera, un bus subió por la 58 tapando la luz de la ventana, y volvió a dejarla entrar.
+
+— Mañana me contás —dijo Felipe.
 
 ---
 
@@ -72,13 +120,15 @@ Carmen preparó un desayuno liviano, consciente de que el estómago de Santi pro
 
 — No —admitió Santi, con sinceridad—. Pero vamos de todas formas.
 
-Mariana, con la cámara colgada del cuello y las llaves del carro en la mano, los acompañó hasta la salida de la casa, dándole un beso breve a Santi antes de que se subiera a la bicicleta.
+Mariana, con la cámara colgada del cuello y las llaves del carro en la mano, los llevó hasta el pie del Alto de Minas con las dos bicicletas atrás, y le dio un beso breve a Santi antes de que se subiera a la suya.
 
 — Voy detrás de ustedes, a baja velocidad —dijo—. Si necesitás parar, en cualquier momento, solo decilo. No hay ninguna meta que cumplir hoy, salvo la de estar bien.
 
 ---
 
-Los primeros metros, saliendo del garaje hacia la calle, fueron, según describiría Santi después, "los más extraños de toda mi carrera, incluyendo el primer día que aprendí a pedalear": el cuerpo recordaba el movimiento exacto, la posición de las manos en el manillar, el equilibrio que llevaba años siendo automático, pero la cabeza, después de meses de cautela extrema, dudaba de cada giro, cada pequeño bache en el asfalto, cada sensación que antes habría sido completamente automática.
+Los primeros metros, saliendo de la berma donde Mariana había parqueado, fueron, según describiría Santi después, "los más extraños de toda mi carrera, incluyendo el primer día que aprendí a pedalear": el cuerpo recordaba el movimiento exacto, la posición de las manos en el manillar, el equilibrio que llevaba años siendo automático, pero la cabeza, después de meses de cautela extrema, dudaba de cada giro, cada pequeño bache en el asfalto, cada sensación que antes habría sido completamente automática.
+
+Tenía las manos cerradas sobre el manillar. Las aflojó. Cien metros después las tenía cerradas otra vez. Las aflojó otra vez.
 
 — Vas bien —dijo Hernando, pedaleando a su lado, sin presionar el ritmo—. No hay prisa. Solo sentí el camino otra vez.
 
@@ -102,7 +152,7 @@ Los dos rieron, un poco, aliviando la intensidad del momento, mientras detrás d
 
 ---
 
-Pedalearon juntos los diez kilómetros completos, despacio, sin ningún apuro, deteniéndose dos veces para que Santi descansara, según las indicaciones médicas que ninguno de los dos quería arriesgar a ignorar. En la primera parada, sentados en un muro de piedra al borde de la carretera, Hernando le contó a Santi una historia que nunca le había contado antes, sobre la primera vez que su propio padre —el abuelo de Santi— lo había llevado a esa misma montaña.
+Pedalearon juntos los cinco kilómetros de ida, despacio, sin ningún apuro, deteniéndose dos veces para que Santi descansara, según las indicaciones médicas que ninguno de los dos quería arriesgar a ignorar. En la primera parada, sentados en un muro de piedra al borde de la carretera, Hernando le contó a Santi una historia que nunca le había contado antes, sobre la primera vez que su propio padre —el abuelo de Santi— lo había llevado a esa misma montaña.
 
 — Tenía yo unos doce años —dijo Hernando—. Mi papá me llevó en una bicicleta prestada, la suya, demasiado grande para mí. Casi no llegamos ni a la mitad de lo que recorrimos hoy. Pero me acuerdo de esa tarde como si fuera ayer.
 
@@ -118,7 +168,7 @@ Al llegar al punto de retorno, con el valle extendiéndose abajo en la claridad 
 
 — Volví —confirmó Santi, todavía con la respiración alterada por el esfuerzo mínimo, pero real—. Falta mucho más. Pero volví a empezar.
 
-El regreso, los mismos diez kilómetros de vuelta, transcurrió con una ligereza que no había estado presente en la ida, como si el cuerpo, habiendo confirmado que el movimiento era seguro, finalmente pudiera relajarse del todo.
+El regreso, los mismos cinco kilómetros de vuelta, transcurrió con una ligereza que no había estado presente en la ida, como si el cuerpo, habiendo confirmado que el movimiento era seguro, finalmente pudiera relajarse del todo.
 
 ---
 
@@ -150,9 +200,17 @@ Esa misma tarde, Rodrigo Torres llamó, como siempre, para enterarse de las noti
 
 — Cada uno con su propia versión de un buen día —dijo Santi, sonriendo, agradecido, otra vez, de tener un amigo capaz de poner las cosas en perspectiva sin ninguna solemnidad innecesaria.
 
+Después de colgar, le escribió a Felipe.
+
+*Santi: Diez kilómetros. Aflojé como cuarenta veces.*
+
+La respuesta llegó enseguida.
+
+*Felipe: Son pocas. El sábado hay salida con los pelados, a las ocho. Vos cerrás la fila.*
+
 ---
 
-Esa noche, Hernando escribió en el cuaderno, con una letra que reflejaba la emoción del día, una línea que se haría eco, sin que ninguno de los dos lo supiera todavía, de la línea que él mismo había escrito cuatro años atrás, después de su propia primera salida post-quimioterapia:
+Esa noche, Hernando escribió en el cuaderno, con una letra que reflejaba la emoción del día, una línea que se haría eco, sin que ninguno de los dos lo supiera todavía, de la línea que él mismo había escrito cinco años atrás, después de su propia primera salida post-quimioterapia:
 
 *27 de abril de 2025. Alto de Minas. Diez kilómetros, los primeros desde el Tourmalet. Las piernas recuerdan. La cabeza, todavía no del todo. Pero el camino sigue ahí, esperando, como siempre esperó. Santi lloró en el kilómetro tres, igual que yo lloré en mi propio regreso. Mariana lo siguió en el carro, sin interrumpir el momento. Carmen preparó buñuelos para celebrar. Rodrigo llamó por la tarde, como siempre, recordándonos que la vida normal sigue existiendo, aunque la vida extraordinaria se haya complicado este año.*
 
@@ -202,7 +260,7 @@ Julián, al enterarse de la salida al Alto de Minas, le propuso grabar un episod
 
 — Quiero que la gente escuche esto directamente de vos, sin que yo intermedie con preguntas —dijo Julián—. Solo contá lo que sentiste, como me lo contaste a mí por teléfono.
 
-El episodio, grabado dos días después de la salida, en el mismo estudio improvisado de Julián en Bogotá donde habían grabado el episodio número veinticinco años atrás, resultó en uno de los más íntimos de toda la historia del podcast: Santi narrando, sin ninguna pregunta que lo guiara, cada sensación de esos diez kilómetros, desde el miedo de la noche anterior hasta las lágrimas del kilómetro tres.
+El episodio, grabado dos días después de la salida, en el mismo estudio improvisado de Julián en Bogotá donde habían grabado, años atrás, el episodio número veinticinco, resultó en uno de los más íntimos de toda la historia del podcast: Santi narrando, sin ninguna pregunta que lo guiara, cada sensación de esos diez kilómetros, desde el miedo de la noche anterior hasta las lágrimas del kilómetro tres.
 
 — Esto es lo más honesto que escuché de vos en todo el podcast —le dijo Julián, al terminar la grabación—. Y eso que llevamos cinco años haciendo esto.
 
@@ -234,7 +292,7 @@ Esa noche, después de colgar con su madre, Mariana le contó a Santi la convers
 
 — No lo siento como un sacrificio, la mayoría de los días —dijo Mariana—. Pero tenés razón, debería ir. Quizás en un par de semanas, cuando tengas la siguiente salida en bicicleta programada y no necesites tanta logística de mi parte.
 
-— Andá cuando quieras —dijo Santi—. Y llevate algo de razón de los buñuelos de mi mamá para tu familia. Carmen va a insistir en eso, te lo garantizo.
+— Andá cuando quieras —dijo Santi—. Y llevate unos buñuelos de mi mamá para tu familia. Carmen va a insistir en eso, te lo garantizo.
 
 Los dos rieron, y esa conversación, pequeña en apariencia, terminó siendo importante: el primer reconocimiento explícito, de parte de Santi, de que la vida de Mariana fuera de Laureles también merecía espacio y atención, no solo la suya.
 

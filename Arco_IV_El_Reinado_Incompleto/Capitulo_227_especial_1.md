@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco IV — El Reinado Incompleto
-### Capítulo 227 — Especial 1: La fuga de Pinot (23 de julio de 2023)
+### Capítulo 227 — Especial 1: La fuga de Pinot (22 de julio de 2023)
 
 ---
 
@@ -28,13 +28,13 @@ Santi, que en cualquier otro año hubiera dejado correr una etapa sin importanci
 
 Los tres atacaron juntos en el Platzerwasel, a cuarenta kilómetros de la meta, dejando atrás al resto del pelotón principal en cuestión de minutos, mientras Pinot, todavía en cabeza de la carrera con el resto de su fuga ya disuelta, llevaba una ventaja que en ese momento superaba los tres minutos.
 
-— Esto no estaba en ningún plan —dijo Rusconi por radio, con una mezcla de sorpresa y preocupación—. Si los tres gastan esto sin necesidad, el riesgo es innecesario a dos días de París.
+— Esto no estaba en ningún plan —dijo Rusconi por radio, con una mezcla de sorpresa y preocupación—. Si los tres gastan esto sin necesidad, el riesgo es innecesario a un día de París.
 
 — Lo sé —dijo Santi—. Pero quiero esta etapa. Vamos a tener cuidado, pero quiero intentarlo.
 
 Ferretti, después de un silencio breve, decidió no discutir la decisión.
 
-— Adelante, entonces —dijo—. Pero con cabeza. Si la diferencia no baja, no vale la pena un riesgo mayor a dos días del final.
+— Adelante, entonces —dijo—. Pero con cabeza. Si la diferencia no baja, no vale la pena un riesgo mayor a un día del final.
 
 ---
 
@@ -60,7 +60,7 @@ Vingegaard, el más fresco de los tres por haber repartido mejor su esfuerzo en 
 
 ---
 
-Pinot cruzó la meta de Le Markstein Fellering con los brazos en alto, las lágrimas mezclándose con el sudor de la cara, mirando hacia atrás una última vez antes de cruzar la línea sin ver a nadie lo suficientemente cerca como para arrebatarle lo que acababa de conseguir. Treinta segundos exactos sobre Vingegaard, que cruzó primero del trío perseguidor, con Pogačar a dos segundos y Santi a cuatro, los tres completamente vaciados después de un esfuerzo que ninguno de ellos había planeado al despertar esa mañana.
+Pinot cruzó la meta de Le Markstein Fellering con los brazos en alto, las lágrimas mezclándose con el sudor de la cara, mirando hacia atrás una última vez antes de cruzar la línea sin ver a nadie lo suficientemente cerca como para arrebatarle lo que acababa de conseguir. Treinta segundos exactos sobre el trío perseguidor, que entró en bloque, Vingegaard, Pogačar y Santi con el mismo tiempo, los tres completamente vaciados después de un esfuerzo que ninguno de ellos había planeado al despertar esa mañana.
 
 El público, que había esperado ese momento durante años sin atreverse a creer del todo que llegaría, explotó en una celebración que se sintió, según describieron varios periodistas presentes, "más grande que cualquier celebración de clasificación general de los últimos diez años de Tour de Francia en suelo francés" —y que se volvió todavía más intensa al saber, por los tiempos oficiales, que los tres mejores corredores del mundo habían dado absolutamente todo lo que tenían, sin lograr alcanzarlo.
 
@@ -100,6 +100,6 @@ Santi lo pensó un momento, todavía con el cuerpo dolido del esfuerzo.
 
 Esa noche, antes de dormir, Santi escribió, en un cuaderno aparte que llevaba desde hacía años para anotaciones personales que no tenían que ver con datos ni con potencia, una sola frase:
 
-*23 de julio de 2023. Vosgos. Pinot ganó su última etapa de Tour, en su tierra, con Pogačar, Vingegaard y yo persiguiéndolo sin descanso durante los últimos cuarenta kilómetros, y sin poder recortarle ni un segundo de los treinta que nos separaban al final. No fue mi victoria, pero la voy a recordar como una de las mejores carreras que corrí en mi vida, aunque la perdiera.*
+*22 de julio de 2023. Vosgos. Pinot ganó su última etapa de Tour, en su tierra, con Pogačar, Vingegaard y yo persiguiéndolo sin descanso durante los últimos cuarenta kilómetros, y sin poder recortarle ni un segundo de los treinta que nos separaban al final. No fue mi victoria, pero la voy a recordar como una de las mejores carreras que corrí en mi vida, aunque la perdiera.*
 
 ---

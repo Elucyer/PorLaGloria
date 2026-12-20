@@ -8,7 +8,7 @@
 
 ---
 
-El campo base de altura en Sierra Nevada, el mismo que Santi conocía desde 2021, recibió ese febrero una estructura de entrenamiento completamente distinta a la de cualquier año anterior: en lugar de un solo bloque de preparación apuntando a un único objetivo, Rusconi había diseñado lo que llamaba, en sus propias notas técnicas, "el plan de los dos picos" —una curva de forma que debía alcanzar su punto máximo dos veces en el mismo año, separadas por apenas nueve semanas entre el final del Giro y el inicio del Tour.
+El campo base de altura en Sierra Nevada, el mismo que Santi conocía desde 2020, recibió ese febrero una estructura de entrenamiento completamente distinta a la de cualquier año anterior: en lugar de un solo bloque de preparación apuntando a un único objetivo, Rusconi había diseñado lo que llamaba, en sus propias notas técnicas, "el plan de los dos picos" —una curva de forma que debía alcanzar su punto máximo dos veces en el mismo año, separadas por apenas cinco semanas entre el final del Giro y el inicio del Tour.
 
 — Esto es matemáticamente más complicado que cualquier cosa que hicimos en 2023 —le explicó Rusconi, mostrándole en una pantalla la curva de carga proyectada—. El año pasado construimos una sola montaña de forma, con un solo pico en julio. Este año necesitamos dos picos, con un valle de recuperación en medio que tiene que ser exactamente del tamaño correcto: ni tan corto que llegues a Francia agotado, ni tan largo que pierdas la forma que construiste para el Giro.
 

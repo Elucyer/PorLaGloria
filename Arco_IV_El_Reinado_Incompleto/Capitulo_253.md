@@ -24,9 +24,9 @@ La espera, en una sala adyacente reservada para la familia gracias a la gestión
 
 Ferretti y Rusconi llegaron al hospital poco después, habiendo dejado al resto del equipo a cargo de Luca Arnheim y los otros corredores para la conferencia de prensa obligatoria de fin de etapa. Arroyave, que se había negado a abandonar el lugar de la caída hasta ver despegar el helicóptero, llegó al hospital por su propia cuenta más de una hora después, todavía con el maillot del equipo puesto y restos de tierra del terraplén en las piernas, sin que nadie del staff hubiera logrado convencerlo de cambiarse antes.
 
-— No tenías que venir hasta acá —le dijo Hernando, encontrándolo de pie en el pasillo, sin saber bien quién era ese corredor colombiano que conocía de nombre desde hacía años, pero que nunca había visto de cerca.
+— No tenías que venir hasta acá —le dijo Hernando, encontrándolo de pie en el pasillo y reconociéndolo con un segundo de retraso: el muchacho del Porvenir, el compañero de equipo de Santi ese año, a quien nunca había tenido tan cerca.
 
-— Tenía que venir —dijo Arroyave, simplemente—. Lo vi caer. Necesitaba saber que estaba consciente, con mis propios ojos, no por un comunicado.
+— Tenía que venir —dijo Arroyave, simplemente—. Llegué a la curva cuando todavía estaba en el suelo. Necesitaba saber que estaba consciente, con mis propios ojos, no por un comunicado.
 
 Hernando lo miró un momento más, reconociendo algo en la forma en que lo había dicho, antes de extenderle la mano.
 
@@ -44,7 +44,7 @@ Rusconi, con el rostro pálido por una preocupación que pocas veces mostraba en
 
 ---
 
-El médico jefe del equipo de trauma, un especialista en columna que había sido convocado específicamente para revisar las imágenes, finalmente salió a hablar con la familia pasada la medianoche, con una carpeta de resultados y una expresión que no prometía buenas ni malas noticias de antemano.
+El médico jefe del equipo de trauma, un especialista en columna que había sido convocado específicamente para revisar las imágenes, finalmente salió a hablar con la familia ya entrada la noche, con una carpeta de resultados y una expresión que no prometía buenas ni malas noticias de antemano.
 
 — La clavícula y las costillas son fracturas claras, que van a requerir cirugía pero que, en circunstancias normales, se recuperan en ocho a doce semanas —dijo el médico, hablando despacio para que Mariana pudiera traducir cada frase a Hernando y Carmen—. El problema más serio es la columna. Hay una fractura por compresión en la séptima vértebra torácica.
 
@@ -58,7 +58,7 @@ El médico jefe del equipo de trauma, un especialista en columna que había sido
 
 — ¿Y la clavícula? —preguntó Hernando.
 
-— Esa sí va a necesitar cirugía, probablemente mañana mismo —dijo el médico—. Es el procedimiento menos preocupante de los dos, comparativamente. Pero no podemos operarla hasta confirmar que la columna está completamente estable para el traslado al quirófano.
+— Esa sí va a necesitar cirugía, probablemente en los próximos días —dijo el médico—. Es el procedimiento menos preocupante de los dos, comparativamente. Pero no podemos operarla hasta confirmar que la columna está completamente estable para el traslado al quirófano.
 
 ---
 

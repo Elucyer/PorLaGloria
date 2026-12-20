@@ -52,7 +52,7 @@ Julián, repasando el cuaderno de notas que había preparado para el episodio, c
 
 — ¿Por qué crees que te afectó menos?
 
-— Porque ya había decidido, desde enero, que ese año iba a medir el éxito de una forma distinta —dijo Santi—. No carrera por carrera. El año completo, mirado en conjunto. Una sola derrota mecánica, en medio de ocho victorias, no rompía esa narrativa.
+— Porque ya había decidido, desde enero, que ese año iba a medir el éxito de una forma distinta —dijo Santi—. No carrera por carrera. El año completo, mirado en conjunto. Una sola derrota mecánica, en medio de seis victorias, no rompía esa narrativa.
 
 ---
 
@@ -78,7 +78,7 @@ Santi sonrió, recordando ese día con un afecto particular.
 
 — Esa etapa, sin discusión, fue mi favorita de todo el Tour —dijo—. No por el resultado. Por lo que representó. Tres rivales que se destrozaban entre ellos durante tres semanas, de repente corriendo juntos, contra un cuarto corredor, sin ningún cálculo de clasificación general de por medio.
 
-— ¿Por qué decidieron perseguirlo, si la general ya estaba prácticamente decidida?
+— ¿Por qué decidieron perseguirlo, con apenas cuatro segundos de margen en la general?
 
 — Porque queríamos ganar algo más que el Tour —dijo Santi—. Queríamos ganar esa etapa específica, por la razón más pura que existe en este deporte: porque la carretera estaba ahí, y un rival nuestro estaba escapándose con algo que admirábamos. Pinot se merecía esa victoria más que cualquiera de los tres, y verlo conseguirla, incluso persiguiéndolo sin éxito, fue uno de los momentos más hermosos que vi en una bicicleta en toda mi carrera.
 

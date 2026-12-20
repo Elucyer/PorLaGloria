@@ -40,7 +40,7 @@ En la Piazza del Campo, con la plaza en forma de abanico llena de gente y las ba
 
 Van Aert, todavía con las manos en las rodillas, recuperando el aliento a unos metros de distancia, se acercó cuando terminó la entrevista.
 
-— El año pasado en el Cauberg te ganaba en un sprint corto —dijo, en inglés, con una media sonrisa que mezclaba respeto y frustración deportiva—. Hoy ni siquiera pude intentarlo. ¿Qué cambió?
+— Hace dos años en el Cauberg te gané en un sprint corto —dijo, en inglés, con una media sonrisa que mezclaba respeto y frustración deportiva—. Hoy ni siquiera pude intentarlo. ¿Qué cambió?
 
 — El invierno cambió —dijo Santi, sin entrar en detalles—. Trabajamos mucho la posición y la potencia específica.
 
@@ -48,7 +48,7 @@ Van Aert, todavía con las manos en las rodillas, recuperando el aliento a unos 
 
 — Ahí nos vemos —dijo Santi, dándole la mano.
 
-— ¿Y el plan de este año? Se sabe que solo va a correr el Tour como Grand Tour.
+— ¿Y el plan de este año? —preguntó un periodista de la televisión belga, que había esperado a que Van Aert se alejara—. Se sabe que solo va a correr el Tour como Grand Tour.
 
 — Es correcto —dijo Santi—. Este año decidimos un solo objetivo. Todo lo demás, incluyendo hoy, es parte de la preparación.
 

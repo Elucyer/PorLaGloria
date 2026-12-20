@@ -36,7 +36,7 @@ Santi se quedó callado un momento largo, algo poco habitual en cualquier episod
 
 — ¿Cuánto tiempo estuviste así, solo, antes de que ella llegara? —preguntó Julián.
 
-— No sé exactamente —dijo Santi—. Quizás una hora, quizás más. El tiempo, esa noche, no se sentía como se siente normalmente. Solo sé que cuando ella entró a la sala, yo seguía en el mismo sillón, en la misma posición, con la pantalla todavía encendida mostrando highlights de la presentación de equipos.
+— No sé exactamente —dijo Santi—. Ella había salido un momento por agua, nada más. El tiempo, esa noche, no se sentía como se siente normalmente. Solo sé que cuando ella entró a la sala, yo seguía en el mismo sillón, en la misma posición, con la pantalla todavía encendida mostrando highlights de la presentación de equipos.
 
 — ¿Qué notó ella, al verte así?
 
@@ -58,13 +58,13 @@ Santi se quedó callado un momento largo, algo poco habitual en cualquier episod
 
 ---
 
-— Llamaste a tu papá esa misma noche, ¿no? —preguntó Julián, que ya conocía parte de la historia por conversaciones privadas con Hernando.
+— Fuiste a buscar a tu papá esa misma noche, ¿no? —preguntó Julián, que ya conocía parte de la historia por conversaciones privadas con Hernando.
 
 — A la una de la madrugada —confirmó Santi—. Algo que nunca hacía. Le conté todo, sin filtrar nada, incluyendo la parte más oscura: el miedo a que el año entero de fisioterapia, de paciencia, de pequeñas victorias, no hubiera servido para nada.
 
 — ¿Qué te dijo él?
 
-— Me contó que él tuvo la misma duda durante la quimioterapia —dijo Santi—. Que pensó que nunca iba a volver a subir una bicicleta en serio. Y que no volvió exactamente igual, pero encontró algo distinto que también valió la pena. Le pregunté cómo sabía que había valido la pena, y me dijo: "porque estoy acá, hablando con vos a la una de la mañana, sabiendo que el año que viene, o el que sigue, vas a estar ahí otra vez, de una forma que todavía no podemos imaginar del todo."
+— Me dijo algo que nunca me había dicho —dijo Santi—. Que esa noche, viendo el Tour empezar sin mí, una parte de él había sentido alivio. De no tener que verme otra vez en una bajada mojada, desde una pantalla, sin poder hacer nada. Y que si yo le contaba lo que de verdad sentía, él me debía lo mismo, sin pulirlo.
 
 ---
 
@@ -80,9 +80,9 @@ Santi tardó en responder, sopesando cuánto quería revelar de esa parte espec�
 
 ---
 
-— Hablemos de algo que mencionaste de pasada en una conversación privada, y que quiero que cuentes acá, si estás dispuesto —dijo Julián—. La sesión con el psicólogo deportivo, el ejercicio de describir el accidente.
+— Hablemos de algo que pasó después de esta grabación, y que agregamos ahora, antes de publicar, si estás dispuesto —dijo Julián, en un fragmento grabado en noviembre—. La sesión con el psicólogo deportivo, el ejercicio de describir el accidente.
 
-— Eso vino después, en julio, no esa misma noche —aclaró Santi—. Pero está conectado. El psicólogo me propuso describir, en detalle, el momento exacto de la caída. No para revivir el trauma sin propósito, sino para procesarlo de forma consciente.
+— Fue a mediados de julio, un par de semanas después de esa noche —aclaró Santi—. Pero está conectado. El psicólogo me propuso describir, en detalle, el momento exacto de la caída. No para revivir el trauma sin propósito, sino para procesarlo de forma consciente.
 
 — ¿Cómo fue eso?
 

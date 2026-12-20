@@ -10,7 +10,7 @@
 
 La Itzulia, para Santi, ya tenía la forma de una carrera conocida: el año anterior la había ganado por primera vez, y el recorrido —corto, durísimo, con los muros vascos repitiéndose etapa tras etapa, cada uno con nombre propio y una pendiente que castigaba sin tregua— era exactamente el tipo de terreno donde la diferencia entre los mejores del mundo se medía en metros, no en minutos.
 
-Llegó a Eibar, sede de la salida, con el equipo completo ya instalado desde dos días antes, y con un detalle nuevo en la rutina: por primera vez en el calendario del año, Koen y su equipo de mecánicos hicieron la revisión completa de cables internos que habían implementado después del incidente de la Flèche del año anterior —no, pensó Santi mientras observaba el proceso desde un rincón del camión taller, después del incidente que todavía no había ocurrido, porque ese año estaba todavía por delante, en abril, esperándolo sin que él lo supiera.
+Llegó a Eibar, sede de la salida, con el equipo completo ya instalado desde dos días antes, y con la rutina de siempre en el camión taller: Koen y sus mecánicos revisando las bicicletas una por una, en un silencio de taller que Santi observó un rato desde un rincón, sin darle más importancia que la de cualquier otra mañana de carrera.
 
 — Todo revisado, cero anomalías —le dijo Koen, cerrando la tapa del cuadro de la bicicleta de carretera—. Para esta semana, al menos.
 
@@ -30,7 +30,7 @@ Luca asintió, sin decir nada más, concentrado en la cena, pero Santi notó, de
 
 La etapa reina, la quinta, terminaba en el alto de Karabieta tras dos pasadas por el Alto de Vivero, un circuito final que el pelotón conocía de memoria por haber decidido la carrera en años anteriores. Pogačar no estaba en la carrera ese año —el calendario del esloveno apuntaba a otro lado, probablemente reservando piernas para las Ardenas— pero Roglič sí, y la batalla entre los dos en el Karabieta fue, según los comentaristas que narraban desde la moto de televisión, de las más duras de la primavera europea.
 
-El Karabieta tenía 2,8 kilómetros al nueve coma cinco por ciento de media, con un tramo final de cuatrocientos metros que superaba el dieciséis. Santi atacó a tres kilómetros de la cima, en un punto que ningún rival esperaba, justo después de una curva cerrada donde la pendiente cambiaba de ángulo de forma casi imperceptible para quien no conociera el puerto al detalle.
+El Karabieta tenía 2,8 kilómetros al nueve coma cinco por ciento de media, con un tramo final de cuatrocientos metros que superaba el dieciséis. Santi atacó a kilómetro y medio de la cima, en un punto que ningún rival esperaba, justo después de una curva cerrada donde la pendiente cambiaba de ángulo de forma casi imperceptible para quien no conociera el puerto al detalle.
 
 Roglič respondió de inmediato, con la fuerza característica del esloveno, manteniéndose dieciocho segundos detrás durante casi dos kilómetros, antes de ceder en el último tramo, cuando la pendiente volvió a superar el quince por ciento y el cuerpo, simplemente, dejó de responder al esfuerzo de seguir el ritmo.
 
@@ -76,7 +76,7 @@ Esa noche, llamó a Hernando desde el hotel en Eibar, con la lluvia todavía cay
 
 — ¿Cómo va San José? —preguntó Santi, cambiando de tema, aprovechando el momento de calma para preguntar por algo que no fuera bicicleta.
 
-— Bien. El gimnasio sigue lleno todos los días. Restrepo me contó que llegó otro niño nuevo esta semana, el hijo de uno de los muchachos que jugaba fútbol contigo de chico.
+— Bien. El gimnasio sigue lleno todos los días. Restrepo me contó que llegó otro niño nuevo esta semana, el hermanito de uno de los muchachos que jugaba fútbol contigo de chico.
 
 — ¿En serio? ¿Cuál?
 

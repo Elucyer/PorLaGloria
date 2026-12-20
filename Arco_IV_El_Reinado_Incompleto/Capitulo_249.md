@@ -85,7 +85,7 @@ Santi escuchó esa recomendación sin ninguna premonición especial, simplemente
 
 Koen, presente en la misma reunión, aprovechó la pausa para recordar un detalle logístico que llevaba días coordinando.
 
-— Hernando, Carmen y Mariana llegan en cuatro días, ¿verdad? —preguntó Koen, dirigiéndose a Santi—. Quiero confirmar con el equipo de seguridad el acceso a la cima del Tourmalet antes de que lleguen, para que todo esté listo cuando arriben.
+— Hernando, Carmen y Mariana llegan en nueve días, ¿verdad? —preguntó Koen, dirigiéndose a Santi—. Quiero confirmar con el equipo de seguridad el acceso a la subida del Tourmalet antes de que lleguen, para que todo esté listo cuando arriben.
 
 — Sí, en cuatro días —confirmó Santi—. Gracias por encargarte de eso, Koen. Quiero que todo salga bien para ellos.
 
@@ -111,9 +111,9 @@ Hernando se quedó callado un momento, sopesando esa información con un peso qu
 
 — Lo voy a tener presente —dijo Santi—. Ese puerto siempre exige respeto, lo sé bien desde el año pasado, sobre todo en la bajada, donde el viento puede cambiar todo en pocos minutos.
 
-— ¿Ya está todo listo para cuando lleguen? —preguntó Hernando, cambiando de tema hacia algo menos pesado.
+— ¿Ya está todo listo para cuando lleguemos? —preguntó Hernando, cambiando de tema hacia algo menos pesado.
 
-— Koen ya coordinó el acceso a la cima del Tourmalet —dijo Santi—. Van a estar ahí, viendo todo de cerca, cuatro días antes de que la etapa empiece, así que tienen tiempo de aclimatarse a la altura también.
+— Koen ya coordinó el acceso a la subida del Tourmalet —dijo Santi—. Van a estar ahí, viendo todo de cerca. Llegan la víspera, así que lo único que les va a tocar es madrugar.
 
 — Tu madre ya empezó a empacar —dijo Hernando, riendo—. Como si fuéramos a quedarnos un mes entero.
 
@@ -129,10 +129,10 @@ Antes de colgar, Santi revisó un mensaje de Mariana, enviado un par de horas an
 
 *Santi: Eso me lo enseñó mi papá, en realidad. Pero tenés razón. Faltan diez días.*
 
-*Mariana: Cuatro días para que lleguemos nosotros. Voy a estar contando esos también.*
+*Mariana: Nueve días para que lleguemos nosotros. Voy a estar contando esos también.*
 
 *Santi: Yo también. Más de lo que te imaginás.*
 
-Guardó el teléfono y apagó la luz, pero el sueño tardó en llegar. Se quedó repitiendo, casi en voz baja, la frase de metros y no de días que Hernando le había enseñado quince años atrás en una ladera de Antioquia, con la bicicleta vieja que todavía guardaban en el garaje de San José de la Montaña. Contó los cuatro días que faltaban para tener a su familia cerca de la cima del Tourmalet, viéndolo pasar en persona por primera vez en toda su carrera, y solo cuando terminó de ordenar esa cuenta en la cabeza se dejó finalmente vencer por el cansancio de la etapa.
+Guardó el teléfono y apagó la luz, pero el sueño tardó en llegar. Se quedó repitiendo, casi en voz baja, la frase de metros y no de días que Hernando le había enseñado quince años atrás en una ladera de Antioquia, con la bicicleta vieja que todavía guardaban en el garaje de la casa. Contó los nueve días que faltaban para tener a su familia en la subida del Tourmalet, viéndolo pasar en persona por primera vez en toda su carrera, y solo cuando terminó de ordenar esa cuenta en la cabeza se dejó finalmente vencer por el cansancio de la etapa.
 
 ---

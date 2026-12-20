@@ -56,7 +56,7 @@ Vingegaard, en la rueda de prensa final del Dauphiné, fue directo cuando le pre
 
 ---
 
-Santi ganó la general del Dauphiné por cuarenta y ocho segundos sobre Vingegaard —su séptima victoria del año en ocho carreras, con la Flèche como única sombra en un calendario que, hasta ese momento, había sido casi perfecto.
+Santi ganó la general del Dauphiné por cuarenta y ocho segundos sobre Vingegaard —su quinta victoria del año en seis carreras, con la Flèche como única sombra en un calendario que, hasta ese momento, había sido casi perfecto.
 
 Esa noche, llamó a Hernando desde el hotel, con la ventana abierta hacia los viñedos del Beaujolais que se extendían en hileras ordenadas hasta donde alcanzaba la vista.
 
@@ -74,7 +74,7 @@ Hernando se quedó callado un momento, procesando el dato con la misma atención
 
 Hernando anotó en el cuaderno, con una letra que esa noche temblaba un poco más de la emoción contenida, algo que Santi notó incluso a través del teléfono por el ritmo distinto del bolígrafo sobre el papel.
 
-*Dauphiné. Primero. Crono: +31" sobre Vingegaard. Faltan 33 días para el Tour.*
+*Dauphiné. Primero. Crono: +31" sobre Vingegaard. Faltan 20 días para el Tour.*
 
 — ¿Cómo está la cabeza, además de las piernas? —preguntó Hernando, después de terminar de escribir.
 
@@ -82,7 +82,7 @@ Hernando anotó en el cuaderno, con una letra que esa noche temblaba un poco má
 
 — Eso es buena señal.
 
-— Eso espero —dijo Santi—. Faltan treinta y tres días. Y después de eso, vamos a saber, de una vez, si todo este invierno valió la pena.
+— Eso espero —dijo Santi—. Faltan veinte días. Y después de eso, vamos a saber, de una vez, si todo este invierno valió la pena.
 
 Antes de colgar, Hernando le preguntó por algo que llevaba un par de semanas sin mencionar.
 
@@ -94,8 +94,8 @@ Antes de colgar, Hernando le preguntó por algo que llevaba un par de semanas si
 
 — Ya me acostumbré, creo —dijo Santi—. Es raro, pero funciona así, sin que ninguno de los dos lo empuje hacia algo más por ahora.
 
-— Bueno —dijo Hernando, sin insistir más en el tema—. Cada cosa a su tiempo. Ahora descansá, que mañana hay que viajar hacia el inicio del Tour, y ese viaje sí que no admite distracciones.
+— Bueno —dijo Hernando, sin insistir más en el tema—. Cada cosa a su tiempo. Ahora descansá, que mañana hay que viajar a Medellín, y ese viaje sí que no admite distracciones.
 
-— Buenas noches —dijo Santi, colgando finalmente, y quedándose un momento más con la vista perdida en las hileras de viñedos que se extendían bajo la luna del Beaujolais, pensando que en poco más de un mes iba a saber, finalmente, si todo lo construido desde enero alcanzaba para lo que realmente importaba.
+— Buenas noches —dijo Santi, colgando finalmente, y quedándose un momento más con la vista perdida en las hileras de viñedos que se extendían bajo la luna del Beaujolais, pensando que en apenas tres semanas iba a saber, finalmente, si todo lo construido desde enero alcanzaba para lo que realmente importaba.
 
 ---

@@ -34,7 +34,7 @@ En la cabina de France Télévisions, Laurent y Philippe repasaban las imágenes
 *(Quince corredores en el suelo, Philippe. Una botella de agua, nada más. Es una locura cómo este deporte puede cambiar en un segundo.)*
 
 — Heureusement, aucun des trois favoris n'était impliqué. Reyes était à gauche du peloton, loin de la chute.
-*(Por suerte, ninguno de los tres favoritos estuvo involucrado. Reyes estaba a la izquierda del pelotón, lejos de la caída.)*
+*(Por suerte, ninguno de los tres favoritos estuvo involucrado. Reyes estaba a la derecha del pelotón, lejos de la caída.)*
 
 — C'est aussi une question de position dans le peloton, pas seulement de chance. Son équipe le protège très bien cette année.
 *(También es una cuestión de posición en el pelotón, no solo de suerte. Su equipo lo protege muy bien este año.)*
@@ -62,7 +62,7 @@ Rusconi, revisando los datos acumulados de la primera semana completa, mostró u
 
 — La mejor clase de ventaja que se puede tener —dijo Rusconi—. La que el rival no puede medir, solo sentir cuando ya es demasiado tarde para hacer algo al respecto.
 
-En el autobús, esa misma noche, Evenepoel, que corría ese Tour con opciones limitadas pero con el carácter directo que lo caracterizaba, se cruzó con Santi en el pasillo del hotel y aprovechó el encuentro casual para hacerle una pregunta que llevaba días queriendo hacer.
+En el hotel, esa misma noche, Evenepoel, que corría ese Tour con opciones limitadas pero con el carácter directo que lo caracterizaba, se cruzó con Santi en el pasillo del hotel y aprovechó el encuentro casual para hacerle una pregunta que llevaba días queriendo hacer.
 
 — Dis-moi une chose, Santi. Comment fait-on pour rester aussi calme, jour après jour, sans jamais montrer de fatigue à la caméra?
 *(Decime una cosa, Santi. ¿Cómo se hace para estar tan tranquilo, día tras día, sin nunca mostrar cansancio frente a la cámara?)*
@@ -78,7 +78,7 @@ En el autobús, esa misma noche, Evenepoel, que corría ese Tour con opciones li
 
 ---
 
-El día de descanso, programado después de la octava etapa, le dio al equipo una pausa breve en un hotel de las afueras de Limoges, con la ciudad francesa todavía despertando del calor de julio cuando el equipo salió a hacer el entrenamiento de mantenimiento habitual de esos días, normalmente más corto y suave que cualquier sesión de competencia.
+El día de descanso, programado después de la novena etapa, le dio al equipo una pausa breve en un hotel de las afueras de Limoges, con la ciudad francesa todavía despertando del calor de julio cuando el equipo salió a hacer el entrenamiento de mantenimiento habitual de esos días, normalmente más corto y suave que cualquier sesión de competencia.
 
 — ¿Cómo te sentís a esta altura del Tour? —le preguntó Rusconi, durante el entrenamiento de recuperación, los dos pedaleando a un ritmo suave por una carretera secundaria flanqueada de campos de girasoles.
 

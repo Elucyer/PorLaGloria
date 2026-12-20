@@ -38,7 +38,7 @@ En la cabina belga de la RTBF, instalada junto a la Roche aux Faucons, los comen
 *(¡Mirá eso, Vincent! ¡Pogačar ataca como si nunca hubiera conocido el cansancio de toda la temporada!)*
 
 — Et Reyes qui ne peut pas répondre, pour la première fois depuis des mois. C'est un signal important, à onze jours du Giro.
-*(Y Reyes que no puede responder, por primera vez en meses. Es una señal importante, a once días del Giro.)*
+*(Y Reyes que no puede responder, por primera vez en meses. Es una señal importante, a trece días del Giro.)*
 
 — Dix-huit secondes ici, ça peut sembler peu. Mais psychologiquement, c'est énorme, avant un mois de mai pareil.
 *(Dieciocho segundos acá pueden parecer poco. Pero psicológicamente, es enorme, antes de un mes de mayo así.)*
@@ -75,7 +75,7 @@ Pogačar, en la zona de meta de Lieja, se había acercado a Santi antes de que a
 *(Pensé mucho en 2023 este invierno. En lo que hice mal, en lo que tengo que cambiar. Quizás eso ya empieza a notarse.)*
 
 — Ça se voit, oui —dijo Santi, con honestidad—. On a un mois pour préparer la réponse.
-*(Se nota, sí. Tenemos un mes para preparar la respuesta.)*
+*(Se nota, sí. Tenemos dos semanas para preparar la respuesta.)*
 
 ---
 
@@ -95,7 +95,7 @@ Santi lo pensó un momento, mirando por la ventana del hotel hacia las calles h�
 
 Hernando anotó en el cuaderno, esa noche, con una letra que reflejaba la seriedad del momento:
 
-*Primavera 2024: Strade (1.º), Tirreno (1.º), Lieja (2.º, -18" ante Pogačar). El rival viene en su mejor nivel histórico. El Giro empieza en once días.*
+*Primavera 2024: Strade (1.º), Tirreno (1.º), Lieja (2.º, -18" ante Pogačar). El rival viene en su mejor nivel histórico. El Giro empieza en trece días.*
 
 ---
 
@@ -107,7 +107,7 @@ Mariana, que había seguido la Lieja desde Bogotá con la misma atención que le
 
 *Mariana: ¿Eso te preocupa para el Giro?*
 
-*Santi: Un poco. Pero once días para descubrirlo no es tanto tiempo de preocuparse.*
+*Santi: Un poco. Pero trece días para descubrirlo no es tanto tiempo de preocuparse.*
 
 *Mariana: Once días. Voy a estar contando, entonces, junto con vos.*
 

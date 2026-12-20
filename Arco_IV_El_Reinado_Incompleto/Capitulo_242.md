@@ -4,7 +4,7 @@
 
 ---
 
-*Dolomitas, Italia. 19-24 de mayo de dos mil veinticuatro. Giro de Italia, Etapas 15-19.*
+*Dolomitas, Italia. 19-24 de mayo de dos mil veinticuatro. Giro de Italia, Etapas 15-18.*
 
 ---
 
@@ -37,7 +37,7 @@ Los dos llegaron juntos a la meta del Passo Fedaia, sin que ninguno lograra una 
 
 Rusconi, sin embargo, agregó una nota de cautela que reflejaba su conocimiento profundo de la fatiga acumulada.
 
-— Cada respuesta tiene un costo, aunque no se vea en el resultado de la etapa —dijo—. Estamos en la etapa dieciséis de veintiuna. Todavía faltan los puertos más altos, incluyendo el Monte Grappa en la etapa veinte. Si el desgaste acumulado de estas respuestas se nota justo ahí, podemos tener un problema.
+— Cada respuesta tiene un costo, aunque no se vea en el resultado de la etapa —dijo—. Estamos en la etapa dieciséis de veintiuna. Todavía faltan los puertos más altos, incluyendo el Monte Grappa en la etapa diecinueve. Si el desgaste acumulado de estas respuestas se nota justo ahí, podemos tener un problema.
 
 ---
 
@@ -82,7 +82,7 @@ Luca Arnheim, que había soportado buena parte del desgaste de las etapas alpina
 
 — Voy a llegar lo más lejos que el cuerpo me permita —dijo Luca, con la determinación silenciosa que lo caracterizaba—. No voy a fallarte en la etapa que más importa.
 
-Arroyave, sentado al otro extremo de la mesa, escuchaba la conversación sin haber sido todavía mencionado por su nombre, pero esperando su turno con la misma paciencia con la que había esperado, durante catorce años, una oportunidad real en el pelotón europeo.
+Arroyave, sentado al otro extremo de la mesa, escuchaba la conversación sin haber sido todavía mencionado por su nombre, pero esperando su turno con la misma paciencia con la que había esperado, durante siete años, una oportunidad real en el pelotón europeo.
 
 — Yo te lo dije por mensaje, hace meses —agregó Arroyave, dirigiéndose a Santi directamente—. Que contara conmigo. El Grappa es exactamente el tipo de día para el que hice las paces con esta idea.
 
@@ -132,6 +132,6 @@ Antes de apagar la luz, revisó un último mensaje de Mariana, que había seguid
 
 Guardó el teléfono y se quedó un rato boca arriba, sin apagar todavía la lámpara de la mesa de noche, repasando mentalmente las rampas del catorce por ciento como quien repasa una oración aprendida de memoria: la sensación de vacilación de esa tarde, el segundo perdido, la promesa de que el cuerpo respondiera cuando más lo necesitara.
 
-Pensó también en el comentario de Caruso sobre el viento del valle del Piave, un detalle que ningún archivo de Rusconi había mencionado todavía. Se preguntó cuántas otras pequeñas ventajas, invisibles para cualquier análisis de datos, seguían escondidas en la memoria de los corredores más veteranos del pelotón, esperando ser compartidas en el momento justo. Recién entonces apagó la luz, con el Grappa ya instalado en la cabeza como una cifra más que había que resolver al día siguiente.
+Pensó también en el comentario de Caruso sobre el viento del valle del Piave, un detalle que ningún archivo de Rusconi había mencionado todavía. Se preguntó cuántas otras pequeñas ventajas, invisibles para cualquier análisis de datos, seguían escondidas en la memoria de los corredores más veteranos del pelotón, esperando ser compartidas en el momento justo. Recién entonces apagó la luz, con el Grappa ya instalado en la cabeza como una cifra más que había que resolver después del descanso.
 
 ---

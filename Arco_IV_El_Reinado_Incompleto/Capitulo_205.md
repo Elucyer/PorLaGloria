@@ -16,7 +16,7 @@ La reunión se hizo en la sede del equipo en Girona, en la misma sala de la mesa
 
 — Me quedé corto porque el mercado de equipos top creció más rápido de lo que proyecté entonces —dijo Patiño, sin disimular la satisfacción—. Y porque ganaste un Giro más desde esa reunión. Los números siguen al palmarés, no al revés.
 
-— El presupuesto general del equipo también sube, para que tengas el contexto completo —agregó el representante legal—. MercadoLibre-FCV pasa de treinta y dos a treinta y ocho millones de euros anuales. El crecimiento no es solo tu salario: es la estructura completa, mecánicos, segundo equipo de desarrollo, el centro médico nuevo en Girona que Koen lleva pidiendo dos años.
+— El presupuesto general del equipo también sube, para que tengas el contexto completo —agregó el representante legal—. MercadoLibre-FCV pasa de treinta y dos a treinta y ocho millones de euros anuales. El crecimiento no es solo tu salario: es la estructura completa, mecánicos, segundo equipo de desarrollo, el centro médico nuevo en Girona que Rusconi lleva pidiendo dos años.
 
 — La cláusula vieja tenía el problema que ya discutimos en diciembre —dijo Ferretti—. Cubría Grand Tour, Monumento, Mundial, Juegos Olímpicos y etapas de Grand Tour. Dejaba afuera carreras como Sanremo, Itzulia o la Flèche, que terminaron pesando en la temporada pasada sin que el contrato las reconociera.
 
@@ -72,7 +72,7 @@ Ferretti fue el primero en hablar.
 
 — Y los contratos viejos, ¿también se mueven? —preguntó Santi—. Claro, IWC, Bancolombia, Garmin, Alto Performance. Llevan dos o tres años con los mismos números.
 
-— Ya está todo conversado, solo falta firmar —dijo Duarte—. Con bicampeón del Tour y tricampeón del Giro en la mesa, ninguno de los cinco dudó. Claro sube su pago anual en un veinte por ciento. IWC activa una cláusula nueva de bono por Grand Tour que antes no tenía. Bancolombia y Garmin suben proporcional al resto del mercado. Alto Performance amplía la línea de regalías, ahora que el volumen de ventas justifica el riesgo. Nada espectacular en ningún caso individual, pero sumado, es un salto real respecto a lo que firmamos hace tres años.
+— Ya está todo conversado, solo falta firmar —dijo Duarte—. Con campeón del Tour y tricampeón del Giro en la mesa, ninguno de los cinco dudó. Claro sube su pago anual en un veinte por ciento. IWC activa una cláusula nueva de bono por Grand Tour que antes no tenía. Bancolombia y Garmin suben proporcional al resto del mercado. Alto Performance amplía la línea de regalías, ahora que el volumen de ventas justifica el riesgo. Nada espectacular en ningún caso individual, pero sumado, es un salto real respecto a lo que firmamos hace tres años.
 
 — Buen trabajo —dijo Santi—. Entre esto y el contrato del equipo, este marzo terminó siendo más ocupado en papeleo que en bicicleta.
 

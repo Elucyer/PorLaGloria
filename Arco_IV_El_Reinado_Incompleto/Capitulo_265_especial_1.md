@@ -72,7 +72,7 @@ Mariana, escuchando desde el sofá, no pudo evitar intervenir.
 
 — Vamos al Tour de 2023 —dijo Julián—. La victoria más completa de tu carrera. ¿Qué no contaste de esos veintiún días?
 
-— No conté que tuve un ataque de pánico, en la habitación del hotel de Gérardmer —dijo Santi, generando otro silencio inmediato en la sala—. Nunca lo hice público. Fue la noche que recuperé el liderato en el Petit Ballon, después de haber perdido cincuenta y un segundos contra Vingegaard en Combloux apenas tres días antes. En lugar de sentir el alivio completo que esperaba, sentí un miedo enorme a perderlo todo otra vez, en una sola etapa, como ya había pasado una vez esa misma semana. Me costó respirar durante varios minutos, solo, sin llamar a nadie todavía.
+— No conté que tuve un ataque de pánico, en la habitación del hotel de Morzine —dijo Santi, generando otro silencio inmediato en la sala—. Nunca lo hice público. Fue la noche que recuperé el liderato en el Joux Plane, después de haber perdido cincuenta y un segundos contra Vingegaard en Combloux apenas tres días antes. En lugar de sentir el alivio completo que esperaba, sentí un miedo enorme a perderlo todo otra vez, en una sola etapa, como ya había pasado una vez esa misma semana. Me costó respirar durante varios minutos, solo, sin llamar a nadie todavía.
 
 — ¿Qué hiciste?
 
@@ -156,7 +156,7 @@ Mariana, desde el sofá, decidió intervenir, con una voz que reflejaba que esa 
 
 Hernando, escuchando el relato de Mariana, agregó su propia versión de esos minutos.
 
-— Yo no corrí, porque mis piernas ya no me dan para correr así —dijo Hernando, con una sonrisa triste—. Pero caminé lo más rápido que pude, con Carmen agarrada de mi brazo, las dos sintiendo que el corazón se nos salía del pecho. Lo único que pensaba, mientras caminaba, era en una frase que repetía sin parar en mi cabeza: "que esté consciente, que esté consciente, que esté consciente."
+— Yo no corrí, porque mis piernas ya no me dan para correr así —dijo Hernando, con una sonrisa triste—. Pero caminé lo más rápido que pude, con Carmen agarrada de mi brazo, los dos sintiendo que el corazón se nos salía del pecho. Lo único que pensaba, mientras caminaba, era en una frase que repetía sin parar en mi cabeza: "que esté consciente, que esté consciente, que esté consciente."
 
 — ¿Y cuándo supieron que estaba consciente? —preguntó Julián.
 
@@ -180,7 +180,7 @@ Mariana, escuchando esa confesión, no pudo contener las lágrimas.
 
 — ¿Cuándo dejó de estar ahí ese pensamiento? —preguntó Julián, con cuidado.
 
-— No tengo una fecha exacta —dijo Santi—. Fue gradual. Creo que la primera vez que sentí que ese pensamiento perdía fuerza fue cuando até mis propios zapatos solo, en marzo. Algo tan pequeño, tan insignificante para cualquiera de afuera, me hizo sentir, por primera vez desde el accidente, que la incertidumbre también podía traer pequeñas victorias reales, no solo dolor sin sentido.
+— No tengo una fecha exacta —dijo Santi—. Fue gradual. Creo que la primera vez que sentí que ese pensamiento perdía fuerza fue cuando até mis propios zapatos solo, en febrero. Algo tan pequeño, tan insignificante para cualquiera de afuera, me hizo sentir, por primera vez desde el accidente, que la incertidumbre también podía traer pequeñas victorias reales, no solo dolor sin sentido.
 
 ---
 
@@ -280,7 +280,7 @@ Julián también reprodujo un segundo mensaje, esta vez de Rodrigo Torres, graba
 
 — Quiero que hablemos de octubre —dijo Julián—. El regreso. Emilia, Tre Valli, el podio de Como. Ya lo cubrió toda la prensa del mundo. ¿Qué es lo que la prensa del mundo no vio?
 
-— La prensa no vio lo más importante de ese mes, y lo digo sin ninguna ironía —dijo Santi—. Tres compañeros míos corrieron su última carrera ese sábado. Clarke, Colombo y Rensen. Tenían el retiro decidido desde hacía dos años y se quedaron cuando me rompí la espalda, en silencio, para no colgar la bicicleta mientras yo estuviera en el suelo. Me lo vinieron a decir en julio, a Medellín, en un café de carretera en el alto de Las Palmas. Esa conversación, en una mesa plástica, con cuatro cafés, fue más importante para mi regreso que cualquier vatio que haya movido en el entrenamiento.
+— La prensa no vio lo más importante de ese mes, y lo digo sin ninguna ironía —dijo Santi—. Tres compañeros míos corrieron su última carrera ese sábado. Clarke, Colombo y Rensen. Tenían el retiro decidido desde hacía dos años y se quedaron cuando me rompí la espalda, en silencio, para no colgar la bicicleta mientras yo estuviera en el suelo. Me lo vinieron a decir en agosto, a Medellín, en un café de carretera en el alto de Las Palmas. Esa conversación, en una mesa plástica, con cuatro cafés, fue más importante para mi regreso que cualquier vatio que haya movido en el entrenamiento.
 
 — ¿Qué te dijeron?
 

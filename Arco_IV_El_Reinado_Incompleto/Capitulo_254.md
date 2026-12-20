@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco IV — El Reinado Incompleto
-### Capítulo 254 — París sin él (21-28 de julio de 2024)
+### Capítulo 254 — Niza sin él (21-28 de julio de 2024)
 
 ---
 
@@ -24,7 +24,7 @@ Vingegaard, en su propia rueda de prensa, expresó algo similar, con la honestid
 
 — Llevamos meses construyendo esta rivalidad de tres —dijo el danés—. Verla terminar así, con una caída en lugar de una pelea hasta el final, deja un sabor agridulce que ningún resultado puede borrar completamente.
 
-Las dos etapas restantes, hasta la llegada a París, transcurrieron con una intensidad menor a la esperada, como si el pelotón entero hubiera perdido parte del impulso competitivo después del accidente. La crono final, disputada en Niza esa edición en lugar de la tradicional contrarreloj parisina, confirmó matemáticamente lo que ya se sabía: Pogačar campeón del Tour de Francia 2024, con Vingegaard segundo y Carapaz completando el podio, en ausencia de Santi.
+Las dos etapas restantes, hasta la crono final, transcurrieron con una intensidad menor a la esperada, como si el pelotón entero hubiera perdido parte del impulso competitivo después del accidente. La crono final, disputada en Niza esa edición en lugar de la tradicional llegada a París, confirmó matemáticamente lo que ya se sabía: Pogačar campeón del Tour de Francia 2024, con Vingegaard segundo y Carapaz completando el podio, en ausencia de Santi.
 
 ---
 
@@ -57,7 +57,7 @@ Santi, todavía en el hospital de Tarbes en proceso de estabilización antes de 
 
 Nadie en la habitación dijo nada durante varios segundos. Carmen fue la primera en quebrarse, con un llanto silencioso que intentó disimular llevándose la mano a la boca, sin éxito.
 
-— Treinta años viéndote correr, y nunca vi a un rival hacer algo así —dijo Carmen, con la voz entrecortada—. Ese muchacho tiene el corazón en el lugar correcto.
+— Toda la vida viéndote correr, y nunca vi a un rival hacer algo así —dijo Carmen, con la voz entrecortada—. Ese muchacho tiene el corazón en el lugar correcto.
 
 — Es un buen gesto, de un buen competidor —dijo Hernando, con los ojos igual de húmedos, aunque intentando mantener la compostura frente a su hijo—. Algo que dice mucho de quién es, más allá de cualquier número en una clasificación general.
 

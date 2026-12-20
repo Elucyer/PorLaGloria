@@ -52,7 +52,7 @@ Camilo, después de un silencio breve, agregó algo que llevaba tiempo queriendo
 
 — La duda es normal —dijo Daniela—. Lo que no sería normal es no sentirla, después de un año así, esperando algo que todavía no tiene nombre.
 
-— Tienen razón las dos, supongo —dijo Mariana, suspirando—. Es solo que nunca pensé que mi vida amorosa iba a depender, en parte, del calendario de un Tour de Francia.
+— Tienen razón los dos, supongo —dijo Mariana, suspirando—. Es solo que nunca pensé que mi vida amorosa iba a depender, en parte, del calendario de un Tour de Francia.
 
 — Bienvenida al club de las que se enamoran de alguien con un trabajo raro —dijo Camilo, riendo, levantando su copa en un brindis improvisado—. Por octubre, entonces. Por que finalmente pase algo.
 
@@ -104,7 +104,7 @@ Antes de dormir, le escribió un mensaje breve a Santi, simplemente para saber c
 
 No hubo mucho más esa noche, pero Mariana se durmió pensando que, a pesar de todas las dudas que había compartido esa noche con sus amigos, todavía sentía, en algún lugar que no terminaba de controlar del todo, que valía la pena seguir esperando un poco más, hasta que llegara octubre y se supiera, finalmente, si esa espera tenía algún sentido real.
 
-Al día siguiente, mientras revisaba los encargos pendientes para las próximas semanas, recibió una llamada de su madre, que vivía en Bucaramanga y con quien hablaba cada domingo, sin falta, desde que se había mudado a Bogotá para estudiar.
+Al día siguiente, mientras revisaba los encargos pendientes para las próximas semanas, recibió una llamada de su madre, que vivía en Bucaramanga y con quien hablaba casi cada semana desde que se había mudado a Bogotá para estudiar.
 
 — ¿Cómo va todo con el ciclista? —preguntó su madre, con la curiosidad directa que la caracterizaba—. Tu tía me preguntó la semana pasada, dice que te vio mencionada en un artículo deportivo.
 
@@ -132,6 +132,6 @@ Su madre se quedó callada un momento, del otro lado de la línea, antes de resp
 
 Mariana le agradeció el consejo, colgó el teléfono, y se quedó pensando, durante el resto de la tarde, no en un plazo ni en una fecha límite, sino en esa imagen nueva de su madre que nunca había conocido del todo: una mujer con una cámara que dejó de usar, mucho antes de que ella naciera, por amor a alguien que jamás se lo pidió directamente.
 
-Mariana no respondió de inmediato, pero la confesión de su madre se quedó con ella el resto del día, distinta a las preguntas de Camilo sobre los nervios de la espera y a la curiosidad de Daniela sobre la vida pública que vendría: esta era otra clase de advertencia, más profunda, sobre el riesgo de desaparecer dentro de la vida de otra persona sin notarlo siquiera, y se prometió, mientras guardaba la cámara en su estuche esa noche, que pasara lo que pasara con Santi, esa parte de ella —la fotógrafa que existía antes de la plaza de pueblo y la cadena de bicicleta— no era negociable.
+La confesión de su madre se quedó con ella el resto del día, distinta a las preguntas de Camilo sobre los nervios de la espera y a la curiosidad de Daniela sobre la vida pública que vendría: esta era otra clase de advertencia, más profunda, sobre el riesgo de desaparecer dentro de la vida de otra persona sin notarlo siquiera, y se prometió, mientras guardaba la cámara en su estuche esa noche, que pasara lo que pasara con Santi, esa parte de ella —la fotógrafa que existía antes de la plaza de pueblo y la cadena de bicicleta— no era negociable.
 
 ---

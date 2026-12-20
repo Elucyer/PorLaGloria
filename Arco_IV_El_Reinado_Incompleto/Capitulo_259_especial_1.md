@@ -50,8 +50,6 @@ Julián había buscado a Marco Hidalgo durante semanas, después de que Santi le
 
 — Al principio, devastador —admitió Marco—. Pasé meses pensando que mi vida entera había perdido sentido, porque toda mi identidad estaba construida alrededor de ser piloto de Fórmula 1.
 
-— ¿Y cómo saliste de eso?
-
 — ¿Y cuándo supiste, finalmente, que ya no era una pérdida total, sino solo un cambio de rumbo? —preguntó Santi, todavía buscando algo concreto de qué aferrarse en esa respuesta.
 
 — Cuando mi hija mayor, que tenía cinco años en el momento del accidente, me dijo, ya con siete años, que prefería que yo no manejara autos de carrera nunca más —dijo Marco—. No lo dijo con tristeza. Lo dijo con la simpleza brutal de una niña que solo quería que su papá estuviera presente, sin riesgo. Esa frase, más que cualquier terapia, me hizo entender que había construido algo nuevo, aunque hubiera perdido lo viejo.
@@ -74,13 +72,11 @@ Julián había buscado a Marco Hidalgo durante semanas, después de que Santi le
 
 — ¿Ya estás yendo a terapia, Santi? —preguntó Julián, directamente.
 
-— Desde octubre del año pasado —confirmó Santi—. Mi papá fue el primero en sugerirlo, después de notar que yo estaba más callado de lo normal. Al principio me costó aceptarlo, como si pedir ayuda fuera una forma más de debilidad. Ya no lo veo así.
+— Todavía no —admitió Santi—. Mi papá me lo sugirió hace meses, después de notar que yo estaba más callado de lo normal. Me cuesta aceptarlo, como si pedir ayuda fuera una forma más de debilidad.
 
-— ¿Y qué cambió, exactamente, con la terapia? —preguntó Marco, con genuina curiosidad profesional, dado que él nunca había tenido ese recurso en su propio proceso.
+— No lo es —dijo Marco—. Lo primero que aprendí, tarde y solo, fue a separar el dolor físico del dolor de la identidad perdida. Uno los siente como la misma cosa. Son dos procesos distintos, que requieren herramientas distintas para sanar. No esperés tanto como yo para aprenderlo.
 
-— Aprendí a separar el dolor físico del dolor de la identidad perdida —dijo Santi—. Antes los sentía como la misma cosa. Ahora entiendo que son dos procesos distintos, que requieren herramientas distintas para sanar.
-
-— Eso es exactamente lo que a mí me tomó años entender solo, sin ayuda —dijo Marco—. Me alegra mucho que vos no tengas que pasar por ese camino más largo.
+Santi no respondió. Julián dejó pasar el silencio sin cortarlo.
 
 ---
 

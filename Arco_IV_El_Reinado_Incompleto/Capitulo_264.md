@@ -116,7 +116,7 @@ Lo que hizo el público de Como en esos últimos doscientos metros no fue una ov
 
 En el carro del equipo, Rusconi miró la tablet con los datos en vivo, la apagó sin decir nada, y se quedó mirando la calle. Ferretti, a su lado, no le preguntó nada, porque llorar y manejar ya era suficiente trabajo.
 
-Dieciocho minutos después, dentro del tiempo pero fuera de todas las cámaras, el gruppetto entró al lungolago, y en la última fila, uno al lado del otro, ocupando el ancho de la calle vacía, cruzaron la meta Clarke, Colombo y Rensen, sin soltarse el manillar, sin gestos, tres obreros fichando la salida por última vez. No hubo transmisión que lo registrara. Hubo una fotógrafa bogotana arrodillada en el asfalto, junto a la valla, que disparó una sola vez.
+Dieciocho minutos después, dentro del tiempo pero fuera de todas las cámaras, el gruppetto entró al lungolago, y en la última fila, uno al lado del otro, ocupando el ancho de la calle vacía, cruzaron la meta Clarke, Colombo y Rensen, sin soltarse el manillar, sin gestos, tres obreros fichando la salida por última vez. No hubo transmisión que lo registrara. Hubo una fotógrafa colombiana arrodillada en el asfalto, junto a la valla, que disparó una sola vez.
 
 ---
 
@@ -194,11 +194,11 @@ Pogačar lo encontró después, donde Santi sabía que lo iba a encontrar: en el
 
 Santi no contestó. Una lancha cruzó el lago a lo lejos, con una luz verde parpadeando.
 
-— Te dediqué un Tour una vez —dijo Pogačar—. En París, con el micrófono, delante de todo el mundo. Lo volvería a hacer: fue lo correcto. Pero te voy a decir lo que no dije ese día. —Se dio vuelta y lo miró, y ya no quedaba nada del muchacho de la pizza en Bolonia—. Odié cada segundo de ese Tour. Gané tres semanas contra un fantasma. Los periodistas me preguntaban por vos en cada meta, y yo ganaba etapas y pensaba: no cuenta, no cuenta del todo, él no está. Después gané otro este año, y tampoco contó del todo, porque todos —los periodistas, el público, yo— estábamos mirando el reloj de tu recuperación. Llevo dos Tours ganándole a tu ausencia. Y tu ausencia es el único rival al que no le puedo hacer nada.
+— Te dediqué un Tour una vez —dijo Pogačar—. En Niza, con el micrófono, delante de todo el mundo. Lo volvería a hacer: fue lo correcto. Pero te voy a decir lo que no dije ese día. —Se dio vuelta y lo miró, y ya no quedaba nada del muchacho de la pizza en Bolonia—. Odié cada segundo del final de ese Tour. Gané los últimos días contra un fantasma. Los periodistas me preguntaban por vos en cada meta, y yo ganaba etapas y pensaba: no cuenta, no cuenta del todo, él no está. Después gané otro este año, y tampoco contó del todo, porque todos —los periodistas, el público, yo— estábamos mirando el reloj de tu recuperación. Llevo dos Tours ganándole a tu ausencia. Y tu ausencia es el único rival al que no le puedo hacer nada.
 
 — ¿Y qué querés que haga yo con eso? —preguntó Santi.
 
-— Quiero que vengas en julio —dijo Pogačar—. Entero. Al cien, no al setenta de hoy. Quiero al del Galibier del veintitrés, al que me remontó cincuenta y cinco segundos en tres etapas cuando todo el mundo decía que estaba muerto. Quiero ganarte el Tour a vos, de frente, en la montaña, o que me lo ganes vos a mí y que por lo menos sea verdad. —Hizo una pausa y bajó la voz—. Y si tiene que ser bajando el Tourmalet, mejor. Los fantasmas se matan donde nacieron.
+— Quiero que vengas en julio —dijo Pogačar—. Entero. Al cien, no al setenta de hoy. Quiero al del Galibier del veintitrés, al que le remontó cincuenta y cinco segundos a Vingegaard en tres etapas cuando todo el mundo decía que estaba muerto. Quiero ganarte el Tour a vos, de frente, en la montaña, o que me lo ganes vos a mí y que por lo menos sea verdad. —Hizo una pausa y bajó la voz—. Y si tiene que ser bajando el Tourmalet, mejor. Los fantasmas se matan donde nacieron.
 
 Santi miró el lago un rato largo. Pensó en Ferretti y la palabra "fecha", en Duarte y las renovaciones, en Clarke diciendo *el sábado quiero verte volver*, en el dorsal de Rensen doblado en cuatro en el bolsillo de la chaqueta.
 

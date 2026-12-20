@@ -62,7 +62,7 @@ Tres vertientes principales:
 - **Giro de Italia:** Santi vuelve a correrlo (a diferencia de 2023). Pogačar gana — confirma su año histórico. Santi pierde el liderato en una etapa de montaña clave (por definir el puerto exacto). Termina 2.º o 3.º.
 - **Tour de Francia:** Santi llega de amarillo en plena lucha de los tres extraterrestres, sin nadie más cerca en la general. Accidente: en una curva en la bajada del Col du Tourmalet, durante el ataque de los tres, Santi resbala y cae. Fractura de clavícula y costillas (agravada respecto al plan original). Evacuado en helicóptero. Abandona de inmediato.
 - **La carrera continúa** — no se cancela la etapa (esto nunca ocurre en el ciclismo real, ni siquiera ante accidentes graves). Pogačar gana la etapa y hereda el maillot amarillo. Posible gesto de respeto del pelotón (no disputar tiempo/bonificaciones mientras evacuan a Santi).
-- **Consecuencia:** Santi queda fuera el resto de 2024 y la mayor parte de 2025. **Canon revisado (julio 2026):** alta médica en junio de 2025 y regreso a la competencia en octubre de 2025, en las clásicas italianas de otoño (antes: regreso en la segunda mitad de 2026).
+- **Consecuencia:** Santi queda fuera el resto de 2024 y la mayor parte de 2025. **Canon revisado (julio 2026):** alta médica el 7 de julio de 2025 y regreso a la competencia en octubre de 2025, en las clásicas italianas de otoño (antes: regreso en la segunda mitad de 2026).
 
 **Estructura sugerida de capítulos 2024 (~28-35):**
 - Vida cotidiana / negocios / preparación: 6-8
@@ -74,13 +74,13 @@ Tres vertientes principales:
 
 ## BLOQUE 3 — 2025: EL AÑO OSCURO Y EL REGRESO
 
-Enero-junio sin competir; alta médica en junio; regreso a la competencia en octubre. Ejes:
+Enero-junio sin competir; alta médica el 7 de julio; regreso a la competencia en octubre. Ejes:
 - Recuperación física dura y con reveses — tareas antes automáticas ahora son difíciles.
 - La lucha es interior: contra el propio cuerpo y la propia cabeza, sin rival externo.
 - La relación con Mariana se profundiza en este vacío.
 - Mayor protagonismo del podcast *Aprender a Matar* (episodios más introspectivos, grabados desde la convalecencia) y de la Fundación Hernando Reyes / otros negocios.
 - Nunca deja de entrenar del todo, aunque al principio sea simbólico.
-- **Segunda mitad del año (canon revisado):** alta médica en junio, preparación desde julio (con la despedida de Clarke, Colombo y Rensen), presión de patrocinadores tras año y medio sin victorias del equipo, anuncio público del regreso, primeras carreras en octubre y **el Lombardia del regreso** (3.º detrás de Pogačar y Evenepoel).
+- **Segunda mitad del año (canon revisado):** alta médica el 7 de julio, preparación desde julio (con la despedida de Clarke, Colombo y Rensen en agosto), presión de patrocinadores tras año y medio sin victorias del equipo, anuncio público del regreso, primeras carreras en octubre y **el Lombardia del regreso** (3.º detrás de Pogačar y Evenepoel).
 
 ---
 
@@ -112,22 +112,22 @@ Enero-junio sin competir; alta médica en junio; regreso a la competencia en oct
 | 220 | Las etapas vascas | Etapas 2-3, Jaizkibel |
 | 221 | La primera semana | Etapas 4-9, día de descanso 1 |
 | 222 | El Col de la Loze | Etapa 10, primera gran batalla alpina |
-| 223 | El Col du Galibier | Etapa 12, ataques de Pogačar |
+| 223 | El Col du Galibier | Etapa 13, ataques de Pogačar |
 | 224 | El Tourmalet, de subida | Etapa 14, ataque de Vingegaard, duda de Santi |
 | 225 | Luz Ardiden, la respuesta | Etapa 15, respuesta de Santi |
 | 226 | Combloux | Etapa 16, crono — **Vingegaard gana de forma legendaria (real, histórica)**, +49" sobre Santi, +1:38 sobre Pogačar. Vingegaard toma el liderato (+51" sobre Santi) |
-| 227 | La remontada en los Alpes | Etapas 17-19 — Santi ataca y remonta 55" en tres etapas (Croix de Fer +15", Petit Ballon +35"), termina liderando por +4" sobre Vingegaard |
+| 227 | La remontada en los Alpes | Etapas 17-19 — Santi ataca y remonta 55" en tres etapas (Croix de Fer +15", Joux Plane +35"), termina liderando por +4" sobre Vingegaard |
 | 227_especial_1 | La fuga de Pinot | Etapa 20 — Pinot gana con Santi/Pogačar/Vingegaard persiguiendo sin éxito a 30" (sin riesgo para el margen de 4" entre los tres) |
 | 228 | Los Campos Elíseos | Etapa 21 — Santi gana el Tour de Francia 2023 |
 | 229 | El regreso | Vuelta a Colombia, recepción en San José |
 | 230 | Diez días | Café en Marinilla, Mariana confronta a Santi |
-| 231 | Clásica San Sebastián | Victoria 6 (Jaizkibel) |
+| 231 | Clásica San Sebastián | 12 de agosto. Victoria 7 (Jaizkibel) |
 | 232 | Bogotá, el resto del verano | Perspectiva de Mariana con amigos (3) |
-| 233 | Il Lombardia | Victoria 7 (3.ª vez) — cierre con Pogačar |
+| 233 | Il Lombardia | Victoria 8 (3.ª vez) — cierre con Pogačar |
 | 234 | El cierre de año | Reunión anual financiera (estilo cap. 200) |
 | 235 | La conversación | Santi y Mariana — paso adelante, sin oficializar todavía |
 
-**Calendario de carreras 2023 confirmado en los capítulos:** Strade Bianche (1.º), Volta a Catalunya (1.º + etapa: crono de Tossa de Mar, "mejor tiempo del día", cap. 206), Itzulia País Vasco (1.º + etapa reina del Karabieta ante Roglič, cap. 207), Amstel Gold Race (1.º), La Flèche Wallonne (2.º, falla mecánica), Critérium du Dauphiné (1.º + crono E4, "mejor tiempo del día por 31" sobre Vingegaard", cap. 216), Tour de Francia (1.º + **3 etapas**: E15 Luz Ardiden +3", E17 Croix de Fer +15", E19 Petit Ballon — caps. 225 y 227), Clásica San Sebastián (1.º), Il Lombardia (1.º). 8 victorias de 9 carreras + 6 etapas — conteo canonizado jul. 2026.
+**Calendario de carreras 2023 confirmado en los capítulos:** Strade Bianche (1.º), Volta a Catalunya (1.º + etapa: crono de Tossa de Mar, "mejor tiempo del día", cap. 206), Itzulia País Vasco (1.º + etapa reina del Karabieta ante Roglič, cap. 207), Amstel Gold Race (1.º), La Flèche Wallonne (2.º, falla mecánica), Critérium du Dauphiné (1.º + crono E4, "mejor tiempo del día por 31" sobre Vingegaard", cap. 216), Tour de Francia (1.º + **3 etapas**: E15 Luz Ardiden +3", E17 Croix de Fer +15", E19 Joux Plane — caps. 225 y 227), Clásica San Sebastián (1.º), Il Lombardia (1.º). 8 victorias de 9 carreras + 6 etapas — conteo canonizado jul. 2026.
 
 **Renovación de contrato (cap. 205):** firmada el 10 de marzo de 2023 en Girona. Salario base 3,2M€/año por 3 años. Bonos ampliados a todo el calendario WorldTour (no solo Grand Tours/Monumentos como antes). Cobertura médica ampliada para acompañantes directos (respuesta a lo vivido con Hernando/Carmen en 2022). Se evalúa y descarta el cambio a una marca de bicicletas nueva — el equipo sigue con Specialized este ciclo de contrato, decisión de Rusconi y Koen por el riesgo de readaptar la posición a mitad de la temporada del Tour único. Nuevos patrocinios personales en curso: Red Bull y una aerolínea colombiana.
 
@@ -148,18 +148,18 @@ Enero-junio sin competir; alta médica en junio; regreso a la competencia en oct
 | 240 | Turín | Arranque del Giro, crono inicial, incertidumbre de Santi |
 | 241 | Los Apeninos | Primera semana, crono Foligno-Perugia (+16" sobre Pogačar) |
 | 242 | Los Dolomitas | Ataques cruzados, primera señal de fatiga en Tre Cime |
-| 243 | Monte Grappa | Pogačar ataca y le saca 1:42 — Santi pierde el maglia rosa |
-| 244 | Lo que queda | Crono final en Roma (+22", insuficiente) — Giro 2.º a 1:11 |
+| 243 | Monte Grappa | Etapa 19 (25 de mayo). Pogačar ataca y le saca 1:42 — Santi pierde el maglia rosa |
+| 244 | Lo que queda | Etapa llana y crono final en Roma (+22", insuficiente) — Giro 2.º a 1:11 |
 | 245 | La semana en Laureles | Regreso a casa, relación con Mariana se hace pública |
 | 246 | El margen reducido | Preparación pre-Tour con menos margen que 2023 |
-| 247 | Florencia | Arranque del Tour 2024, Mariana promete ir a Pirineos/París |
+| 247 | Florencia | Arranque del Tour 2024, Mariana promete ir a Pirineos/Niza |
 | 248 | Los Apeninos y los primeros Alpes | Pogačar con ventaja mínima, Vingegaard aparece fuerte |
 | 249 | El Col de la Madeleine | Vingegaard gana etapa y toma el liderato |
 | 250 | La crono de Gruyère | Santi +28" sobre Vingegaard — recupera el amarillo |
 | 251 | Antes del Tourmalet | Llegada de Mariana, Hernando y Carmen a Francia |
 | 252 | El Tourmalet | **El accidente** — caída en la bajada, evacuado en helicóptero |
 | 253 | El hospital de Tarbes | Diagnóstico: clavícula, costillas, fractura vertebral (T7) — 12-18 meses fuera |
-| 254 | París sin él | Pogačar gana el Tour y le dedica la victoria; traslado a Ginebra |
+| 254 | Niza sin él | Pogačar gana el Tour y le dedica la victoria; traslado a Ginebra |
 | 255 | Lo que queda del año | Cirugía, regreso a Colombia, corsé, cierre de 2024 |
 
 **Calendario de carreras 2024:** Strade Bianche (1.º), Tirreno-Adriatico (1.º + crono, "mejor tiempo del día", +11" sobre Pogačar — cap. 239), Liège-Bastogne-Liège (2.º), Giro de Italia (2.º, a 1:11 de Pogačar; **+ etapa**: crono E8 Foligno-Perugia, "mejor tiempo del día", +16" sobre Pogačar — cap. 241), Tour de Francia (abandono por accidente en la etapa 19, Tourmalet; **+ etapa**: crono E16 de Gruyère, "mejor tiempo del día", +28" sobre Vingegaard — cap. 250. Pogačar campeón, Vingegaard 2.º).
@@ -176,16 +176,16 @@ Enero-junio sin competir; alta médica en junio; regreso a la competencia en oct
 |-----|--------|-----------|
 | 256 | El año oscuro empieza | Enero 2025, corsé extendido, primera crisis real |
 | 257 | Pequeños progresos | Feb-marzo, retiro del corsé, fisioterapia, primera vez en bici estática |
-| 258 | El Alto de Minas | Abril, primera salida real en bicicleta con Hernando |
+| 258 | El Alto de Minas | Abril, primera salida real en bicicleta con Hernando. La víspera, Santi busca a Felipe Ríos para hablar del miedo: cierre de su hilo (caps. 174–182, 190, 193) |
 | 259 | Lo que llena el espacio | Mayo, podcast nuevo, gira por la Fundación, Mariana se muda a Laureles |
 | 260 | La noche del Tour | 29 junio, crisis más oscura del año (Tour 2025 arranca sin él) |
-| 261 | Un año después | 20 julio, aniversario del accidente, paz en la piedra del abuelo. **[Retocado, canon revisado]** El aniversario lo encuentra ya con el alta médica de junio encima — no en el hueco, sino en el umbral. |
+| 261 | Un año después | 20 julio, aniversario del accidente, paz en la piedra del abuelo. **[Retocado, canon revisado]** El aniversario lo encuentra ya con el alta médica del 7 de julio encima — no en el hueco, sino en el umbral. |
 | 262 | Los que se quedaron | **[Reescrito, canon revisado]** Julio-septiembre. La visita de Clarke, Colombo y Rensen cuando Santi arranca la preparación: pospusieron el retiro cuando el Tourmalet lo dejó en el hospital, corrieron 2024-2025 de fondo esperándolo, y se lo dicen en persona — este es su último año; su última carrera será el Lombardia del regreso. Callback explícito al "hoy nadie nos vio" del cap. 120 (Tour 2020): Santi confiesa que aquella noche lo escuchó desde adelante del bus y nunca dijo nada. Además: preparación estructurada con Rusconi, la presión de los patrocinadores (año y medio del equipo sin ganar; renovaciones 2026 congeladas a la espera de una fecha), y el anuncio público del regreso para octubre — la bomba mediática. |
 | 263 | El regreso | **[Reemplazado, canon revisado]** Primeras carreras: Giro dell'Emilia y Tre Valli Varesine (octubre 2025). El pelotón viéndolo volver, la prensa italiana montando el relato del reencuentro de los titanes. Sin presión de resultado — la historia es volver. |
 | 264 | Il Lombardia | **[Reemplazado, canon revisado]** 11 de octubre de 2025. La carrera del regreso y la última de Clarke, Colombo y Rensen. Pogačar 1.º (3.ª Lombardia in-novel), **Evenepoel 2.º**, **Santi 3.º** — un podio que el mundo lee como resurrección. La prensa vende "el reencuentro de los dos titanes" e ignora a Remco, campeón de todo, relegado a nota al pie en su propio podio (semilla del Tour 2026; Remco además sabe lo que es volver de una lesión grave — pelvis rota en este mismo Lombardia, 2020). Cierre: la conversación Santi–Pogačar, la declaración de guerra del Tour 2026. |
 | 265 | El reinado incompleto | **[Retocado y ampliado, canon revisado]** Noviembre 2025 – enero 2026. Reunión anual del 20 dic. reescrita: ya no "el año sin competir" sino el año del regreso a medias — números en recuperación, renovaciones firmadas pero condicionadas a resultados 2026, y la contrapartida: la financiación del **superequipo** (fichajes de Ganna, Kuss, Buitrago, Tiberi, Soler, Christen — ver `MAPA_Capitulos_Arco_V.md`). Última Navidad en Laureles (la bicicleta guardada en el garaje como semilla). Enero 2026: exposición de Mariana en Bogotá, despedidas en Medellín, mudanza a Girona con Hernando y Carmen instalándolos la primera semana, "Pista Hernando Reyes", despedida en el aeropuerto. El objetivo declarado ya no es difuso: es el Tour. |
 
-**Cierre del Arco IV (canon revisado, julio 2026):** Santi termina 2025 con el regreso ya consumado — alta médica en junio, despedida de los tres veteranos en julio, primeras carreras en octubre y el podio del Lombardia (3.º detrás de Pogačar y Evenepoel) como prueba pública de que volvió. La relación con Mariana consolidada, la Fundación en su mejor momento (11 municipios), las renovaciones de patrocinio firmadas pero condicionadas a resultados en 2026 — con el superequipo como contrapartida — y la mudanza a Girona en enero de 2026. El volumen 4 cierra con la guerra del Tour 2026 ya declarada en Como. El título "El Reinado Incompleto" queda explícitamente nombrado dentro de la propia narración en el cap. 265.
+**Cierre del Arco IV (canon revisado, julio 2026):** Santi termina 2025 con el regreso ya consumado — alta médica el 7 de julio, despedida de los tres veteranos en agosto, primeras carreras en octubre y el podio del Lombardia (3.º detrás de Pogačar y Evenepoel) como prueba pública de que volvió. La relación con Mariana consolidada, la Fundación en su mejor momento (11 municipios), las renovaciones de patrocinio firmadas pero condicionadas a resultados en 2026 — con el superequipo como contrapartida — y la mudanza a Girona en enero de 2026. El volumen 4 cierra con la guerra del Tour 2026 ya declarada en Como. El título "El Reinado Incompleto" queda explícitamente nombrado dentro de la propia narración en el cap. 265.
 
 ---
 
@@ -215,4 +215,4 @@ Enero-junio sin competir; alta médica en junio; regreso a la competencia en oct
 
 *Documento creado: 2026-06-18. Arco IV completado: caps. 201-265 + especial 227_especial_1 (Pinot). Total: 65 capítulos + 1 especial.*
 
-*Revisado: 2026-07-14 — **canon del cierre revisado**: la recuperación se acorta (alta médica junio 2025, regreso en las clásicas italianas de octubre 2025, Lombardia 3.º), Clarke/Colombo/Rensen se retiran en el Lombardia 2025 con despedida presencial (retcon), presión de patrocinadores y superequipo 2026 incorporados. Caps. 261-265 y 265_especial_1 marcados para reescritura/retoque. El Arco V fue replanificado desde cero (Tour 2026 como eje) y sus caps. 266-279 del plan viejo eliminados.*
+*Revisado: 2026-07-14 — **canon del cierre revisado**: la recuperación se acorta (alta médica 7 de julio de 2025, regreso en las clásicas italianas de octubre 2025, Lombardia 3.º), Clarke/Colombo/Rensen se retiran en el Lombardia 2025 con despedida presencial (retcon), presión de patrocinadores y superequipo 2026 incorporados. Caps. 261-265 y 265_especial_1 marcados para reescritura/retoque. El Arco V fue replanificado desde cero (Tour 2026 como eje) y sus caps. 266-279 del plan viejo eliminados.*

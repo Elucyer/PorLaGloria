@@ -96,6 +96,46 @@ Ospina lo pensó.
 
 — Para eso estoy —dijo Ospina, y volvió al cambio de la bicicleta del niño.
 
+Santi ya se iba cuando llegó el grupo de la mañana: nueve niños en fila, con el uniforme nuevo, y cerrando la fila un muchacho en una bicicleta profesional de 2019, con la pintura del FCV-Procycling comida en la horquilla.
+
+Tardó un segundo en reconocerlo. Hacía un año que no lo veía.
+
+— ¿Desde cuándo? —preguntó.
+
+— Desde febrero —dijo Ospina—. Vino un sábado a saludar y no se ha ido. Me pidió que no te dijera nada. Quería ver si le duraba.
+
+Felipe Ríos no lo había visto. Se había agachado en la acera, delante de una niña de unos diez años que seguía montada, con los dos frenos apretados, aunque la bicicleta ya no iba para ningún lado. No le dijo que no pasaba nada.
+
+— ¿Dónde lo sentís? —le preguntó.
+
+La niña lo pensó. Se tocó un hombro.
+
+— Ahí me agarraba a mí también —dijo Felipe—. Aflojalos. Se te van a volver a subir. Cuando te des cuenta, los aflojás otra vez. Es solo eso.
+
+La niña bajó los hombros. Después soltó un freno. Después el otro.
+
+Santi esperó a que entrara al taller con los demás.
+
+— ¿Se les pasa? —preguntó.
+
+Felipe se levantó, limpiándose las manos en la pantaloneta. No pareció sorprendido.
+
+— A unos sí —dijo—. A los que no, les enseño a frenar bien.
+
+— ¿Y a vos?
+
+— Acá no me hace falta que se me pase.
+
+Lo dijo sin tristeza, como quien da una dirección. Del bolsillo de atrás le asomaba un cuaderno, y Santi reconoció el de los apuntes del Tour. Ahora tenía nombres de niños en la tapa.
+
+Adentro, en el tablero de las fotos, había una que Santi no conocía: Felipe en los Campos Elíseos, borroso, en la mitad del pelotón. Debajo, con la letra de Ospina: *Felipe Ríos. Tour de Francia 2021. Puesto 112.* Estaba a la misma altura que la suya.
+
+— Los pelados preguntan más por esa que por la tuya —dijo Ospina desde el mostrador.
+
+— ¿Por qué?
+
+— Porque a ese lo ven todos los sábados.
+
 ---
 
 Esa noche, en el balcón de Laureles, Hernando y Santi se sentaron juntos con el café de siempre —Hernando con el suyo, Santi con uno descafeinado que Rusconi le había recomendado para no afectar el sueño, una concesión que Hernando encontraba graciosa cada vez que la mencionaba.

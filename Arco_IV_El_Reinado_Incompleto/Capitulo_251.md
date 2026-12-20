@@ -8,7 +8,7 @@
 
 ---
 
-Mariana, Hernando y Carmen llegaron a Tarbes la tarde anterior a la etapa del Tourmalet, después de un vuelo desde Bogotá con escala en Madrid que Carmen había soportado, según su propia confesión, "rezando todo el trayecto, como si eso ayudara con las turbulencias". Era la primera vez que los tres viajaban juntos a Europa para ver correr a Santi en persona, algo que él había prometido el año anterior en París y que, esta vez, finalmente se había concretado.
+Mariana, Hernando y Carmen llegaron a Tarbes la tarde anterior a la etapa del Tourmalet, después de un vuelo desde Bogotá con escala en Madrid que Carmen había soportado, según su propia confesión, "rezando todo el trayecto, como si eso ayudara con las turbulencias". Era la primera vez que los tres viajaban juntos a Europa para ver correr a Santi en una carrera, algo que él había prometido el año anterior en París y que, esta vez, finalmente se había concretado.
 
 — No puedo creer que estemos acá —dijo Carmen, abrazando a Santi en el hotel del equipo, con una emoción que llevaba contenida desde el aeropuerto—. Siete años viéndote por televisión, y esta es la primera vez que te veo correr con mis propios ojos en una carrera así de grande.
 
@@ -77,7 +77,7 @@ Mariana lo tomó de la mano, caminando en silencio durante unos metros, antes de
 
 — Va a ayudar más de lo que te imaginás —dijo Santi—. Saber que están ahí, en persona, por primera vez, ya es distinto a cualquier otra etapa que haya corrido.
 
-— ¿A qué hora exacta vamos a estar ahí, en la cima? —preguntó Mariana—. Koen nos dio un horario, pero quiero estar segura de no perderme el momento en que pasás.
+— ¿A qué hora exacta vamos a estar ahí, en la subida? —preguntó Mariana—. Koen nos dio un horario, pero quiero estar segura de no perderme el momento en que pasás.
 
 — Calculan que los favoritos pasen por la cima entre las dos y las tres de la tarde —dijo Santi—. Va a depender del ritmo de la etapa, pero esa es la ventana que estiman.
 
@@ -137,7 +137,7 @@ Carmen sonrió, apoyando la cabeza en el hombro de su esposo, mientras afuera la
 
 — Mañana madrugamos, entonces, para alcanzar buen lugar —dijo Carmen, bostezando ya, el cansancio del vuelo ganándole por fin a los nervios—. Si tu hijo nos ve ahí arriba con el cartel, que sepa que nos costó subir casi tanto como a él.
 
-Hernando se rio bajito y la abrazó un momento más, antes de que ambos, vencidos por el viaje y por el día largo, se quedaran dormidos casi sin darse cuenta.
+Hernando se rio bajito y la abrazó un momento más, antes de que Carmen, vencida por el viaje y por el día largo, se quedara dormida casi sin darse cuenta.
 
 Sacó el cuaderno de la chaqueta antes de que el sueño lo alcanzara del todo, y escribió una última línea, apenas legible por el cansancio.
 

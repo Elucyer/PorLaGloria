@@ -72,15 +72,15 @@ Hablaron durante casi dos horas más, de cosas que iban y venían sin orden part
 
 — ¿Sabés qué es lo más raro de esta noche? —dijo Santi, en un momento—. Que en medio de sentirme completamente perdido sobre mi carrera, no me siento perdido sobre nosotros. Esto, lo que tenemos, es lo único que se siente sólido esta noche.
 
-— Eso también cuenta como progreso, ¿sabés? —dijo Mariana—. Hace un año, ni siquiera teníamos esto. Ahora es lo que te sostiene en la peor noche del año.
+— Eso también cuenta como progreso, ¿sabés? —dijo Mariana—. Hace dos años, ni siquiera teníamos esto. Ahora es lo que te sostiene en la peor noche del año.
 
 ---
 
-Llamó a Hernando, ya pasada la una de la madrugada, algo que no hacía nunca a esa hora, sabiendo que su padre, de todas formas, probablemente seguía despierto viendo los mismos programas previos al Tour.
+Subió a buscar a Hernando, ya pasada la una de la madrugada, algo que no hacía nunca a esa hora, sabiendo que su padre, de todas formas, probablemente seguía despierto viendo los mismos programas previos al Tour en el televisor del cuarto.
 
-— ¿Todavía despierto? —preguntó Santi, cuando Hernando contestó.
+— ¿Todavía despierto? —preguntó Santi, desde la puerta.
 
-— Viendo lo mismo que vos, imagino —dijo Hernando—. ¿Cómo estás?
+— Viendo lo mismo que vos, imagino —dijo Hernando, bajando el volumen—. ¿Cómo estás?
 
 — Mal —admitió Santi, sin la necesidad de proyectar fortaleza que aplicaba frente a casi todos los demás—. Tuve una crisis esta noche. La peor desde enero.
 
@@ -88,7 +88,7 @@ Hernando escuchó, en silencio, mientras Santi le contaba la conversación compl
 
 ---
 
-Hernando se quedó callado más tiempo del habitual, un silencio distinto al de otras llamadas, antes de hablar con una voz que Santi no le reconocía del todo.
+Hernando se quedó callado más tiempo del habitual, un silencio distinto al de otras conversaciones, antes de hablar con una voz que Santi no le reconocía del todo.
 
 — Te voy a decir algo que no te dije en enero, porque en enero todavía no estaba seguro de si era verdad —dijo Hernando—. Esta noche, viendo el Tour empezar sin vos, una parte de mí también sintió alivio. Y me da vergüenza decirlo así, en voz alta.
 

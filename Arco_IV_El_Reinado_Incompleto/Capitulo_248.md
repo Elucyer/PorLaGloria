@@ -77,7 +77,7 @@ La etapa séptima, con final en Gap después de un recorrido exigente por los pr
 
 Arroyave, todavía en el grupo principal a esa altura de la etapa, fue de los primeros en ver el movimiento desde atrás: la espalda de Vingegaard alejándose con una soltura que no se parecía a nada de lo que había visto en Pogačar o en Santi en toda esa semana, los hombros sueltos, sin el balanceo cansado que arrastraban los otros dos desde Bolonia.
 
-— Ese no parece un corredor en la tercera semana de nada —le comentó después a Luca, en el autobús, todavía con la respiración alterada por el esfuerzo de intentar seguir el ritmo unos segundos más de lo que el cuerpo le permitía—. Parecía que estuviera corriendo una etapa de enero.
+— Ese no parece un corredor que lleve una semana de Tour —le comentó después a Luca, en el autobús, todavía con la respiración alterada por el esfuerzo de intentar seguir el ritmo unos segundos más de lo que el cuerpo le permitía—. Parecía que estuviera corriendo una etapa de enero.
 
 — Porque está corriendo prácticamente eso —dijo Luca—. Mientras nosotros gastábamos las piernas en Italia, él estaba durmiendo en su casa.
 
@@ -85,8 +85,8 @@ Santi y Pogačar, trabajando juntos de forma improvisada por primera vez en ese 
 
 En la zona de meta, Pogačar se acercó a Santi, los dos todavía recuperando el aliento después del esfuerzo conjunto de los últimos kilómetros.
 
-— Tu vois ce que je voulais dire en mars —dijo el esloveno, entre respiraciones—. Il a attendu tout ce temps, et maintenant il a des jambes fraîches contre nos jambes fatiguées.
-*(¿Ves lo que quería decir en marzo? Esperó todo este tiempo, y ahora tiene piernas frescas contra nuestras piernas cansadas.)*
+— Tu vois ce qu'il voulait dire en mars —dijo el esloveno, entre respiraciones—. Il a attendu tout ce temps, et maintenant il a des jambes fraîches contre nos jambes fatiguées.
+*(¿Ves lo que él quería decir en marzo? Esperó todo este tiempo, y ahora tiene piernas frescas contra nuestras piernas cansadas.)*
 
 — On va devoir travailler ensemble plus souvent, on dirait —dijo Santi.
 *(Vamos a tener que trabajar juntos más seguido, parece.)*
@@ -112,7 +112,7 @@ Esa noche, llamó a Hernando con un tono más serio que en cualquier llamada ant
 
 — Lo vi —dijo Hernando—. Se ve fresco, distinto a los otros dos.
 
-— Eso es exactamente el problema —admitió Santi—. Este año no es un duelo de dos. Es una carrera de tres, otra vez, como en 2021, pero con vos sabiendo, esta vez, que dos de los tres venimos con menos margen que el habitual.
+— Eso es exactamente el problema —admitió Santi—. Este año no es un duelo de dos. Es una carrera de tres, otra vez, como en 2021, pero sabiendo, esta vez, que dos de los tres venimos con menos margen que el habitual.
 
 — ¿Y eso te asusta?
 
@@ -144,9 +144,9 @@ Santi guardó el teléfono, pensando que, fuera lo que fuera que esas dos semana
 
 Antes de dormir, le escribió una última vez.
 
-*Santi: ¿Cuántos días faltan para que lleguemos?*
+*Mariana: ¿Cuántos días faltan para que lleguemos?*
 
-*Santi: Ocho días. Justo antes de los Pirineos.*
+*Santi: Doce días. Justo antes de los Pirineos.*
 
 *Mariana: Voy a estar contando, otra vez.*
 

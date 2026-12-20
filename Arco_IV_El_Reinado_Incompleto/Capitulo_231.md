@@ -1,10 +1,10 @@
 # POR LA GLORIA
 ## Arco IV — El Reinado Incompleto
-### Capítulo 231 — Clásica San Sebastián (5 de agosto de 2023)
+### Capítulo 231 — Clásica San Sebastián (12 de agosto de 2023)
 
 ---
 
-*San Sebastián, País Vasco. 5 de agosto de dos mil veintitrés. 227 km.*
+*San Sebastián, País Vasco. 12 de agosto de dos mil veintitrés. 227 km.*
 
 ---
 
@@ -28,17 +28,17 @@ Santi atacó a tres kilómetros de la cima, en el mismo punto exacto donde habí
 
 — Esto se siente distinto a seguir una rueda —le dijo a Rusconi, por radio, en el instante mismo del ataque—. Esto se siente a lo que hacía antes de que toda mi carrera se convirtiera en números y proyecciones.
 
-Evenepoel, el corredor belga conocido por su explosividad en terrenos como ese, intentó responder, pero el desgaste acumulado de su propia temporada, sumado a la frescura con la que Santi llegaba después de diez días de descanso completo, terminó decidiendo la diferencia: veintidós segundos al cruzar la meta de San Sebastián, la octava victoria del año en nueve carreras.
+Evenepoel, el corredor belga conocido por su explosividad en terrenos como ese, intentó responder, pero el desgaste acumulado de su propia temporada, sumado a la frescura con la que Santi llegaba después de diez días de descanso completo, terminó decidiendo la diferencia: veintidós segundos al cruzar la meta de San Sebastián, la séptima victoria del año en ocho carreras.
 
-El público vasco, ya familiarizado con Santi desde las dos ediciones consecutivas de la Itzulia y la etapa del Tour por el mismo Jaizkibel meses atrás, lo recibió en la meta de San Sebastián con una ovación que reflejaba el cariño acumulado de varias visitas a la región en un mismo año.
+El público vasco, ya familiarizado con Santi desde las dos ediciones consecutivas de la Itzulia y la etapa del Tour por el mismo Jaizkibel semanas atrás, lo recibió en la meta de San Sebastián con una ovación que reflejaba el cariño acumulado de varias visitas a la región en un mismo año.
 
 En la zona de meta, Evenepoel, todavía recuperando el aliento después del esfuerzo final, se acercó a Santi con la franqueza directa que lo caracterizaba.
 
-— Tu m'avais dit, à Bilbao, qu'on se reparlerait quand la fatigue serait difficile à cacher —dijo el belga, sonriendo con cansancio—. Eh bien, aujourd'hui, c'était mon tour de la montrer.
-*(Me dijiste, en Bilbao, que hablaríamos de nuevo cuando el cansancio fuera difícil de esconder. Bueno, hoy fue mi turno de mostrarlo.)*
+— Tu m'avais dit, pendant le Tour, qu'on se reparlerait quand la fatigue serait difficile à cacher —dijo el belga, sonriendo con cansancio—. Eh bien, aujourd'hui, c'était mon tour de la montrer.
+*(Me dijiste, durante el Tour, que hablaríamos de nuevo cuando el cansancio fuera difícil de esconder. Bueno, hoy fue mi turno de mostrarlo.)*
 
-— Tu as quand même tenu jusqu'au sommet —dijo Santi—. Après un Tour entier sans toi sur la route, ce n'était pas rien.
-*(Igual aguantaste hasta la cima. Después de un Tour entero sin vos en la carretera, no fue poca cosa.)*
+— Tu as quand même tenu jusqu'au sommet —dijo Santi—. Après un Tour entier dans les jambes, ce n'était pas rien.
+*(Igual aguantaste hasta la cima. Después de un Tour entero en las piernas, no fue poca cosa.)*
 
 — La prochaine fois, ce sera moi qui attaque le premier —dijo Evenepoel, con una determinación que no sonaba a simple cortesía deportiva—. Profite de cette victoire en attendant.
 *(La próxima vez, voy a ser yo el que ataque primero. Disfrutá esta victoria mientras tanto.)*
@@ -54,7 +54,7 @@ Un locutor vasco, narrando la llegada desde la cabina local de Euskal Telebista,
 
 ---
 
-— Esta carrera me debía algo —dijo Santi, en la rueda de prensa posterior, con una sonrisa genuina que reflejaba el disfrute puro de una victoria sin la presión añadida de la clasificación general de un Grand Tour—. La había corrido tres veces antes sin ganarla. Hoy se sintió como cerrar una cuenta pendiente.
+— Esta carrera me debía algo —dijo Santi, en la rueda de prensa posterior, con una sonrisa genuina que reflejaba el disfrute puro de una victoria sin la presión añadida de la clasificación general de un Grand Tour—. Nunca la había ganado. Hoy se sintió como cerrar una cuenta pendiente.
 
 — ¿Cómo se siente correr sin la presión del Tour? —le preguntó un periodista español.
 
@@ -86,7 +86,7 @@ Esa noche, llamó a Hernando, con un tono más relajado que el de cualquier llam
 
 — ¿Y Evenepoel? Lo vi acercarse a hablar con vos al final —preguntó Hernando, que había visto la repetición de la llegada un par de veces ya esa tarde.
 
-— Me prometió que la próxima va a atacar él primero —dijo Santi, riendo—. Es un buen pibe, competitivo hasta cuando pierde.
+— Me prometió que la próxima va a atacar él primero —dijo Santi, riendo—. Es un buen muchacho, competitivo hasta cuando pierde.
 
 — Así se construyen las rivalidades que después duran años —dijo Hernando—. Como la tuya con Pogačar y Vingegaard. Empiezan con una frase así, casi en broma, y terminan siendo el corazón de toda una carrera.
 
@@ -94,9 +94,9 @@ Esa noche, llamó a Hernando, con un tono más relajado que el de cualquier llam
 
 — Eso ya lo decide el calendario, no nosotros —dijo Hernando, riendo también—. Lo único que podemos controlar es estar listos cuando llegue el momento.
 
-Hernando anotó en el cuaderno, con una letra más relajada que la de las últimas semanas, la octava victoria de una temporada que ya se había convertido, sin discusión posible, en la mejor de la carrera de su hijo.
+Hernando anotó en el cuaderno, con una letra más relajada que la de las últimas semanas, la séptima victoria de una temporada que ya se había convertido, sin discusión posible, en la mejor de la carrera de su hijo.
 
-*San Sebastián. Primero. Octava victoria de nueve carreras. La que faltaba.*
+*San Sebastián. Primero. Séptima victoria de ocho carreras. La que faltaba.*
 
 ---
 

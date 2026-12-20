@@ -30,7 +30,7 @@ Uno de los gregarios más jóvenes del equipo, presente en la misma sesión, pre
 
 — ¿Es verdad que este año el recorrido sale de Italia? —preguntó—. Nunca corrí un Tour que no empezara en Francia.
 
-— Es la primera vez en mucho tiempo que el Tour sale del país —confirmó Luca—. Va a ser un comienzo distinto, con público italiano en los primeros días, antes de cruzar los Alpes hacia Francia.
+— Es la primera vez que el Tour arranca en Italia —confirmó Luca—. Va a ser un comienzo distinto, con público italiano en los primeros días, antes de cruzar los Alpes hacia Francia.
 
 — ¿Y eso cambia algo en la estrategia? —insistió el joven.
 
@@ -96,7 +96,7 @@ Santi se quedó pensando esa observación un momento largo, agradecido, otra vez
 
 — ¿Ya hablaste con Duarte sobre los vuelos de mis papás? —preguntó Santi, cambiando de tema, hacia algo que prefería pensar antes de dormir esa noche.
 
-— Hablé con Duarte esta semana, sí —dijo Mariana—. Todo está coordinado para que lleguen antes de la etapa de los Pirineos, si quieren ver esa parte en persona, o pueden llegar directamente para la última semana, hacia París.
+— Hablé con Duarte esta semana, sí —dijo Mariana—. Todo está coordinado para que lleguen antes de la etapa de los Pirineos, si quieren ver esa parte en persona, o pueden llegar directamente para la última semana, hacia Niza.
 
 — Quiero que vean los Pirineos —dijo Santi, sin dudarlo—. Es ahí donde probablemente se decida buena parte del Tour, este año más que nunca.
 
@@ -136,9 +136,9 @@ Antes de colgar, Hernando agregó algo más, en un tono que mezclaba broma y adv
 
 — Vamos a disfrutarlo, no te preocupes —dijo Hernando—. Treinta años esperando para ver esto en persona. No lo vamos a desperdiciar preocupándonos por nada.
 
-— Una pregunta más —agregó Hernando—. ¿Dónde exactamente van a estar ustedes, en los Pirineos? Quiero saber a qué altura del puerto, para imaginarme bien la escena cuando lo cuente en el cuaderno.
+— Una pregunta más —agregó Hernando—. ¿Dónde exactamente vamos a estar, en los Pirineos? Quiero saber a qué altura del puerto, para imaginarme bien la escena cuando lo cuente en el cuaderno.
 
-— Todavía no lo decidimos con exactitud —dijo Santi—. Duarte está coordinando con el equipo dónde van a poder ver mejor, sin riesgo de aglomeraciones. Probablemente cerca de la cima del Tourmalet, si el clima lo permite.
+— Todavía no lo decidimos con exactitud —dijo Santi—. Duarte está coordinando con el equipo dónde van a poder ver mejor, sin riesgo de aglomeraciones. Probablemente en la parte alta del Tourmalet, si el clima lo permite.
 
 — Cerca de la cima, entonces —repitió Hernando—. Voy a anotarlo así, por ahora.
 

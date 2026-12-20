@@ -70,7 +70,7 @@ Santi se quedó callado un momento, con la imagen todavía clara del mensaje de 
 
 — Confirmado —dijo, finalmente—. Que firme.
 
-— Una cosa más, antes de pasar al calendario —agregó Rusconi—. Patiño me pidió que te lo mencionara, ya que estamos todos en la misma llamada. El presupuesto del equipo para este año quedó confirmado en cuarenta y dos millones de euros, seis más que el año pasado. Parte va al segundo equipo de desarrollo, parte a la estructura médica nueva de Girona, y una parte importante, según Patiño, refleja directamente lo que representás ahora para los patrocinadores: el equipo más visible del pelotón, con la estrella más visible también.
+— Una cosa más, antes de pasar al calendario —agregó Rusconi—. Patiño me pidió que te lo mencionara, ya que estamos todos en la misma llamada. El presupuesto del equipo para este año quedó confirmado en cuarenta y dos millones de euros, cuatro más que el año pasado. Parte va al segundo equipo de desarrollo, parte a la estructura médica nueva de Girona, y una parte importante, según Patiño, refleja directamente lo que representás ahora para los patrocinadores: el equipo más visible del pelotón, con la estrella más visible también.
 
 — Más presupuesto, más responsabilidad —dijo Santi, sin que la cifra lo desconcentrara del tema que realmente le importaba esa mañana—. Mientras eso no signifique más reuniones de las que ya tengo con Duarte y Patiño.
 
@@ -78,9 +78,9 @@ Santi se quedó callado un momento, con la imagen todavía clara del mensaje de 
 
 — ¿Algo que quieras que le transmita, antes de que sea oficial? —preguntó Rusconi.
 
-— Decile que el año que viene, esta vez, le toca a él decir cuándo.
+— Decile que esta vez le toca a él decir cuándo.
 
-Hernando, desde el sillón, no necesitó que se lo explicaran. Recordaba el nombre desde los catorce años de Santi, desde una vuelta departamental donde cuatro segundos habían sido la distancia más larga del mundo. Anotó algo en el margen del cuaderno, sin decirlo en voz alta todavía.
+Hernando, desde el sillón, no necesitó que se lo explicaran. Recordaba el nombre desde los diecisiete años de Santi, desde un Porvenir donde cuatro segundos habían sido la distancia más larga del mundo. Anotó algo en el margen del cuaderno, sin decirlo en voz alta todavía.
 
 — Una última cosa —agregó Rusconi, antes de despedirse—. Quiero ser honesto con algo que no dije todavía. Correr dos Grand Tours también significa más días en carretera, más probabilidad estadística de algún incidente: una caída, un virus, cualquier imprevisto que en un año de un solo objetivo hubiéramos podido evitar con más margen de descanso. No te lo digo para asustarte. Te lo digo porque prefiero que lo sepas de entrada, no que te sorprenda a mitad de año.
 

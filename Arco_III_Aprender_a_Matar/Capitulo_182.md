@@ -334,6 +334,30 @@ A dos segundos.
 
 ---
 
+Felipe Ríos estaba detrás del autobús, apoyado en una valla, con la bicicleta todavía entre las piernas.
+
+Había terminado su primer Tour. Puesto ciento doce.
+
+— ¿Cómo estás? — dijo Santi.
+
+Felipe tardó en encontrar la palabra. Era la misma de Landerneau, tres semanas atrás.
+
+— Vivo.
+
+Quiso soltar el manillar y no pudo a la primera. Se miró las manos. Tuvo que abrir los dedos de a uno, como quien despega algo.
+
+— Colombo decía que a mediados de la segunda semana se pasaba — dijo.
+
+— ¿Y?
+
+Felipe movió los dedos, con los nudillos todavía blancos.
+
+— Llegué — dijo.
+
+No era la respuesta. Santi lo notó, pero alguien de la organización ya lo llevaba del brazo hacia la tarima.
+
+---
+
 El podio de París fue bajo el arco del triunfo, en la tarima que la organización montaba en la meta de los Champs-Élysées cada año desde que el Tour terminaba en esa avenida.
 
 Pogačar primero: el maillot amarillo, la copa del Tour de France que en ese momento era de él por primera vez, el esloveno de veintidós años que había ganado el Tour más igualado en años por dos segundos y que en la tarima sonreía con la sonrisa de quien sabe que ganó pero también sabe lo que ese margen significa.

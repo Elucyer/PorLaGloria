@@ -94,7 +94,7 @@ Esa noche, en el hotel de Maastricht, con la celebración del equipo ya terminad
 
 No fue mucho más que eso —unos mensajes cortos, sin nada que pudiera leerse abiertamente como más que cordialidad entre dos personas que se conocían apenas desde noviembre. Pero Santi se quedó mirando la pantalla un momento más de lo necesario antes de apagar la luz, con la misma sensación incómoda y agradable que llevaba sintiendo desde marzo cada vez que el nombre de Mariana aparecía en su teléfono, una sensación que no terminaba de encajar con la disciplina absoluta que se había impuesto para el resto de su vida ese año.
 
-No la analizó demasiado. Simplemente la dejó ahí, sin nombre, mientras se dormía pensando en el Mur de Huy, que lo esperaba en seis días, y en Pogačar, que esta vez sí iba a estar presente.
+No la analizó demasiado. Simplemente la dejó ahí, sin nombre, mientras se dormía pensando en el Mur de Huy, que lo esperaba en tres días, y en Pogačar, que esta vez sí iba a estar presente.
 
 Antes de quedarse dormido del todo, llamó también a Hernando, aunque la hora en Colombia era ya tarde para una llamada habitual.
 

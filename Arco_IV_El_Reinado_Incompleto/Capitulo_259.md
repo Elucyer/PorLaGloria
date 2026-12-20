@@ -48,7 +48,7 @@ Santi se agachó, a la altura del niño, recibiendo el dibujo con el mismo cuida
 
 ---
 
-— Nunca había visto tanto de la Fundación de una sola vez —le confesó a Restrepo, en San José de la Montaña, durante la última parada del recorrido—. Siempre estuve corriendo entre un avión y otro. Esta vez pude quedarme, de verdad, en cada lugar.
+— Nunca había visto tanto de la Fundación de una sola vez —le confesó a Restrepo, al despedirse, en la última parada del recorrido—. Siempre estuve corriendo entre un avión y otro. Esta vez pude quedarme, de verdad, en cada lugar.
 
 — Eso también es parte de tu recuperación, aunque no lo parezca —dijo Restrepo—. A veces hace falta perder algo para encontrar otra cosa que se había quedado atrás, sin la atención que merecía.
 
@@ -136,7 +136,7 @@ Esa frase, repetida por Luca casi textualmente, le recordó a Santi la misma cal
 
 ---
 
-El primer episodio de la nueva serie del podcast, sobre Mariana específicamente —no como entrevistada formal, sino en una conversación informal entre los tres, Santi, Julián y ella, sobre lo que significaba acompañar a alguien en una recuperación así— se grabó a finales de mayo, en la sala de la casa de Laureles, con un formato mucho más casero que cualquier episodio anterior.
+El segundo episodio de la nueva serie del podcast, sobre Mariana específicamente —no como entrevistada formal, sino en una conversación informal entre los tres, Santi, Julián y ella, sobre lo que significaba acompañar a alguien en una recuperación así— se grabó a finales de mayo, en la sala de la casa de Laureles, con un formato mucho más casero que cualquier episodio anterior.
 
 — Quiero que la gente entienda algo que casi nunca se cuenta —dijo Santi, al introducir el episodio—. Que detrás de cada atleta que se recupera de algo grave, hay personas que también están pasando por su propia versión de la recuperación, sin que nadie les pregunte cómo están.
 
@@ -184,7 +184,7 @@ Todos levantaron sus copas, y Mariana, mirando alrededor de la mesa —Hernando,
 
 ---
 
-El episodio, publicado a principios de junio, generó una respuesta inesperada de oyentes que se identificaban no con Santi, el atleta lesionado, sino con Mariana, la pareja que acompañaba sin tener ningún protagonismo oficial en la historia.
+El episodio, publicado los últimos días de mayo, generó una respuesta inesperada de oyentes que se identificaban no con Santi, el atleta lesionado, sino con Mariana, la pareja que acompañaba sin tener ningún protagonismo oficial en la historia.
 
 — Recibí más mensajes sobre este episodio que sobre cualquier otro de toda la serie —le dijo Julián a Mariana, días después—. Mucha gente que cuida a alguien enfermo o lesionado, sintiéndose vista por primera vez.
 
@@ -214,6 +214,6 @@ Hernando, esa misma noche, escribió en el cuaderno una línea que reflejaba el 
 
 Antes de cerrar el cuaderno esa noche, Hernando agregó una última línea, casi como una nota personal que no estaba seguro de que Santi llegara a leer nunca.
 
-*Nota aparte: este mes entendí algo que me tomó sesenta años de vida aprender. Que el verdadero valor de una familia no se mide en los días fáciles, sino en quién se queda en los difíciles. Mariana se quedó. Eso, más que cualquier otra cosa, me da paz sobre el futuro de mi hijo, sin importar qué tan rápido o lento vuelva a una bicicleta de competencia.*
+*Nota aparte: este mes entendí algo que me tomó cincuenta y cinco años de vida aprender. Que el verdadero valor de una familia no se mide en los días fáciles, sino en quién se queda en los difíciles. Mariana se quedó. Eso, más que cualquier otra cosa, me da paz sobre el futuro de mi hijo, sin importar qué tan rápido o lento vuelva a una bicicleta de competencia.*
 
 ---

@@ -42,7 +42,7 @@ Se quedaron un momento en silencio, mirando el valle, la niebla bajando despacio
 
 ---
 
-Bajaron caminando hasta el pueblo, despacio, sin apurar el paso, mientras Hernando le contaba de Rodrigo Torres, que seguía bien después de la cirugía de hace años, trabajando todavía en la ferretería de su tío en Itagüí, y de Carmen, que había prometido cocinar algo especial para la cena de esa noche, probablemente ajiaco, porque era lo que siempre cocinaba cuando Santi volvía a casa por poco tiempo.
+Bajaron caminando hasta el pueblo, despacio, sin apurar el paso, mientras Hernando le contaba de Rodrigo Torres, que seguía al frente de la ferretería de su tío, trasladada hacía poco a Itagüí, y de su papá, que seguía bien después de la cirugía de hace años, y de Carmen, que había prometido cocinar algo especial para la cena de esa noche, probablemente ajiaco, porque era lo que siempre cocinaba cuando Santi volvía a casa por poco tiempo.
 
 — ¿Cómo va el año? —preguntó Hernando, ya cerca de la plaza, donde algunos vecinos saludaban a Santi con la naturalidad de quien lo conocía desde antes de que fuera famoso.
 

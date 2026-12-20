@@ -1,10 +1,10 @@
 # POR LA GLORIA
 ## Arco IV — El Reinado Incompleto
-### Capítulo 244 — Lo que queda (27-28 de mayo de 2024)
+### Capítulo 244 — Lo que queda (26-27 de mayo de 2024)
 
 ---
 
-*Italia. 27-28 de mayo de dos mil veinticuatro. Giro de Italia, Etapas 21 (crono final).*
+*Italia. 26-27 de mayo de dos mil veinticuatro. Giro de Italia, Etapas 20 y 21 (crono final).*
 
 ---
 

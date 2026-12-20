@@ -126,7 +126,7 @@ Cerró el cuaderno y se quedó un momento mirando hacia la calle, pensando que, 
 
 Antes de cerrar la última página de esa semana en el cuaderno, Hernando agregó una línea más, casi como una nota personal que no estaba seguro de querer compartir con nadie todavía.
 
-*Si en julio nos invita a París, o a donde sea que termine, vamos a ir los tres: Carmen, Mariana y yo. Ya se lo prometió. Esta vez, no hay excusa de calendario que valga más que estar ahí, viéndolo de cerca.*
+*Si en julio nos invita a la llegada, que este año es en Niza y no en París, vamos a ir los tres: Carmen, Mariana y yo. Ya se lo prometió. Esta vez, no hay excusa de calendario que valga más que estar ahí, viéndolo de cerca.*
 
 Cerró el cuaderno y apagó la luz de la mesa de la cocina, satisfecho con la forma en que ese año, a pesar del dolor reciente del Giro, parecía estar acomodándose hacia algo más completo que cualquier temporada anterior de la carrera de su hijo.
 

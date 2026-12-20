@@ -8,7 +8,7 @@
 
 ---
 
-Ferretti había convocado la reunión apenas dos días después de la Flèche, en la sala pequeña del centro de entrenamiento donde el equipo solía revisar material de carrera, con una mesa rectangular de madera clara y una pizarra todavía con anotaciones de la sesión táctica de la semana anterior, sin borrar. El jefe de mecánicos, un hombre delgado y serio llamado Koen, con más de quince años en el oficio repartidos entre varios equipos del pelotón europeo, estaba sentado al final de la mesa con una carpeta que no había abierto todavía, esperando el momento adecuado.
+Ferretti había convocado la reunión apenas dos días después de la Flèche, en la sala pequeña del centro de entrenamiento donde el equipo solía revisar material de carrera, con una mesa rectangular de madera clara y una pizarra todavía con anotaciones de la sesión táctica de la semana anterior, sin borrar. El jefe de mecánicos, Koen, delgado y serio, con más de quince años en el oficio repartidos entre varios equipos del pelotón europeo, estaba sentado al final de la mesa con una carpeta que no había abierto todavía, esperando el momento adecuado.
 
 — Quiero que quede claro algo antes de empezar —dijo Ferretti, de pie frente a la pizarra, con los brazos cruzados—. Esto no es una cacería de culpables. Es una revisión de protocolo, nada más. Lo que pasó, pasó, y no se puede deshacer. Lo único que podemos controlar es lo que viene después.
 
@@ -74,7 +74,7 @@ Al salir de la reunión, Ferretti lo acompañó hasta el estacionamiento, camina
 
 — ¿Eso es bueno o malo?
 
-— Las dos cosas —dijo Ferretti, repitiendo, sin saberlo, casi la misma respuesta que Santi le había dado a Hernando dos noches antes en una conversación similar—. Es lo que te hace ganar tanto, esa exigencia constante con vos mismo. Y es lo que te va a hacer sufrir cuando algo, alguna vez, no salga exactamente como lo planeaste, como pasó el sábado.
+— Las dos cosas —dijo Ferretti, repitiendo, sin saberlo, casi la misma respuesta que Santi le había dado a Hernando dos noches antes en una conversación similar—. Es lo que te hace ganar tanto, esa exigencia constante con vos mismo. Y es lo que te va a hacer sufrir cuando algo, alguna vez, no salga exactamente como lo planeaste, como pasó el miércoles.
 
 Santi no respondió de inmediato. Se subió al auto, encendió el motor, y se quedó un momento con las manos en el volante antes de arrancar, mirando las luces del centro de entrenamiento apagarse una por una mientras el resto del personal terminaba su jornada.
 

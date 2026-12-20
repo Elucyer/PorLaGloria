@@ -24,7 +24,7 @@ Hernando, desde Laureles, había organizado una pequeña reunión con Carmen y u
 
 ---
 
-Vingegaard, que salía quince minutos antes que Santi por el orden de la clasificación general, hizo un tiempo en el primer punto de control, a los catorce kilómetros, que ya generó murmullos de incredulidad entre los técnicos que seguían la carrera desde los coches: veintidós segundos por delante de cualquier otro corredor que hubiera pasado por ese mismo punto hasta entonces, en un llano donde, según todos los cálculos previos, las diferencias debían medirse en segundos sueltos, no en bloques de veinte.
+Vingegaard, que salía último, dos minutos después de Santi, por el orden de la clasificación general, hizo un tiempo en el primer punto de control, a los catorce kilómetros, que ya generó murmullos de incredulidad entre los técnicos que seguían la carrera desde los coches: veintidós segundos por delante de cualquier otro corredor que hubiera pasado por ese mismo punto hasta entonces, Santi incluido, en un llano donde, según todos los cálculos previos, las diferencias debían medirse en segundos sueltos, no en bloques de veinte.
 
 — Eso no es normal —dijo Rusconi por radio, con una tensión que no intentó disimular—. Nadie saca ese tiempo en un terreno así. Mantené tu ritmo, no persigas un número que todavía no podemos explicar.
 
@@ -42,7 +42,7 @@ En la cabina francesa, instalada junto al primer punto de control, Laurent y Phi
 — ...mais qui aujourd'hui semble presque anecdotique face à ce que fait le Danois. C'est cruel, le sport, parfois.
 *(...pero que hoy parece casi anecdótico frente a lo que está haciendo el danés. El deporte es cruel, a veces.)*
 
-Santi pasó ese mismo punto de control trece segundos por detrás del mejor tiempo de la jornada hasta ese momento —un resultado sólido, en línea con las proyecciones de Rusconi, pero ya visiblemente insuficiente frente a lo que estaba haciendo Vingegaard más adelante en la carretera—. Pogačar, saliendo pocos minutos después de Santi, pasó el mismo control casi medio minuto por detrás del danés, con una cara, captada por las cámaras de televisión, que ya empezaba a mostrar signos de preocupación genuina.
+Santi había pasado ese mismo punto de control, minutos antes, trece segundos por detrás del mejor tiempo de la jornada hasta ese momento —un resultado sólido, en línea con las proyecciones de Rusconi, que el paso del danés acababa de volver visiblemente insuficiente—. Pogačar, que había salido dos minutos antes que Santi, había pasado el mismo control casi medio minuto por detrás del tiempo que después marcaría el danés, con una cara, captada por las cámaras de televisión, que ya empezaba a mostrar signos de preocupación genuina.
 
 El recorrido llano junto al valle del Arve, con el río corriendo paralelo a la carretera y las montañas alpinas enmarcando el paisaje a ambos lados, era exactamente el tipo de terreno donde meses de trabajo en el túnel de viento de Ginebra debían traducirse en segundos reales. Santi sentía, en cada metro, la diferencia de la posición nueva: el aire cortando con menos resistencia, el cuerpo encontrando un equilibrio entre potencia y aerodinámica que en años anteriores nunca había logrado sostener durante tanto tiempo seguido. Pero incluso sintiendo que estaba haciendo, posiblemente, la mejor crono de su carrera, los números que llegaban por radio sobre el rendimiento de Vingegaard no dejaban margen para la ilusión.
 

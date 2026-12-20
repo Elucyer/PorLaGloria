@@ -62,7 +62,7 @@ Por la noche, en el hotel cerca del lago de Ginebra, Santi llamó a Hernando com
 
 — ¿Eso es bueno?
 
-— Según él, sí. Según yo, no sé. Ya habíamos hecho algo así en Sion hace dos años, pero esta vez es una instalación nueva, en Ginebra, con el doble de horas contratadas, el doble de ajustes, el doble de todo. Llevo días sintiendo que estoy entrenando para algo que no se parece a andar en bicicleta de la forma en que yo aprendí a andar en bicicleta.
+— Según él, sí. Según yo, no sé. Ya habíamos hecho algo así en Sion el año pasado, pero esta vez es una instalación nueva, en Ginebra, con el doble de horas contratadas, el doble de ajustes, el doble de todo. Llevo días sintiendo que estoy entrenando para algo que no se parece a andar en bicicleta de la forma en que yo aprendí a andar en bicicleta.
 
 Hernando se quedó un momento callado, del otro lado de la línea, con el sonido de fondo de la cocina de Laureles —Carmen lavando platos, probablemente, o preparando algo para el día siguiente.
 

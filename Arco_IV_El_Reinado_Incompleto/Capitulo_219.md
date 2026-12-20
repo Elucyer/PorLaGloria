@@ -51,11 +51,11 @@ Camilo, que también había empezado a seguir el Tour por insistencia de Mariana
 
 *Camilo: Segundo lugar para su equipo. No está mal para empezar.*
 
-*Mariana: Eso dijo él también. "Buen comienzo."*
+*Mariana: Seguro él dice lo mismo. "Buen comienzo", y nada más.*
 
-*Camilo: ¿Le respondiste algo?*
+*Camilo: ¿Le vas a escribir?*
 
-*Mariana: Le dije que se veía muy concentrado, distinto a como lo conocí.*
+*Mariana: Esta noche, quizás. Se le ve muy concentrado, distinto a como lo conocí.*
 
 *Camilo: Tiene sentido. Una cosa es el tipo que arregla cadenas en un pueblo, otra cosa es el que compite contra los mejores del mundo.*
 
@@ -108,7 +108,7 @@ Mariana sonrió, sola en su cuarto, leyendo esa última frase varias veces antes
 
 ---
 
-Al día siguiente, mientras revisaba las fotos de un encargo comercial que tenía pendiente en Bogotá, Mariana se encontró pensando en la conversación con Camilo en Marinilla, semanas atrás, sobre si debería ir a verlo correr en persona algún día.
+Al día siguiente, mientras revisaba las fotos de un encargo comercial que tenía pendiente en Bogotá, Mariana se encontró pensando en la conversación con Daniela en su apartamento, semanas atrás, sobre si debería ir a verlo correr en persona algún día.
 
 No tenía respuesta todavía. Pero por primera vez, viendo la transmisión desde su apartamento, entendió un poco mejor lo que significaba para Santi ese tipo de competencia: no solo las piernas, ni los números que Rusconi calculaba, sino una presión constante, visible incluso a través de una pantalla, que ella nunca había imaginado del todo cuando lo conoció arreglando una cadena de bicicleta en una calle tranquila de Marinilla.
 
@@ -126,6 +126,6 @@ Apagó el computador, se acostó, y se quedó un rato despierta pensando en el r
 
 Antes de dormirse del todo, revisó el teléfono una última vez. No había mensajes nuevos de Santi —sabía que a esa hora, en Europa, ya estaría descansando de cara a la siguiente etapa— pero igual sintió una calma extraña al pensar que, en algún hotel del País Vasco, esa misma persona con la que había compartido un café incómodo en Laureles estaba, en ese mismo instante, soñando probablemente con curvas de montaña y números de potencia, mientras ella se dormía pensando en él desde el otro lado del océano.
 
-Antes de cerrar los ojos del todo, recordó la frase de Vingegaard, traducida con esfuerzo, sobre lo ajustado que sería ese Tour, y pensó que, sin entender todavía la mitad del vocabulario técnico que escuchaba cada mañana, ya empezaba a intuir, por el tono de los comentaristas más que por las palabras exactas, que algo grande se estaba preparando entre esos tres corredores, algo que iba mucho más allá de cualquier resultado de una sola etapa de contrarreloj por equipos, algo que ella, sin saberlo todavía, iba a terminar viviendo en primera persona antes de que ese mismo Tour llegara a su fin.
+Antes de cerrar los ojos del todo, recordó la frase de Vingegaard, traducida con esfuerzo, sobre lo ajustado que sería ese Tour, y pensó que, sin entender todavía la mitad del vocabulario técnico que escuchaba cada mañana, ya empezaba a intuir, por el tono de los comentaristas más que por las palabras exactas, que algo grande se estaba preparando entre esos tres corredores, algo que iba mucho más allá de cualquier resultado de una sola etapa de contrarreloj por equipos, algo que ella, sin saberlo todavía, iba a terminar sintiendo como propio antes de que ese mismo Tour llegara a su fin.
 
 ---

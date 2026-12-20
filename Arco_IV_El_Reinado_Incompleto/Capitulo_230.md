@@ -52,7 +52,7 @@ Santi se quedó callado un rato largo, mirando el valle, sopesando si responder 
 
 — No es ridículo —dijo Mariana, sin apartar la vista de él—. ¿Te pasó este año, durante el Tour?
 
-— Una vez, antes de la crono de Combloux —dijo Santi—. Me desperté a las tres de la mañana, exactamente como me pasaba en enero. Después gané esa crono por más de un minuto. Pero el sueño no le importa eso. Vuelve igual.
+— Una vez, antes de la crono de Combloux —dijo Santi—. Me desperté a las tres de la mañana, exactamente como me pasaba en enero. Después perdí esa crono por cuarenta y nueve segundos y el Tour lo gané igual. Pero al sueño no le importa eso. Vuelve igual.
 
 — ¿Y qué creés que significa, en serio? —preguntó Mariana—. No la versión de entrevista. La versión que pensás de noche, solo.
 
@@ -70,7 +70,7 @@ Se quedaron un rato así, en silencio, con el valle extendiéndose abajo y el so
 
 — Lo es —admitió Santi—. No sé bien qué hacer con eso todavía.
 
-— No hace falta que lo sepas hoy —dijo Mariana—. Pero la última vez, en Laureles, dijiste que no tenías espacio. Hoy no dijiste eso.
+— No hace falta que lo sepas hoy —dijo Mariana—. Pero hace unos meses, en Laureles, parecía que no tenías espacio para esto. Hoy no lo parece.
 
 — Hoy no lo pensé —dijo Santi, con algo parecido a la sorpresa de notarlo recién en ese momento—. Hasta que lo dijiste, no me di cuenta.
 

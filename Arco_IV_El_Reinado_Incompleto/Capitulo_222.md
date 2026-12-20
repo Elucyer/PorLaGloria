@@ -1,16 +1,16 @@
 # POR LA GLORIA
 ## Arco IV — El Reinado Incompleto
-### Capítulo 222 — El Col de la Loze (12 de julio de 2023)
+### Capítulo 222 — El Col de la Loze (11 de julio de 2023)
 
 ---
 
-*Alpes franceses. 12 de julio de dos mil veintitrés. Etapa 10, Annecy → Courchevel.*
+*Alpes franceses. 11 de julio de dos mil veintitrés. Etapa 10, Annecy → Courchevel.*
 
 ---
 
 El Col de la Loze, con su tramo final de carril de bicicletas construido especialmente para el Tour años atrás, serpenteando entre rocas a más de dos mil metros de altitud, era el tipo de final de etapa que separaba definitivamente a los corredores completos de los simplemente buenos: 2.304 metros de altura en la cima, con un tramo final de cuatro kilómetros que superaba el once por ciento de pendiente media, en un terreno casi lunar donde el oxígeno escaseaba y cada pedalada se sentía el doble de pesada que en cualquier otro puerto del recorrido.
 
-Santi ya conocía ese puerto de 2021, cuando lo había subido en una etapa decisiva del Tour que entonces había ganado, una de las tres victorias de etapa de aquel año memorable, cuando todavía no sabía que iba a perder el Tour entero por apenas dos segundos en una crono final que recordaba, todavía, con una claridad incómoda. Volver ahí, dos años después, con un objetivo distinto pero igual de claro, le daba una sensación extraña de déjà vu que intentó ignorar mientras el equipo se preparaba en la salida de Annecy.
+Santi ya conocía ese puerto de 2020, cuando lo había subido en la etapa que terminó de darle su primer Tour, una de las tres victorias de etapa de aquel año memorable, cuando todavía no sabía lo que era perder un Tour entero por apenas dos segundos en una crono final, como le pasaría al año siguiente y como recordaba, todavía, con una claridad incómoda. Volver ahí, tres años después, con un objetivo distinto pero igual de claro, le daba una sensación extraña de déjà vu que intentó ignorar mientras el equipo se preparaba en la salida de Annecy.
 
 — Hoy es el primer día de verdad de este Tour —dijo Ferretti, en la reunión de la mañana—. Todo lo anterior fue preparación, control, espera. Hoy, en la Loze, vamos a ver quién llegó realmente en forma.
 
@@ -78,7 +78,7 @@ Los dos rieron, con la camaradería específica que solo el sufrimiento comparti
 
 Esa noche, en la habitación del hotel de Courchevel, con la ventana mostrando las cumbres todavía iluminadas por los últimos restos de luz del día alpino, Rusconi le mostró a Santi el análisis completo de la etapa.
 
-— Tres ataques de Pogačar y Vingegaard, tres respuestas exitosas, sin gastar más energía de la necesaria en ninguna de las tres —dijo Rusconi—. Esto es, sin exagerar, la mejor etapa de montaña de tu carrera en términos de eficiencia.
+— Dos ataques de Pogačar, dos respuestas exitosas, sin gastar más energía de la necesaria en ninguna de las dos —dijo Rusconi—. Esto es, sin exagerar, la mejor etapa de montaña de tu carrera en términos de eficiencia.
 
 — ¿Y la crono de la semana que viene?
 
@@ -90,7 +90,9 @@ Llamó a Hernando antes de dormir, como cada noche, con la voz todavía cargada 
 
 — Así se sintió —dijo Santi—. Como si por primera vez estuviera compitiendo de igual a igual, sin estar al límite todo el tiempo.
 
-Del otro lado de la línea se quedó un momento callado, como guardando la frase en algún lugar antes de soltarla. "Loze. Igual a igual, sin estar al límite" —repitió, despacio, casi probando cómo sonaba—. Eso es lo que vinimos a buscar este año.
+Del otro lado de la línea, Hernando se quedó un momento callado, como guardando la frase en algún lugar antes de soltarla.
+
+— "Loze. Igual a igual, sin estar al límite" —repitió, despacio, casi probando cómo sonaba—. Eso es lo que vinimos a buscar este año.
 
 — ¿Cómo van los Pirineos en el calendario? —preguntó Hernando, después de terminar de escribir.
 
@@ -98,7 +100,7 @@ Del otro lado de la línea se quedó un momento callado, como guardando la frase
 
 — ¿Y después de los Pirineos?
 
-— Después, dos días de transición, la crono, y la última semana hacia París —dijo Santi—. Falta más Tour del que ya corrimos, en realidad, aunque se sienta como que ya pasó lo más difícil.
+— Después, el Galibier, los Pirineos, la crono, y la última semana hacia París —dijo Santi—. Falta más Tour del que ya corrimos, en realidad, aunque se sienta como que ya pasó lo más difícil.
 
 — No te confíes con esa sensación —dijo Hernando—. El Tour siempre guarda algo para el final, bueno o malo.
 

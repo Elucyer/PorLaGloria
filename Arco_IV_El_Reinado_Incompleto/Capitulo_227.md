@@ -1,16 +1,16 @@
 # POR LA GLORIA
 ## Arco IV — El Reinado Incompleto
-### Capítulo 227 — La remontada en los Alpes (19-22 de julio de 2023)
+### Capítulo 227 — La remontada en los Alpes (19-21 de julio de 2023)
 
 ---
 
-*Alpes franceses. 19-22 de julio de dos mil veintitrés. Etapas 17-19.*
+*Alpes franceses. 19-21 de julio de dos mil veintitrés. Etapas 17-19.*
 
 ---
 
 Con la clasificación general invertida después de Combloux —Vingegaard primero, Santi a cincuenta y un segundos, Pogačar a un minuto cuarenta y dos— las últimas etapas alpinas antes de la transición hacia los Vosgos se transformaron en una batalla completamente distinta a la de las dos primeras semanas: ya no se trataba de defender una ventaja construida con paciencia, sino de atacar, sin red de seguridad, contra un rival que acababa de demostrar un nivel que nadie había anticipado.
 
-— A partir de ahora, la estrategia cambia por completo —dijo Ferretti, en la reunión previa a la etapa 17, con final en alto en el Col de la Croix de Fer—. No podemos esperar a que la crono final nos devuelva esto. Tenemos que recuperarlo en la montaña, kilómetro a kilómetro, antes de que se nos acabe el Tour.
+— A partir de ahora, la estrategia cambia por completo —dijo Ferretti, en la reunión previa a la etapa 17, con final en alto en el Col de la Croix de Fer—. Ya no queda ninguna crono que nos devuelva esto. Tenemos que recuperarlo en la montaña, kilómetro a kilómetro, antes de que se nos acabe el Tour.
 
 Rusconi, completando la instrucción, repasó los números con la frialdad que la situación exigía.
 
@@ -54,11 +54,11 @@ Esa noche, durante la cena del equipo, Ferretti repasó la situación con una ho
 
 ---
 
-La etapa 19, la última verdaderamente montañosa antes de la transición hacia el norte de Francia, con final en el Petit Ballon en los Vosgos, fue donde Santi lanzó el ataque más decisivo de todo el Tour, a siete kilómetros de la cima, en un movimiento que había planeado con Rusconi durante toda la noche anterior, estudiando cada metro del perfil para encontrar el punto exacto donde la fatiga acumulada de Vingegaard pudiera pesar más.
+La etapa 19, la última verdaderamente alpina antes de la transición hacia los Vosgos, con el Col de Joux Plane como último puerto antes del descenso a Morzine, fue donde Santi lanzó el ataque más decisivo de todo el Tour, a siete kilómetros de la cima, en un movimiento que había planeado con Rusconi durante toda la noche anterior, estudiando cada metro del perfil para encontrar el punto exacto donde la fatiga acumulada de Vingegaard pudiera pesar más.
 
 Vingegaard respondió, pero esta vez no logró cerrar el hueco por completo: Santi llegó a la cima con veintidós segundos de ventaja, una diferencia que, sumada a la de la Croix de Fer, dejaba la clasificación general en un margen de apenas catorce segundos a favor del danés, antes de que el descenso y los últimos kilómetros llanos hacia la meta definieran el resto de la jornada.
 
-En el tramo final, llano y expuesto al viento, Santi, trabajando junto a dos gregarios que habían esperado exactamente para ese momento, logró sumar trece segundos adicionales, cruzando la meta en primer lugar —su tercera victoria de etapa en ese Tour— con un tiempo total que invertía, finalmente, la clasificación general: Santi al frente, por un margen de cuatro segundos sobre Vingegaard.
+En el tramo final, llano y expuesto al viento, Santi, trabajando junto a dos gregarios que habían esperado exactamente para ese momento, logró sumar dieciocho segundos adicionales, cruzando la meta en primer lugar —su tercera victoria de etapa en ese Tour— con un tiempo total que invertía, finalmente, la clasificación general: Santi al frente, por un margen de cuatro segundos sobre Vingegaard.
 
 ---
 
@@ -74,7 +74,7 @@ Vingegaard, en la zona de meta, dándole la mano a Santi con un respeto que no e
 
 En el autobús del equipo, ya camino al hotel, con el margen de cuatro segundos todavía instalándose como una cifra real y no como un número abstracto en una pantalla, Santi sintió que el corazón no le bajaba del ritmo de la subida, mucho después de que las piernas ya hubieran dejado de pedir nada. Se lo atribuyó al calor acumulado de la etapa, a la adrenalina que tardaba en irse, a las tres semanas de desgaste que finalmente pasaban factura de alguna forma. Por un momento, atándose de nuevo los cordones de las zapatillas en el asiento del fondo, las manos no le respondieron con la precisión de siempre, y tuvo que intentarlo dos veces. No le dijo nada a nadie. Pensó que era cansancio, y siguió mirando por la ventana los primeros tejados de Gérardmer.
 
-Esa noche, en el hotel de Gérardmer, con los Vosgos visibles desde la ventana de la habitación, Santi llamó a Hernando, sin necesitar adornar el resultado con ninguna palabra adicional.
+Esa noche, en el hotel de Morzine, con las montañas de la Alta Saboya visibles desde la ventana de la habitación, Santi llamó a Hernando, sin necesitar adornar el resultado con ninguna palabra adicional.
 
 — Cuatro segundos —dijo Santi, apenas Hernando contestó.
 

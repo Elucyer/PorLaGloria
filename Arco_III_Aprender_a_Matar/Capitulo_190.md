@@ -96,6 +96,52 @@ Santi asintió.
 
 La reunión terminó a las seis de la tarde. Afuera, Girona tenía la luz de noviembre — gris, temprana, el sol que se iba detrás de las montañas del Gironés antes de las cinco y media.
 
+Felipe Ríos lo esperaba en la acera, con las manos en los bolsillos de la chaqueta del equipo.
+
+— ¿Tenés un minuto?
+
+Caminaron hasta el río sin hablar. En el puente, Felipe se apoyó en la baranda y miró el agua, que a esa hora ya era negra y tenía encima las luces de las casas.
+
+— Ferretti me ofreció dos años más — dijo.
+
+— Bien.
+
+— Le dije que no.
+
+Santi esperó.
+
+— No son las piernas — dijo Felipe. — Las piernas están. — Sacó las manos de los bolsillos y las puso sobre la baranda. — Colombo me dijo que a mediados de la segunda semana se me iba a pasar. Que el cuerpo entiende que la carretera no te va a matar. No se me pasó. Ni en la segunda ni en la tercera ni en París. Después fui a Polonia, y tampoco. Cada bajada. Cada vez que el pelotón se cierra. Me acuesto y sigo bajando.
+
+— Eso se entrena — dijo Santi.
+
+— Lo entrené veintiún días.
+
+Santi buscó algo parecido en su propia memoria y no lo encontró. Se había caído en el Artziniega, y al día siguiente había salido a correr pensando en el hombro, no en la carretera. Entendió que cualquier cosa que dijera iba a sonar a consejo de alguien que nunca había estado ahí.
+
+— No sé qué es eso — dijo al final. — Te mentiría si te dijera que sí.
+
+— Ya sé. Los demás me dijeron que a todos les pasa. — Felipe casi sonrió. — Por eso quería contártelo a vos.
+
+Pasó un grupo de estudiantes por el puente, riéndose de algo. Los dos esperaron a que terminaran de pasar.
+
+— La bicicleta que me diste en el parque está en la casa de mi mamá — dijo Felipe. — En Floresta. Si la querés para otro, se la llevo a Ospina.
+
+— Esa bicicleta es tuya.
+
+— Era para llegar acá.
+
+— Era para vos — dijo Santi. — Y llegaste. Terminaste un Tour de France. Lo que hagas después no se lo debés a nadie.
+
+Felipe asintió, mirando el agua.
+
+— ¿Qué vas a hacer? — preguntó Santi.
+
+— Dormir — dijo Felipe. — Después veo.
+
+Se dieron la mano, y la mano se volvió un abrazo corto, de los que se dan en la meta. Felipe se fue por la Rambla, entre la gente que salía de las tiendas. Santi se quedó mirándolo hasta que dobló la esquina.
+
+Caminaba con los hombros abajo. Era la primera vez que se los veía así.
+
 ---
 
 *El primer viaje a Tenerife fue programado para enero. El túnel de viento de Sion, para la segunda quincena del mismo mes. Entre los dos, el plan de base aeróbica que Rusconi había diseñado en Girona durante noviembre y diciembre — el trabajo que en el ciclismo profesional nadie ve, que no produce resultados en ninguna carrera porque no hay carreras en diciembre, pero que construye el cuerpo que en julio va a decidir si catorce milésimas de CdA se convierten en doce o en veinte.*

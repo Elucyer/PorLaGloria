@@ -8,7 +8,7 @@
 
 ---
 
-El Mur de Huy se subía tres veces en la Flèche Wallonne, pero solo la última importaba de verdad: mil trescientos metros al diecinueve por ciento de media, con un tramo final, el llamado "Plan Incliné", que llegaba al veintiséis por ciento en su punto más duro, una pendiente que convertía la calle estrecha de la pequeña ciudad valona en algo más parecido a una pared que a una carretera.
+El Mur de Huy se subía tres veces en la Flèche Wallonne, pero solo la última importaba de verdad: mil trescientos metros casi al diez por ciento de media, con un tramo final, el llamado "Plan Incliné", que llegaba al veintiséis por ciento en su punto más duro, una pendiente que convertía la calle estrecha de la pequeña ciudad valona en algo más parecido a una pared que a una carretera.
 
 Santi conocía cada metro. Lo había estudiado en video durante el invierno, lo había subido dos veces en reconocimiento esa misma semana, contando las farolas que marcaban la distancia restante, memorizando el punto exacto donde la pendiente cambiaba de ángulo justo antes de la curva final, y sabía, con la certeza que solo da el trabajo repetido, exactamente dónde quería atacar: a doscientos metros de la cima, en el tramo del veintiséis por ciento, donde la pendiente convertía cualquier vacilación en una sentencia definitiva.
 
@@ -32,7 +32,7 @@ Pogačar, sin el problema mecánico, no necesitó pensarlo dos veces. Atacó en 
 
 — El cambio no entró —dijo Santi, apoyándose en el manillar, intentando recuperar el aliento—. Justo cuando ataqué. Sentí los pedales girar en el aire por un segundo, quizás menos.
 
-El mecánico examinó el desviador trasero con la linterna del teléfono, encontrando, después de unos segundos de revisión cuidadosa, un cable ligeramente desalineado en el punto donde pasaba por la guía interna del cuadro —un defecto mínimo, invisible en cualquier revisión de rutina, que solo se manifestaba bajo la combinación exacta de pendiente extrema y cambio brusco de plato bajo carga máxima.
+El mecánico examinó el desviador delantero con la linterna del teléfono, encontrando, después de unos segundos de revisión cuidadosa, un cable ligeramente desalineado en el punto donde pasaba por la guía interna del cuadro —un defecto mínimo, invisible en cualquier revisión de rutina, que solo se manifestaba bajo la combinación exacta de pendiente extrema y cambio brusco de plato bajo carga máxima.
 
 — Lo siento —dijo el mecánico, con la cara tensa de quien siente una responsabilidad que no termina de ser completamente suya—. Esto no debería haber pasado. Revisamos cada bicicleta la noche anterior.
 
@@ -66,7 +66,7 @@ Esa noche, en el hotel, Hernando lo llamó antes de que Santi pudiera hacerlo é
 
 — ¿Cómo estás?
 
-— Frustrado —admitió Santi—. Pero no devastado. Es la primera carrera que pierdo este año, después de cinco victorias seguidas, y perderla por algo mecánico es distinto a perderla porque alguien fue mejor que yo en la carretera.
+— Frustrado —admitió Santi—. Pero no devastado. Es la primera carrera que pierdo este año, después de cuatro victorias seguidas, y perderla por algo mecánico es distinto a perderla porque alguien fue mejor que yo en la carretera.
 
 Hernando se quedó callado un momento, sopesando la frase con el cuidado que aplicaba a cada cosa que su hijo le contaba después de una carrera.
 

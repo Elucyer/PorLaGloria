@@ -46,11 +46,11 @@ Esa noche llamó a Hernando desde el hotel, mientras Mariana escuchaba desde la 
 
 — ¿Vos qué harías?
 
-— Yo era gregario, mijo. Yo nunca tuve el lujo de elegir calendario —dijo Hernando, riendo—. Pero te digo una cosa: Lombardia es tuya dos veces. Si hay una carrera en el mundo para volver, es la carrera de las hojas muertas. Vuelve todo lo que parecía terminado.
+— Yo era gregario, mijo. Yo nunca tuve el lujo de elegir calendario —dijo Hernando, riendo—. Pero te digo una cosa: Lombardia es tuya tres veces. Si hay una carrera en el mundo para volver, es la carrera de las hojas muertas. Vuelve todo lo que parecía terminado.
 
 ---
 
-La cena con Ferretti fue dos días después, en el restaurante pequeño cerca del río Onyar donde habían tenido, un año atrás, la primera conversación cara a cara desde el hospital.
+La cena con Ferretti fue dos días después, en el restaurante pequeño cerca del río Onyar donde habían tenido, meses atrás, la primera conversación cara a cara desde el hospital.
 
 — Antes de que digas nada, quiero ser honesto con vos sobre algo —dijo Ferretti, cuando trajeron el primer plato—. El equipo no gana una carrera que importe desde Tirreno, en marzo del año pasado. Dieciséis meses. Yo puedo vivir con eso: sé lo que estábamos esperando. Pero Duarte lleva desde enero sosteniendo renovaciones congeladas con la mitad de los patrocinadores, y la palabra que usan ya no es "solidaridad". Es "fecha".
 

@@ -18,11 +18,11 @@ La etapa 16, una contrarreloj individual con un perfil mixto de llano y un repec
 
 ---
 
-Vingegaard, líder de la clasificación general, salió quince minutos antes que Santi, haciendo un tiempo sólido que reflejaba la frescura que había mostrado durante toda la segunda semana. Pogačar, saliendo pocos minutos antes que Santi, hizo un tiempo ligeramente inferior, todavía notándose el desgaste del Giro en un terreno que premiaba la pureza aerodinámica más que la potencia explosiva.
+Vingegaard, líder de la clasificación general, salió el último, cuatro minutos después que Santi, y haría un tiempo sólido que reflejaba la frescura que había mostrado durante toda la segunda semana. Pogačar, saliendo dos minutos después que Santi, haría un tiempo ligeramente inferior, todavía notándose el desgaste del Giro en un terreno que premiaba la pureza aerodinámica más que la potencia explosiva.
 
 Santi salió con la posición perfeccionada en Ginebra, sintiendo, desde los primeros kilómetros llanos junto al lago de Gruyère, algo que no había sentido en ninguna etapa anterior de ese Tour: la sensación de que, por primera vez en semanas, el cuerpo respondía sin el retraso que lo había perseguido desde el Monte Grappa.
 
-— Tiempo parcial al kilómetro catorce —anunció Rusconi por radio—. Estás doce segundos por delante de Vingegaard en el mismo punto.
+— Tiempo parcial al kilómetro catorce —anunció Rusconi por radio—. Estás doce segundos por delante de lo que proyectamos para Vingegaard en el mismo punto.
 
 En la cabina de France Télévisions, Laurent y Philippe seguían el progreso de Santi con una emoción creciente.
 
@@ -38,11 +38,11 @@ En el repecho final hacia el pueblo medieval, con las calles empedradas llenas d
 
 Cruzó la meta con el mejor tiempo del día: veintiocho segundos por delante de Vingegaard, treinta y cuatro por delante de Pogačar —su mejor resultado de crono en todo el año, superando incluso a la crono final del Giro.
 
-— Veintiocho segundos —repitió Rusconi, con una emoción que no intentó esconder—. Eso es más de lo que proyectamos en el peor escenario. El margen reducido todavía alcanzaba, después de todo.
+— Veintiocho segundos —repitió Rusconi, con una emoción que no intentó esconder—. Eso es más de lo que proyectamos en el mejor escenario. El margen reducido todavía alcanzaba, después de todo.
 
 ---
 
-El resultado de la crono, sumado a los segundos acumulados en las etapas anteriores, devolvía a Santi al frente de la clasificación general por primera vez desde la primera semana del Tour, con una ventaja de cinco segundos sobre Vingegaard y catorce sobre Pogačar —una diferencia mínima, pero suficiente para cambiar por completo la dinámica psicológica de la última semana de carrera.
+El resultado de la crono, sumado a los segundos acumulados en las etapas anteriores, ponía a Santi al frente de la clasificación general por primera vez en ese Tour, con una ventaja de cinco segundos sobre Vingegaard y veinte sobre Pogačar —una diferencia mínima, pero suficiente para cambiar por completo la dinámica psicológica de la última semana de carrera.
 
 Pogačar, en la zona de meta, se acercó a Santi para felicitarlo, con un respeto que ya no necesitaba disimular ninguna rivalidad.
 
@@ -127,9 +127,9 @@ Pogačar, a través de Ferretti, le hizo llegar a Santi un mensaje breve esa mis
 
 — Es un buen gesto, viniendo de él, en este momento exacto —dijo Santi—. Avisale que para mí también esto es lo que hace que valga la pena, gane o pierda al final.
 
-Antes de dormir, Santi revisó una vez más, con Koen, los detalles logísticos del viaje de Hernando, Carmen y Mariana, que llegarían a Francia al día siguiente para instalarse cerca del recorrido pirenaico durante los días previos a la etapa decisiva.
+Antes de dormir, Santi revisó una vez más, con Koen, los detalles logísticos del viaje de Hernando, Carmen y Mariana, que llegarían a Francia en tres días para instalarse cerca del recorrido pirenaico durante los días previos a la etapa decisiva.
 
-— Todo confirmado —le dijo Koen—. Van a llegar a Tarbes mañana por la tarde, y desde ahí al hotel cerca de Saint-Lary-Soulan. El acceso a la cima del Tourmalet ya está gestionado para el día de la etapa.
+— Todo confirmado —le dijo Koen—. Van a llegar a Tarbes el viernes por la tarde, y desde ahí al hotel cerca de Saint-Lary-Soulan. El acceso a la subida del Tourmalet ya está gestionado para el día de la etapa.
 
 — Gracias, Koen —dijo Santi—. Quiero que todo salga perfecto para ellos, después de tantos años esperando este momento.
 

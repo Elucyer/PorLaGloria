@@ -38,15 +38,15 @@ Uno de los niños, el más pequeño de la fila de honor, se acercó tímidamente
 
 Santi se agachó a su altura y firmó la bicicleta de juguete con el marcador que alguien le pasó apresuradamente, recordando, sin poder evitarlo, la cadena que había arreglado en Marinilla casi un año atrás, el gesto pequeño que había terminado, por caminos que nadie hubiera podido predecir, cambiando buena parte del rumbo de su propia vida personal.
 
-Hernando, de pie junto a la piedra del abuelo donde le había enseñado a su hijo a andar en bicicleta tantos años atrás, observaba la escena con una expresión que mezclaba orgullo absoluto y una nostalgia profunda por todo el camino recorrido desde esos primeros pedaleos torpes hasta ese podio en París.
+Hernando, de pie en un costado de la plaza, a pocas cuadras de la piedra del abuelo donde le había enseñado a su hijo a andar en bicicleta tantos años atrás, observaba la escena con una expresión que mezclaba orgullo absoluto y una nostalgia profunda por todo el camino recorrido desde esos primeros pedaleos torpes hasta ese podio en París.
 
-Rodrigo Torres, ya recuperado por completo de la operación de pulmón de 2017, se acercó a Hernando durante la recepción, los dos viejos amigos observando juntos la escena desde un costado de la plaza.
+El señor Torres, el papá de Rodrigo, ya recuperado por completo de la operación de pulmón de 2017, se acercó a Hernando durante la recepción, y los dos se quedaron observando juntos la escena.
 
-— Quién hubiera dicho, hace seis años, que íbamos a estar acá viendo esto —dijo Rodrigo, con la voz todavía marcada por los años pero firme—. Yo en el hospital, vos preocupado por mí, y el pibe todavía corriendo categorías menores en Antioquia.
+— Quién hubiera dicho, hace seis años, que íbamos a estar acá viendo esto —dijo el señor Torres, con la voz todavía marcada por los años pero firme—. Yo en el hospital, vos preocupado por mí, y el muchacho todavía corriendo categorías menores en Antioquia.
 
 — La vida da vueltas raras —dijo Hernando—. Pero acá estamos los dos, vivos, viendo esto.
 
-— Acá estamos —confirmó Rodrigo, dándole una palmada en el hombro a su viejo amigo, antes de que ambos volvieran a concentrarse en la ceremonia que continuaba frente a ellos.
+— Acá estamos —confirmó el señor Torres, dándole una palmada en el hombro a Hernando, antes de que ambos volvieran a concentrarse en la ceremonia que continuaba frente a ellos.
 
 Más tarde esa misma tarde, mientras el pueblo empezaba a desarmar las sillas y carpas improvisadas de la plaza, un periodista local de un canal regional pidió unas palabras a Santi sobre lo que significaba ese recibimiento específico, distinto de cualquier rueda de prensa europea de las últimas semanas.
 
@@ -77,8 +77,6 @@ Esa noche, en la cena familiar en Laureles, con Hernando, Carmen y Santi reunido
 — El cuerpo necesita ese descanso, pero la cabeza lo necesita todavía más —dijo Hernando—. Después de un esfuerzo como el de este año, hay que dejar que la mente también se baje de la bicicleta por un rato.
 
 — Rusconi dice lo mismo —dijo Santi—. Por eso estos diez días son sagrados. Nada de entrenamientos estructurados, solo bicicleta suave si tengo ganas, y mucho tiempo acá, con ustedes.
-
-— Es lo que el calendario permite, mamá —dijo Santi—. Pero los voy a aprovechar al máximo, acá, con ustedes.
 
 Hernando, escuchando la conversación con una sonrisa tranquila, agregó algo que llevaba pensando desde la victoria en París.
 

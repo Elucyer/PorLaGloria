@@ -34,8 +34,8 @@ En la cabina de la RAI, Bettini y Cassani narraban el doble ataque con la intens
 — Sta cambiando il suo modo di correre, Paolo. Vuole logorare Reyes prima, non solo nell'ultimo strappo.
 *(Está cambiando su forma de correr, Paolo. Quiere desgastar a Reyes antes, no solo en el último tramo.)*
 
-— E Reyes risponde subito, senza perdere terreno. Sembra il Reyes della crono di Perugia che vedremo dopo, non quello della Liegi.
-*(Y Reyes responde de inmediato, sin perder terreno. Parece el Reyes de la crono de Perugia que vamos a ver después, no el de la Lieja.)*
+— E Reyes risponde subito, senza perdere terreno. Sembra il Reyes del Tour dell'anno scorso, non quello della Liegi.
+*(Y Reyes responde de inmediato, sin perder terreno. Parece el Reyes del Tour del año pasado, no el de la Lieja.)*
 
 ---
 

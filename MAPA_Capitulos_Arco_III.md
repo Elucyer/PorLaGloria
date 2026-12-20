@@ -205,7 +205,7 @@
 
 | Cap | Título | Etapa(s) | Estado | Notas |
 |-----|--------|----------|--------|-------|
-| 174 | Grand Départ de Brest — el doblete | E1–E2 | ✅ | Bretaña. Santi llega con la maglia rosa del Giro todavía reciente. El pelotón sabe que viene de ganar el Giro. Intenta el doblete Giro-Tour que nadie consigue desde Pantani en 1998. |
+| 174 | Grand Départ de Brest — el doblete | E1–E2 | ✅ | Bretaña. Santi llega con la maglia rosa del Giro todavía reciente. El pelotón sabe que viene de ganar el Giro. Intenta el doblete Giro-Tour que nadie consigue desde Pantani en 1998. Debuta Felipe Ríos (21 años, del club de Ospina, cap. 95). |
 | 175 | La semana del esprint | E3–E7 (E5: CRI Changé-Laval, 27,2 km) | ✅ | **Santi pierde 30" con Pogačar en la crono.** Tras la primera semana: Pogačar líder, Santi a 30", Vingegaard a 38". La montaña no ha llegado. |
 | 176 | Las primeras montañas | E8–E9 (Le Grand-Bornand, Tignes) | ✅ | Van Aert gana la E8; Pogačar, la E9 en Tignes por centímetros. **GC: Pogačar líder, Santi a 34", Vingegaard a 44".** |
 | 177 | El primer descanso y el doble Ventoux | Descanso 1 + E10–E11 (5–7 jul) | ✅ | Dos ascensos al Ventoux en el mismo día. Los tres llegan juntos; gana Vingegaard. **GC: Pogačar líder, Santi a 34", Vingegaard a 41".** |
@@ -213,7 +213,7 @@
 | 179 | El Col du Portet | E17 (16 km al 8,7%) | ✅ | **Santi gana la etapa.** Vingegaard a 7", Pogačar a 23". **GC: Santi líder, Pogačar a 3", Vingegaard a 22".** |
 | 180 | Luz-Ardiden | E18 | ✅ | **Santi gana la etapa. GC: Santi líder, Pogačar a 15", Vingegaard a 30".** El mínimo que el plan de Rusconi pedía para la crono. |
 | 181 | La víspera de la crono | E19 | ✅ | Los modelos de Rusconi para Libourne. Quince segundos de margen. |
-| 182 | La crono de Libourne y París | E20–E21 | ✅ | **Pogačar supera a Santi por 17" en la crono y gana el Tour 2021 por 2".** Vingegaard 3.º. Los tres en el podio de París. |
+| 182 | La crono de Libourne y París | E20–E21 | ✅ | **Pogačar supera a Santi por 17" en la crono y gana el Tour 2021 por 2".** Vingegaard 3.º. Los tres en el podio de París. Felipe Ríos termina su primer Tour (112.º) sin poder soltar el manillar. |
 | 183 | Los Juegos Olímpicos | 24 jul 2021 | ✅ | **SANTI, ORO.** Seis días después del Tour. 234 km, Fuji Speedway (13,6 km al 8,2%). Ataca a 700 m y gana por 6" a Carapaz (plata). Higuita y Rubio como gregarios. |
 | 184 | La lista | Post-Tokio | ✅ | Santi en el vuelo de vuelta, con el cuaderno. La arquitectura del 2022 ya está trazada. |
 
@@ -244,7 +244,7 @@ La E9 está en el cap. 176, la E15 en el 178, el Portet en el 179 y Luz-Ardiden 
 | 187 | Il Lombardia — el Sormano | 9 oct 2021 | ✅ | 239 km, Bérgamo→Como. Ghisallo, Muro di Sormano. Pogačar también corre — 13 días después del Mundial. |
 | 188 | Il Lombardia — el sprint final | 9 oct 2021 | ✅ | Civiglio (km 212) y San Fermo: Santi y Pogačar solos. **Santi gana el sprint de dos por 8"** en el lungolago de Como. |
 | 189 | El balance | Oct 2021 | ✅ | **Temporada 2021:** Strade Bianche + Tirreno + 2.º Amstel + Lieja (1.º) + Giro + 2.º Tour + Juegos + Mundial + Lombardia. El año más completo del ciclismo moderno. Hernando con el cuaderno lleno. |
-| 190 | El invierno que cambia | Nov–dic 2021 | ✅ | Ferretti: "el Tour 2022 es el único objetivo. Todo lo demás es preparación." Dos semanas en el túnel de Sion para enero. Hernando sube el Alto de Minas completo en 1h31. |
+| 190 | El invierno que cambia | Nov–dic 2021 | ✅ | Ferretti: "el Tour 2022 es el único objetivo. Todo lo demás es preparación." Dos semanas en el túnel de Sion para enero. Felipe Ríos rechaza renovar: el miedo en el pelotón no se le pasó. Hernando sube el Alto de Minas completo en 1h31. |
 | 190_especial_1 | Podcast — Tadej Pogačar | 20 oct 2021 | ✅ | *Aprender a Matar* Ep. 14. Lombardia once días atrás. "Unease" — la inquietud que Santi le genera. Recorrido del Tour 2022 y la crono que viene. |
 | 190_especial_2 | Podcast — Jonas Vingegaard | 3 nov 2021 | ✅ | *Aprender a Matar* Ep. 15. El tercero detrás de "los dos fenómenos". Análisis de los 4 minutos perdidos. "El año que viene la conversación va a ser de tres." |
 | 190_especial_3 | Podcast — Wout van Aert | 17 nov 2021 | ✅ | *Aprender a Matar* Ep. 16, grabado en Lovaina. El Mundial perdido por 5". El ataque "sin nombre" de los escaladores. Mundial 2022 en Australia como objetivo. |
@@ -270,7 +270,7 @@ Strade Bianche: Pogačar (Santi 2.º) / Tirreno: Roglič (sin Santi) / Sanremo: 
 
 | Cap | Título | Período | Estado | Notas |
 |-----|--------|---------|--------|-------|
-| 193 | Laureles, noviembre de 2022 | 3 nov 2022 | ✅ | Regreso a Medellín tras Lombardia. Hernando y Carmen. Visita al taller de Ospina en Floresta — 22 niños en la escuela ahora. |
+| 193 | Laureles, noviembre de 2022 | 3 nov 2022 | ✅ | Regreso a Medellín tras Lombardia. Hernando y Carmen. Visita al taller de Ospina en Floresta — 22 niños en la escuela ahora. Felipe Ríos entrena a los niños los sábados. |
 | 194 | Los compromisos | Nov 2022 | ✅ | Catorce compromisos de Duarte: comercial de Claro, evento con niños, cena VIP de IWC en Bogotá, charla corporativa en Bancolombia donde Santi cambia el título de "resiliencia" por la verdad cruda. |
 | 195 | La Vuelta a Boyacá juvenil | 12 nov 2022 | ✅ | Acto de presencia (no corre) en Villa de Leyva. Conoce a Jefferson Buitrago, ganador juvenil de Tunja — origen de la futura expansión de la Fundación a Boyacá. |
 | 196 | El gimnasio de San José | 19 nov 2022 | ✅ | Inauguración del gimnasio/pista cubierta financiado con la reserva de liquidez de 2021 (cap 191). 29 niños del programa local. Escena con Hernando en la piedra del abuelo. |

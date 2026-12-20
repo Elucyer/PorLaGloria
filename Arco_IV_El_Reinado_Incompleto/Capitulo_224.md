@@ -1,14 +1,14 @@
 # POR LA GLORIA
 ## Arco IV — El Reinado Incompleto
-### Capítulo 224 — El Tourmalet, de subida (16 de julio de 2023)
+### Capítulo 224 — El Tourmalet, de subida (15 de julio de 2023)
 
 ---
 
-*Pirineos franceses. 16 de julio de dos mil veintitrés. Etapa 14, Pau → Saint-Lary-Soulan, vía Col du Tourmalet.*
+*Pirineos franceses. 15 de julio de dos mil veintitrés. Etapa 14, Pau → Saint-Lary-Soulan, vía Col du Tourmalet.*
 
 ---
 
-El Tourmalet, subido por la cara de Sainte-Marie-de-Campan ese año, con sus 2.115 metros de altitud y diecinueve kilómetros de ascenso constante al siete coma cuatro por ciento de media, era un puerto que Santi conocía bien, aunque nunca había sido el escenario de un momento decisivo en su carrera —hasta ese día, cuando Vingegaard decidió que era el lugar exacto para hacer su movimiento más serio del Tour hasta el momento.
+El Tourmalet, subido por la cara de Luz-Saint-Sauveur ese año, con sus 2.115 metros de altitud y diecinueve kilómetros de ascenso constante al siete coma cuatro por ciento de media, era un puerto que Santi conocía bien, aunque nunca había sido el escenario de un momento decisivo en su carrera —hasta ese día, cuando Vingegaard decidió que era el lugar exacto para hacer su movimiento más serio del Tour hasta el momento.
 
 El ataque llegó a ocho kilómetros de la cima, en un tramo donde la pendiente se mantenía constante sin tregua, sin las variaciones de ángulo que en otros puertos permitían un respiro táctico. Vingegaard se levantó del sillín con una explosividad que sorprendió tanto a Santi como a Pogačar, abriendo un hueco de cinco metros en los primeros cien metros del ataque.
 
@@ -56,7 +56,7 @@ En la cabina francesa, instalada esa tarde con el Pic du Midi como telón de fon
 *(Debe haber sentido algo en Reyes, una pequeña vacilación quizás. Los mejores sienten eso antes de que las cámaras lo vean.)*
 
 — Et Pogačar qui répond plus vite que Reyes, pour la première fois du Tour. C'est un détail, mais dans ce genre de course, les détails décident tout.
-*(Y Pogačar que responde más rápido que Reyes, por primera vez en el Tour. Es un detalle, pero en este tipo de carrera, los detalles lo decidan todo.)*
+*(Y Pogačar que responde más rápido que Reyes, por primera vez en el Tour. Es un detalle, pero en este tipo de carrera, los detalles lo deciden todo.)*
 
 ---
 
@@ -76,13 +76,13 @@ Rusconi, revisando los datos completos de la etapa esa misma noche, encontró un
 
 — ¿Y los cuatro segundos?
 
-— Manejables —dijo Rusconi—. La crono de Combloux está a seis días. Si mantenés el margen que construimos en el Dauphiné, esos cuatro segundos son una nota al margen, no un problema real.
+— Manejables —dijo Rusconi—. La crono de Combloux está a tres días. Si mantenés el margen que construimos en el Dauphiné, esos cuatro segundos son una nota al margen, no un problema real.
 
 Santi asintió, sin terminar de convencerse del todo, mientras afuera, en el valle de Saint-Lary-Soulan, las luces del pueblo empezaban a encenderse contra la silueta oscura de los Pirineos.
 
 Ferretti, antes de cerrar la reunión, agregó una nota sobre la etapa del día siguiente, otra cita pirenaica con final en alto que se anticipaba igual de dura que el Tourmalet.
 
-— Mañana es la última oportunidad real de los Pirineos para que alguien marque diferencia antes de la crono —dijo—. Después de eso, dos días de transición y la crono de Combloux. Hay que llegar entero a mañana, sin gastar reservas de más esta noche pensando en lo que pasó hoy.
+— Mañana es la última oportunidad real de los Pirineos para que alguien marque diferencia antes de la crono —dijo—. Después de eso, el día de descanso y la crono de Combloux. Hay que llegar entero a mañana, sin gastar reservas de más esta noche pensando en lo que pasó hoy.
 
 — Entendido —dijo Santi, aunque la frase de Ferretti no terminó de disipar del todo la inquietud que llevaba desde el ataque de Vingegaard en el Tourmalet.
 
@@ -98,7 +98,7 @@ Llamó a Hernando esa noche, más tarde de lo habitual, después de una sesión 
 
 — No sé todavía —dijo Santi, con sinceridad—. Quizás solo es cansancio acumulado. Quizás es algo más. Lo voy a saber en los próximos días.
 
-En la cabina francesa, mientras los corredores ya descendían hacia Saint-Lary-Soulan, Laurent aprovechó la pausa de la transmisión para resumir, con la perspectiva de quien llevaba décadas siguiendo el Tour, lo que acababa de ver.
+En la cabina francesa, ya con los corredores en la meta de Saint-Lary-Soulan, Laurent aprovechó la pausa de la transmisión para resumir, con la perspectiva de quien llevaba décadas siguiendo el Tour, lo que acababa de ver.
 
 — Tu sais, Philippe, j'ai vu beaucoup de favoris perdre quatre secondes dans ma carrière. Mais perdre quatre secondes ET montrer une hésitation visible, le même jour? Ça, c'est rare.
 *(¿Sabés, Philippe? Vi a muchos favoritos perder cuatro segundos en mi carrera. ¿Pero perder cuatro segundos Y mostrar una vacilación visible, el mismo día? Eso es raro.)*

@@ -22,7 +22,7 @@ La reunión anual se hizo, como cada año, en la oficina de Diego Patiño en El 
 
 Patiño tomó la carpeta.
 
-— Tour de Francia, primer puesto: un millón doscientos mil euros —dijo el abogado—. La cláusula nueva que negociamos en la renovación de marzo, después de la lección del año pasado, ahora cubre cada Monumento individual y cada carrera de una semana del calendario WorldTour, no solo Grand Tours. Il Lombardia, primer puesto: doscientos mil euros. Strade Bianche, Catalunya, Itzulia, Amstel, Dauphiné, San Sebastián: ciento veinte mil cada una, descontando la Flèche, donde el segundo puesto pagó sesenta mil.
+— Tour de Francia, primer puesto: un millón ciento veinte mil euros —dijo el abogado—. La cláusula nueva que negociamos en la renovación de marzo, después de la lección del año pasado, ahora cubre cada Monumento individual y cada carrera de una semana del calendario WorldTour, no solo Grand Tours. Il Lombardia, primer puesto: doscientos mil euros. Strade Bianche, Catalunya, Itzulia, Amstel, Dauphiné, San Sebastián: ciento veinte mil cada una, descontando la Flèche, donde el segundo puesto pagó sesenta mil.
 
 — Total de bonos del equipo este año —dijo Patiño—: dos millones cien mil euros.
 
@@ -83,7 +83,7 @@ Salcedo tomó la palabra desde la pantalla.
 
 — Los impuestos, con la misma estructura de los años anteriores —dijo Salcedo—, fueron del treinta y dos por ciento: tres millones novecientos cuarenta y ocho mil ochocientos euros.
 
-— Los gastos operativos personales habituales —continuó—: quinientos veinte mil euros, incluyendo los viajes adicionales de toda la familia a Bilbao y París para presenciar el inicio y el final del Tour, algo que no había pasado en años anteriores.
+— Los gastos operativos personales habituales —continuó—: quinientos veinte mil euros, un poco más que el año pasado por los viajes y la logística de una temporada sin pausa.
 
 — Los honorarios de Diego y Duarte: ciento ochenta mil. Mis honorarios: ciento diez mil. El apoyo a Ospina: treinta mil, con un aumento por el crecimiento del taller en Floresta.
 
@@ -97,9 +97,9 @@ Salcedo tomó la palabra desde la pantalla.
 
 ---
 
-— Después de la Fundación —continuó Salcedo—, quedan cuatro millones cuatrocientos ochenta y siete mil euros. El plan de pensión recibió setecientos mil de aporte adicional. El resto, tres millones setecientos ochenta y siete mil, sigue la misma distribución de siempre: cuarenta por ciento en fondos indexados, veinticinco en bonos soberanos, veinte en el portafolio inmobiliario, quince en reserva de liquidez.
+— Después de la Fundación —continuó Salcedo—, quedan seis millones trescientos noventa y un mil doscientos euros. El plan de pensión recibió setecientos mil de aporte adicional. El resto, cinco millones seiscientos noventa y un mil doscientos, sigue la misma distribución de siempre: cuarenta por ciento en fondos indexados, veinticinco en bonos soberanos, veinte en el portafolio inmobiliario, quince en reserva de liquidez.
 
-— Antes de cerrar —dijo Patiño—, una cosa más. Varios equipos del pelotón, incluyendo dos de los más grandes de Europa, hicieron acercamientos informales esta vez, sabiendo que el contrato que firmaste en marzo todavía tiene dos años de vigencia, hasta 2026. No hay nada que decidir ahora. Solo quería que supieras que ya empiezan a posicionarse, con tiempo de sobra.
+— Antes de cerrar —dijo Patiño—, una cosa más. Varios equipos del pelotón, incluyendo dos de los más grandes de Europa, hicieron acercamientos informales esta vez, sabiendo que el contrato que firmaste en marzo todavía tiene tres años de vigencia, hasta finales de 2026. No hay nada que decidir ahora. Solo quería que supieras que ya empiezan a posicionarse, con tiempo de sobra.
 
 — Lo voy a pensar, como cada año —dijo Santi—. Pero por ahora, quiero disfrutar este cierre sin pensar en contratos nuevos.
 

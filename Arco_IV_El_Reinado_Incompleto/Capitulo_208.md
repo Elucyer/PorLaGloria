@@ -62,9 +62,9 @@ Mariana se encogió de hombros, mirando el vaso de agua en sus manos.
 
 — Entonces, ¿qué vas a hacer? —preguntó Daniela, después de un silencio que se extendió más de lo habitual.
 
-— Nada —dijo Mariana—. Voy a seguir respondiendo cuando me escriba, sin esperar nada en particular, sin presionar. Si algún día decide que hay espacio para algo más, lo voy a saber, porque algo va a cambiar en cómo me escribe, en lo que pregunta. Y si no decide eso nunca, no perdí nada grande. Apenas lo conozco, en realidad. Una tarde de café, unos mensajes espaciados, una foto que cambió mi cuenta de Instagram más de lo que cambió mi vida real.
+— Nada —dijo Mariana—. Voy a seguir respondiendo cuando me escriba, sin esperar nada en particular, sin presionar. Si algún día decide que hay espacio para algo más, lo voy a saber, porque algo va a cambiar en cómo me escribe, en lo que pregunta. Y si no decide eso nunca, no perdí nada grande. Apenas lo conozco, en realidad. Una tarde en Marinilla, unos mensajes espaciados, una foto que cambió mi cuenta de Instagram más de lo que cambió mi vida real.
 
-— Eso suena más maduro de lo que yo sería capaz de ser a tu edad, con alguien que me gustara así.
+— Eso suena más maduro de lo que yo sería capaz de ser, con alguien que me gustara así.
 
 — No es madurez —dijo Mariana, sonriendo por primera vez en la conversación, un poco avergonzada de que la conversación hubiera durado tanto—. Es que no tengo otra opción razonable. Él está en Europa ganando carreras, viviendo en hoteles, rodeado de un equipo entero que organiza cada minuto de su día. Yo estoy en un quinto piso en Chapinero sin ascensor, con una cámara y proyectos que pagan poco. No hay mucho que pueda hacer salvo esperar a ver qué pasa, sin que la espera me consuma.
 

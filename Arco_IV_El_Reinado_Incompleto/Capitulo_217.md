@@ -8,7 +8,7 @@
 
 ---
 
-Entre el final del Dauphiné y la salida del Tour, programada ese año en Bilbao por primera vez en suelo español, quedaban exactamente veintitrés días —el tiempo más corto que Santi recordaba haber tenido nunca entre el final de su última carrera de preparación y el inicio del objetivo real, una consecuencia directa de haber eliminado el Giro y la mayoría del calendario de mayo del plan original.
+Entre el final del Dauphiné y la salida del Tour, programada ese año en Bilbao, quedaban exactamente veinte días —el tiempo más corto que Santi recordaba haber tenido nunca entre el final de su última carrera de preparación y el inicio del objetivo real, una consecuencia directa de haber eliminado el Giro y la mayoría del calendario de mayo del plan original.
 
 Rusconi había diseñado esas tres semanas con la misma precisión que el resto del año: una primera semana de descarga activa, para que el cuerpo absorbiera por completo el esfuerzo del Dauphiné sin perder forma; una segunda semana de afinamiento, con sesiones cortas pero intensas que mantenían la punta de la forma sin generar fatiga adicional; y una última semana, ya en Bilbao, de pura logística y descanso mental.
 
@@ -48,7 +48,7 @@ Santi lo pensó un momento, mirando las luces de Laureles, con el aire de junio 
 
 ---
 
-De vuelta en Europa, ya en la última semana antes de Bilbao, el equipo se instaló en un hotel cerca de la ciudad para el reconocimiento final del recorrido de la primera etapa, una contrarreloj por equipos que abriría el Tour de una forma poco habitual ese año, seguida de dos etapas vascas con final en alto que prometían selección temprana entre los favoritos.
+De vuelta en Europa, ya en la última semana antes de Bilbao, el equipo se concentró en Girona para preparar el recorrido de la primera etapa, una contrarreloj por equipos que abriría el Tour de una forma poco habitual ese año, seguida de dos etapas vascas con final en alto que prometían selección temprana entre los favoritos.
 
 — El recorrido de este año premia a quien llegue completo, sin fisuras, desde el primer día —dijo Ferretti, durante la reunión técnica final con todo el equipo—. No hay semana de transición suave al principio, como en otros años. Bilbao va a doler desde la primera etapa.
 
@@ -68,7 +68,7 @@ Santi asintió, agradecido por el nivel de detalle, consciente de que ese tipo d
 
 ---
 
-La noche antes de viajar a Bilbao, Santi revisó por última vez, junto a Rusconi, el resumen completo de la temporada hasta ese punto: ocho carreras, siete victorias, un segundo puesto por causas mecánicas, un CdA que había bajado de 0,224 a 0,209 según las últimas mediciones, y una crono en el Dauphiné que había superado todas las proyecciones del invierno.
+La noche antes de viajar a Bilbao, Santi revisó por última vez, junto a Rusconi, el resumen completo de la temporada hasta ese punto: seis carreras, cinco victorias, un segundo puesto por causas mecánicas, un CdA que había bajado de 0,218 a 0,209 según las últimas mediciones, y una crono en el Dauphiné que había superado todas las proyecciones del invierno.
 
 — ¿Estamos listos? —preguntó Santi, mirando la pantalla con los números finales.
 

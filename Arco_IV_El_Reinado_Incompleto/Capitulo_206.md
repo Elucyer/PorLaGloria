@@ -18,11 +18,11 @@ La Volta a Catalunya no era, en el calendario de Santi, una carrera que necesita
 
 ---
 
-La mañana de la etapa amaneció con un viento del nordeste que los meteorólogos del equipo habían anticipado desde dos días antes, suficiente para complicar el tramo costero pero no tanto como para alterar de forma decisiva los resultados. Santi salió en el penúltimo grupo de salida, según el orden inverso de la clasificación general, con la bicicleta de crono nueva —la que había llegado de Specialized apenas diez días antes, todavía con el ajuste final hecho en el hotel la noche previa por el mecánico Koen, después del protocolo reforzado que el equipo había implementado tras el incidente de febrero en el túnel de viento.
+La mañana de la etapa amaneció con un viento del nordeste que los meteorólogos del equipo habían anticipado desde dos días antes, suficiente para complicar el tramo costero pero no tanto como para alterar de forma decisiva los resultados. Santi salió en el penúltimo grupo de salida, según el orden inverso de la clasificación general, con la bicicleta de crono nueva —la que había llegado de Specialized apenas diez días antes, todavía con el ajuste final hecho en el hotel la noche previa por el mecánico Koen.
 
-Los primeros cinco kilómetros, junto al mar, fueron los más exigentes: el viento de costado obligaba a corregir la dirección constantemente, un esfuerzo invisible para la televisión pero que Santi sentía en los antebrazos, tensos por la corrección permanente del manillar. Al llegar al repecho de mitad de carrera —ochocientos metros al seis por ciento, nada extraordinario en sí mismo, pero ubicado en el peor momento posible de una crono corta, justo cuando el cuerpo empezaba a acumular el ácido láctico del ritmo sostenido— Santi mantuvo la cadencia que Rusconi le había marcado en los entrenamientos de Sierra Nevada, sin la tentación de acelerar de más que lo había perdido en cronos anteriores.
+Los primeros cinco kilómetros, junto al mar, fueron los más exigentes: el viento de costado obligaba a corregir la dirección constantemente, un esfuerzo invisible para la televisión pero que Santi sentía en los antebrazos, tensos por la corrección permanente del manillar. Al llegar al repecho de mitad de carrera —ochocientos metros al seis por ciento, nada extraordinario en sí mismo, pero ubicado en el peor momento posible de una crono corta, justo cuando el cuerpo empezaba a acumular el ácido láctico del ritmo sostenido— Santi mantuvo la cadencia que Rusconi le había marcado en los entrenamientos de Girona, sin la tentación de acelerar de más que lo había perdido en cronos anteriores.
 
-Cruzó la meta de Tossa de Mar con el mejor tiempo del día, veintidós segundos por delante del segundo clasificado, un corredor del Jumbo-Visma que había salido con casi diez minutos de ventaja en la general y que, aun así, no pudo acercarse al ritmo de Santi en los dieciséis kilómetros.
+Cruzó la meta de Tossa de Mar con el mejor tiempo del día, veintidós segundos por delante del segundo clasificado, un corredor del Jumbo-Visma que había salido con casi diez minutos de retraso en la general y que, aun así, no pudo acercarse al ritmo de Santi en los dieciséis kilómetros.
 
 ---
 
@@ -30,7 +30,7 @@ Cruzó la meta de Tossa de Mar con el mejor tiempo del día, veintidós segundos
 
 — ¿Cuánto más?
 
-— Proyectábamos entre doce y dieciséis segundos de ventaja sobre el segundo del día. Sacaste veintidós. La posición, la bicicleta, el trabajo de potencia de Sierra Nevada, todo está funcionando junto, no por separado.
+— Proyectábamos entre doce y dieciséis segundos de ventaja sobre el segundo del día. Sacaste veintidós. La posición, la bicicleta, el trabajo de potencia del invierno, todo está funcionando junto, no por separado.
 
 Esa noche, en la habitación del hotel, Rusconi le mostró la comparación completa: la crono de Tossa de Mar, proyectada sobre el modelo matemático que habían construido desde enero, encajaba casi exactamente con la curva de mejora que esperaban tener lista para julio, dos meses antes de lo previsto.
 
@@ -62,7 +62,7 @@ Santi pensó la respuesta más de lo habitual, consciente de que la pregunta toc
 
 ---
 
-Esa noche, en el hotel de Barcelona, con la ciudad iluminada visible desde la ventana de la habitación, Santi revisó el calendario en su teléfono: Itzulia País Vasco empezaba en cuatro días. Entre las notificaciones de felicitación de Duarte y un mensaje de Patiño sobre un detalle de la renovación del contrato con MercadoLibre, vio un mensaje nuevo de un número que reconoció de inmediato, aunque hacía meses que no aparecía en la pantalla.
+Esa noche, en el hotel de Barcelona, con la ciudad iluminada visible desde la ventana de la habitación, Santi revisó el calendario en su teléfono: Itzulia País Vasco empezaba en ocho días. Entre las notificaciones de felicitación de Duarte y un mensaje de Patiño sobre un detalle de la renovación del contrato con MercadoLibre, vio un mensaje nuevo de un número que reconoció de inmediato, aunque hacía meses que no aparecía en la pantalla.
 
 *Mariana Castañeda: Vi que ganaste otra vez. Felicitaciones, campeón del que arregla cadenas.*
 

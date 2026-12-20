@@ -44,13 +44,13 @@ Vingegaard, que escuchaba el intercambio a unos metros de distancia mientras un 
 
 Roglič, que había llegado a la meta a catorce segundos junto a Carapaz, se acercó a Santi antes de subir a su propio autobús, con el respeto cordial que los dos habían construido desde la Itzulia.
 
-— Te vi seguir ese ataque sin mover ni una pestaña —dijo Roglič, en español, con el acento esloveno suavizado por años de pelotón internacional—. El año pasado, en Lieja, te costó más.
+— Te vi seguir ese ataque sin mover ni una pestaña —dijo Roglič, en español, con el acento esloveno suavizado por años de pelotón internacional—. Hace dos años, en Lieja, te costó más.
 
 — El año pasado tenía otras cosas en la cabeza —dijo Santi—. Este año, solo esto.
 
 — Se nota —dijo Roglič—. Da un poco de miedo, para los demás.
 
-— No tendría que darte miedo a vos —dijo Santi, sonriendo—. Vos ya ganaste suficientes Tours para no necesitar este.
+— No tendría que darte miedo a vos —dijo Santi, sonriendo—. Vos ya ganaste suficientes Vueltas para no necesitar este Tour.
 
 — Eso fue hace mucho —dijo Roglič, con una nostalgia breve que no intentó esconder—. Ahora solo trato de seguirles el ritmo a ustedes tres, lo más lejos que el cuerpo me deje.
 
@@ -64,7 +64,7 @@ Luca Arnheim, en esa tercera etapa, tuvo un papel clave evitando que una escapad
 
 Ferretti, que escuchaba desde el asiento delantero del autobús, se giró hacia ambos.
 
-— Ese tipo de trabajo es el que después se nota en julio, en los Alpes, cuando alguien necesita que lo lleven hasta el pie de la última subida sin gastar una gota de más —dijo—. Nadie lo va a aplaudir en la televisión, pero todos en este equipo sabemos exactamente lo que vale.
+— Ese tipo de trabajo es el que después se nota en la tercera semana, en los Alpes, cuando alguien necesita que lo lleven hasta el pie de la última subida sin gastar una gota de más —dijo—. Nadie lo va a aplaudir en la televisión, pero todos en este equipo sabemos exactamente lo que vale.
 
 ---
 
@@ -106,7 +106,7 @@ Llamó a Hernando esa noche, como cada noche de carrera, con la ventana del hote
 
 — Es una señal —dijo Santi—. Todavía falta mucho Tour para saber si es suficiente.
 
-Hernando anotó en el cuaderno, como cada noche, las palabras exactas que su hijo le había dictado, antes de despedirse y dejar que Santi durmiera, pensando ya en la cuarta etapa, en la transición hacia Francia, y en los Alpes que todavía estaban a varios días de distancia, pero que ya empezaban a ocupar buena parte de los pensamientos de todo el pelotón.
+Hernando anotó en el cuaderno, como cada noche, las palabras exactas que su hijo le había dictado, mientras Santi, del otro lado, pensaba ya en la cuarta etapa, en la transición hacia Francia, y en los Alpes que todavía estaban a varios días de distancia, pero que ya empezaban a ocupar buena parte de los pensamientos de todo el pelotón.
 
 Antes de colgar, Santi le preguntó por algo que había estado pensando durante la etapa, en uno de los tramos más tranquilos de la carretera.
 
@@ -116,10 +116,12 @@ Antes de colgar, Santi le preguntó por algo que había estado pensando durante 
 
 — Hoy, en el Jaizkibel, pensé en eso otra vez —dijo Santi—. Mientras seguía a Pogačar, no pensaba en ganar el Tour. Pensaba solo en seguir esa rueda, metro a metro, sin mirar más allá.
 
-Hernando no dijo nada más. Del otro lado de la línea, Santi escuchó el ruido de la silla del balcón, el mismo crujido de siempre, y se quedó esperando una frase que no llegó.
+Hernando se quedó callado. Del otro lado de la línea, Santi escuchó el ruido de la silla del balcón, el mismo crujido de siempre.
+
+— Eso no se enseña dos veces —dijo Hernando, por fin—. O se aprende o no se aprende.
 
 — Lo sé. Por eso te llamé para decírtelo, antes de olvidarlo.
 
-Colgaron poco después, y Santi se durmió esa noche pensando en metros, no en semanas, exactamente como su padre le había enseñado treinta años atrás en una ladera de Antioquia, mientras afuera, en la oscuridad de Amorebieta, el resto del pelotón hacía lo mismo, cada uno a su manera, preparándose para un Tour que, según repetían ya casi todos los comentaristas de todos los idiomas posibles, no se iba a parecer a ningún otro de la historia reciente del ciclismo, ni en francés, ni en español, ni en ningún otro idioma desde el que se lo contara.
+Colgaron poco después, y Santi se durmió esa noche pensando en metros, no en semanas, exactamente como su padre le había enseñado quince años atrás en una ladera de Antioquia, mientras afuera, en la oscuridad de Amorebieta, el resto del pelotón hacía lo mismo, cada uno a su manera, preparándose para un Tour que, según repetían ya casi todos los comentaristas de todos los idiomas posibles, no se iba a parecer a ningún otro de la historia reciente del ciclismo, ni en francés, ni en español, ni en ningún otro idioma desde el que se lo contara.
 
 ---

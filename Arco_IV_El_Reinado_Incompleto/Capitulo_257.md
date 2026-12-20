@@ -144,11 +144,11 @@ El niño, sin entender del todo la respuesta pero satisfecho de todas formas, vo
 
 ---
 
-Esa noche, llamó a Hernando con una energía que llevaba meses sin tener.
+Esa noche, buscó a Hernando en el balcón con una energía que llevaba meses sin tener.
 
 — Pedaleé hoy —dijo Santi—. Sin resistencia, en una bicicleta estática, apenas unos minutos. Pero pedaleé.
 
-Hernando, del otro lado de la línea, se quedó en silencio un momento, antes de que su voz se quebrara por una emoción que no intentó esconder.
+Hernando se quedó en silencio un momento, antes de que su voz se quebrara por una emoción que no intentó esconder.
 
 — Eso es lo mejor que escuché en meses —dijo Hernando—. Anotalo bien en tu memoria. Yo lo voy a anotar en el cuaderno esta noche, con la misma alegría que anoté tu primera victoria de joven.
 

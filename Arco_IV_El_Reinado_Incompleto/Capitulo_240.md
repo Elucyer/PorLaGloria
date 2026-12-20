@@ -69,8 +69,8 @@ Esa misma tarde, durante la etapa, Caruso se acercó a Santi en un tramo tranqui
 — Sai una cosa, Santi? A trentasei anni, guardo questo Giro in modo diverso —dijo el italiano—. Per voi due è solo un altro anno. Per me, potrebbe essere l'ultima possibilità vera.
 *(¿Sabés una cosa, Santi? A los treinta y seis años, miro este Giro de forma distinta. Para ustedes dos es solo otro año más. Para mí, podría ser la última posibilidad real.)*
 
-— Non sottovalutarti, Damiano. L'anno scorso eri secondo, a pochi minuti da noi.
-*(No te subestimes, Damiano. El año pasado quedaste segundo, a pocos minutos de nosotros.)*
+— Non sottovalutarti, Damiano. Nel 2021 eri secondo, a pochi minuti da noi.
+*(No te subestimes, Damiano. En 2021 quedaste segundo, a pocos minutos de nosotros.)*
 
 — Lo so, lo so —dijo Caruso—. Ma il corpo, a questa età, non perdona gli errori come il vostro. Per questo spero che voi due vi distruggiate a vicenda, e che io sia lì a raccogliere i pezzi.
 *(Lo sé, lo sé. Pero el cuerpo, a esta edad, no perdona los errores como el de ustedes. Por eso espero que ustedes dos se destruyan mutuamente, y que yo esté ahí para recoger los pedazos.)*
@@ -110,7 +110,7 @@ Esa noche, después de la tercera etapa, Santi llamó a Hernando para el resumen
 
 Hernando anotó en el cuaderno, esa noche, una línea breve que reflejaba la cautela del inicio de temporada:
 
-*Giro 2024, etapa 1. Pogačar +4" en la crono de Turín. Santi: "algo no se siente igual." Dieciocho etapas por delante.*
+*Giro 2024, etapa 3. Pogačar +4" en la crono de Turín. Santi: "algo no se siente igual." Dieciocho etapas por delante.*
 
 ---
 

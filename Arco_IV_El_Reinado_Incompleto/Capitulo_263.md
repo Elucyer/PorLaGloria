@@ -88,7 +88,7 @@ Julián transmitió esa semana desde Italia para tres medios colombianos a la ve
 
 ---
 
-La noche del siete de octubre, en el hotel de Varese, Clarke tocó la puerta del cuarto de Santi con dos cervezas sin alcohol y se sentó en la silla del escritorio sin pedir permiso, como en los viejos campos de concentración de Bélgica.
+La noche del siete de octubre, en el hotel de Varese, Clarke tocó la puerta del cuarto de Santi con dos cervezas sin alcohol y se sentó en la silla del escritorio sin pedir permiso, como en las viejas concentraciones de Bélgica.
 
 — Emilia: terminaste. Tre Valli: corriste —dijo Clarke, pasándole una botella—. El sábado, en Como, falta la tercera.
 
@@ -108,6 +108,6 @@ Hernando escribió esa noche, en el hotel, con Varese apagándose al otro lado d
 
 *7 de octubre de 2025. Emilia: 15.º, terminó. Tre Valli: 6.º, corrió. Los números no dicen lo que vi: en Varese leyó la carrera dos curvas antes que todos, como siempre, como si quince meses no fueran nada. El cuerpo va atrás del ojo, pero el ojo está intacto.*
 
-*El sábado es Lombardia. La carrera de las hojas muertas, la que ya ganó dos veces, la última de Clarke, de Colombo y de Rensen. No sé qué va a pasar el sábado. Sé que hace un año, por estas fechas, yo escribía en este cuaderno que no había nada que anotar. Mírenme ahora: no me alcanzan las páginas.*
+*El sábado es Lombardia. La carrera de las hojas muertas, la que ya ganó tres veces, la última de Clarke, de Colombo y de Rensen. No sé qué va a pasar el sábado. Sé que hace un año, por estas fechas, yo escribía en este cuaderno que no había nada que anotar. Mírenme ahora: no me alcanzan las páginas.*
 
 ---

@@ -68,7 +68,7 @@ Arroyave, descendiendo solo, sin la compañía de ningún otro corredor de su gr
 
 — ¡Es Reyes! —gritó alguien, en francés, señalando hacia abajo.
 
-Arroyave vio el cuerpo entre la vegetación baja, inmóvil, y sintió, en el segundo que tardó en reconocer el maillot amarillo manchado de tierra, algo que no había sentido desde una tarde de 2017 en una carretera de Antioquia, cuando cuatro segundos lo habían separado de ganar la carrera más importante de su vida joven: la certeza física, en el estómago, de que algo decisivo estaba ocurriendo y de que él no podía hacer nada para cambiarlo, solo estar ahí.
+Arroyave vio el cuerpo entre la vegetación baja, inmóvil, y sintió, en el segundo que tardó en reconocer el maillot amarillo manchado de tierra, algo que no había sentido desde una tarde de 2017 en una carretera de Antioquia, cuando cuatro segundos sobre Santi le habían dado la carrera más importante de su vida joven: la certeza física, en el estómago, de que algo decisivo estaba ocurriendo y de que él no podía hacer nada para cambiarlo, solo estar ahí.
 
 — ¡Santi! —gritó, bajando por el terraplén sin pensar en el propio riesgo, con las zapatillas de ciclismo resbalando sobre la tierra húmeda—. ¡Santi, te escucho! ¡No te muevas, ya viene ayuda!
 
@@ -76,7 +76,7 @@ No hubo respuesta inmediata, solo un quejido bajo que confirmó, al menos, que S
 
 — ¿Lo conocés? —le preguntó el motociclista, en un francés apurado, mientras desmontaba el botiquín.
 
-— Hace catorce años —dijo Arroyave, sin que el motociclista entendiera del todo la respuesta, ni hubiera tiempo para explicarla.
+— Hace siete años —dijo Arroyave, sin que el motociclista entendiera del todo la respuesta, ni hubiera tiempo para explicarla.
 
 Se quedó parado un metro más allá, sin saber qué hacer con las manos, viendo al equipo médico trabajar sobre el cuerpo de Santi, pensando, de una forma que no lograba ordenar del todo, en la vuelta del Porvenir de 2017, en la frase que él mismo le había escrito por mensaje después de ganar el Tour del año anterior, en la promesa de ser su gregario "el día que armara un equipo de verdad". Nunca había imaginado que esa promesa lo llevaría a ser, también, el primer hombre del pelotón en bajar corriendo por un terraplén de los Pirineos, gritando un nombre que alguna vez había querido vencer y que ahora, sin que ninguna carrera lo explicara del todo, le importaba mucho más que cualquier resultado deportivo.
 
@@ -90,7 +90,7 @@ El examen preliminar, hecho en el lugar mismo del accidente con la urgencia que 
 
 — Helicóptero —dijo el médico, por radio, con un tono que no admitía discusión—. Lo necesitamos ahora.
 
-Pogačar y Vingegaard, al pasar por el lugar de la caída segundos después, sin saber todavía la gravedad exacta de lo ocurrido, redujeron instintivamente la velocidad, mirando hacia el terraplén donde el equipo médico ya rodeaba a Santi.
+Pogačar y Vingegaard, que iban delante y solo alcanzaron a escuchar el golpe, redujeron instintivamente la velocidad, girando la cabeza hacia la curva, sin saber todavía la gravedad exacta de lo ocurrido.
 
 — No vi bien qué pasó —diría después Pogačar, en la rueda de prensa de esa noche—. Solo vi el cuerpo en la ladera, y entendí, en ese instante, que esto era mucho más grande que cualquier rivalidad deportiva.
 
@@ -122,7 +122,7 @@ Hernando, con una calma que no sentía por dentro pero que sabía que su esposa 
 
 En el helicóptero, mientras el paisaje de los Pirineos se alejaba debajo de él, Santi, todavía consciente a pesar del dolor que cada respiración le provocaba, pensó, con una claridad extraña en medio del shock, en la frase que Hernando le había escrito la noche anterior: *pase lo que pase mañana, ya ganamos algo esta semana, solo con estar acá juntos.*
 
-No sabía todavía, en ese momento, la magnitud completa de lo que esa caída significaba para el resto de su año. Solo sabía que el dolor era real, que el Tour que había llevado puesto el maillot amarillo apenas unas horas antes ya no le pertenecía, y que, en algún lugar de los Pirineos, las personas que más quería en el mundo estaban corriendo hacia él sin saber todavía qué iban a encontrar al llegar.
+No sabía todavía, en ese momento, la magnitud completa de lo que esa caída significaba para el resto de su año. Solo sabía que el dolor era real, que el Tour cuyo maillot amarillo había llevado puesto apenas unas horas antes ya no le pertenecía, y que, en algún lugar de los Pirineos, las personas que más quería en el mundo estaban corriendo hacia él sin saber todavía qué iban a encontrar al llegar.
 
 En la cabina francesa, mucho después, cuando la transmisión finalmente confirmó que Santi estaba consciente y siendo evacuado por helicóptero, Laurent rompió el silencio incómodo que había mantenido la cabina durante buena parte de la última hora.
 

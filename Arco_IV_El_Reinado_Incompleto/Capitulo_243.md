@@ -1,14 +1,14 @@
 # POR LA GLORIA
 ## Arco IV — El Reinado Incompleto
-### Capítulo 243 — Monte Grappa (26 de mayo de 2024)
+### Capítulo 243 — Monte Grappa (25 de mayo de 2024)
 
 ---
 
-*Véneto, Italia. 26 de mayo de dos mil veinticuatro. Giro de Italia, Etapa 20, Alpago → Bassano del Grappa.*
+*Véneto, Italia. 25 de mayo de dos mil veinticuatro. Giro de Italia, Etapa 19, Alpago → Bassano del Grappa.*
 
 ---
 
-Santi llegó a la salida de la etapa 20 con el maglia rosa puesto, una ventaja de nueve segundos sobre Pogačar en la clasificación general —construida, casi en su totalidad, gracias a los dieciséis segundos de la crono de Perugia, ya que ninguna de las etapas de montaña posteriores había logrado generar una diferencia real entre los dos favoritos.
+Santi llegó a la salida de la etapa 19 con el maglia rosa puesto, una ventaja de nueve segundos sobre Pogačar en la clasificación general —construida con los dieciséis segundos de la crono de Perugia, menos los cuatro de Turín y tres de bonificación que el esloveno había sumado en una llegada, ya que ninguna de las etapas de montaña posteriores había logrado generar una diferencia real entre los dos favoritos.
 
 — Nueve segundos no es nada, en una etapa como esta —le dijo Rusconi, en la reunión de la mañana, con una franqueza que Santi ya esperaba—. El Grappa tiene dieciocho kilómetros para borrar esa diferencia diez veces, si las piernas de Pogačar están donde creemos que están.
 
@@ -26,7 +26,7 @@ A seis kilómetros de la cima, donde la pendiente se disparaba hacia el catorce 
 
 — Es tuyo a partir de aquí —le dijo a Santi, en el último metro que compartieron, antes de soltarse de la rueda.
 
-Arroyave, que había relevado a Luca un kilómetro antes según lo planeado en la reunión, aguantó cuatro kilómetros más antes de sentir que las piernas dejaban de responder, exactamente en el punto donde la carretera se cerraba entre los pinos. Soltó la rueda de Santi sin una palabra, sabiendo que cualquier frase en ese instante solo le hubiera robado el aire que necesitaba para no quedarse completamente atrás.
+Arroyave, que había relevado a Luca un kilómetro antes según lo planeado en la reunión, aguantó un kilómetro más antes de sentir que las piernas dejaban de responder, exactamente en el punto donde la carretera se cerraba entre los pinos. Soltó la rueda de Santi sin una palabra, sabiendo que cualquier frase en ese instante solo le hubiera robado el aire que necesitaba para no quedarse completamente atrás.
 
 Pogačar atacó apenas cien metros después, en el punto exacto donde la pendiente alcanzaba su tramo más duro, con una explosividad que Santi, sintiendo en las piernas la fatiga acumulada que Rusconi había anticipado esa mañana, no logró seguir de inmediato.
 
@@ -34,7 +34,7 @@ Pogačar atacó apenas cien metros después, en el punto exacto donde la pendien
 
 — Treinta metros —anunció Rusconi por radio, con la voz tensa—. Cerralo si podés.
 
-Santi se levantó del sillín, buscando la respuesta que había encontrado en cada etapa anterior de ese Giro, pero esta vez el cuerpo respondió distinto: la potencia llegaba, pero con un retraso que en cualquier otra etapa hubiera sido imperceptible y que en esa pendiente específica, en ese punto exacto del desgaste acumulado de veinte etapas, se tradujo en metros que no se podían recuperar.
+Santi se levantó del sillín, buscando la respuesta que había encontrado en cada etapa anterior de ese Giro, pero esta vez el cuerpo respondió distinto: la potencia llegaba, pero con un retraso que en cualquier otra etapa hubiera sido imperceptible y que en esa pendiente específica, en ese punto exacto del desgaste acumulado de dieciocho etapas, se tradujo en metros que no se podían recuperar.
 
 — Cincuenta metros —anunció Rusconi, un kilómetro después, con un tono que ya no intentaba esconder la preocupación.
 
@@ -48,8 +48,8 @@ En la cabina de la RAI, Bettini y Cassani narraban la escena con una solemnidad 
 — E Reyes che non risponde più. È il momento più difficile della sua stagione, forse della sua carriera al Giro.
 *(Y Reyes que ya no responde. Es el momento más difícil de su temporada, quizás de su carrera en el Giro.)*
 
-— Il vento del Piave, di cui parlava Caruso, sta soffiando proprio adesso, da destra. Forse anche questo gioca un ruolo.
-*(El viento del Piave, del que hablaba Caruso, está soplando justo ahora, de la derecha. Quizás eso también juega un papel.)*
+— Il vento del Piave sta soffiando proprio adesso, da destra. Forse anche questo gioca un ruolo.
+*(El viento del Piave está soplando justo ahora, de la derecha. Quizás eso también juega un papel.)*
 
 — Vento o non vento, Paolo, oggi Pogačar è semplicemente più forte. Non c'è altra spiegazione.
 *(Viento o no viento, Paolo, hoy Pogačar es simplemente más fuerte. No hay otra explicación.)*
@@ -58,11 +58,11 @@ En la cabina de la RAI, Bettini y Cassani narraban la escena con una solemnidad 
 
 En los últimos dos kilómetros, con la pendiente todavía rondando el doce por ciento, Santi sintió, por primera vez en su carrera en una etapa decisiva, algo parecido a aceptar una derrota antes de que la etapa terminara —no resignación completa, pero sí la certeza fría de que ese día, ese puerto específico, no le pertenecía.
 
-Cruzó la meta de Bassano del Grappa un minuto con cuarenta y dos segundos después de Pogačar, una diferencia que, sumada a los nueve segundos de ventaja que tenía en la general, lo dejaba a un minuto y treinta y tres segundos del esloveno en la clasificación general, con apenas una etapa de montaña y una crono final por delante.
+Cruzó la meta de Bassano del Grappa un minuto con cuarenta y dos segundos después de Pogačar, una diferencia que, sumada a los nueve segundos de ventaja que tenía en la general, lo dejaba a un minuto y treinta y tres segundos del esloveno en la clasificación general, con apenas una etapa llana y una crono final por delante.
 
 — ¿Qué pasó ahí? —le preguntó el mecánico, revisando la bicicleta por costumbre, aunque esta vez no había ningún problema mecánico que buscar.
 
-— El cuerpo no respondió —dijo Santi, simplemente, sin buscar ninguna excusa—. No fue la cadena. No fue el viento. Fue que después de veinte etapas, hoy, en ese punto exacto, no tenía más que dar.
+— El cuerpo no respondió —dijo Santi, simplemente, sin buscar ninguna excusa—. No fue la cadena. No fue el viento. Fue que después de dieciocho etapas, hoy, en ese punto exacto, no tenía más que dar.
 
 ---
 
@@ -70,11 +70,11 @@ En la rueda de prensa, con la maglia rosa que ya sabía que iba a perder en las 
 
 — ¿Esto significa que el Giro está decidido?
 
-— Significa que voy a tener que atacar en la próxima etapa de montaña como nunca lo hice en un Giro —dijo Santi—. Un minuto y treinta y tres es mucho, pero no es imposible de remontar, sobre todo si la crono final favorece mi perfil más que el de Pogačar.
+— Significa que voy a tener que hacer en Roma la crono de mi vida —dijo Santi—. Un minuto y treinta y tres es mucho, pero no es imposible de remontar, sobre todo si la crono final favorece mi perfil más que el de Pogačar.
 
 Pogačar, sentado a su lado con la sonrisa contenida de alguien que sabía exactamente lo que ese resultado significaba, fue más directo en su propia valoración.
 
-— Esperé este día desde la primavera —dijo el esloveno—. Sabía que en algún punto de la tercera semana, el desgaste de los dos Grand Tours le iba a pasar factura, y elegí el Grappa para confirmarlo. Funcionó exactamente como lo planeamos.
+— Esperé este día desde la primavera —dijo el esloveno—. Sabía que en algún punto de la tercera semana, el desgaste de preparar dos Grand Tours le iba a pasar factura, y elegí el Grappa para confirmarlo. Funcionó exactamente como lo planeamos.
 
 Más tarde, en el pasillo del hotel, lejos de cualquier micrófono, Pogačar se cruzó con Santi y, por primera vez en toda la rivalidad entre los dos, bajó completamente la guardia competitiva.
 
@@ -82,7 +82,7 @@ Más tarde, en el pasillo del hotel, lejos de cualquier micrófono, Pogačar se 
 *(Lo siento sinceramente por tu maillot de líder. Pero tenía que hacerlo. Vos hubieras hecho lo mismo, en mi lugar.)*
 
 — Je sais —dijo Santi, sin rencor—. C'est le sport. Il reste une étape de montagne et un chrono. On verra.
-*(Lo sé. Es el deporte. Queda una etapa de montaña y una crono. Vamos a ver.)*
+*(Lo sé. Es el deporte. Queda una etapa llana y una crono. Vamos a ver.)*
 
 — Une minute trente-trois, c'est beaucoup —dijo Pogačar, casi con respeto por la dificultad de la tarea que le esperaba a Santi—. Mais après cette année, je ne sous-estimerai plus jamais ce que tu peux faire.
 *(Un minuto treinta y tres es mucho. Pero después de este año, nunca más voy a subestimar lo que podés hacer.)*
@@ -99,7 +99,7 @@ Hernando se quedó callado un momento largo, antes de responder, sopesando las p
 
 — ¿Qué se hace con esto? —preguntó Santi, con una vulnerabilidad poco habitual en su voz—. El año pasado, cuando perdí en la Flèche, sabía que era un problema mecánico, algo ajeno a mí. Esto es distinto. Esto es que el cuerpo, simplemente, no dio más.
 
-— Se hace lo mismo que siempre se hizo —dijo Hernando—. Se acepta lo que pasó, sin buscar excusas que no existen, y se piensa en lo que queda. Todavía hay una etapa de montaña y una crono. No se acabó nada todavía, aunque hoy se sienta así.
+— Se hace lo mismo que siempre se hizo —dijo Hernando—. Se acepta lo que pasó, sin buscar excusas que no existen, y se piensa en lo que queda. Todavía hay una etapa llana y una crono. No se acabó nada todavía, aunque hoy se sienta así.
 
 — ¿Y si no alcanza?
 

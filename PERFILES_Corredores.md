@@ -106,7 +106,7 @@ Usar este documento como fuente única para características físicas, estilo de
   - Vuelta del Porvenir 2017: Ganador, 4 segundos sobre Santi
 - **Frase clave**: "Para el año que viene" (Porvenir 2017, en el podio a Santi)
 - **Trayectoria post-Arco I**: Pasa al profesionalismo en el Arco II. Rival recurrente en los Arcos III y IV.
-- **NOTA PARA EL ARCO IV (planificación, junio 2026)**: Arroyave nunca llega a ser líder en Europa — su techo termina siendo el de gregario de fondo. Para cerrar su círculo con Santi, ficha por el equipo de Santi (FCV / MercadoLibre-FCV) **en 2023, al inicio del Arco IV** — no después del accidente del Tourmalet (2024). La razón narrativa: si se incorpora justo en el momento de la crisis post-Tourmalet, se siente un recurso oportuno ("aparece el gregario nuevo justo cuando se necesita"). Si llega un año antes, para cuando ocurra el Tourmalet ya existe una relación establecida entre los dos, y su presencia en la recuperación de Santi pesa porque el lector ya lo conoce. El "para el año que viene" de 2017 puede resonar en la escena de fichaje sin que nadie tenga que explicarlo.
+- **NOTA PARA EL ARCO IV (planificación, junio 2026)**: Arroyave nunca llega a ser líder en Europa — su techo termina siendo el de gregario de fondo. Para cerrar su círculo con Santi, ficha por el equipo de Santi (FCV / MercadoLibre-FCV) **para la temporada 2024 (cap. 236, enero de 2024)** — antes del Giro y del Tour de ese año, no después del accidente del Tourmalet. La razón narrativa: si se incorpora justo en el momento de la crisis post-Tourmalet, se siente un recurso oportuno ("aparece el gregario nuevo justo cuando se necesita"). Si llega un año antes, para cuando ocurra el Tourmalet ya existe una relación establecida entre los dos, y su presencia en la recuperación de Santi pesa porque el lector ya lo conoce. El "para el año que viene" de 2017 puede resonar en la escena de fichaje sin que nadie tenga que explicarlo.
 
 ### Ferney Ríos
 - **Origen**: Cundinamarca (equipo Cundinamarca sub-23)
@@ -282,6 +282,13 @@ Fichajes del invierno 2025-26, financiados por las renovaciones de patrocinio co
 - **Historia**: Corrió cuatro años en equipos continentales alemanes sin llegar al WorldTour. Ferretti lo ficha en 2020 específicamente para ser el primer lanzador de Santi en los puertos largos. Nadie lo ficha para ganar. Él lo sabe y no le importa.
 - **Relación con Santi**: Sin palabras. Arnheim tira, Santi ataca. La economía perfecta. **Corrección (junio 2026): su primera aparición real es el cap. 109 (Sierra Nevada, enero 2020), no el cap. 107 como decía esta nota antes — verificado, el cap. 107 no lo menciona.** Su momento cumbre está en el Arco V (Alpe d'Huez, Tour 2028 — se deja caer exhausto en el arcén mientras Santi ataca).
 - **Rol narrativo**: El gregario que hace posible las victorias sin aparecer en el podio. La imagen más poderosa del Arco V.
+
+### Felipe Ríos *(FICTICIO)*
+- **Nacimiento**: 2000, Manizales. Criado en el club de Ospina, en Floresta. No confundir con Ferney Ríos (Arco I) ni con Germán Ríos (cap. 136).
+- **Trayectoria**: Recibe una bicicleta profesional de Santi en agosto de 2019 (cap. 95). Debuta en el Tour 2021 (caps. 174–182) y lo termina 112.º.
+- **Conflicto**: El miedo en el pelotón no se le pasa. En noviembre de 2021 rechaza dos años más de contrato (cap. 190).
+- **Después**: Desde febrero de 2022 entrena a los niños de la escuela de Ospina los sábados (cap. 193).
+- **Cierre**: En abril de 2025 Santi lo busca antes de volver a la bicicleta, porque ahora sí sabe qué es ese miedo (cap. 258). "Aflojás. Se te vuelven a cerrar. Aflojás otra vez."
 
 ### Enric Mas
 - **Real**: Enric Mas Nicolau, nacido 07/01/1995, Mallorca (España)

@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco IV — El Reinado Incompleto
-### Capítulo 228 — Los Campos Elíseos (24 de julio de 2023)
+### Capítulo 228 — Los Campos Elíseos (23 de julio de 2023)
 
 ---
 
@@ -26,10 +26,10 @@ La tradición del champagne en las primeras horas de la etapa, donde el pelotón
 
 Los tres rieron, en un momento de camaradería poco habitual entre rivales de ese nivel, que reflejaba bien el carácter particular de ese Tour: una rivalidad feroz en la carretera, pero un respeto genuino que se había construido, etapa tras etapa, durante tres semanas de competencia al límite.
 
-Pinot, en su última etapa como profesional, se acercó al grupo de favoritos con una copa propia, prestada por uno de sus gregarios, antes de que el pelotón retomara la marcha hacia París.
+Pinot, en su último Tour como profesional, se acercó al grupo de favoritos con una copa propia, prestada por uno de sus gregarios, antes de que el pelotón retomara la marcha hacia París.
 
-— Vous trois, vous m'avez offert ma dernière grande étape, à la fuite de Gérardmer —dijo el francés, con una emoción que no intentó disimular—. Je n'oublierai jamais ça.
-*(Ustedes tres me regalaron mi última gran etapa, en la fuga de Gérardmer. Nunca voy a olvidar eso.)*
+— Vous trois, vous m'avez offert ma dernière grande étape, à l'étape du Markstein —dijo el francés, con una emoción que no intentó disimular—. Je n'oublierai jamais ça.
+*(Ustedes tres me regalaron mi última gran etapa, en la etapa del Markstein. Nunca voy a olvidar eso.)*
 
 — C'est nous qui devrions te remercier —dijo Santi—. Cette étape restera dans toutes les mémoires bien plus longtemps que n'importe quel classement général.
 *(Somos nosotros los que deberíamos agradecerte. Esa etapa va a quedar en la memoria de todos mucho más tiempo que cualquier clasificación general.)*
@@ -45,13 +45,13 @@ El pelotón entró a París por la tarde, recorriendo el Sena antes de llegar a 
 
 Las ocho vueltas finales al circuito de los Campos Elíseos, con el Arco del Triunfo iluminado por el sol de la tarde de julio, transcurrieron con la velocidad creciente habitual de cualquier final de Tour, mientras los equipos de sprint organizaban sus trenes para la disputa final de la única victoria de etapa que todavía estaba en juego.
 
-Santi, rodando en un grupo protegido por sus compañeros de equipo, sintió, en cada vuelta, el peso simbólico del recorrido: la misma avenida donde había soñado, de niño en San José de la Montaña, ver algún día a algún colombiano levantando los brazos, sin imaginar entonces que sería él mismo quien terminaría viviendo ese momento, no una sino ya tres veces en su carrera, pero nunca con la sensación de plenitud que sentía esa tarde específica.
+Santi, rodando en un grupo protegido por sus compañeros de equipo, sintió, en cada vuelta, el peso simbólico del recorrido: la misma avenida donde había soñado, de niño en San José de la Montaña, ver algún día a algún colombiano levantando los brazos, sin imaginar entonces que sería él mismo quien terminaría viviendo ese momento, no una sino ya dos veces en su carrera, pero nunca con la sensación de plenitud que sentía esa tarde específica.
 
 ---
 
 El sprint final, disputado entre los velocistas puros del pelotón en los últimos cuatrocientos metros de la avenida, lo ganó un corredor belga que llevaba toda la temporada buscando esa victoria específica, en lo que para él representaba el momento más importante de su carrera profesional. Santi cruzó la meta, minutos después del sprint, en el grupo principal, sin necesidad de disputar nada más, con el maillot amarillo ya asegurado matemáticamente desde el momento en que el pelotón cruzó la línea sin incidentes.
 
-La ceremonia de podio, organizada con la pompa tradicional del Tour de Francia, reunió a Santi, Vingegaard y Pogačar en el escenario instalado frente al Arco del Triunfo, con la Marsellesa sonando de fondo —no por ninguno de los tres, ninguno francés, sino como parte del protocolo tradicional de la ceremonia— antes de que el himno colombiano resonara, por primera vez en la historia del Tour, para celebrar al ganador.
+La ceremonia de podio, organizada con la pompa tradicional del Tour de Francia, reunió a Santi, Vingegaard y Pogačar en el escenario instalado frente al Arco del Triunfo, con la Marsellesa sonando de fondo —no por ninguno de los tres, ninguno francés, sino como parte del protocolo tradicional de la ceremonia— antes de que el himno colombiano resonara para celebrar al ganador.
 
 — Santiago Reyes Cardona —anunció el speaker oficial, en francés primero y después en inglés—. Colombia. Ganador del Tour de Francia 2023.
 
@@ -86,7 +86,7 @@ Esa noche, en el hotel de París, con la copa de campeón todavía sobre la mesa
 
 Hernando, del otro lado de la pantalla, abrió el cuaderno de tapas que ya empezaba a gastarse después de tantos años de uso, y escribió, con la letra más firme que había usado en mucho tiempo:
 
-*24 de julio de 2023. París. Tour de Francia ganado, aunque no de principio a fin como lo soñamos en enero: perdimos la crono de Combloux por 49 segundos ante la mejor actuación individual que vi en años, y remontamos cincuenta y cinco en las tres etapas siguientes para ganar por apenas cuatro. Un solo objetivo, siete meses de trabajo, y el margen más pequeño posible al final. El año que apostamos todo, y ganamos, de la forma más dramática que se pueda imaginar.*
+*23 de julio de 2023. París. Tour de Francia ganado, aunque no de principio a fin como lo soñamos en enero: perdimos la crono de Combloux por 49 segundos ante la mejor actuación individual que vi en años, y remontamos cincuenta y cinco en las tres etapas siguientes para ganar por apenas cuatro. Un solo objetivo, siete meses de trabajo, y el margen más pequeño posible al final. El año que apostamos todo, y ganamos, de la forma más dramática que se pueda imaginar.*
 
 Más tarde esa noche, ya solo en la habitación, después de que terminaran las llamadas con Duarte, Patiño y varios compañeros de equipo, Santi revisó el teléfono y encontró un mensaje de Mariana, enviado apenas unos minutos después de que se confirmara el resultado oficial.
 

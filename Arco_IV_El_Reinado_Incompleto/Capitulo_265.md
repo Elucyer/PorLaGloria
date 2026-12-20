@@ -28,7 +28,7 @@ Esa noche, en el patio bajo el níspero, Santi se lo planteó a Mariana sin rode
 
 Los fichajes se anunciaron en la primera semana de diciembre, uno por día, con una puesta en escena que llevaba la firma inconfundible de Duarte, y para el viernes la prensa especializada ya había encontrado el nombre que iba a usar todo 2026: *el superequipo*.
 
-Filippo Ganna desde Ineos — y L'Équipe desenterró en veinticuatro horas la vieja frase interna que alguien alguna vez filtró, "el modelo Ganna", el nombre con que Rusconi medía desde hacía años todo lo que Santi no era contra el reloj. "No pudieron fabricarlo", tituló el diario francés, "así que lo compraron." Sepp Kuss desde el equipo de Vingegaard, y esa contratación nadie la leyó como un fichaje: se leyó, en todos los idiomas del pelotón, como una declaración de guerra. Santiago Buitrago, el mejor escalador colombiano de la generación siguiente, que lloró en la conferencia de prensa al decir que de niño había ido a ver a Santi al Alto de Minas. Antonio Tiberi para las generales que Santi no iba a correr. Marc Soler desde el propio equipo de Pogačar. Jan Christen, veintiún años, el futuro. Y un octavo anuncio que no salió en L'Équipe pero sí en la primera página de El Colombiano: Andrés Cano, veinte años, escalador de Yarumal, el primer corredor formado en el programa de la Fundación Hernando Reyes que llegaba al WorldTour.
+Filippo Ganna desde Ineos — y L'Équipe desenterró en veinticuatro horas la vieja frase interna que alguien alguna vez filtró, "el modelo Ganna", el nombre con que Rusconi medía desde hacía años todo lo que Santi no era contra el reloj. "No pudieron fabricarlo", tituló el diario francés, "así que lo compraron." Sepp Kuss desde el equipo de Vingegaard, y esa contratación nadie la leyó como un fichaje: se leyó, en todos los idiomas del pelotón, como una declaración de guerra. Santiago Buitrago, el mejor escalador colombiano de la generación siguiente, que lloró en la conferencia de prensa al decir que llevaba años soñando con subir el Alto de Minas al lado de Santi. Antonio Tiberi para las generales que Santi no iba a correr. Marc Soler desde el propio equipo de Pogačar. Jan Christen, veintiún años, el futuro. Y un séptimo anuncio que no salió en L'Équipe pero sí en la primera página de El Colombiano: Andrés Cano, veinte años, escalador de Yarumal, el primer corredor formado en el programa de la Fundación Hernando Reyes que llegaba al WorldTour.
 
 — ¿Vos sabías? —le preguntó Santi a Ferretti, por teléfono, la noche del anuncio de Cano.
 
@@ -276,7 +276,7 @@ Carmen, sirviendo el café por última vez en esa cocina antes del viaje, escuch
 
 ---
 
-El vuelo a Girona, con escala en Madrid, lo hicieron los cuatro juntos: Santi, Mariana, Hernando y Carmen, en lo que para los dos mayores era apenas su cuarto viaje a Europa en toda la vida, después de Bilbao en 2023, Tarbes en 2024 y el otoño italiano del regreso, esta vez sin ninguna urgencia médica ni carrera empujando el viaje, solo la decisión tranquila de empezar algo nuevo.
+El vuelo a Girona, con escala en Madrid, lo hicieron los cuatro juntos: Santi, Mariana, Hernando y Carmen, en lo que para los dos mayores era apenas su cuarto viaje a Europa en toda la vida, después de Barcelona en 2022, Tarbes en 2024 y el otoño italiano del regreso, esta vez sin ninguna urgencia médica ni carrera empujando el viaje, solo la decisión tranquila de empezar algo nuevo.
 
 El apartamento, alquilado por el equipo en un edificio a quince minutos en bicicleta del centro de entrenamiento, tenía vista a los campos que rodeaban la ciudad vieja, con las montañas catalanas recortándose al fondo, distintas a las de Antioquia pero con una quietud parecida al amanecer.
 
@@ -300,7 +300,7 @@ Mariana lo esperaba a la entrada del edificio cuando volvió, con un café ya pr
 
 — ¿Cómo estuvo? —preguntó.
 
-— Perfecto —dijo Santi—. El primer entrenamiento de un año que todavía no sé cómo va a terminar, en una ciudad que todavía no conozco del todo, pero que por primera vez en mucho tiempo, no me da miedo no saber cómo termina.
+— Perfecto —dijo Santi—. El primer entrenamiento de un año que todavía no sé cómo va a terminar, en una ciudad que conozco de memoria y una casa que todavía no, pero que por primera vez en mucho tiempo, no me da miedo no saber cómo termina.
 
 ---
 
@@ -314,7 +314,7 @@ Carmen, escuchando la conversación, abrazó a su esposo con una emoción que re
 
 ---
 
-La última noche antes de que Hernando y Carmen volvieran a Colombia, la familia completa se sentó en la pequeña terraza del apartamento nuevo, revisando juntos las fotos que se habían acumulado durante esos tres años: la firma del contrato en Girona, la victoria en París, el podio del Giro en Roma, el hospital de Tarbes, el Alto de Minas, la piedra del abuelo en el aniversario, la exposición de Bogotá, y ahora esta terraza, con vistas a una ciudad que en pocos meses iba a dejar de sentirse extraña.
+La última noche antes de que Hernando y Carmen volvieran a Colombia, la familia completa se sentó en la pequeña terraza del apartamento nuevo, revisando juntos las fotos que se habían acumulado durante esos tres años: la firma del contrato en Girona, la victoria en París, el podio del Giro en Roma, el hospital de Tarbes, el Alto de Minas, la piedra del abuelo en el aniversario, la exposición de Bogotá, y ahora esta terraza, con vistas a una ciudad que, esta vez, no iba a ser solo un lugar de paso.
 
 — Tres años en fotos —dijo Mariana, pasando las imágenes en su teléfono—. Se ve como una vida entera, comprimida.
 
@@ -356,7 +356,7 @@ Esa misma noche, ya solos en el apartamento, Santi abrió, por primera vez desde
 
 Escucharon los mensajes juntos, uno por uno, en la oscuridad del apartamento todavía sin terminar de decorar, con la ciudad de Girona iluminada al fondo de la ventana: la voz de Rodrigo, bromista y sincera; la de Restrepo, hablando de los niños; la de Carmen, diciendo que estar vivo siempre había sido suficiente; la de Hernando, cerrando con la frase del día a la vida convertido en un año entero que valió la pena; y finalmente la de Mariana, prometiendo que esa elección, la de quedarse, nunca había sido un sacrificio.
 
-Cuando terminó el último mensaje, Santi se quedó en silencio un momento, mirando hacia la ventana, hacia esa ciudad que todavía no conocía del todo pero que ya sentía, de alguna forma extraña e innegable, como el lugar correcto desde donde empezar a escribir lo que viniera después.
+Cuando terminó el último mensaje, Santi se quedó en silencio un momento, mirando hacia la ventana, hacia esa ciudad que conocía de memoria y que ahora sentía, de una forma nueva e innegable, como el lugar correcto desde donde empezar a escribir lo que viniera después.
 
 — El reinado incompleto —dijo Santi, en voz baja, repitiendo el nombre una última vez—. Tres años de eso. Y ahora, desde acá, empieza lo que sea que venga a continuación.
 

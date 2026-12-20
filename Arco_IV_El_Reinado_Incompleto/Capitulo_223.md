@@ -4,7 +4,7 @@
 
 ---
 
-*Alpes franceses. 14 de julio de dos mil veintitrés. Etapa 12, Le Bourg-d'Oisans → Saint-Jean-de-Maurienne, vía Galibier.*
+*Alpes franceses. 14 de julio de dos mil veintitrés. Etapa 13, Le Bourg-d'Oisans → Saint-Jean-de-Maurienne, vía Galibier.*
 
 ---
 

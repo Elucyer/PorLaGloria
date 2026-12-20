@@ -1,14 +1,14 @@
 # POR LA GLORIA
 ## Arco IV — El Reinado Incompleto
-### Capítulo 225 — Luz Ardiden, la respuesta (17 de julio de 2023)
+### Capítulo 225 — Luz Ardiden, la respuesta (16 de julio de 2023)
 
 ---
 
-*Pirineos franceses. 17 de julio de dos mil veintitrés. Etapa 15, Loudenvielle → Luz Ardiden.*
+*Pirineos franceses. 16 de julio de dos mil veintitrés. Etapa 15, Loudenvielle → Luz Ardiden.*
 
 ---
 
-Luz Ardiden, con sus trece kilómetros al siete coma cuatro por ciento de media y un tramo final donde la pendiente se mantenía implacable hasta los últimos metros, era un puerto que ya había sido escenario decisivo del Tour de 2021, cuando Santi había ganado una etapa memorable en su año de doblete Giro-Tour. Volver ahí, dos años después, con la inquietud del día anterior todavía pesándole en la cabeza, le daba una motivación adicional que no necesitaba ningún discurso de Ferretti para activarse.
+Luz Ardiden, con sus trece kilómetros al siete coma cuatro por ciento de media y un tramo final donde la pendiente se mantenía implacable hasta los últimos metros, era un puerto que ya había sido escenario decisivo del Tour de 2021, cuando Santi había ganado una etapa memorable en el año en que persiguió el doblete Giro-Tour. Volver ahí, dos años después, con la inquietud del día anterior todavía pesándole en la cabeza, le daba una motivación adicional que no necesitaba ningún discurso de Ferretti para activarse.
 
 — Hoy es el día de responder a lo de ayer —le dijo Rusconi, en la reunión de la mañana, con un tono que mezclaba calma técnica y algo parecido a la confianza absoluta—. Los números de la fisioterapia de anoche muestran una recuperación completa. Lo de ayer fue fatiga puntual, no una señal de declive.
 
@@ -28,7 +28,7 @@ El ataque, esta vez, vino de Santi mismo, a seis kilómetros de la cima, en un m
 
 — No estaba en el plan original —admitió Rusconi después, en la reunión nocturna—. Pero los números mostraban que el momento era el correcto, y confiaste en eso más que en cualquier guion preestablecido.
 
-Vingegaard respondió primero, cerrando el hueco en menos de doscientos metros, pero Pogačar, todavía con cierto desgaste visible de los ataques fallidos del día anterior, tardó casi medio kilómetro en reaccionar, una diferencia mínima en tiempo pero significativa en la dinámica psicológica de la etapa.
+Vingegaard respondió primero, cerrando el hueco en menos de doscientos metros, pero Pogačar, todavía con cierto desgaste visible del ritmo del día anterior, tardó casi medio kilómetro en reaccionar, una diferencia mínima en tiempo pero significativa en la dinámica psicológica de la etapa.
 
 A tres kilómetros de la cima, en el tramo más empinado de todo el puerto, Santi volvió a acelerar, una segunda ráfaga que esta vez sí logró abrir una brecha real: ocho segundos sobre Vingegaard, doce sobre Pogačar, en los primeros instantes de diferencia clara entre los tres desde el inicio del Tour.
 
@@ -45,11 +45,11 @@ En la cabina francesa, Laurent casi perdió la voz de la emoción al narrar el p
 *(¡Qué respuesta, si alguna vez hubo que dar una! Ocho segundos sobre Vingegaard, doce sobre Pogačar. Es poco, pero simbólicamente, es enorme.)*
 
 — Et demain, le chrono de Combloux. Si Reyes garde cette énergie, ça va être un sacré contre-la-montre.
-*(Y mañana, la crono de Combloux. Si Reyes mantiene esta energía, va a ser una contrarreloj de aquellas.)*
+*(Y después del descanso, la crono de Combloux. Si Reyes mantiene esta energía, va a ser una contrarreloj de aquellas.)*
 
 ---
 
-No logró mantener esa ventaja hasta la cima —Vingegaard, con la fuerza que ya había mostrado en el Tourmalet, recortó la diferencia a tres segundos en el último kilómetro— pero el mensaje quedó claro para todo el pelotón y para la prensa que cubría la carrera: la inquietud del Tourmalet no era el inicio de un declive, sino un momento puntual de fatiga que Santi había sabido superar con una respuesta contundente al día siguiente.
+No logró mantener esa ventaja hasta la cima —Vingegaard, con la fuerza que ya había mostrado en el Tourmalet, recortó la diferencia a dos segundos en el último kilómetro— pero el mensaje quedó claro para todo el pelotón y para la prensa que cubría la carrera: la inquietud del Tourmalet no era el inicio de un declive, sino un momento puntual de fatiga que Santi había sabido superar con una respuesta contundente al día siguiente.
 
 — Eso fue exactamente lo que necesitábamos ver —dijo Ferretti, en la zona de meta, con una sonrisa que no intentaba esconder—. Una respuesta inmediata, sin dudar.
 
@@ -82,7 +82,7 @@ Santi no respondió de inmediato, sorprendido por la franqueza poco habitual del
 
 ---
 
-Esa noche, en el hotel, Santi recuperó tres de los cuatro segundos perdidos el día anterior, quedando con una diferencia mínima respecto a Vingegaard, que mantenía el liderato simbólico de la clasificación general por apenas un segundo sobre Santi y cuatro sobre Pogačar —una diferencia tan pequeña que los tres sabían, sin necesidad de decirlo, que todo se iba a decidir en la crono de Combloux, programada para la etapa 16, solo un día después.
+Esa noche, en el hotel, Santi recuperó dos de los cuatro segundos perdidos el día anterior, quedando con una diferencia mínima respecto a Vingegaard, que mantenía el liderato simbólico de la clasificación general por apenas dos segundos sobre Santi y cuatro sobre Pogačar —una diferencia tan pequeña que los tres sabían, sin necesidad de decirlo, que todo se iba a decidir en la crono de Combloux, programada para la etapa 16, dos días después, tras la jornada de descanso.
 
 Llamó a Hernando, como cada noche, con una energía distinta a la de la noche anterior.
 
@@ -90,9 +90,9 @@ Llamó a Hernando, como cada noche, con una energía distinta a la de la noche a
 
 — Necesitaba responder —dijo Santi—. No podía dejar esa duda del Tourmalet sin contestar.
 
-— ¿Y la crono de mañana? Es el día que todos estaban esperando desde enero.
+— ¿Y la crono de Combloux? Es el día que todos estaban esperando desde enero.
 
-— Es el día que todos estábamos esperando desde enero —repitió Santi—. Todo lo que hicimos en el túnel de viento, en Sierra Nevada, en el Dauphiné, se va a medir mañana, en treinta y cinco kilómetros.
+— Es el día que todos estábamos esperando desde enero —repitió Santi—. Todo lo que hicimos en el túnel de viento, en Sierra Nevada, en el Dauphiné, se va a medir pasado mañana, en veintidós kilómetros.
 
 — Vas a estar listo —dijo Hernando, con una certeza que no necesitaba ningún número de Rusconi para sostenerse—. Lo veo en cómo corriste hoy.
 
@@ -110,7 +110,7 @@ Antes de colgar, revisó el teléfono y encontró un mensaje de Mariana, enviado
 
 *Mariana Castañeda: Te dije que no está tan lejos como pensás.*
 
-Santi guardó el teléfono sin responder nada más esa noche, pensando en esa frase repetida —"no está tan lejos como pensás"— mientras se acomodaba para dormir, con la cabeza ya puesta, casi por completo, en los treinta y cinco kilómetros que lo esperaban al día siguiente en Combloux.
+Santi guardó el teléfono sin responder nada más esa noche, pensando en esa frase repetida —"no está tan lejos como pensás"— mientras se acomodaba para dormir, con la cabeza ya puesta, casi por completo, en los veintidós kilómetros que lo esperaban dos días después en Combloux.
 
 Antes de apagar la luz, recordó la frase de Vingegaard en el área de los autobuses —"hay días en los que el trabajo no alcanza frente al talento puro"— y se quedó pensando en ella más tiempo del que hubiera querido admitir, intentando descifrar si era una simple jugada psicológica, una advertencia sincera, o algo de ambas cosas a la vez.
 
@@ -118,7 +118,7 @@ Rusconi, que había escuchado el comentario de pasada al subir al autobús, lo a
 
 — No le hagas caso a esa frase —dijo Rusconi, viendo la inquietud en la cara de Santi—. Vingegaard sabe exactamente lo que está haciendo cuando dice algo así la noche antes de una crono decisiva. Quiere que pienses en eso en lugar de pensar en tu propia preparación.
 
-— ¿Y si tiene razón? —preguntó Santi—. ¿Si mañana simplemente es mejor que yo, sin que ningún número de potencia pueda cambiarlo?
+— ¿Y si tiene razón? —preguntó Santi—. ¿Si en Combloux simplemente es mejor que yo, sin que ningún número de potencia pueda cambiarlo?
 
 — Entonces vas a perder unos segundos, no el Tour —dijo Rusconi, con una calma que contagió parcialmente a Santi—. Pero tus números de los últimos seis meses dicen otra cosa. Confiá en eso más que en una frase suelta dicha para desestabilizarte.
 

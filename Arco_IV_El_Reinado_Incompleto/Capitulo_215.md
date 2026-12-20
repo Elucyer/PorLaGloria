@@ -10,7 +10,7 @@
 
 Entre la Flèche y el Dauphiné había casi siete semanas sin carrera —el bloque de entrenamiento más largo del año, y el que Rusconi consideraba decisivo para todo lo que vendría después, el período donde se construía la base que iba a sostener el cuerpo durante las tres semanas de julio.
 
-El campo base de altura en Sierra Nevada, a dos mil trescientos veinte metros sobre el nivel del mar, era el mismo que Santi conocía desde 2021, cuando había compartido alojamiento con Luca Arnheim sin saber todavía quién era ese gregario alemán que más tarde se convertiría en pieza clave del equipo. Pero el contenido de las sesiones, esta vez, era distinto en casi todo: además del trabajo habitual de fondo aeróbico y de los intervalos clásicos en las rampas del Veleta, cada tres días había un bloque específico de crono en carretera, simulando con precisión la posición exacta que habían afinado durante semanas en el túnel de viento de Ginebra.
+El campo base de altura en Sierra Nevada, a dos mil trescientos veinte metros sobre el nivel del mar, era el mismo que Santi conocía desde 2020, cuando había compartido alojamiento con Luca Arnheim sin saber todavía quién era ese gregario alemán que más tarde se convertiría en pieza clave del equipo. Pero el contenido de las sesiones, esta vez, era distinto en casi todo: además del trabajo habitual de fondo aeróbico y de los intervalos clásicos en las rampas del Veleta, cada tres días había un bloque específico de crono en carretera, simulando con precisión la posición exacta que habían afinado durante semanas en el túnel de viento de Ginebra.
 
 — Esto es lo más raro que he sentido en mi carrera —le dijo Santi a Rusconi, después de una sesión particularmente dura, sentado en el suelo de la habitación del campo base con las piernas todavía temblando—. Entrenar crono como si fuera una etapa de montaña. Con la misma intensidad, la misma fatiga acumulada al final del día.
 
@@ -18,7 +18,7 @@ El campo base de altura en Sierra Nevada, a dos mil trescientos veinte metros so
 
 ---
 
-Luca Arnheim, el gregario alemán que se había integrado al equipo el año anterior y que ya formaba parte central de la estrategia de montaña, compartía parte del campo base, entrenando su propio bloque de cara al Tour como gregario principal de las etapas más duras.
+Luca Arnheim, el gregario alemán que se había integrado al equipo en 2020 y que ya formaba parte central de la estrategia de montaña, compartía parte del campo base, entrenando su propio bloque de cara al Tour como gregario principal de las etapas más duras.
 
 — ¿Cómo ves a Santi este año? —le preguntó Ferretti, en una llamada de seguimiento que hacía cada semana desde Girona.
 
@@ -88,7 +88,7 @@ Al final del bloque completo, Rusconi le mostró los números acumulados de las 
 
 — Estás exactamente donde queríamos estar a esta altura del año —dijo Rusconi—. Ahora viene el Dauphiné, la última prueba real antes de julio, la única oportunidad de medir todo este trabajo contra los rivales directos, en condiciones de carrera real.
 
-— ¿Estás nervioso? —preguntó Santi, mientras terminaban de empacar el equipo para el viaje de vuelta a Europa continental.
+— ¿Estás nervioso? —preguntó Santi, mientras terminaban de empacar el equipo para el viaje a Francia.
 
 — Yo no corro el Dauphiné —dijo Rusconi, con una media sonrisa—. Pero si lo preguntás por mí, personalmente: sí, un poco. Es la primera vez que pongo este nivel de trabajo específico a prueba en una sola crono real antes del Tour, con todo lo que eso implica para el plan completo. Si funciona ahí, funciona en julio. Si no funciona como esperamos, todavía tenemos tiempo justo para ajustar antes de que sea demasiado tarde.
 
@@ -96,13 +96,13 @@ Esa noche, antes de dormir, Santi llamó a Hernando una última vez desde Sierra
 
 — Mañana salimos hacia Francia —dijo—. El Dauphiné empieza en unos días.
 
-— ¿Cómo te sentís, después de siete semanas acá?
+— ¿Cómo te sentís, después de cuatro semanas acá?
 
 — Cansado, pero distinto al cansancio de otros años —dijo Santi—. Como si el cuerpo supiera que está construyendo algo, no solo desgastándose.
 
 — Eso suena bien —dijo Hernando.
 
-— Cansado, pero construyendo —repitió Santi, casi para sí mismo, como probando si la frase aguantaba el peso de siete semanas de altura.
+— Cansado, pero construyendo —repitió Santi, casi para sí mismo, como probando si la frase aguantaba el peso de cuatro semanas de altura.
 
 Colgaron poco después. Santi se quedó un momento sentado al borde de la cama, con las piernas todavía pesadas por el entrenamiento de la tarde y un cansancio distinto, más parecido al de una obra a medio terminar que al de un cuerpo vaciado del todo. Afuera, en algún punto de la sierra, un perro ladraba a lo lejos, y el silencio que volvía después de cada ladrido era tan completo que se podía escuchar el zumbido bajo de la nevera del pasillo. Apagó la luz pensando en Francia, en las maletas junto a la puerta, en lo poco que faltaba ya para que todo ese invierno empezara a rendir cuentas.
 

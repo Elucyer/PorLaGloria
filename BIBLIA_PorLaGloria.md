@@ -149,7 +149,7 @@ Tono: el más humano de todos. La épica se vuelve interior.
 
 **Luca Arnheim** — El gregario alemán silencioso. Aparece primero en el campo base de Sierra Nevada (enero 2020, cap. 109), recién fichado por FCV. Capitán de ruta desde 2026. (El corredor del Jumbo-Visma del Veleta en enero de 2021 es Vingegaard, cap. 151.) En el Arco V se destruye en el Alpe d'Huez para llevar a Santi al límite en el Tour 2028. La escena de Luca dejándose caer exhausto en el arcén mientras Santi ataca es la imagen más poderosa del Arco V.
 
-**Mariana Castañeda** — La fotógrafa. Bogotana, 24 años cuando conoce a Santi (nov. 2022). Documenta territorios colombianos invisibles. La foto en el oriente antioqueño se vuelve viral. No sabe nada de ciclismo. Eso es exactamente lo que Santi necesita.
+**Mariana Castañeda** — La fotógrafa. Santandereana (Bucaramanga), radicada en Bogotá, 24 años cuando conoce a Santi (nov. 2022). Documenta territorios colombianos invisibles. La foto en el oriente antioqueño se vuelve viral. No sabe nada de ciclismo. Eso es exactamente lo que Santi necesita.
 
 **Equipo personal de Santi:**
 - **Duarte** — Representante y manager colombiano. Coordina logística, cierra relaciones comerciales, actúa como apoderado.

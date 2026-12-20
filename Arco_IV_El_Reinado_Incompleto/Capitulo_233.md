@@ -24,7 +24,7 @@ Luca Arnheim, en su última carrera de la temporada antes del descanso invernal,
 
 Pogačar, que también corría esa carrera como cierre de su propia temporada, llegó al Muro di Sormano en el grupo de cabeza, junto a Santi y un puñado de corredores especialistas en clásicas de un día, en lo que se anticipaba como el último capítulo de la rivalidad de esa temporada entre los dos.
 
-— Trece días post-Mundial —comentó un periodista italiano, refiriéndose al desgaste acumulado de Pogačar después del Campeonato del Mundo disputado semanas antes—. Va a ser interesante ver si tiene piernas para esto.
+— Toda una temporada encima, Mundial incluido —comentó un periodista italiano, refiriéndose al desgaste acumulado de Pogačar después del Campeonato del Mundo de agosto y de un otoño sin pausa—. Va a ser interesante ver si tiene piernas para esto.
 
 En el Civiglio, a catorce kilómetros de la meta, Santi y Pogačar se quedaron solos, después de que el resto del grupo de favoritos cediera terreno en el tramo más empinado del puerto, repitiendo, en cierto sentido, la misma dinámica que había caracterizado buena parte de la temporada: los dos mejores corredores del año, definiendo entre ellos el resultado final.
 
@@ -32,8 +32,8 @@ El público italiano, apostado a ambos lados de la carretera desde el Ghisallo h
 
 En la cabina de la RAI, instalada junto a la Madonna del Ghisallo con vista al santuario de los ciclistas, los comentaristas italianos Paolo Bettini hijo —heredero del apellido de un campeón del mundo— y Davide Cassani narraban el ascenso con la pasión característica de la transmisión local.
 
-— Guarda questi due, Davide! Dopo tutta la stagione che hanno fatto, eccoli di nuovo qui, da soli, sul Sormano.
-*(¡Mirá a estos dos, Davide! Después de toda la temporada que tuvieron, acá están de nuevo, solos, en el Sormano.)*
+— Guarda questi due, Davide! Dopo tutta la stagione che hanno fatto, eccoli di nuovo qui, da soli, sul Civiglio.
+*(¡Mirá a estos dos, Davide! Después de toda la temporada que tuvieron, acá están de nuevo, solos, en el Civiglio.)*
 
 — È la stagione più bella che ricordo, Paolo. E pensare che finisce qui, sul lago, dove tutto ha un sapore diverso.
 *(Es la temporada más linda que recuerdo, Paolo. Y pensar que termina acá, en el lago, donde todo tiene un sabor distinto.)*
@@ -48,7 +48,7 @@ En la cabina de la RAI, instalada junto a la Madonna del Ghisallo con vista al s
 
 En San Fermo della Battaglia, el último repecho antes del descenso final hacia Como, Santi atacó con una decisión que reflejaba toda la confianza acumulada durante una temporada extraordinaria, abriendo una diferencia de varios metros que Pogačar, ya con las piernas pesadas de una temporada que incluía Mundial, Lombardia y meses de competencia ininterrumpida, no logró cerrar del todo.
 
-Llegaron juntos al sprint final en Como, con Santi ganando por ocho segundos, en una definición que, aunque ajustada, dejaba claro quién había llegado en mejor forma a ese cierre de temporada.
+Santi bajó hacia Como con el hueco intacto y cruzó la meta con ocho segundos de ventaja, en una definición que, aunque ajustada, dejaba claro quién había llegado en mejor forma a ese cierre de temporada.
 
 — Tercera vez —dijo Pogačar, en la zona de meta, dándole la mano con el respeto genuino que se había construido entre los dos durante toda la temporada—. Después de esta temporada, no me sorprende nada de lo que hagas.
 
