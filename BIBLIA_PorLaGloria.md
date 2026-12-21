@@ -62,7 +62,7 @@ Nairo tuvo el talento pero no siempre la mentalidad de guerra en los momentos de
 
 ### V. ESTRUCTURA DE ARCOS Y CAPÍTULOS
 
-**Total estimado: más de 330 capítulos** (302 escritos; el Arco V termina hacia el ~330 y el Arco VI está por dimensionar).
+**Total estimado: más de 350 capítulos** (302 escritos; el Arco V termina hacia el ~350 y el Arco VI está por dimensionar).
 Las carreras de un día (Monumentos): mínimo 4000 palabras. Las carreras de una semana: 2500+ palabras, etapas decisivas 4000+. Grand Tour: sin límite en las etapas que lo merecen.
 
 ---
@@ -107,7 +107,7 @@ Tono: grandeza y vulnerabilidad simultáneas.
 
 ---
 
-#### ARCO V — "La Cosecha" (2026–2028) — Capítulos 266 al ~330
+#### ARCO V — "La Cosecha" (2026–2028) — Capítulos 266 al ~350
 
 2026: la guerra anunciada y el Tour perdido por 4 segundos ante Pogačar. 2027: el año de en medio, sin ganar el Tour (Giro por decidir). 2028: tercer Tour ganado, y la Vuelta que Pogačar le gana para completar el trébol. La batalla táctica contra Remco sigue sin año fijo. **Ferretti no muere: nadie muere en este arco.**
 
@@ -117,7 +117,7 @@ Tono: cada Tour tiene su propio color y su propio enemigo.
 
 ---
 
-#### ARCO VI — "El Cóndor y el Silencio" (2029–2033) — Capítulos por definir (después del ~330)
+#### ARCO VI — "El Cóndor y el Silencio" (2029–2033) — Capítulos por definir (después del ~350)
 
 La caída en el Galibier (2029). El año más oscuro (2030). El regreso en la Vuelta 2031. La Triple Corona 2032 — y en Madrid, en el último kilómetro, Santi llora encima de la bicicleta por primera vez en su carrera. *(Plan por revisar según cómo cierre el Arco V.)* El cierre en el Giro de Lombardía 2033 — llega cuarto, pero en el último puerto levanta la vista hacia el lago de Como y entiende que ya está completo.
 

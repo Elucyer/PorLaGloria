@@ -40,7 +40,7 @@ Este repositorio no contiene código — es una novela en proceso de escritura. 
 | II — El Año que Todo Pasó | 2018–2019 | 40–104 | Completo (caps. 40–104 escritos en `Arco_II_El_Año_que_Todo_Paso/`) |
 | III — Aprender a Matar | 2019–2022 | 105–200 | Completo |
 | IV — El Reinado Incompleto | 2023–2025 | 201–265 | Completo |
-| V — La Cosecha | 2026–2028 | 266–~330 | En curso (caps. 266–302 escritos, hasta el final del Tour 2026) |
+| V — La Cosecha | 2026–2028 | 266–~350 | En curso (caps. 266–302 escritos, hasta el final del Tour 2026) |
 | VI — El Cóndor y el Silencio | 2029–2033 | por definir | No iniciado |
 
 **Nota:** Si hay contradicción entre documentos, mandan los capítulos escritos, después los mapas de arco y por último `BIBLIA_PorLaGloria.md`.

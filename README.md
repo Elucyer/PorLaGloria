@@ -26,7 +26,7 @@ La novela está dividida en seis arcos narrativos que cubren la vida de Santi de
 | II — El Año que Todo Pasó | 2018–2019 | 40–104 | Completo |
 | III — Aprender a Matar | 2019–2022 | 105–200 | Completo |
 | IV — El Reinado Incompleto | 2023–2025 | 201–265 | Completo |
-| V — La Cosecha | 2026–2028 | 266–~330 | En curso (escrito hasta el 302, final del Tour 2026) |
+| V — La Cosecha | 2026–2028 | 266–~350 | En curso (escrito hasta el 302, final del Tour 2026) |
 | VI — El Cóndor y el Silencio | 2029–2033 | Por definir | No iniciado |
 
 **Extensión actual:** 302 capítulos numerados y 12 especiales, unas 857.000 palabras.

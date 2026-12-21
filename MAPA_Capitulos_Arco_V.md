@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## MAPA DE CAPÍTULOS — ARCO V
-### "La Cosecha" (2026–2028) — Capítulos 266 al ~330 (estimado)
+### "La Cosecha" (2026–2028) — Capítulos 266 al ~350 (estimado; 2027 condensado, decisión dic. 2026)
 
 ---
 
@@ -256,6 +256,8 @@ A ~20 km de meta, en una curva cerrada llena de mobiliario urbano al pie de la s
 ## BLOQUE 2 — 2027: EL AÑO DE EN MEDIO
 
 *(Estructura heredada del plan anterior, pendiente de confirmar tras decidir el resultado del Giro — ver eje narrativo.)*
+
+**Decisión de ritmo (dic. 2026): 2027 va CONDENSADO, ~12–15 capítulos en total (caps. ~311–325).** Es el año de transición, «paciencia y desgaste»: no se narra etapa por etapa. El Giro y el Tour 2027 van en 5–7 capítulos cada uno, solo con las etapas clave (la que decide la general, el día de la derrota, la escena de equipo o de familia que importa); el resto del año en 2–3 capítulos (primavera resumida y cierre de agosto-diciembre). Motivo: no gastar el formato «un capítulo por etapa» antes del Tour 2028, que es el clímax del arco y sí va completo (~21 capítulos). Estimación del arco: cierre 2026 (303–310) 8 + 2027 ~12–15 + 2028 ~25–30 → **final del Arco V hacia el cap. 345–355**.
 
 | Etapa del año | Mes | Contenido |
 |---|---|---|
