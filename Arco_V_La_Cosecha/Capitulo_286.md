@@ -8,13 +8,13 @@
 
 ---
 
-Con Pogačar todavía de amarillo —Santi segundo a seis segundos, Vingegaard tercero a veintiocho, Remco cuarto a treinta y uno—, la quinta etapa ofrecía el último respiro llano antes del bloque pirenaico completo: un recorrido corto y sin dificultades, pensado por la organización como transición hacia el día que toda la carrera llevaba esperando desde la presentación del recorrido en octubre.
+Con Santi de amarillo desde Foix —Pogačar segundo a cuatro segundos, Vingegaard tercero a cuarenta, Remco cuarto a cuarenta y cinco—, la quinta etapa ofrecía el último respiro llano antes del bloque pirenaico completo: un recorrido corto y sin dificultades, pensado por la organización como transición hacia el día que toda la carrera llevaba esperando desde la presentación del recorrido en octubre.
 
 La reunión matutina, más breve que las anteriores, tuvo el tono relajado específico de un día sin ninguna exigencia táctica real para los favoritos de la general.
 
 — Hoy no hay nada que defender ni nada que atacar —dijo Rusconi, casi como advertencia—. Eso no significa que se pueda bajar la guardia. Significa que el peligro de hoy no está en la montaña, está en la distracción.
 
-Soler, con la experiencia de tres Tours ya corridos, aprovechó el silencio posterior a la advertencia de Rusconi para compartir algo que consideraba relevante para los más jóvenes de la escuadra.
+Soler, con la experiencia de media docena de Tours ya corridos, aprovechó el silencio posterior a la advertencia de Rusconi para compartir algo que consideraba relevante para los más jóvenes de la escuadra.
 
 — El día antes de una etapa grande siempre es raro —dijo Soler, dirigiéndose principalmente a Buitrago y Tiberi—. El cuerpo quiere descansar, pero la cabeza no para. Lo mejor que pueden hacer es tratar este día como cualquier otro, sin darle más peso simbólico del necesario. Guarden la intensidad para mañana.
 
@@ -28,7 +28,7 @@ Ferretti, con el mapa del recorrido proyectado en la pantalla, señaló un tramo
 
 Santi, escuchando la advertencia con la misma seriedad de siempre, asintió sin necesitar que se lo repitieran.
 
-— Hoy protegemos el amarillo virtual y las piernas —dijo—. Mañana ya vamos a tener tiempo de sobra para pensar en el Tourmalet.
+— Hoy protegemos el amarillo y las piernas —dijo—. Mañana ya vamos a tener tiempo de sobra para pensar en el Tourmalet.
 
 Rusconi, antes de cerrar la reunión, quiso aprovechar el momento de calma para revisar algo que llevaba días queriendo confirmar con Santi a solas, aunque terminó haciéndolo delante de todo el equipo, con la naturalidad de quien no le teme al tema.
 
@@ -68,7 +68,7 @@ Pogačar y Vingegaard, con sus propios equipos igual de atentos, también quedar
 
 En el grupo trasero, varios corredores de menor relevancia en la general perdieron casi un minuto antes de que el pelotón volviera a unificarse en un tramo protegido por una hilera de árboles, entre ellos dos gregarios de equipos rivales que sus propios directores deportivos reprendieron esa misma noche por la falta de atención en un día que, en teoría, no debía tener sobresaltos.
 
-*— Y ahí queda claro, una vez más, que en este Tour no existen los días completamente tranquilos —dijo el comentarista de RTVE, mientras las cámaras mostraban al grupo trasero luchando por reconectar—. Ni siquiera en una etapa llana, con doscientos kilómetros de planicie, el pelotón puede permitirse un segundo de distracción total.*
+*— Y ahí queda claro, una vez más, que en este Tour no existen los días completamente tranquilos —dijo el comentarista de RTVE, mientras las cámaras mostraban al grupo trasero luchando por reconectar—. Ni siquiera en una etapa llana, con ciento cincuenta y ocho kilómetros de planicie, el pelotón puede permitirse un segundo de distracción total.*
 
 ---
 
@@ -82,7 +82,7 @@ Los últimos veinte kilómetros, con el pelotón reagrupado y la fuga ya neutral
 
 El sprint final, disputado entre los velocistas puros del pelotón sin ninguna participación de los favoritos de la general, lo ganó Olav Kooij con una potencia que confirmó, una vez más, por qué era considerado uno de los mejores rematadores del pelotón mundial.
 
-Santi, Pogačar y Vingegaard cruzaron la línea varios segundos después, en el mismo grupo, sin ningún cambio en la clasificación general, exactamente como lo habían planeado sus respectivos equipos desde la mañana.
+Santi, Pogačar y Vingegaard cruzaron la línea poco después, en el mismo grupo y con el mismo tiempo, sin ningún cambio en la clasificación general, exactamente como lo habían planeado sus respectivos equipos desde la mañana.
 
 Kooij, en la rueda de prensa posterior a la etapa, celebró la victoria con la modestia habitual de un velocista que sabía perfectamente que su momento de protagonismo, en un Tour dominado por la pelea de los favoritos de la general, iba a ser breve.
 
@@ -164,9 +164,9 @@ Cano, después de guardar el teléfono, se quedó pensando en la conversación u
 
 *Santi: Ese es el progreso más raro de todos, el que no se mide en vatios ni en segundos. Guardalo también en la libreta.*
 
-En Laureles, Hernando cerró la llamada nocturna con su hijo más temprano que de costumbre, sintiendo que ambos necesitaban descansar antes del día que los dos, de maneras distintas, llevaban dos años esperando enfrentar.
+En un hotel de Pau, recién aterrizados después de dos vuelos y una escala larga en Madrid, Hernando y Carmen esperaron la llamada nocturna de su hijo, y Hernando la cerró más temprano que de costumbre, sintiendo que ambos necesitaban descansar antes del día que los dos, de maneras distintas, llevaban dos años esperando enfrentar.
 
-— Mañana no voy a decir mucho antes de la etapa —le dijo Hernando—. Solo quiero que sepas que voy a estar en el sofá, con el cuaderno abierto, como siempre. Pase lo que pase en esa bajada.
+— Mañana no voy a decir mucho antes de la etapa —le dijo Hernando—. Solo quiero que sepas que voy a estar arriba, cerca de la cima, con el cuaderno abierto, como siempre. Pase lo que pase en esa bajada.
 
 — Eso es lo único que necesito saber, papá —dijo Santi—. Que vas a estar ahí, mirando, como siempre.
 

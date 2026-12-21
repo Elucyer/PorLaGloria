@@ -8,7 +8,7 @@
 
 ---
 
-Con Pogačar de amarillo desde el día anterior —Santi segundo a seis segundos, Vingegaard tercero a veintiocho, Remco cuarto a treinta y uno—, la cuarta etapa ofrecía la primera oportunidad de revancha inmediata, con un final en alto breve pero duro después de casi dos centenares de kilómetros de desgaste.
+Con Pogačar de amarillo desde el día anterior —Santi segundo a seis segundos, Vingegaard tercero a veintiocho, Remco cuarto a treinta y cinco—, la cuarta etapa ofrecía la primera oportunidad de revancha inmediata, con un final en alto breve pero duro después de casi dos centenares de kilómetros de desgaste.
 
 La reunión matutina del cuarto día empezó con un ambiente distinto al de la jornada anterior: sin la solemnidad pesada de la víspera de un examen, sino con la energía específica de un equipo que acababa de comprobar, en carne propia, que su líder podía pelear de igual a igual con el mejor corredor del mundo.
 
@@ -86,9 +86,9 @@ Pogačar reaccionó de inmediato, cerrando parte del hueco en los primeros dosci
 
 ---
 
-Los últimos ochocientos metros, con la pendiente todavía castigando a los dos corredores, vieron a Santi mantener una ventaja de apenas cinco metros sobre Pogačar, sin que ninguno de los dos lograra alterar la diferencia hasta la línea de meta.
+Los últimos ochocientos metros, con la pendiente todavía castigando a los dos corredores, vieron a Santi mantener una ventaja de seis segundos sobre Pogačar, sin que ninguno de los dos lograra alterar la diferencia hasta la línea de meta.
 
-Cruzó la línea con los brazos abiertos, su primera victoria de etapa en el Tour desde la crono de Gruyère, en 2024, con Pogačar entrando apenas un segundo detrás, todavía sorprendido por la iniciativa que Santi había tomado en un terreno donde tradicionalmente era el esloveno quien marcaba los tiempos.
+Cruzó la línea con los brazos abiertos, su primera victoria de etapa en el Tour desde la crono de Gruyère, en 2024, con Pogačar entrando seis segundos detrás, todavía sorprendido por la iniciativa que Santi había tomado en un terreno donde tradicionalmente era el esloveno quien marcaba los tiempos.
 
 Los tiempos oficiales, sumados a la bonificación de la victoria, devolvieron el maillot amarillo a Santi: cuatro segundos de ventaja sobre Pogačar, con Vingegaard todavía tercero, a una distancia que empezaba a crecer más de lo que su equipo hubiera querido admitir públicamente.
 
@@ -110,7 +110,7 @@ Ganna, llegando unos minutos después con el resto del pelotón principal, se ac
 
 Duarte, que había seguido la etapa desde la zona de patrocinadores junto a varios directivos de las marcas asociadas al equipo, se acercó a Santi con una sonrisa que no intentó disimular el entusiasmo puramente comercial del momento.
 
-— Amarillo el cuarto día de Tour —le dijo a Ferretti, más que a Santi—. Las marcas van a estar felices. Esto es exactamente lo que necesitábamos después de un año sin resultados grandes.
+— Amarillo el cuarto día de Tour —le dijo a Ferretti, más que a Santi—. Las marcas van a estar felices. Esto es exactamente lo que necesitábamos después de dos años sin un amarillo.
 
 Ferretti asintió sin mucho entusiasmo por el comentario, con la mirada puesta más en el desgaste físico de Santi que en las implicaciones comerciales del maillot.
 
@@ -118,7 +118,7 @@ Ferretti asintió sin mucho entusiasmo por el comentario, con la mirada puesta m
 
 Vingegaard, ya cambiado y con una bolsa de hielo apoyada sobre la rodilla derecha, se acercó también a la zona mixta antes de subir a su bus, con una expresión más pensativa que la de los dos protagonistas del día.
 
-— Veintidós segundos hoy, seis ayer —le dijo a su propio director deportivo, en danés, sin saber que un periodista bilingüe cercano entendía cada palabra—. Esos dos están en otra categoría esta semana. Necesitamos que la crono de la tercera semana nos devuelva algo, porque en la montaña pura no les estoy siguiendo el ritmo.
+— Veintidós segundos ayer, y hoy otro poco —le dijo a su propio director deportivo, en danés, sin saber que un periodista bilingüe cercano entendía cada palabra—. Esos dos están en otra categoría esta semana. Necesitamos que la crono de la tercera semana nos devuelva algo, porque en la montaña pura no les estoy siguiendo el ritmo.
 
 El director, con la misma calma metódica de siempre, le respondió sin perder la compostura frente a las cámaras cercanas.
 
@@ -146,7 +146,7 @@ En la rueda de prensa oficial, con Santi ahora vestido de amarillo por primera v
 
 Un periodista colombiano, de los pocos que habían viajado especialmente para cubrir este tramo del Tour, levantó la mano para la última pregunta de la sala.
 
-— En Colombia, ahora mismo, hay gente despierta a las tres de la mañana para ver esto. ¿Qué les decís?
+— En Colombia, ahora mismo, hay gente que dejó el trabajo a media mañana para ver esto. ¿Qué les decís?
 
 Santi se tomó un segundo antes de responder, con la misma emoción contenida que aparecía cada vez que alguien mencionaba a su país en una sala de prensa europea.
 
@@ -174,7 +174,7 @@ En Laureles, Hernando recibió la noticia del maillot amarillo con una llamada d
 
 Restrepo, todavía en la línea, agregó algo antes de despedirse.
 
-— En la Fundación lo pusimos en la pantalla grande del gimnasio nuevo —dijo—. Los chicos gritaron como si hubieran ganado ellos mismos. Algunos ni entienden bien las reglas de bonificación todavía, pero entienden perfecto lo que significa ver a alguien de acá arriba, peleando eso.
+— En la Fundación lo pusimos en la pantalla grande del gimnasio —dijo—. Los chicos gritaron como si hubieran ganado ellos mismos. Algunos ni entienden bien las reglas de bonificación todavía, pero entienden perfecto lo que significa ver a alguien de acá arriba, peleando eso.
 
 — Eso vale más que cualquier segundo de ventaja en la general —dijo Hernando, con la voz todavía emocionada—. Guardá esa imagen, Restrepo. De esa se alimenta este proyecto, más que de cualquier otra cosa.
 

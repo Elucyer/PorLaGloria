@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 278 — La sombra del otro (14-16 de junio de 2026)
+### Capítulo 278 — La sombra del otro (14-18 de junio de 2026)
 
 ---
 
@@ -10,7 +10,7 @@
 
 Isaac del Toro voló a Abu Dabi al día siguiente de la etapa final en Plateau de Solaison-Brison, no por descanso ni por vacaciones, sino porque el equipo había programado, meses atrás, una reunión con los patrocinadores principales que coincidía, casi por casualidad, con el mejor momento de su carrera hasta la fecha.
 
-Se sentó en el vuelo con la medalla de la etapa todavía en la maleta de mano, sin haber tenido tiempo de guardarla en ningún lugar más permanente, y se quedó mirando por la ventanilla el Mediterráneo pasando abajo, pensando en la frase que Santi le había dicho en la línea de meta: *hacelo porque algún día vas a estar del otro lado.*
+Se sentó en el vuelo con el dorsal de la etapa todavía en la maleta de mano, sin haber tenido tiempo de guardarla en ningún lugar más permanente, y se quedó mirando por la ventanilla el Mediterráneo pasando abajo, pensando en la frase que Santi le había dicho en la línea de meta: *seguí atacando así, porque algún día vas a estar del otro lado.*
 
 No sabía todavía qué hacer con esa frase. La guardaba, la repasaba, pero no terminaba de encontrarle el lugar exacto donde ponerla dentro de todo lo demás que sentía esa semana.
 
@@ -20,7 +20,7 @@ A su lado, en el avión, viajaba también uno de los gregarios más veteranos de
 
 — ¿Se nota tanto? —preguntó del Toro.
 
-— Se nota mucho, para los que llevamos años mirándote —dijo el italiano—. Los primeros dos años en el equipo, corrías como alguien que le pedía permiso a un fantasma antes de cada decisión. Esta semana, no. Esta semana decidiste solo.
+— Se nota mucho, para los que llevamos años mirándote —dijo el italiano—. Los primeros años en el equipo, corrías como alguien que le pedía permiso a un fantasma antes de cada decisión. Esta semana, no. Esta semana decidiste solo.
 
 Del Toro se quedó pensando en esa observación el resto del vuelo, dándose cuenta de que ni siquiera él mismo había notado del todo ese cambio hasta que alguien más se lo señaló desde afuera.
 
@@ -32,11 +32,11 @@ Del Toro se quedó pensando en esa observación el resto del vuelo, dándose cue
 
 La reunión con los patrocinadores, al día siguiente, transcurrió con la cordialidad protocolar habitual, hasta que uno de los directivos, un hombre que del Toro apenas conocía de fotos institucionales, hizo la pregunta que llevaba semanas rondando, sin nombre propio, en cada conversación del equipo.
 
-— Con esta temporada que está teniendo, y con el contrato de Pogačar todavía vigente hasta 2029, ¿cómo ve usted su futuro dentro de la estructura? —preguntó el directivo, con la neutralidad diplomática de quien ya sabe la respuesta pero necesita escucharla en voz alta, para el expediente.
+— Con esta temporada que está teniendo, y con el contrato de Pogačar todavía vigente hasta 2030, ¿cómo ve usted su futuro dentro de la estructura? —preguntó el directivo, con la neutralidad diplomática de quien ya sabe la respuesta pero necesita escucharla en voz alta, para el expediente.
 
 Del Toro sintió que todos los ojos de la sala se posaban en él, esperando la respuesta calculada que cualquier corredor de veintidós años, entrenado en relaciones públicas desde la adolescencia, hubiera dado sin dudar.
 
-— Veo mi futuro corriendo por mis propias victorias, no por las que hereda de otro —dijo, en cambio, con una honestidad que sorprendió incluso a su propio director deportivo, sentado dos sillas más allá—. Esta semana ataqué solo, contra el mejor del mundo, en su día más fuerte, y perdí por dos minutos. Y aun así fue la semana que más orgulloso me sintió de mí mismo en toda mi carrera. Quiero más semanas así, gane o pierda. Si esta estructura me las puede dar, sigo acá. Si no, voy a tener que buscarlas en otro lado.
+— Veo mi futuro corriendo por mis propias victorias, no por las que hereda de otro —dijo, en cambio, con una honestidad que sorprendió incluso a su propio director deportivo, sentado dos sillas más allá—. Esta semana ataqué solo, contra el mejor del mundo, en su día más fuerte, y perdí por dos minutos. Y aun así fue la semana que más orgulloso me sentí de mí mismo en toda mi carrera. Quiero más semanas así, gane o pierda. Si esta estructura me las puede dar, sigo acá. Si no, voy a tener que buscarlas en otro lado.
 
 El silencio que siguió a esa respuesta duró varios segundos, hasta que el mismo directivo, con una sonrisa que del Toro no supo interpretar del todo, anotó algo en su carpeta y cambió de tema.
 
@@ -68,11 +68,11 @@ Su padre se quedó un momento en silencio, del otro lado de la línea, con el ti
 
 — Bueno, hijo, creo que llevás años haciendo lo mismo en el pelotón profesional, sin darte cuenta —dijo su padre—. Corriendo detrás de Pogačar, aprendiendo. Y esta semana, por primera vez, decidiste que ya aprendiste suficiente para correr adelante. Eso no se improvisa un día cualquiera. Se construye, año tras año, sin que uno mismo lo note del todo hasta que llega el momento.
 
-Del Toro sintió que se le cerraba la garganta, algo que no le pasaba seguido, escuchando a su padre resumir, con esa claridad simple que solo los padres parecían tener, algo que él mismo llevaba días tratando de entender sin conseguirlo del todo. Pensó en todos los domingos de infancia en Ensenada, subido a una bicicleta prestada, mirando las espaldas de corredores mayores que nunca esperaban que los alcanzara, y en cómo esa misma sensación — la de perseguir algo apenas fuera de su alcance — había definido cada etapa importante de su carrera hasta ahora, incluida la del día anterior, cuando la espalda que persiguió fue la de Santi, cuesta arriba, hasta quedarse sin respuesta.
+Del Toro sintió que se le cerraba la garganta, algo que no le pasaba seguido, escuchando a su padre resumir, con esa claridad simple que solo los padres parecían tener, algo que él mismo llevaba días tratando de entender sin conseguirlo del todo. Pensó en todos los domingos de infancia en Ensenada, subido a una bicicleta prestada, mirando las espaldas de corredores mayores que nunca esperaban que los alcanzara, y en cómo esa misma sensación — la de perseguir algo apenas fuera de su alcance — había definido cada etapa importante de su carrera hasta ahora, incluida la del domingo, cuando la espalda que persiguió fue la de Santi, cuesta arriba, hasta quedarse sin respuesta.
 
 — Todavía me cuesta creer que corrí así, contra él, sin guardarme nada —admitió, ya con la voz más firme—. Ni siquiera en las categorías juveniles me animaba a atacar tan temprano, tan lejos de la meta, sin garantía de nada.
 
-— Eso es lo que cambió, entonces —dijo su padre—. No el resultado. La forma de plantear la pelea. Los resultados van a llegar solos, si seguís plantéandola así.
+— Eso es lo que cambió, entonces —dijo su padre—. No el resultado. La forma de plantear la pelea. Los resultados van a llegar solos, si seguís planteándola así.
 
 — Gracias, papá —dijo, finalmente—. Necesitaba escuchar eso.
 
@@ -100,7 +100,7 @@ Del Toro guardó el teléfono con una sonrisa que no había tenido en toda la se
 
 ---
 
-El dieciséis de junio, ya de vuelta en su apartamento de Andorra, del Toro tuvo una videollamada con su director deportivo para repasar el calendario del resto de la temporada, con el Tour de Francia todavía sin definir del todo su rol dentro del equipo.
+El dieciocho de junio, ya de vuelta en su apartamento de Andorra, del Toro tuvo una videollamada con su director deportivo para repasar el calendario del resto de la temporada, con el Tour de Francia todavía sin definir del todo su rol dentro del equipo.
 
 — Pogačar va a ser el líder absoluto en julio, eso ya lo sabés —dijo el director—. Pero quiero que sepas que la conversación de Abu Dabi generó movimiento interno. Están discutiendo darte más libertad específica en ciertas etapas, no todo el Tour, pero sí momentos puntuales donde puedas buscar tu propio resultado.
 
@@ -134,7 +134,7 @@ Esa noche, antes de dormir, del Toro abrió una carpeta en su teléfono donde gu
 
 Debajo, escribió una nota corta, la primera de lo que terminaría siendo, sin que él lo supiera todavía, una costumbre que mantendría el resto de su carrera.
 
-*14 de junio de 2026. Primera derrota que se siente como una victoria. Ataqué solo contra Reyes, en su día más fuerte, y me cazó a ocho kilómetros de meta sin ninguna piedad. Algún día voy a estar del otro lado, como me dijo él. Cuando llegue ese día, quiero acordarme de esto exactamente: de lo que se siente perder peleando de verdad.*
+*17 de junio de 2026. Primera derrota que se siente como una victoria. Ataqué solo contra Reyes, en su día más fuerte, y me cazó a ocho kilómetros de meta sin ninguna piedad. Algún día voy a estar del otro lado, como me dijo él. Cuando llegue ese día, quiero acordarme de esto exactamente: de lo que se siente perder peleando de verdad.*
 
 Cerró el teléfono, apagó la luz, y pensó, antes de dormirse, en julio, en el Tour, en la posibilidad, todavía lejana pero ya no imposible, de escribirle a Santi durante la carrera más grande del mundo — no como rival derrotado, sino como alguien que finalmente entendía, de cerca, qué significaba correr con nombre propio.
 

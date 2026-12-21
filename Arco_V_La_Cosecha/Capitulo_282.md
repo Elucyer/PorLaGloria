@@ -8,9 +8,9 @@
 
 ---
 
-La primera etapa del Tour de Francia 2026 arrancaba sin clasificación general todavía escrita, sin un solo segundo de diferencia entre los ciento cuarenta y cuatro corredores que esa mañana desayunaban repasando, cada uno a su manera, el mismo trazado llano entre el Parc del Fòrum y el centro de Barcelona.
+La primera etapa del Tour de Francia 2026 arrancaba sin clasificación general todavía escrita, sin un solo segundo de diferencia entre los ciento setenta y seis corredores que esa mañana desayunaban repasando, cada uno a su manera, el mismo trazado llano entre el Parc del Fòrum y el centro de Barcelona.
 
-El equipo se reunió a las ocho de la mañana en la sala de conferencias del hotel, con el desayuno ya servido pero apenas tocado — ninguno de los ocho corredores de la escuadra tenía demasiado apetito real un par de horas antes de la primera crono por equipos de sus carreras, y todos lo sabían sin necesitar decirlo en voz alta.
+El equipo se reunió a las ocho de la mañana en la sala de conferencias del hotel, con el desayuno ya servido pero apenas tocado — ninguno de los ocho corredores de la escuadra tenía demasiado apetito real un par de horas antes de la primera crono por equipos del Tour, y todos lo sabían sin necesitar decirlo en voz alta.
 
 Rusconi proyectó el recorrido en la pantalla: diecinueve coma seis kilómetros desde el Parc del Fòrum hasta el centro de Barcelona, prácticamente llano salvo un par de rotondas técnicas cerca de la meta, el tipo de trazado donde la diferencia no la hacían las piernas más fuertes sino la ejecución más limpia.
 
@@ -20,7 +20,7 @@ Ganna, sentado en primera fila con la postura de quien llevaba toda la vida corr
 
 — Yo abro —dijo, no como pregunta sino como confirmación de algo ya decidido entre él y Rusconi la noche anterior—. Marco el ritmo los primeros ocho kilómetros, en la parte más llana. Después el orden lo definimos sobre la marcha, según quién esté sufriendo y quién todavía tenga margen.
 
-— Filippo se ganó el derecho a decir eso con veinte años ganando cronos por el mundo —dijo Rusconi, dirigiéndose al resto—. Cuando diga que afloje alguien, aflojen. Cuando diga que aceleren, aceleren. Para esto lo trajimos.
+— Filippo se ganó el derecho a decir eso con diez años ganando cronos por el mundo —dijo Rusconi, dirigiéndose al resto—. Cuando diga que afloje alguien, aflojen. Cuando diga que aceleren, aceleren. Para esto lo trajimos.
 
 Santi, en el centro de la mesa, escuchó el plan completo sin interrumpir, con la misma concentración silenciosa que aplicaba a cada briefing importante desde enero.
 
@@ -36,13 +36,13 @@ El Parc del Fòrum, a las nueve y media de la mañana, ya tenía el ambiente de 
 
 En la cabina de Radiotelevisión Española, montada sobre una grúa con vista privilegiada de la rampa de salida, dos comentaristas — un exciclista español retirado hacía una década y un periodista que llevaba veinticinco Tours cubiertos — abrían la transmisión con el tono especial que reservaban para las salidas históricas.
 
-*— Primera vez en la historia reciente del Tour que la carrera arranca completa en territorio español, y lo hace además con una crono por equipos, la disciplina donde se ve, más que en ninguna otra etapa del año, qué estructura llegó mejor preparada al primero de julio.*
+*— Otra vez España, como en Bilbao 2023, y otra vez una crono por equipos para abrir el Tour, la disciplina donde se ve, más que en ninguna otra etapa del año, qué estructura llegó mejor preparada al cuatro de julio.*
 
 *— Y hay que decirlo: todas las miradas de hoy, en teoría, deberían estar en Visma-Lease a Bike, que llega como una de las máquinas de crono por equipos más completas del pelotón. Pero yo tengo un ojo puesto en el equipo de Reyes. Fichar a Ganna en invierno no fue una decisión de imagen. Fue pensando exactamente en una mañana como esta.*
 
 Equipo por equipo, con intervalos de tres minutos, los veintidós conjuntos del pelotón fueron saliendo de la rampa en orden inverso al ranking UCI por equipos — los conjuntos más modestos abriendo la jornada, los de mayor puntaje acumulado cerrándola en la última hora de la tarde—, cada uno con su propia coreografía de casco bajo y postura aerodinámica, sus propios colores multiplicados por ocho hombres pedaleando en fila perfecta contra el crono. El sistema de esa disciplina, además, tomaba el tiempo del primer corredor de cada formación en cruzar la línea, no el del grupo completo: bastaba un solo hombre cruzando antes que el resto para que el cronómetro se detuviera oficialmente ahí.
 
-El equipo de Santi, armado recién en enero alrededor de un núcleo de fichajes nuevos, todavía no había acumulado ni medio año de puntos UCI como estructura — muy por debajo del historial de tres temporadas que arrastraban Visma, UAE o Red Bull—, así que le tocó salir temprano, apenas un puesto después de Decathlon, lejos todavía de la tanda reservada a los grandes favoritos.
+El equipo de Santi, con medio plantel fichado en enero y un año y medio sin su líder sumando puntos UCI, arrastraba un ranking muy por debajo del de Visma, UAE o Red Bull, así que le tocó salir temprano, apenas un puesto después de Decathlon, lejos todavía de la tanda reservada a los grandes favoritos.
 
 Decathlon CMA CGM, con Seixas corriendo su primera crono por equipos de Tour, abrió la mañana entre los primeros equipos en tomar la rampa, con el joven francés todavía procesando, en cada relevo, la diferencia brutal entre correr contra el reloj en una carrera de una semana y hacerlo en la apertura de la carrera más grande del calendario, con las gradas del Fòrum llenas hasta la última fila.
 
@@ -68,11 +68,10 @@ Kuss, en el segundo relevo, tomó el viento durante casi dos kilómetros complet
 
 Buitrago y Tiberi se turnaron en el tercer bloque, con Arroyave y Arnheim sosteniendo el cuarto tramo, cada relevo ejecutado con la precisión de un equipo que llevaba meses de invierno entrenando exactamente esta coreografía en las carreteras de Girona, contando segundos, ajustando posiciones, puliendo cada detalle hasta que la rutina se volviera instinto.
 
-Soler, el más veterano de los ocho, con tres Tours ya corridos antes de este, tomó el relevo más largo de todos en el tramo final, cuando las piernas del resto del grupo ya empezaban a acumular el ácido láctico específico de un esfuerzo que no perdonaba ni un segundo de distracción.
+Soler, el más veterano de los ocho, con media docena de Tours ya corridos antes de este, tomó el relevo más largo de todos en el tramo final, cuando las piernas del resto del grupo ya empezaban a acumular el ácido láctico específico de un esfuerzo que no perdonaba ni un segundo de distracción.
 
 Santi, pasado el kilómetro quince, sintió algo que no esperaba sentir tan pronto: una punzada breve en la parte alta de la espalda, justo en la posición más agresiva del manillar, que desapareció casi tan rápido como había aparecido. Lo achacó, sin darle mayor importancia, a la postura sostenida durante casi veinte minutos consecutivos — la primera crono real desde octubre, después de todo — y volvió a concentrarse en la rueda de Soler sin decir nada por radio.
 
-— Un kilómetro —dijo Rusconi, con la voz ahora más tensa—. Aguanten. Un kilómetro y esto se acaba.
 
 — Vatios estables, todo el mundo, nadie se pase de rosca todavía —dijo Rusconi por radio, a mitad del recorrido, con la voz tensa pero controlada—. Antonio, cuando termines tu relevo, no te vayas atrás del todo, quedate cerca por si hay que rotarte de nuevo antes de lo previsto.
 
@@ -81,6 +80,8 @@ Santi, pasado el kilómetro quince, sintió algo que no esperaba sentir tan pron
 — Segundo intermedio —anunció Rusconi, un momento después, revisando el crono en la pantalla del coche—. Seguimos con el mejor tiempo del día, aunque todavía es temprano para sacar conclusiones. Sigan exactamente así.
 
 Santi, en la posición número seis de la formación, sintió las piernas quemando con una intensidad distinta a cualquier otro tipo de esfuerzo del año — no la quemazón larga y sostenida de un puerto de montaña, sino algo más agudo, más eléctrico, la sensación específica de un cuerpo entero exprimido al límite durante diecinueve minutos consecutivos sin ningún respiro posible.
+
+— Un kilómetro —dijo Rusconi, con la voz ahora más tensa—. Aguanten. Un kilómetro y esto se acaba.
 
 Las dos rotondas técnicas de la parte final, que Rusconi había marcado en rojo en el briefing de la mañana, las tomaron sin perder velocidad, con Ganna de nuevo al frente para la última recta, tirando del grupo hasta la línea con una potencia que parecía imposible después de haber abierto también la etapa.
 
@@ -94,13 +95,13 @@ Cruzaron la meta los ocho en fila apretada, con Ganna asomando primero según ma
 
 *— Un mensaje enorme, para ser la primera crono por equipos de esta formación completa, con Ganna liderando desde el frente casi toda la prueba. Ahora hay que ver cuánto de esto resiste cuando entren los equipos grandes, en la última hora de la tarde.*
 
-Red Bull–Bora–Hansgrohe, con Remco Evenepoel al frente de una formación entrenada durante años específicamente para este tipo de prueba, salió pasado el mediodía, ya en el tramo final de la jornada reservado a los equipos de mayor ranking acumulado.
+Red Bull–Bora–Hansgrohe, con Remco Evenepoel al frente de una formación entrenada durante años específicamente para este tipo de prueba, salió ya en la última hora de la tarde, en el tramo final de la jornada reservado a los equipos de mayor ranking acumulado.
 
 *— Y ahí sale el equipo de Evenepoel, que no hay que olvidar en ningún momento de esta conversación, aunque la prensa de las últimas semanas se haya concentrado en los otros tres nombres —dijo el comentarista veterano de RTVE, con una media sonrisa cómplice hacia su compañero—. Contra el crono, específicamente, este belga sigue siendo de los más peligrosos del pelotón mundial.*
 
 Superaron el tiempo del equipo de Santi por dos segundos, tomando el mejor tiempo provisional del día y desplazándolos al segundo lugar, con UAE y Visma todavía en carretera.
 
-UAE Team Emirates XRG, con Pogačar y del Toro liderando la formación desde el frente en los tramos finales, salió doce minutos después de Red Bull, en la penúltima posición de la jornada.
+UAE Team Emirates XRG, con Pogačar y del Toro liderando la formación desde el frente en los tramos finales, salió poco después de Red Bull, en la penúltima posición de la jornada.
 
 *— Y ahí va UAE, el penúltimo equipo del día, con solo Visma quedando por confirmar —dijo el comentarista, revisando el orden de salida en su propia planilla.*
 
@@ -110,13 +111,13 @@ Visma-Lease a Bike, el último equipo de la jornada en salir por ser el de mayor
 
 — Vienen volando —confirmó Rusconi por radio, siguiendo los intermedios de Visma en la tablet desde el bus, ya con todo el equipo de Santi duchado y expectante—. Mejor tiempo en cada intermedio hasta ahora, por margen cómodo.
 
-El resultado definitivo llegó minutos después, cuando Visma cruzó la línea con el mejor tiempo del día, cerrando la clasificación final: Visma-Lease a Bike, primero. UAE Team Emirates XRG, segundo, a cuatro segundos, con Pogačar y del Toro liderando la formación italiana desde el frente en los tramos finales. Red Bull–Bora–Hansgrohe, tercero, a siete segundos, con Remco al mando. Y el equipo de Santi, cuarto, a nueve segundos de Vingegaard — superado, uno por uno, por los tres grandes favoritos que salieron después, exactamente como Rusconi había anticipado.
+El resultado definitivo llegó minutos después, cuando Visma cruzó la línea con el mejor tiempo del día, cerrando la clasificación final: Visma-Lease a Bike, primero. UAE Team Emirates XRG, segundo, a cuatro segundos, con Pogačar y del Toro liderando la formación emiratí desde el frente en los tramos finales. Red Bull–Bora–Hansgrohe, tercero, a siete segundos, con Remco al mando. Y el equipo de Santi, cuarto, a nueve segundos de Vingegaard — superado, uno por uno, por los tres grandes favoritos que salieron después, exactamente como Rusconi había anticipado.
 
-— Cuarto está bien —dijo Rusconi, revisando los números finales en la tablet, ya con el equipo entero recuperando el aliento apoyado contra el bus—. Nueve segundos sobre Vingegaard, cinco sobre Pogačar, dos sobre Remco. No es el peor escenario posible para el primer día. Es, de hecho, casi exactamente lo que proyectamos en enero.
+— Cuarto está bien —dijo Rusconi, revisando los números finales en la tablet, ya con el equipo entero recuperando el aliento apoyado contra el bus—. Nueve segundos con Vingegaard, cinco con Pogačar, dos con Remco. No es el peor escenario posible para el primer día. Es, de hecho, casi exactamente lo que proyectamos en enero.
 
 Ganna, todavía con la respiración entrecortada, se dejó caer sentado en el escalón del bus, con una sonrisa cansada que contrastaba con el esfuerzo evidente en su cara.
 
-— Ocho meses entrenando esta coreografía específica —dijo—, para que se decida en nueve segundos contra el mejor equipo de crono del mundo. Así es este deporte, a veces.
+— Seis meses entrenando esta coreografía específica —dijo—, para que se decida en nueve segundos contra el mejor equipo de crono del mundo. Así es este deporte, a veces.
 
 — Nueve segundos que se pueden recuperar en cualquier etapa de montaña de las próximas tres semanas —dijo Santi, todavía con las manos apoyadas en las rodillas, recuperando el aire—. Y cinco segundos sobre Pogačar es casi nada. Estamos exactamente donde queríamos estar hoy: cerca, sin haber gastado de más.
 
@@ -130,11 +131,11 @@ En Girona, en el apartamento vacío de la escuadra que no había viajado a Barce
 
 *Santi: El año que viene vas a estar. Guardá las ganas de hoy, que las vas a necesitar completas.*
 
-En Laureles, Hernando había seguido la transmisión completa desde temprano, con el cuaderno abierto en la página que llevaba semanas reservada para el primer día de carrera, escribiendo el resultado con la misma letra cuidadosa de siempre: *tercero, +9", ningún corredor perdido en el camino.*
+En Laureles, Hernando había seguido la transmisión completa desde temprano, con el cuaderno abierto en la página que llevaba semanas reservada para el primer día de carrera, escribiendo el resultado con la misma letra cuidadosa de siempre: *cuarto, +9", ningún corredor perdido en el camino.*
 
 — Buen primer día —le dijo a Carmen, cerrando el cuaderno—. Nueve segundos es nada. Lo que importa es que llegaron todos juntos.
 
-Carmen, secándose las manos en el repasador de la cocina, se asomó un momento a mirar la repetición de la llegada en la pantalla, con los ocho corredores cruzando la línea en bloque compacto.
+Carmen, secándose las manos en el trapo de la cocina, se asomó un momento a mirar la repetición de la llegada en la pantalla, con los ocho corredores cruzando la línea en bloque compacto.
 
 — Se ve distinto este año —dijo—. Más equipo, menos Santi solo contra el mundo.
 
@@ -142,7 +143,7 @@ Carmen, secándose las manos en el repasador de la cocina, se asomó un momento 
 
 ---
 
-La rueda de prensa oficial, esa misma tarde, reunió a los líderes de los cuatro equipos que habían dominado la clasificación provisional: Vingegaard, con el primer maillot amarillo de la temporada sobre los hombros; Pogačar, segundo a cuatro segundos; Remco, tercero a siete; y Santi, cuarto a nueve, sentados en la misma mesa por primera vez desde la conferencia conjunta del día anterior, pero ahora ya con números reales de por medio, no solo palabras.
+La rueda de prensa oficial, esa misma tarde, reunió a los líderes de los cuatro equipos que habían dominado la clasificación provisional: Vingegaard, con el primer maillot amarillo de la temporada sobre los hombros; Pogačar, segundo a cuatro segundos; Remco, tercero a siete; y Santi, cuarto a nueve, sentados otra vez en la misma mesa, como en la conferencia conjunta del día anterior, pero ahora ya con números reales de por medio, no solo palabras.
 
 — Se siente distinto tener esto puesto de verdad, no solo hablar de la posibilidad —dijo Vingegaard, tocando brevemente la tela amarilla sobre su pecho—. Pero sé mejor que nadie que un maillot ganado en una crono por equipos dura lo que dura. La verdadera pelea todavía no empezó.
 

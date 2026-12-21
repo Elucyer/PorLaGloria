@@ -42,7 +42,7 @@ Tiberi, sentado junto a Buitrago, asintió con el mismo cansancio compartido.
 
 — Yo ni ataqué ayer y siento las piernas como si hubiera atacado seis veces —dijo Tiberi, arrancando una risa cansada del resto de la mesa—. No sé cómo hace Santi para sentirse mejor que nosotros.
 
-— No me siento mejor, che —dijo Santi, riendo—. Solo disimulo mejor el cansancio frente a las cámaras.
+— No me siento mejor —dijo Santi, riendo—. Solo disimulo mejor el cansancio frente a las cámaras.
 
 ---
 
@@ -74,11 +74,11 @@ El viento cruzado anticipado por Ferretti llegó a mitad de etapa, generando un 
 
 — Todos adelante, todos a salvo —confirmó Rusconi por radio, con el alivio habitual de esos momentos—. Bien hecho, equipo.
 
-Christen, en su primer paso por un abanico real de Tour, sintió el nerviosismo propio de la inexperiencia, aunque logró mantenerse en el grupo correcto gracias a la guía constante de Arnheim a su lado.
+Tiberi, en su primer paso por un abanico real de Tour, sintió el nerviosismo propio de la inexperiencia, aunque logró mantenerse en el grupo correcto gracias a la guía constante de Arnheim a su lado.
 
 — Quedate pegado a mi rueda, sin pensar en nada más —le había dicho Arnheim, segundos antes de que el viento partiera el pelotón—. Yo leo el terreno, vos solo seguime.
 
-— Entendido —dijo Christen, con la voz tensa por la concentración—. Gracias por la ayuda.
+— Entendido —dijo Tiberi, con la voz tensa por la concentración—. Gracias por la ayuda.
 
 — Para eso estamos —dijo Arnheim—. El día que vos tengas la experiencia, vas a hacer lo mismo por algún corredor más joven que venga atrás.
 
@@ -142,11 +142,11 @@ En Girona, Cano vio la etapa tranquila con menos intensidad que la anterior, apr
 
 *Santi: No hace falta que lo expliques del todo. Algunas cosas de este deporte se entienden mejor viviéndolas que contándolas. Vos ya viviste bastante este año, aunque haya sido desde una pantalla.*
 
-*Cano: Es verdad. Igual, con estas notas, algún día voy a poder explicarle a algún pibe más joven que yo lo que significó ver esto en vivo. Como un testigo, más que como un simple espectador.*
+*Cano: Es verdad. Igual, con estas notas, algún día voy a poder explicarle a algún pelado más joven que yo lo que significó ver esto en vivo. Como un testigo, más que como un simple espectador.*
 
 *Santi: Esa es exactamente la actitud correcta. Guardá todo. Nunca se sabe cuándo esas notas van a servir para algo más grande de lo que imaginás ahora.*
 
-En Laureles, Restrepo organizó una pequeña charla informal con los chicos de la Fundación sobre la etapa del día anterior, aprovechando el interés genuino que había despertado entre los más jóvenes del programa.
+En San José de la Montaña, Restrepo organizó una pequeña charla informal con los chicos de la Fundación sobre la etapa del día anterior, aprovechando el interés genuino que había despertado entre los más jóvenes del programa.
 
 — ¿Ustedes podrían atacar seis veces seguidas, en una sola sesión de entrenamiento? —les preguntó Restrepo, con una sonrisa desafiante.
 
@@ -154,7 +154,7 @@ En Laureles, Restrepo organizó una pequeña charla informal con los chicos de l
 
 — Vamos a probarlo esta tarde, entonces —dijo Restrepo, riendo—. Aunque les advierto que no va a ser tan fácil como se ve en la televisión.
 
-La sesión, improvisada en la pista de tierra detrás del gimnasio nuevo, terminó con la mayoría de los chicos rendidos después del tercer intento, entre risas y quejas exageradas que Restrepo filmó con el teléfono para mandárselas después a Santi.
+La sesión, improvisada en la pista de tierra detrás del gimnasio, terminó con la mayoría de los chicos rendidos después del tercer intento, entre risas y quejas exageradas que Restrepo filmó con el teléfono para mandárselas después a Santi.
 
 *Restrepo: Mirá el nivel de resistencia de la próxima generación. Tres ataques y ya piden agua.*
 
@@ -162,7 +162,7 @@ La sesión, improvisada en la pista de tierra detrás del gimnasio nuevo, termin
 
 ---
 
-Esa noche, en el hotel de Nevers, con el equipo completo recuperándose del desgaste acumulado de los últimos días, Santi encontró un momento de calma para llamar a Julián, con quien no hablaba en persona desde antes del inicio del Tour.
+Esa noche, en el hotel de Nevers, con el equipo completo recuperándose del desgaste acumulado de los últimos días, Santi encontró un momento de calma para llamar a Julián, con quien no hablaba con calma desde antes del inicio del Tour.
 
 — Seis ataques —dijo Julián, apenas atendió la llamada—. Ya tengo medio guion armado para el próximo episodio del podcast, apenas termine el Tour.
 
@@ -182,13 +182,13 @@ Santi se quedó en silencio un momento, procesando la dimensión de algo que, de
 
 Antes de despedirse, Julián agregó algo que llevaba días queriendo mencionar, con el tono más serio que solía reservar para las conversaciones realmente importantes.
 
-— Che, una cosa más —dijo Julián—. Restrepo me contó lo de la chinche en el mapa de la Fundación. Estuve pensando en hacer un episodio especial del podcast sobre eso, sobre lo que representa este Tour para los chicos del programa, más allá del resultado deportivo. ¿Te parece bien, o preferís que no mezcle esas dos cosas?
+— Ah, una cosa más —dijo Julián—. Restrepo me contó lo de la chinche en el mapa de la Fundación. Estuve pensando en hacer un episodio especial del podcast sobre eso, sobre lo que representa este Tour para los chicos del programa, más allá del resultado deportivo. ¿Te parece bien, o preferís que no mezcle esas dos cosas?
 
 Santi lo pensó un momento, sopesando la idea con el mismo cuidado que aplicaba a cada decisión que involucraba a la Fundación.
 
 — Me parece perfecto —dijo, finalmente—. De hecho, creo que es exactamente el tipo de historia que debería contarse más, en vez de tanto número y tanta clasificación. Armalo con calma, sin apuro. Cuando el Tour termine, va a haber tiempo de sobra para grabarlo bien.
 
-— Así lo voy a hacer —confirmó Julián—. Buenas noches, campeón. Nos vemos en un rato, la caravana se filtra hasta acá con cada trasnochada.
+— Así lo voy a hacer —confirmó Julián—. Buenas noches, campeón. Acá seguimos, madrugando con cada etapa.
 
 ---
 

@@ -10,9 +10,9 @@
 
 La octava y última etapa, entre Beaufort y el alto de Plateau de Solaison-Brison, era la etapa que toda la semana había estado esperando: la última oportunidad para cualquiera que todavía quisiera pelear algo antes de que el pelotón entero se dispersara hacia sus respectivos objetivos de julio.
 
-— Del Toro va a atacar temprano —le dijo Rusconi a Santi, en la salida de Beaufort, con el perfil del día proyectado en la tablet—. Conoce el terreno, tiene equipo trabajando para él desde el kilómetro cero, y no tiene nada que perder. Nosotros tenemos la general resuelta, pero no vamos a regalarle un solo metro. Lo dejamos gastar energía en la fuga y lo cazamos en la subida final, cuando ya no tenga nada más para responder.
+— Del Toro va a atacar temprano —le dijo Rusconi a Santi, en la salida de Beaufort, con el perfil del día proyectado en la tablet—. Conoce el terreno, tiene equipo trabajando para él desde el kilómetro cero, y no tiene nada que perder. Ferretti sigue pensando lo de anoche, pero la decisión es tuya. Si no le vas a regalar un solo metro, lo dejamos gastar energía en la fuga y lo cazamos en la subida final, cuando ya no tenga nada más para responder.
 
-— Ya hablamos de esto anoche —dijo Santi—. Estoy de acuerdo. Que se gane la carrera solo, si puede. Yo también.
+— Ya se lo dije a Ferretti anoche —dijo Santi—. No le voy a regalar nada. Si quiere la etapa, que me la gane.
 
 Cano, escuchando la conversación desde el asiento de al lado en el bus, todavía no terminaba de entender del todo la lógica de la decisión.
 
@@ -24,11 +24,11 @@ Cano, escuchando la conversación desde el asiento de al lado en el bus, todaví
 
 Buitrago lo pensó un momento, mirando por la ventanilla del bus las montañas todavía cubiertas de nubes bajas.
 
-— No sé si tendría la frialdad de esperar tanto —admitió—. Se necesita mucha seguridad en uno mismo para dejar crecer una ventaja de tres minutos y confiar en que la vas a borrar entera en un solo puerto. Santi tiene esa seguridad este año de una forma que no tenía antes del Tourmalet, según cuentan los que lo conocen desde hace más tiempo que yo.
+— No sé si tendría la frialdad de esperar tanto —admitió—. Se necesita mucha seguridad en uno mismo para dejar crecer una ventaja de minuto y medio y confiar en que la vas a borrar entera en un solo puerto. Santi tiene esa seguridad este año de una forma que no tenía antes del Tourmalet, según cuentan los que lo conocen desde hace más tiempo que yo.
 
 ---
 
-Seixas, fiel a su palabra de la noche anterior, se presentó en la línea de salida con los raspones de la caída todavía cubiertos por vendas, decidido a terminar la semana que había empezado tres días atrás. Pero el cuerpo, esta vez, no respondió al mismo nivel que el coraje: en el Col du Pré, la primera subida seria del día, Seixas empezó a perder posiciones sin poder hacer nada para evitarlo, hasta quedar completamente descolgado del grupo de favoritos.
+Seixas, fiel a su palabra de la noche anterior, se presentó en la línea de salida con los raspones de la caída todavía cubiertos por vendas, decidido a terminar la semana que había empezado siete días atrás. Pero el cuerpo, esta vez, no respondió al mismo nivel que el coraje: en el Col du Pré, la primera subida seria del día, Seixas empezó a perder posiciones sin poder hacer nada para evitarlo, hasta quedar completamente descolgado del grupo de favoritos.
 
 — No va a poder seguir —dijo Rusconi, observando la escena por radio, con una mezcla de respeto y preocupación genuina—. Ayer el cuerpo aguantó por pura voluntad. Hoy la voluntad ya no alcanza.
 
@@ -60,7 +60,7 @@ Al pie de Plateau de Solaison-Brison, con del Toro todavía con casi un minuto y
 
 *— ¡Reyes ataca! Y esto no tiene nada que ver con perseguir una etapa cualquiera, esto es Reyes cazando a del Toro en su propio terreno.*
 
-*— La diferencia se está desplomando kilómetro a kilómetro. Del Toro, después del mal día del miércoles, respondió atacando, y durante un rato pareció que iba a aguantar. Pero esto ya no es una fuga, esto es una persecución con final anunciado.*
+*— La diferencia se está desplomando kilómetro a kilómetro. Del Toro, después del mal día de Albertville, respondió atacando, y durante un rato pareció que iba a aguantar. Pero esto ya no es una fuga, esto es una persecución con final anunciado.*
 
 *— Reyes lo alcanza a ocho kilómetros de meta. Y no se conforma con alcanzarlo — lo pasa, sin mirarlo, como si del Toro no estuviera ahí.*
 
@@ -74,11 +74,11 @@ En la zona de meta, todavía con la respiración entrecortada por el esfuerzo fi
 
 — Pensé que me ibas a dejar el día —dijo del Toro, con una sonrisa cansada que no lograba esconder del todo la decepción.
 
-— No corro así —dijo Santi—. Ni con vos ni con nadie. Si algún día ganás una etapa mía, va a ser porque me la sacaste de las piernas, no porque te la regalé.
+— No corro así —dijo Santi—. Ni con vos ni con nadie. Si algún día ganás una etapa mía, va a ser porque me la sacaste de las piernas, no porque te la regalé. Seguí atacando así, porque algún día vas a estar del otro lado.
 
 — Es duro de escuchar —dijo del Toro—, pero lo prefiero así. El día que gane de verdad, va a ser de verdad.
 
-— Peleaste bien toda la semana, con una crisis en el medio que a muchos los hubiera hecho bajar los brazos —dijo Santi—. Eso no lo cambia lo de hoy. Pero hoy yo tenía otra cuenta que saldar, y no era con vos. Era conmigo mismo, de cara a julio.
+— Corriste como un líder de verdad toda la semana, con una crisis en el medio que a muchos los hubiera hecho bajar los brazos —dijo Santi—. Eso no lo cambia lo de hoy. Pero hoy yo tenía otra cuenta que saldar, y no era con vos. Era conmigo mismo, de cara a julio.
 
 El director deportivo de UAE, que había escuchado el final de ese intercambio sin querer interrumpir, se acercó después, cuando Santi ya se alejaba hacia su propio equipo.
 
@@ -114,11 +114,11 @@ En la rueda de prensa final de la general, con Santi confirmado como ganador del
 
 Esa noche, en el vuelo de vuelta a Girona, con la general del Tour Auvergne-Rhône-Alpes ya asegurada y julio apenas tres semanas más cerca, Ferretti repasó con todo el equipo el balance completo de la primavera, proyectado en la pequeña pantalla del avión.
 
-— Andalucía, Tirreno, Itzulia, Flèche, y ahora esto —dijo Ferretti—. Cinco carreras, cinco victorias de general. Nunca en la historia de este equipo tuvimos una primavera así.
+— Andalucía, Tirreno, Itzulia, Flèche, y ahora esto —dijo Ferretti—. Cinco carreras, cinco victorias. Nunca en la historia de este equipo tuvimos una primavera así.
 
 — Y todavía no compartimos una sola carretera con Pogačar —agregó Rusconi—. Toda esta dominancia, construida en paralelo, sin haber medido nada directamente contra el rival principal.
 
-Santi, escuchando el resumen desde su asiento, con Mariana dormida a su lado otra vez, pensó en las palabras de Rusconi de meses atrás: que la verdad se escribía en Barcelona, el cuatro de julio, y en ningún otro lugar antes de esa fecha.
+Santi, escuchando el resumen desde su asiento, con Mariana dormida a su lado otra vez, pensó en las palabras de Rusconi de semanas atrás: que la verdad se escribía en Barcelona, el cuatro de julio, y en ningún otro lugar antes de esa fecha.
 
 Ferretti, notando el silencio pensativo de Santi, se acercó por el pasillo del avión y se sentó un momento en el asiento vacío del otro lado.
 
@@ -130,7 +130,7 @@ Ferretti, notando el silencio pensativo de Santi, se acercó por el pasillo del 
 
 — No me asusta —dijo Santi, después de pensarlo—. Me impacienta, más que nada. Llevo seis meses construyendo algo sin poder medirlo contra los rivales reales. Ya quiero saber si lo que construimos alcanza.
 
-— Lo vamos a saber pronto —dijo Ferretti—. Y pase lo que pase en julio, quiero que sepas algo, ya que estamos hablando de esto en un avión, sin cámaras ni micrófonos alrededor: esta primavera que armaste, sola, ya cambió algo permanente en este equipo. Ganna, Kuss, Buitrago, Tiberi, Soler, Christen, Cano — ninguno de ellos va a volver a correr de la misma manera después de ver lo que vieron estos seis meses. Eso no lo borra ningún resultado de julio, sea cual sea.
+— Lo vamos a saber pronto —dijo Ferretti—. Y pase lo que pase en julio, quiero que sepas algo, ya que estamos hablando de esto en un avión, sin cámaras ni micrófonos alrededor: esta primavera que armaste vos ya cambió algo permanente en este equipo. Ganna, Kuss, Buitrago, Tiberi, Soler, Christen, Cano — ninguno de ellos va a volver a correr de la misma manera después de ver lo que vieron estos seis meses. Eso no lo borra ningún resultado de julio, sea cual sea.
 
 Santi se quedó pensando esa frase el resto del vuelo, mirando por la ventanilla las luces de las ciudades francesas pasando abajo, cada vez más cerca de España, cada vez más cerca de julio.
 

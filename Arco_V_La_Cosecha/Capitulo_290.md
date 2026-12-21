@@ -16,13 +16,13 @@ La reunión matutina tuvo un tono distinto a todas las anteriores: cansado, pero
 
 Santi, con las piernas todavía cargadas del esfuerzo acumulado de la primera semana, sonrió con un cansancio que no ocultaba la expectativa de fondo.
 
-— Once segundos —dijo, repitiendo el margen que lo separaba de Pogačar desde el Tourmalet—. Y mañana, con el descanso de por medio, viene el Macizo Central. Ahí es donde de verdad quiero recortar esto.
+— Once segundos —dijo, repitiendo el margen que lo separaba de Pogačar desde el Tourmalet—. Y el martes, con el descanso de por medio, viene el Macizo Central. Ahí es donde de verdad quiero recortar esto.
 
 — Un día a la vez —dijo Ferretti—. Hoy toca simplemente llegar tranquilos a Ussel, sin sobresaltos, y empezar a pensar en el descanso. El Macizo Central va a esperar del otro lado, exactamente donde lo dejamos ayer en la reunión.
 
 Buitrago, que había escuchado el intercambio con atención, aprovechó el momento para preguntar algo que llevaba días queriendo confirmar.
 
-— ¿Y el día de descanso mañana cambia algo del plan para el viernes? —preguntó Buitrago.
+— ¿Y el día de descanso mañana cambia algo del plan para el martes? —preguntó Buitrago.
 
 — Cambia que van a llegar con las piernas más frescas de lo que hubieran llegado sin ese día —dijo Rusconi—. Aprovechen el descanso de verdad. No hay ninguna sesión de entrenamiento intenso programada, salvo una salida suave de cuarenta minutos, más simbólica que otra cosa.
 
@@ -30,7 +30,7 @@ Buitrago, que había escuchado el intercambio con atención, aprovechó el momen
 
 Santi cerró la reunión con una última instrucción, dirigida a todo el equipo por igual.
 
-— Descansen de verdad, todos —dijo—. El viernes va a necesitar a los ocho al máximo, no solo a mí. Esto se gana en equipo o no se gana.
+— Descansen de verdad, todos —dijo—. El martes va a necesitar a los ocho al máximo, no solo a mí. Esto se gana en equipo o no se gana.
 
 ---
 
@@ -80,7 +80,7 @@ Un periodista neerlandés le preguntó por su opinión sobre la pelea que se est
 
 En la zona de meta, con la primera semana de Tour oficialmente cerrada, Ferretti reunió brevemente al equipo para un resumen rápido antes de dirigirse hacia el hotel del día de descanso.
 
-— Nueve etapas, segundo en la general a once segundos, ningún corredor perdido en el camino, y el fantasma más grande de todos ya superado en el Tourmalet —dijo Ferretti—. Si alguien me hubiera dicho esto en enero, no le hubiera creído del todo. Disfruten el día de descanso. Se lo ganaron, cada uno de ustedes. Y guarden algo de energía, porque el Macizo Central del viernes no va a esperar a que terminemos de descansar del todo.
+— Nueve etapas, segundo en la general a once segundos, ningún corredor perdido en el camino, y el fantasma más grande de todos ya superado en el Tourmalet —dijo Ferretti—. Si alguien me hubiera dicho esto en enero, no le hubiera creído del todo. Disfruten el día de descanso. Se lo ganaron, cada uno de ustedes. Y guarden algo de energía, porque el Macizo Central del martes no va a esperar a que terminemos de descansar del todo.
 
 El equipo completo, con el cansancio acumulado de nueve días finalmente visible en cada rostro, aplaudió el resumen con una energía que contrastaba con el agotamiento físico evidente.
 
@@ -142,7 +142,7 @@ Se sentaron un rato en la plaza principal del pueblo, viendo pasar la vida local
 
 *Fragmento de columna, L'Équipe, edición del día de descanso.*
 
-*"A nueve etapas del final, este Tour ya se perfila como uno de los más apretados de la historia reciente, al menos en su cima. Once segundos separan a Pogačar de Reyes, una diferencia que no se veía en la cima de la clasificación general desde hace más de una década, y que puede reducirse o ampliarse drásticamente ya el viernes, en el Macizo Central. Pero hay que mirar también más abajo: Vingegaard, a un minuto treinta y nueve, todavía con opciones de podio; y Evenepoel, cuarto a un minuto cuarenta y dos, corriendo el Tour más consistente de su carrera reciente sin que nadie, salvo los números fríos, parezca notarlo. La guerra de las próximas dos semanas puede terminar teniendo más de tres protagonistas de los que la narrativa actual está dispuesta a admitir."*
+*"A doce etapas del final, este Tour ya se perfila como uno de los más apretados de la historia reciente, al menos en su cima. Once segundos separan a Pogačar de Reyes, una diferencia que entre ellos dos ya decidió los Tours de 2021 y 2023, y que puede reducirse o ampliarse drásticamente ya el martes, en el Macizo Central. Pero hay que mirar también más abajo: Vingegaard, a un minuto treinta y nueve, todavía con opciones de podio; y Evenepoel, cuarto a un minuto cuarenta y dos, corriendo el Tour más consistente de su carrera reciente sin que nadie, salvo los números fríos, parezca notarlo. La guerra de las próximas dos semanas puede terminar teniendo más de tres protagonistas de los que la narrativa actual está dispuesta a admitir."*
 
 Remco, leyendo la misma columna en su habitación de hotel esa tarde, se la reenvió a su director deportivo con un único comentario.
 
@@ -176,13 +176,13 @@ Ferretti, cerrando la cena con un brindis improvisado, levantó su copa hacia el
 
 Arroyave, con la copa todavía en alto, agregó algo antes de que el brindis terminara del todo.
 
-— Por los que no están hoy en esta mesa, también —dijo, mirando hacia Cano, ausente físicamente pero presente en el pensamiento de varios—. Que sepan que forman parte de esto, aunque estén lejos.
+— Por los que no están hoy en esta mesa, también —dijo, pensando en Cano, ausente físicamente pero presente en el pensamiento de varios—. Que sepan que forman parte de esto, aunque estén lejos.
 
 La mesa completa asintió, brindando también por eso, antes de que la cena continuara con la charla relajada habitual de los días sin carrera al día siguiente.
 
 ---
 
-Antes de dormir, Santi llamó a Hernando, que había vuelto a Colombia esa misma tarde junto a Carmen, después de una semana entera acompañando la carrera desde la carretera.
+Antes de dormir, Santi llamó a Hernando, que había vuelto a Colombia esa misma tarde junto a Carmen, después de cinco días acompañando la carrera desde la carretera.
 
 — ¿Cómo llegaron? —preguntó Santi.
 
@@ -196,7 +196,7 @@ Antes de dormir, Santi llamó a Hernando, que había vuelto a Colombia esa misma
 
 Antes de colgar, Hernando dudó un momento, con esa pausa característica que Santi ya reconocía como preludio de algo importante.
 
-— Una cosa más —dijo Hernando—. Restrepo me contó que en la Fundación armaron un mapa grande, en la pared del gimnasio nuevo, marcando cada etapa del Tour con una chinche de color. Los chicos se turnan para moverla cada día, después de ver la carrera.
+— Una cosa más —dijo Hernando—. Restrepo me contó que en la Fundación armaron un mapa grande, en la pared del gimnasio, marcando cada etapa del Tour con una chinche de color. Los chicos se turnan para moverla cada día, después de ver la carrera.
 
 — Eso no lo sabía —dijo Santi, conmovido—. ¿Y hasta dónde va la chinche ahora?
 
@@ -208,4 +208,4 @@ Antes de colgar, Hernando dudó un momento, con esa pausa característica que Sa
 
 — Buenas noches, papá.
 
-Colgó el teléfono y se quedó un momento sentado en el borde de la cama, pensando en esa chinche imaginaria moviéndose kilómetro a kilómetro por un mapa en una pared de Yarumal, y en la cantidad de vidas pequeñas y silenciosas que ese Tour, sin que él lo hubiera planeado del todo, estaba tocando cada día, muy lejos de cualquier cámara de televisión.
+Colgó el teléfono y se quedó un momento sentado en el borde de la cama, pensando en esa chinche imaginaria moviéndose kilómetro a kilómetro por un mapa en una pared de San José de la Montaña, y en la cantidad de vidas pequeñas y silenciosas que ese Tour, sin que él lo hubiera planeado del todo, estaba tocando cada día, muy lejos de cualquier cámara de televisión.

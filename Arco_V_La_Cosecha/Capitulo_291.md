@@ -18,7 +18,7 @@ Ferretti, completando el análisis, se dirigió directamente a Santi.
 
 — La idea no es guardar todo para el último repecho —dijo—. La idea es empezar a golpear desde el quinto o sexto, obligando a Pogačar a responder una y otra vez, hasta que en algún momento, ya cansado de responder, no pueda hacerlo más.
 
-— Como golpear la misma puerta hasta que se abra —dijo Santi, repitiendo la frase que él mismo había usado dos noches antes.
+— Como golpear la misma puerta hasta que se abra —dijo Santi, repitiendo la frase que él mismo había usado tres días antes.
 
 — Exactamente esa imagen —confirmó Rusconi—. Vas a atacar varias veces, sabiendo que probablemente las primeras no funcionen del todo. El objetivo no es ganar en el repecho cinco. Es llegar al repecho nueve o diez con Pogačar ya sin nada más que dar.
 
@@ -76,7 +76,7 @@ El séptimo y el octavo repecho, encadenados con apenas tres kilómetros de terr
 
 *— Y hay que decir algo importante: Pogačar sigue respondiendo a todos, pero cada respuesta le está costando visiblemente más que la anterior. La pregunta ya no es si va a aguantar el próximo ataque. Es cuántos más puede aguantar antes de que uno de ellos, finalmente, sea decisivo.*
 
-Del Toro y Carapaz, los únicos corredores además de Santi, Pogačar, Vingegaard y Remco que todavía seguían en el grupo de cabeza, empezaron también a mostrar signos de fatiga acumulada, conscientes de que el ritmo impuesto por los dos líderes principales estaba llevando la etapa a un terreno completamente distinto al de cualquier otra jornada del Tour hasta entonces.
+Del Toro y Carapaz, los únicos corredores además de Santi y Pogačar que todavía seguían en el grupo de cabeza, empezaron también a mostrar signos de fatiga acumulada, conscientes de que el ritmo impuesto por los dos líderes principales estaba llevando la etapa a un terreno completamente distinto al de cualquier otra jornada del Tour hasta entonces.
 
 — No puedo seguir muchos ataques más de estos —le confesó del Toro a Carapaz, en un tramo llano entre repechos, con la respiración todavía entrecortada—. Nunca sentí un ritmo así, tan sostenido, sin ningún respiro real.
 
@@ -84,7 +84,7 @@ Del Toro y Carapaz, los únicos corredores además de Santi, Pogačar, Vingegaar
 
 Seixas, ya descolgado del grupo de cabeza desde el séptimo repecho, seguía la transmisión de la etapa por el pinganillo mientras luchaba por mantener su propio ritmo, incapaz de creer del todo lo que estaba escuchando.
 
-— Seis ataques y todavía no terminan de decidir esto —le dijo Seixas a su director deportivo, por radio—. El año que viene voy a tener que entrenar de otra forma completamente distinta si quiero estar cerca de esto.
+— Cuatro ataques y todavía no terminan de decidir esto —le dijo Seixas a su director deportivo, por radio—. El año que viene voy a tener que entrenar de otra forma completamente distinta si quiero estar cerca de esto.
 
 ---
 
@@ -102,21 +102,21 @@ Pogačar intentó responder, con el mismo instinto competitivo que lo había def
 
 ---
 
-El descenso hacia el décimo y último repecho, con Santi manteniendo una ventaja de doce segundos sobre Pogačar, que a su vez había logrado distanciarse del resto del grupo reducido, vio a Santi bajar con la misma precisión técnica que había mostrado en el Tourmalet, sin arriesgar nada innecesario pero sin ceder tampoco ni un segundo de la ventaja construida.
+El descenso hacia el décimo y último repecho, con Santi manteniendo una ventaja de seis segundos sobre Pogačar, que a su vez había logrado distanciarse del resto del grupo reducido, vio a Santi bajar con la misma precisión técnica que había mostrado en el Tourmalet, sin arriesgar nada innecesario pero sin ceder tampoco ni un segundo de la ventaja construida.
 
 En el pie del décimo repecho, el último obstáculo antes de un tramo final descendente hacia Le Lioran, Santi encontró en sus propias piernas una reserva de energía que ni él mismo esperaba tener después de nueve repechos consecutivos.
 
-— Doce segundos, y el último repecho por delante —confirmó Rusconi—. Si mantenés este ritmo, esto puede ser mucho más que una simple recuperación de tiempo.
+— Seis segundos, y el último repecho por delante —confirmó Rusconi—. Si mantenés este ritmo, esto puede ser mucho más que una simple recuperación de tiempo.
 
-Santi atacó una sexta vez, en la parte más empinada del décimo repecho, ampliando la diferencia sobre Pogačar hasta los veinte segundos, con el esloveno ya visiblemente vaciado después de responder a cinco ataques consecutivos en apenas cuarenta minutos de carrera.
+Santi atacó una sexta vez, en la parte más empinada del décimo repecho, ampliando la diferencia sobre Pogačar hasta los doce segundos, con el esloveno ya visiblemente vaciado después de responder a cinco ataques consecutivos en apenas cuarenta minutos de carrera.
 
 *— ¡Y Reyes sigue ampliando la diferencia! ¡Esto ya no es una simple etapa de montaña, esto es una lección de cómo se desgasta a un rival, repecho tras repecho, hasta que ya no le queda nada más que dar!*
 
 ---
 
-Los últimos kilómetros, con un descenso técnico pero no excesivamente peligroso hacia la meta de Le Lioran, vieron a Santi gestionar la ventaja con la misma inteligencia que había mostrado durante toda la etapa, sin arriesgar nada innecesario pero sin permitir tampoco que la diferencia se redujera.
+Los últimos kilómetros, con un descenso técnico pero no excesivamente peligroso hacia la meta de Le Lioran, vieron a Santi gestionar la ventaja con la misma inteligencia que había mostrado durante toda la etapa, sin arriesgar nada innecesario, aunque Pogačar le recuperó un par de segundos en la bajada.
 
-Cruzó la línea con los brazos abiertos, la segunda victoria de etapa de la temporada en el Tour, con una ventaja final de veintitrés segundos sobre Pogačar, que llegó visiblemente agotado, reconociendo con un gesto de la cabeza la superioridad táctica que había definido la jornada.
+Cruzó la línea con los brazos abiertos, la segunda victoria de etapa de la temporada en el Tour, con una ventaja final de diez segundos sobre Pogačar, que llegó visiblemente agotado, reconociendo con un gesto de la cabeza la superioridad táctica que había definido la jornada.
 
 Los tiempos oficiales, sumados a la bonificación de la victoria, devolvieron el maillot amarillo a Santi: tres segundos de ventaja sobre Pogačar, con Vingegaard tercero a más de tres minutos y medio, una diferencia que empezaba a consolidar una pelea de solo dos nombres en la cima de la clasificación general.
 
@@ -194,7 +194,7 @@ Rusconi, pasando brevemente por la habitación para revisar los datos finales de
 
 — Por eso mismo lo destaco —dijo Rusconi—. El plan lo armé yo. La valentía de ejecutarlo hasta el final, esa es completamente tuya.
 
-Mariana le acarició el pelo, todavía húmedo por la ducha, mientras afuera la ciudad de Le Lioran celebraba la fiesta nacional con fuegos artificiales que se veían, a lo lejos, desde la ventana de la habitación.
+Mariana le acarició el pelo, todavía húmedo por la ducha, mientras afuera la estación de Le Lioran celebraba la fiesta nacional con fuegos artificiales que se veían, a lo lejos, desde la ventana de la habitación.
 
 — ¿Cómo seguís mañana, con las piernas? —preguntó Mariana.
 

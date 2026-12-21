@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 299 — Diecinueve segundos de vuelta (23 de julio de 2026)
+### Capítulo 299 — Veintisiete segundos de vuelta (23 de julio de 2026)
 
 ---
 
@@ -68,7 +68,7 @@ Seixas, que había quedado descolgado apenas un kilómetro antes, siguió la evo
 
 ---
 
-A seis kilómetros de meta, exactamente donde Rusconi había proyectado el momento óptimo, Santi lanzó el ataque más decidido de toda su segunda semana de Tour, con una explosividad que sorprendió incluso a Pogačar, todavía procesando el desgaste acumulado de los días anteriores.
+A seis kilómetros de meta, exactamente donde Rusconi había proyectado el momento óptimo, Santi lanzó el ataque más decidido de toda su tercera semana de Tour, con una explosividad que sorprendió incluso a Pogačar, todavía procesando el desgaste acumulado de los días anteriores.
 
 — ¡Ataca Reyes, y esta vez con toda la intención! —confirmó Rusconi por radio—. Andá, Santi. Esto es exactamente lo que planeamos.
 
@@ -82,21 +82,21 @@ A tres kilómetros de meta, con Pogačar todavía a su rueda pero visiblemente m
 
 — ¡No cierra completamente el hueco esta vez! —confirmó Rusconi, con la voz cargada de emoción—. Cinco metros, ahora ocho. ¡Seguí así!
 
-Santi mantuvo el ritmo hasta el kilómetro final, con una ventaja que se estabilizó en doce segundos sobre Pogačar, ambos sufriendo visiblemente el esfuerzo acumulado de dieciocho etapas de Tour, pero con Santi mostrando una frescura relativa que marcaba la diferencia decisiva.
+Santi mantuvo el ritmo hasta el kilómetro final, con una ventaja que se estabilizó en veintitrés segundos sobre Pogačar, ambos sufriendo visiblemente el esfuerzo acumulado de dieciocho etapas de Tour, pero con Santi mostrando una frescura relativa que marcaba la diferencia decisiva.
 
-*— ¡Reyes cruza la línea con doce segundos de ventaja! ¡Primera victoria de etapa de montaña desde el Macizo Central, y en el momento más importante posible!*
+*— ¡Reyes cruza la línea con veintitrés segundos de ventaja! ¡Primera victoria de etapa de montaña desde el Macizo Central, y en el momento más importante posible!*
 
 ---
 
-Los tiempos oficiales, sumados a la bonificación de la victoria, redujeron la diferencia general a diez segundos, recortando diecinueve de los veintinueve que separaban a ambos corredores desde la crono, con Remco tercero a más de cinco minutos, cada vez más lejos de la pelea principal.
+Los tiempos oficiales, sumados a la bonificación de la victoria, redujeron la diferencia general a dos segundos, recortando veintisiete de los veintinueve que separaban a ambos corredores desde la crono, con Remco tercero a más de cinco minutos, cada vez más lejos de la pelea principal.
 
 En la zona de meta, Pogačar buscó a Santi con una expresión que mezclaba el cansancio del esfuerzo y un respeto renovado.
 
-— Diecinueve segundos de vuelta —dijo Pogačar, todavía recuperando el aliento—. Sabía que ibas a intentar algo hoy, y aun así no pude evitarlo del todo.
+— Veintisiete segundos de vuelta —dijo Pogačar, todavía recuperando el aliento—. Sabía que ibas a intentar algo hoy, y aun así no pude evitarlo del todo.
 
 — Rusconi calculó el momento exacto —dijo Santi—. Yo solo tuve que confiar y ejecutar.
 
-— Diez segundos, con el Alpe d'Huez esperando en un día —dijo Pogačar—. Esto se va a decidir ahí, casi con seguridad.
+— Dos segundos, con el Alpe d'Huez esperando en un día —dijo Pogačar—. Esto se va a decidir ahí, casi con seguridad.
 
 Remco, llegando a la meta casi tres minutos después junto a del Toro y Carapaz, observó el intercambio entre los dos líderes con una mezcla de resignación y respeto genuino.
 
@@ -108,7 +108,7 @@ Remco, llegando a la meta casi tres minutos después junto a del Toro y Carapaz,
 
 *Cabina de RTVE, análisis post-etapa.*
 
-*— Recuperación espectacular de Reyes, que reduce la diferencia a apenas diez segundos, dejando todo abierto de cara a la etapa más esperada de todo el Tour.*
+*— Recuperación espectacular de Reyes, que reduce la diferencia a apenas dos segundos, dejando todo abierto de cara a la etapa más esperada de todo el Tour.*
 
 *— Y hay que decir algo importante: Pogačar mostró, por primera vez en semanas, signos claros de fatiga acumulada. Eso puede ser la grieta que Reyes necesitaba encontrar antes del Alpe d'Huez.*
 
@@ -116,7 +116,7 @@ Remco, llegando a la meta casi tres minutos después junto a del Toro y Carapaz,
 
 En la rueda de prensa oficial, con la diferencia general reducida a su mínima expresión en toda la segunda mitad del Tour, un periodista francés preguntó directamente a Santi sobre sus sensaciones de cara al día siguiente.
 
-— Diez segundos, y mañana el Alpe d'Huez. ¿Sentís que el momento decisivo por fin llegó?
+— Dos segundos, y mañana el Alpe d'Huez. ¿Sentís que el momento decisivo por fin llegó?
 
 — Siento que estamos exactamente donde queríamos estar a esta altura del Tour —dijo Santi—. Cerca, con margen para atacar, sin nada decidido todavía. Mañana va a ser el día más grande de mi carrera, sin exagerar. Y estoy listo para eso.
 
@@ -126,7 +126,7 @@ En la rueda de prensa oficial, con la diferencia general reducida a su mínima e
 
 Pogačar, consultado también sobre ese mismo desgaste, no evitó la pregunta con evasivas.
 
-— Se siente el cansancio, sí, no lo voy a negar —admitió Pogačar—. Tres semanas exigentes, con un rival que no me dio ni un solo día de respiro real. Mañana voy a necesitar encontrar algo extra, en algún lugar, para defender esos diez segundos.
+— Se siente el cansancio, sí, no lo voy a negar —admitió Pogačar—. Tres semanas exigentes, con un rival que no me dio ni un solo día de respiro real. Mañana voy a necesitar encontrar algo extra, en algún lugar, para defender esos dos segundos.
 
 — ¿Confiás en encontrarlo? —preguntó un periodista.
 
@@ -136,7 +136,7 @@ Pogačar, consultado también sobre ese mismo desgaste, no evitó la pregunta co
 
 En Girona, Cano vio la etapa completa con una emoción que apenas podía contener, escribiendo en la libreta con una letra más apresurada de lo habitual.
 
-*Cano: ¡DIECINUEVE SEGUNDOS! No lo puedo creer. Mañana el Alpe d'Huez, con solo diez segundos de diferencia.*
+*Cano: ¡VEINTISIETE SEGUNDOS! No lo puedo creer. Mañana el Alpe d'Huez, con solo dos segundos de diferencia.*
 
 *Santi: Todavía no puedo pensar en mañana del todo, necesito procesar hoy primero. Pero sí, se siente como que todo se va a decidir en esa montaña.*
 
@@ -148,13 +148,13 @@ En Girona, Cano vio la etapa completa con una emoción que apenas podía contene
 
 En Laureles, Hernando llenó varias páginas del cuaderno con el detalle exacto de los dos ataques, mientras Restrepo ya organizaba, con más urgencia de la planeada originalmente, los últimos detalles de la proyección especial en la Fundación para el día siguiente.
 
-— Diez segundos, papá —le dijo Santi por teléfono esa noche—. Mañana se define casi todo.
+— Dos segundos, papá —le dijo Santi por teléfono esa noche—. Mañana se define casi todo.
 
-— Lo sé —dijo Hernando, con la voz cargada de una emoción que apenas podía contener—. Toda Colombia va a estar despierta para verlo. Restrepo ya avisó que va a haber más gente en el gimnasio de la que caben las sillas.
+— Lo sé —dijo Hernando, con la voz cargada de una emoción que apenas podía contener—. Toda Colombia va a parar a media mañana para verlo. Restrepo ya avisó que va a haber más gente en el gimnasio de la que caben las sillas.
 
 Carmen, escuchando la conversación desde el otro lado de la habitación, se acercó para hablar también un momento con su hijo.
 
-— No duermas pensando en números, hijo —le dijo Carmen—. Dormí pensando en que ya hiciste lo más difícil, hace un año y medio, cuando decidiste volver a subir a esa bicicleta. Lo de mañana, sea lo que sea, viene después de eso.
+— No duermas pensando en números, hijo —le dijo Carmen—. Dormí pensando en que ya hiciste lo más difícil, hace un año, cuando decidiste volver a subir a esa bicicleta. Lo de mañana, sea lo que sea, viene después de eso.
 
 — Gracias, mamá —dijo Santi, con la voz suavizada por la ternura del consejo—. Eso me va a ayudar más que cualquier dato de Rusconi esta noche.
 
@@ -162,15 +162,15 @@ Carmen, escuchando la conversación desde el otro lado de la habitación, se ace
 
 ---
 
-Esa noche, en el hotel al pie del Alpe d'Huez, Santi se sentó junto a Mariana en la cama, sintiendo una mezcla de cansancio físico y una anticipación que no había sentido en ningún otro momento del año.
+Esa noche, en el hotel de Gap, Santi se sentó junto a Mariana en la cama, sintiendo una mezcla de cansancio físico y una anticipación que no había sentido en ningún otro momento del año.
 
-— Diez segundos —dijo Santi, repitiendo el número con una calma que escondía, debajo, una intensidad genuina—. Mañana se decide todo, prácticamente.
+— Dos segundos —dijo Santi, repitiendo el número con una calma que escondía, debajo, una intensidad genuina—. Mañana se decide todo, prácticamente.
 
 — ¿Cómo te sentís? —preguntó Mariana.
 
 — Listo —dijo Santi, sin dudarlo—. Más listo de lo que estuve para cualquier otra etapa de mi carrera. Todo lo que construimos desde octubre converge en ese puerto mañana.
 
-Mariana lo abrazó con cuidado, evitando la fatiga muscular acumulada, mientras afuera, la silueta del Alpe d'Huez, todavía invisible en la oscuridad, esperaba el amanecer que iba a definir, en apenas unas horas, el resto de la temporada más importante de la carrera de Santi.
+Mariana lo abrazó con cuidado, evitando la fatiga muscular acumulada, mientras afuera, lejos, al norte, el Alpe d'Huez, todavía invisible en la oscuridad, esperaba el amanecer que iba a definir, en apenas unas horas, el resto de la temporada más importante de la carrera de Santi.
 
 — Veintiuna curvas —dijo Santi, casi en un susurro, repasando mentalmente cada detalle del ascenso que había estudiado durante semanas—. Cada una con el nombre de un ganador histórico. Mañana quiero que la mía también quede ahí, en alguna de esas placas, para siempre.
 

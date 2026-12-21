@@ -28,7 +28,7 @@ El primer día, sin ninguna sesión programada, se despertó tarde, algo que no 
 
 — ¿Qué hacés despierta tan temprano, si hoy no había nada que hacer? —preguntó Santi, todavía con los ojos entrecerrados.
 
-— Vieja costumbre —dijo Mariana, sin levantar la vista del lente que estaba limpiando—. Además, quería aprovechar la luz de la mañana. Hay un mercado los sábados, a diez minutos de acá, que quiero fotografiar desde hace meses y nunca tuve tiempo libre para hacerlo bien.
+— Vieja costumbre —dijo Mariana, sin levantar la vista del lente que estaba limpiando—. Además, quería aprovechar la luz de la mañana. Hay un mercado, a diez minutos de acá, que quiero fotografiar desde hace meses y nunca tuve tiempo libre para hacerlo bien.
 
 — ¿Te acompaño? —preguntó Santi.
 
@@ -40,7 +40,7 @@ Mariana levantó la vista, sorprendida por la pregunta, porque en meses de tempo
 
 ---
 
-El mercado de Girona, con sus puestos de queso curado y verduras de temporada y flores cortadas esa misma madrugada, le dio a Santi algo que no experimentaba desde hacía meses: la posibilidad de caminar por una calle sin que nadie lo reconociera de inmediato, sin cámaras ni micrófonos, solo un hombre más entre la multitud del sábado.
+El mercado de Girona, con sus puestos de queso curado y verduras de temporada y flores cortadas esa misma madrugada, le dio a Santi algo que no experimentaba desde hacía meses: la posibilidad de caminar por una calle sin que nadie lo reconociera de inmediato, sin cámaras ni micrófonos, solo un hombre más entre la multitud de la mañana.
 
 Mariana trabajó durante casi dos horas, moviéndose entre los puestos con la cámara pegada al ojo, mientras Santi la seguía a cierta distancia, cargando las bolsas de las compras que ella iba haciendo entre foto y foto, sintiendo una paz específica que no encontraba en ningún otro lugar de su vida — la paz de ser, por una mañana entera, simplemente el acompañante de alguien más, sin ninguna responsabilidad de liderar nada.
 
@@ -72,7 +72,7 @@ El hombre asintió, con la satisfacción de quien encuentra, en un desconocido, 
 
 — Los padres guardamos cosas raras —dijo el hombre—. No por la cosa en sí. Por lo que representa, si algún día alguien más la necesita.
 
-Siguieron caminando después de despedirse, y fue recién a mitad de la cuadra siguiente cuando Santi retomó la conversación, con la voz más baja de lo habitual.
+Se despidieron, pero no se movieron enseguida, y fue recién cuando el hombre entró a su casa que Santi retomó la conversación, con la voz más baja de lo habitual.
 
 — ¿Qué pasa? —preguntó Mariana, notando el cambio.
 
@@ -110,7 +110,7 @@ El tercer día, Cano llamó a Santi por videollamada desde Girona, donde se hab�
 
 — ¿Por qué no viajaste a Yarumal, si tenías los días libres? —preguntó Santi.
 
-— Lo pensé —dijo Cano—. Pero el vuelo es carísimo con tan poca anticipación, y además Restrepo me contó que están en plena construcción del segundo gimnasio. Preferí guardar el viaje para diciembre, cuando pueda quedarme más tiempo y ayudar en algo concreto, no solo pasar unos días de visita.
+— Lo pensé —dijo Cano—. Pero el vuelo es carísimo con tan poca anticipación, y además Restrepo me contó que en la Fundación no dan abasto con tantos chicos nuevos. Preferí guardar el viaje para diciembre, cuando pueda quedarme más tiempo y ayudar en algo concreto, no solo pasar unos días de visita.
 
 — Eso habla bien de vos —dijo Santi—. Yo a tu edad no hubiera pensado en eso. Hubiera querido volver nomás por volver.
 
@@ -158,7 +158,7 @@ Santi se quedó en silencio un momento, sintiendo el peso específico de esa cif
 
 — Para eso te llamo siempre en el momento justo —dijo Hernando, con la risa cansada de siempre—. Descansá lo que te queda de hoy. Mañana empieza lo de verdad.
 
-Colgó, y Santi se quedó un momento sentado en el sofá, con el teléfono todavía en la mano, pensando en la coincidencia extraña de esa llamada — cuatrocientos chicos soñando con una bicicleta, el mismo día en que él y Mariana habían decidido, sin planearlo, que algún día iban a tener uno propio soñando lo mismo.
+Colgó, y Santi se quedó un momento sentado en el sofá, con el teléfono todavía en la mano, pensando en la coincidencia extraña de esa llamada — cuatrocientos chicos soñando con una bicicleta, pocos días después de que él y Mariana hubieran decidido, sin planearlo, que algún día iban a tener uno propio soñando lo mismo.
 
 Salió al balcón, donde Mariana seguía revisando las fotos del mercado, y se sentó junto a ella sin decir nada, solo mirando las imágenes pasar en la pantalla de la cámara — el zapatero, la señora de las flores, un niño con una bicicleta prestada, riéndose de algo fuera de cuadro.
 
@@ -170,11 +170,11 @@ Salió al balcón, donde Mariana seguía revisando las fotos del mercado, y se s
 
 Mariana apoyó la cámara en la mesa y lo miró, con la misma calma tranquila que había definido cada conversación importante de esos cuatro días.
 
-— Mañana empieza el bloque duro —dijo—. Y después, julio. Pero esto que decidimos hoy, lo del garaje, va a seguir ahí, esperando, pase lo que pase en la carretera.
+— Mañana empieza el bloque duro —dijo—. Y después, julio. Pero esto que decidimos el otro día, lo del garaje, va a seguir ahí, esperando, pase lo que pase en la carretera.
 
 — Va a seguir ahí —confirmó Santi—. De eso estoy más seguro que de cualquier resultado de julio.
 
-Se quedaron un rato más en el balcón, sin hablar de tácticas ni de recorridos, viendo caer la tarde sobre los techos de Girona, hasta que el frío empezó a filtrarse y Mariana se levantó a buscar una manta, sin soltarle la mano en ningún momento del trayecto entre el sofá y el placard.
+Se quedaron un rato más en el balcón, sin hablar de tácticas ni de recorridos, viendo caer la tarde sobre los techos de Girona, hasta que empezó a correr el fresco de la noche y Mariana se levantó a buscar una manta, sin soltarle la mano en ningún momento del trayecto entre el sofá y el clóset.
 
 — Una cosa más —dijo Santi, cuando ella volvió—. Cuando se lo contemos a mi papá, algún día, no ahora, quiero ser yo el que se lo diga. No un mensaje, no una llamada rápida entre entrenamientos. Quiero verle la cara.
 

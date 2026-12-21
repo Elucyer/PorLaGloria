@@ -18,7 +18,7 @@ Santi, con el mapa mental de los Vosgos ya construido después de días de estud
 
 — ¿Algo nuevo sobre el Col du Haag? —preguntó.
 
-— Pogačar lo atacó ahí en 2023 y ganó la etapa —confirmó Rusconi—. Terreno corto, empedrado en algunos tramos, con un descenso técnico después. Es del tipo de puerto que le queda como anillo al dedo. Hay que estar preparados para que ataque temprano, no en el último kilómetro.
+— Es terreno de Pogačar —confirmó Rusconi—. Corto, irregular, con rampas que pasan del diez y un descenso técnico después. Es del tipo de puerto que le queda como anillo al dedo. Hay que estar preparados para que ataque temprano, no en el último kilómetro.
 
 Arnheim, con el plan de trabajo del día siguiente ya en mente, preguntó sobre el rol específico que le correspondería en el Col du Haag.
 
@@ -32,15 +32,15 @@ Ferretti, cerrando la reunión, agregó una última reflexión sobre el estado g
 
 — Trece etapas, y todavía nadie se lesionó, nadie se enfermó, nadie perdió la cabeza en un momento crítico —dijo Ferretti—. Eso no es casualidad. Es el resultado de meses de preparación, tanto física como mental. Sigamos así.
 
-Christen, el más joven del grupo junto con Cano ausente en Girona, preguntó algo que llevaba días acumulando curiosidad.
+Tiberi, el más joven de los ocho, preguntó algo que llevaba días acumulando curiosidad.
 
-— ¿Cómo se hace, para no perder nunca la cabeza, ni siquiera en los momentos más tensos? —preguntó Christen, mirando alternadamente a Ferretti y a Rusconi.
+— ¿Cómo se hace, para no perder nunca la cabeza, ni siquiera en los momentos más tensos? —preguntó Tiberi, mirando alternadamente a Ferretti y a Rusconi.
 
 — No se trata de no perderla nunca —dijo Ferretti, con una sonrisa paciente—. Se trata de tener un proceso claro para recuperarla rápido, cuando inevitablemente se pierde un poco. Eso se entrena, como cualquier otra cosa en este deporte.
 
 — Y se entrena mejor rodeado de gente que ya pasó por eso antes —agregó Rusconi, señalando con la cabeza hacia Kuss y Arnheim—. Aprovechá que tenés veteranos cerca. Preguntales todo lo que necesites.
 
-Christen asintió, guardando el consejo con la misma seriedad con la que guardaba cada dato técnico que Rusconi le compartía.
+Tiberi asintió, guardando el consejo con la misma seriedad con la que guardaba cada dato técnico que Rusconi le compartía.
 
 ---
 
@@ -68,13 +68,13 @@ Buitrago y Tiberi se turnaron en el control moderado del pelotón, sin gastar m�
 
 — Todos los números dentro de lo esperado —confirmó Rusconi—. Nadie se está gastando de más. Perfecto para lo que viene mañana.
 
-Kuss, rodando junto a Rusconi en el coche por un tramo donde había pedido bajarse para estirar brevemente la espalda, aprovechó el momento para una charla más personal sobre lo que representaba, para él, esta segunda mitad del Tour.
+Kuss, que había bajado hasta el coche a buscar bidones para el equipo, se quedó un tramo largo pegado a la ventanilla de Rusconi y aprovechó el momento para una charla más personal sobre lo que representaba, para él, esta segunda mitad del Tour.
 
-— Corrí muchos Tours siendo gregario de líderes distintos —le dijo Kuss a Rusconi, mientras esperaban que el pelotón se acercara de nuevo—. Pero nunca sentí una preparación tan detallada como la de este equipo. Cada etapa parece estudiada con meses de anticipación.
+— Corrí muchos Tours siendo gregario de líderes distintos —le dijo Kuss a Rusconi, mientras se metía los bidones en los bolsillos del maillot—. Pero nunca sentí una preparación tan detallada como la de este equipo. Cada etapa parece estudiada con meses de anticipación.
 
 — Ese es exactamente el objetivo —confirmó Rusconi—. No dejar nada librado al azar que se pueda planificar de antemano. El azar ya tiene suficiente margen en este deporte sin que nosotros le regalemos más.
 
-— Se nota —dijo Kuss, subiendo de nuevo a la bicicleta con un movimiento ágil pese al cansancio acumulado—. Y se agradece, la verdad.
+— Se nota —dijo Kuss, soltándose de la ventanilla con los bolsillos llenos, pese al cansancio acumulado—. Y se agradece, la verdad.
 
 Duarte, siguiendo la etapa desde uno de los coches de patrocinadores, aprovechó un tramo de comunicación con el equipo para transmitir un dato que consideraba relevante de cara al día siguiente.
 
@@ -144,9 +144,9 @@ Pogačar, presente también en la sala, fue consultado directamente sobre su pro
 
 En Girona, Cano vio la etapa de transición con menos intensidad, aprovechando el día para preparar, con la ayuda de la libreta azul, una lista de preguntas específicas que quería hacerle a Santi sobre la etapa de los Vosgos al día siguiente.
 
-*Cano: Mañana voy a estar bien atento, con la libreta lista. Rusconi me contó una vez que el Col du Haag tiene un tramo empedrado raro, ¿es verdad eso?*
+*Cano: Mañana voy a estar bien atento, con la libreta lista. Rusconi me contó una vez que el Col du Haag tiene un tramo que pasa del doce, ¿es verdad eso?*
 
-*Santi: Es verdad. Un par de kilómetros con adoquines viejos, de cuando construyeron la carretera hace décadas. Le suma un factor extra de peligro, sobre todo si llueve. Mañana lo vas a ver en la transmisión.*
+*Santi: Es verdad. Unos cientos de metros rotos, de los que te cortan el ritmo justo cuando creés que ya lo encontraste. Y si llueve, la bajada es otro asunto. Mañana lo vas a ver en la transmisión.*
 
 *Cano: Anotado. ¿Y vos cómo te sentís, sabiendo que es terreno favorito de Pogačar?*
 
@@ -166,11 +166,13 @@ Carmen, escuchando la conversación desde la cocina, se asomó con una sonrisa a
 
 — Decile a Restrepo que yo también quiero estar ahí, para la primera piedra —dijo Carmen—. Después de todo lo que ese lugar representa para esta familia, no me lo voy a perder por nada del mundo.
 
-— Se lo digo también —confirmó Hernando, riendo—. Aunque conociéndote, ya lo tenías decidido antes de que yo terminara de preguntar. Y otra cosa, ya que estamos hablando de esto: quiero invitar también a Julián, para que grabe el momento con el podcast. Va a ser una historia linda de contar, más allá del ciclismo.
-
-— Buena idea —dijo Carmen—. A Julián le va a encantar la invitación, conociéndolo.
+— Se lo digo también —confirmó Hernando, riendo—. Aunque conociéndote, ya lo tenías decidido antes de que yo terminara de preguntar.
 
 — Me conocés bien, después de tantos años —dijo Carmen, sirviendo la cena con la misma calidez de siempre.
+
+— Y otra cosa, ya que estamos hablando de esto —siguió Hernando—: quiero invitar también a Julián, para que grabe el momento con el podcast. Va a ser una historia linda de contar, más allá del ciclismo.
+
+— Buena idea —dijo Carmen—. A Julián le va a encantar la invitación, conociéndolo.
 
 ---
 
@@ -194,6 +196,6 @@ Antes de dormirse del todo, recibió un último mensaje de Hernando, breve pero 
 
 Guardó el teléfono, cerró los ojos, y se durmió pensando, por partes iguales, en el Col du Haag que lo esperaba al amanecer y en un terreno vacío en Antioquia que, en unas semanas, iba a empezar a convertirse en algo mucho más grande que cualquier resultado deportivo.
 
-A pocos metros de distancia, en su propia habitación del hotel, Rusconi revisó por última vez esa noche el perfil detallado del Col du Haag, marcando con un color distinto el tramo empedrado que había mencionado en la reunión matutina, preparando la última actualización de datos que le entregaría a Santi a primera hora del día siguiente, antes de que el pelotón completo se lanzara, una vez más, hacia lo desconocido de una nueva etapa de montaña.
+A pocos metros de distancia, en su propia habitación del hotel, Rusconi revisó por última vez esa noche el perfil detallado del Col du Haag, marcando con un color distinto el tramo roto que había mencionado en la reunión matutina, preparando la última actualización de datos que le entregaría a Santi a primera hora del día siguiente, antes de que el pelotón completo se lanzara, una vez más, hacia lo desconocido de una nueva etapa de montaña.
 
 ---

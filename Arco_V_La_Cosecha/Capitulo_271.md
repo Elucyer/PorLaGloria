@@ -52,13 +52,13 @@ En el bus, esa misma noche, Buitrago recibió una llamada que no esperaba: su he
 
 Buitrago se quedó un momento en silencio, sintiendo el peso específico de esa frase de una forma que ningún resultado deportivo, por sí solo, le había hecho sentir antes.
 
-— Decile que se la voy a mandar yo mismo, cuando vuelva en agosto —dijo, finalmente—. Y decile también que el trabajo de hoy, el que salió en la tele, es el mismo trabajo que hace cualquier gregario todos los días, sin que nadie lo note. Que aprenda a valorar eso también, no solo las victorias.
+— Decile que se la voy a mandar yo mismo, cuando vuelva del Tour —dijo, finalmente—. Y decile también que el trabajo de hoy, el que salió en la tele, es el mismo trabajo que hace cualquier gregario todos los días, sin que nadie lo note. Que aprenda a valorar eso también, no solo las victorias.
 
 ---
 
 La quinta etapa, la reina de la carrera, ciento setenta y seis kilómetros en un circuito con salida y meta en Eibar, subía en su tramo final el histórico puerto de Arrate, con la niebla característica de la primavera vasca cubriendo la parte alta del puerto desde temprano, tal como Santi la recordaba de otras ediciones.
 
-— Cuatro kilómetros y medio al nueve por ciento, con niebla desde los ochocientos metros —le dijo Rusconi la noche anterior, mostrándole el perfil—. Es el mismo puerto donde peleaste con Roglič hace años. Esta vez la pelea es distinta, pero el puerto es el mismo.
+— Cuatro kilómetros y medio al nueve por ciento, con niebla desde los ochocientos metros —le dijo Rusconi la noche anterior, mostrándole el perfil—. No es el Karabieta donde peleaste con Roglič en 2023, pero es de la misma familia: corto, empinado y con niebla. Esta vez la pelea es distinta.
 
 — El puerto no cambia —dijo Santi—. Los que lo suben, sí.
 
@@ -76,13 +76,13 @@ Santi subió los últimos dos kilómetros de Arrate completamente solo, envuelto
 
 — Veintidós segundos —dijo Rusconi, con la voz quebrada—. Veintidós segundos sobre el segundo grupo, en cuatro kilómetros y medio de puerto. Eso no lo hace nadie en esta carrera desde hace años.
 
-La bajada hacia Eibar, técnica y mojada por la niebla convertida en llovizna, la hizo Santi con el mismo cuidado calculado que llevaba entrenando desde octubre, sin arriesgar nada innecesario, y cruzó la línea con la ventaja intacta — el margen individual más grande de toda la temporada hasta ese momento, superando incluso los treinta y un segundos de la crono de Tirreno.
+La bajada hacia Eibar, técnica y mojada por la niebla convertida en llovizna, la hizo Santi con el mismo cuidado calculado que llevaba entrenando desde octubre, sin arriesgar nada innecesario, y cruzó la línea con la ventaja intacta — el margen más grande que alguien había sacado en Arrate en años.
 
 ---
 
 *Cabina de Eurosport, llegada a Eibar.*
 
-*— Veintidós segundos en la cima de Arrate, y todavía mantiene diecinueve al cruzar la meta. Esto no es una diferencia de forma física solamente. Esto es una diferencia de nivel.*
+*— Veintidós segundos en la cima de Arrate, y los conserva enteros al cruzar la meta. Esto no es una diferencia de forma física solamente. Esto es una diferencia de nivel.*
 
 *— Y hay que decirlo con toda claridad: dejó atrás a Paul Seixas, el corredor más en forma de toda Europa en este momento, después de que Seixas lo intentara dos veces, con todo lo que tenía. No hay ningún "pero" posible en esta victoria.*
 
@@ -110,7 +110,7 @@ Seixas asintió, sin decir nada más, y los dos se separaron hacia sus respectiv
 
 Esa noche, en el vuelo de vuelta a Girona, Ferretti repasó con Rusconi los números completos de la semana, comparándolos con la progresión que llevaban anotando desde febrero.
 
-— Catorce segundos en Andalucía. Un minuto cuarenta y ocho en Tirreno. Veintidós segundos de ventaja en un puerto, contra el corredor más en forma de Europa, en Itzulia —dijo Rusconi, repasando la lista en la tablet—. La curva sigue subiendo, carrera tras carrera, exactamente como proyectamos en enero. Si esto se mantiene, no quiero ni pensar en el número que vamos a ver en junio.
+— Catorce segundos en Andalucía. Un minuto cuarenta y ocho en Tirreno. Veintidós segundos de ventaja en un puerto, contra el corredor más en forma de Europa, en Itzulia —dijo Rusconi, repasando la lista en la tablet—. La curva de potencia sigue subiendo, carrera tras carrera, exactamente como proyectamos en enero. Si esto se mantiene, no quiero ni pensar en el número que vamos a ver en junio.
 
 — No lo pienses todavía —dijo Ferretti—. Disfrutá esto primero. Hace menos de dos años estábamos en un hospital de Tarbes sin saber si esto iba a volver a pasar alguna vez.
 
@@ -128,12 +128,12 @@ El avión aterrizó en Girona poco después de medianoche, con la pista mojada p
 
 — ¿Ya llegamos? —preguntó.
 
-— Ya llegamos —dijo Santi—. Faltan tres semanas para la Flèche. Después, Francia.
+— Ya llegamos —dijo Santi—. Faltan once días para la Flèche. Después, Francia.
 
 — Francia todavía suena lejos —dijo Mariana, estirándose en el asiento.
 
 — Suena lejos porque todavía lo es —dijo Santi—. Pero cada semana que pasa así, suena un poco menos lejos.
 
-Bajaron del avión juntos, de la mano, con el resto del equipo desperdigándose hacia sus propios autos en el estacionamiento del aeropuerto, cada uno con la misma sensación de cansancio satisfecho, la clase de cansancio que solo produce una semana bien ganada, tres nombres nuevos guardados en la memoria colectiva del pelotón — Bilbao, Cuevas de Mendukilo, Arrate — y tres semanas exactas por delante hasta la Flèche.
+Bajaron del avión juntos, de la mano, con el resto del equipo desperdigándose hacia sus propios autos en el estacionamiento del aeropuerto, cada uno con la misma sensación de cansancio satisfecho, la clase de cansancio que solo produce una semana bien ganada, tres nombres nuevos guardados en la memoria colectiva del pelotón — Bilbao, Cuevas de Mendukilo, Arrate — y once días por delante hasta la Flèche.
 
 ---

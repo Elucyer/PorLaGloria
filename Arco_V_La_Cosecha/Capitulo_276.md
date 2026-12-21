@@ -20,7 +20,7 @@ La cuarta etapa, una crono por equipos de veintitrés kilómetros entre Aix-les-
 
 — Esta etapa la ganamos o la ganamos —dijo Ferretti, en la reunión previa, con un humor seco que arrancó risas nerviosas—. Tenemos al mejor crono especialista del mundo marcando el ritmo. No hay excusa posible.
 
-Ganna lideró el tren desde el primer kilómetro, con Kuss, Tiberi, Soler, Christen, Buitrago, Arroyave y Santi turnándose detrás en una formación que Koen había ensayado durante semanas en Girona, cada relevo calculado al segundo, cada corredor sabiendo exactamente cuánto tiempo podía tirar antes de ceder el lugar.
+Ganna lideró el tren desde el primer kilómetro, con Kuss, Tiberi, Soler, Buitrago, Cano y Santi turnándose detrás en una formación que Koen había ensayado durante semanas en Girona, cada relevo calculado al segundo, cada corredor sabiendo exactamente cuánto tiempo podía tirar antes de ceder el lugar.
 
 Cruzaron la meta con el mejor tiempo del día, doce segundos por delante del equipo de del Toro, que también había alineado a sus mejores hombres para la ocasión.
 
@@ -86,7 +86,7 @@ Del Toro tardó casi una hora en responder, y cuando lo hizo, el mensaje refleja
 
 *Del Toro: Gracias. La verdad es que no sé si fue un mal día o si simplemente no estoy al nivel que necesito para pelearte de verdad. Todavía.*
 
-*Santi: Esa palabra final es la que importa. "Todavía." Yo estuve en tu lugar, más de una vez, en carreras que ya ni te acordás. El nivel se construye, no aparece de un día para el otro. Vos ya demostraste más esta semana que en toda tu temporada anterior. Un mal día no borra eso.*
+*Santi: Esa palabra final es la que importa. "Todavía." Yo estuve en tu lugar, más de una vez, en carreras que ya ni te acordás. El nivel se construye, no aparece de un día para el otro. Vos ya demostraste esta semana que podés liderar una carrera. Un mal día no borra eso.*
 
 *Del Toro: Ojalá lo sienta así mañana en la salida.*
 
@@ -124,11 +124,11 @@ Esa tarde, en la reunión técnica, Ferretti repasó con todo el equipo el plan 
 
 Rusconi, escuchando el intercambio, agregó su propia perspectiva, más técnica que emocional.
 
-— Además, desde el punto de vista físico, no tiene ningún sentido gastar energía extra un día antes de terminar la carrera, si el objetivo real de todos nosotros está en julio, no acá —dijo—. Cada vatio que ahorremos mañana es un vatio que vamos a tener disponible dentro de tres semanas.
+— Además, desde el punto de vista físico, no tiene ningún sentido gastar energía extra el último día de la carrera, si el objetivo real de todos nosotros está en julio, no acá —dijo—. Cada vatio que ahorremos mañana es un vatio que vamos a tener disponible dentro de tres semanas.
 
 — Mañana es la última oportunidad de la semana —le dijo Rusconi a Santi, más tarde esa noche, ya a solas—. Del Toro va a atacar, sin ninguna duda. Necesita salvar la semana con algo grande, después del mal día de Albertville.
 
-— Voy a estar esperándolo —dijo Santi—. Pero esta vez, no voy a dejar que la etapa se le escape del todo. Se merece pelear una etapa de verdad, después de lo que mostró toda la semana, aunque termine perdiendo la general por un margen amplio.
+— Voy a estar esperándolo —dijo Santi—. Y no le voy a regalar nada, aunque Ferretti prefiera otra cosa. Se merece pelear una etapa de verdad contra mí entero, después de lo que mostró toda la semana, no una que le dejen.
 
 Esa misma noche, del Toro le escribió a Santi de nuevo, sin que nadie se lo pidiera, con un mensaje distinto en tono al de la noche anterior.
 

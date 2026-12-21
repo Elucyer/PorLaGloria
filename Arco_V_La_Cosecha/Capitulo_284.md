@@ -56,6 +56,8 @@ Kuss, ya sin fuerzas para responder con palabras, levantó apenas la mano en un 
 
 ---
 
+En el último puerto antes del valle, donde la organización había puesto un punto de bonificación en la cima, Santi pasó primero, a rueda de nadie, con Pogačar segundo: ocho segundos contra cinco, tres que la transmisión apenas mencionó y que Rusconi anotó igual.
+
 El pie de Les Angles llegó con el pelotón de favoritos reducido a apenas quince corredores, con la fuga del día ya prácticamente neutralizada, absorbida en los últimos kilómetros llanos antes del ascenso.
 
 *Cabina de RTVE, pie del puerto.*
@@ -108,7 +110,7 @@ La curva final, a trescientos metros de meta, con la carretera abriéndose hacia
 
 Cruzaron la línea con apenas medio segundo de diferencia, Pogačar levantando los brazos con la satisfacción específica de una victoria peleada hasta el último metro, Santi cruzando justo detrás, sin ninguna frustración visible en la cara, consciente de que la pelea del día se había resuelto por el margen más pequeño posible.
 
-Los tiempos oficiales, confirmados minutos después, mostraron a Pogačar y Santi con el mismo tiempo de carrera, con la diferencia decidida enteramente por la bonificación de segundos del sprint: seis segundos separaban ahora a Pogačar, nuevo líder de la general, de Santi, segundo. Vingegaard, que había llegado veintidós segundos más tarde junto al resto del grupo perseguidor, caía al tercer puesto de la clasificación general.
+Los tiempos oficiales, confirmados minutos después, mostraron a Pogačar y Santi con el mismo tiempo de carrera, con la diferencia decidida por las bonificaciones: diez para Pogačar en la meta, seis para Santi, y los tres que Santi había rescatado en la cima anterior dejaban a Pogačar, nuevo líder de la general, seis segundos por delante de Santi, segundo. Vingegaard, que había llegado veintidós segundos más tarde junto al resto del grupo perseguidor, caía al tercer puesto de la clasificación general.
 
 ---
 
@@ -182,7 +184,7 @@ Esa noche, en el hotel de Les Angles, con las piernas todavía pesadas del esfue
 
 — Seis segundos —dijo Santi, sentándose con cuidado, sintiendo cada músculo protestar el movimiento—. Nueve meses esperando esto, y se decide por seis segundos de bonificación en un sprint.
 
-— Seis segundos, y todavía es el segundo día de montaña de tres semanas enteras —dijo Mariana, sirviéndole agua—. ¿Cómo te sentiste, en el momento del ataque?
+— Seis segundos, y todavía es el primer día de montaña de tres semanas enteras —dijo Mariana, sirviéndole agua—. ¿Cómo te sentiste, en el momento del ataque?
 
 Santi lo pensó un momento, buscando las palabras exactas para describir algo que todavía estaba procesando.
 

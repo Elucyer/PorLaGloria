@@ -12,15 +12,15 @@ Con Pogačar todavía de amarillo —Santi segundo a once segundos, Vingegaard t
 
 La reunión matutina, breve y sin demasiada tensión, tuvo un único tema central: la logística del cambio de región, con la caravana completa del Tour desplazándose hacia el centro de Francia esa misma noche, después de la etapa, en preparación para el tramo del Macizo Central que se aproximaba.
 
-— Hoy y mañana, un poco más de lo mismo —dijo Rusconi, sin darle demasiada importancia al perfil, prácticamente idéntico al del día anterior—. Pero atención al viernes. El Macizo Central tiene menos glamour que los Alpes o los Pirineos, pero las rampas cortas y constantes castigan igual, sobre todo con el cansancio acumulado de dos semanas.
+— Hoy y mañana, un poco más de lo mismo —dijo Rusconi, sin darle demasiada importancia al perfil, prácticamente idéntico al del día anterior—. Pero atención al martes, después del descanso. El Macizo Central tiene menos glamour que los Alpes o los Pirineos, pero las rampas cortas y constantes castigan igual, sobre todo con el cansancio acumulado de dos semanas.
 
 Santi, con el mismo ánimo liviano que había mostrado desde el día del Tourmalet, asintió sin perder la sonrisa.
 
-— Hoy protegemos piernas para el viernes, entonces —dijo—. Día tranquilo, otra vez.
+— Hoy protegemos piernas para el martes, entonces —dijo—. Día tranquilo, otra vez.
 
 Rusconi, antes de que la reunión se disolviera del todo, quiso detenerse un momento más en el perfil del viernes, consciente de que la mayoría del equipo todavía no le daba la importancia real que él le atribuía.
 
-— Quiero que miren bien esto, aunque sea un día antes de tiempo —dijo, proyectando el perfil de la etapa 10 sobre la pantalla—. Diez repechos en ciento sesenta kilómetros, ninguno de más de tres kilómetros, pero acumulando casi tres mil metros de desnivel total. Esto no es un puerto de montaña clásico. Es una sierra de púas, una detrás de otra, sin descanso real entre una y la siguiente.
+— Quiero que miren bien esto, aunque sea con tres días de anticipación —dijo, proyectando el perfil de la etapa 10 sobre la pantalla—. Diez repechos en ciento sesenta kilómetros, ninguno de más de tres kilómetros, pero acumulando casi tres mil metros de desnivel total. Esto no es un puerto de montaña clásico. Es una sierra de púas, una detrás de otra, sin descanso real entre una y la siguiente.
 
 — ¿Y eso favorece a quién? —preguntó Tiberi.
 
@@ -28,11 +28,11 @@ Rusconi, antes de que la reunión se disolviera del todo, quiso detenerse un mom
 
 Santi escuchó la explicación con atención renovada, archivando cada detalle para el día siguiente.
 
-— Entonces mañana no ataco en un solo punto —dijo—. Ataco varias veces, para desgastar antes de decidir. Como quien golpea la misma puerta hasta que se abre, en vez de esperar que alguien la abra por vos.
+— Entonces el martes no ataco en un solo punto —dijo—. Ataco varias veces, para desgastar antes de decidir. Como quien golpea la misma puerta hasta que se abre, en vez de esperar que alguien la abra por vos.
 
-— Exactamente esa es la idea —confirmó Rusconi—. Pero eso lo terminamos de definir mañana en la reunión específica. Hoy, descansen la cabeza también.
+— Exactamente esa es la idea —confirmó Rusconi—. Pero eso lo terminamos de definir el lunes, en el día de descanso. Hoy, descansen la cabeza también.
 
-Arnheim, sentado junto a Santi, le dio un golpecito breve en el hombro, con la complicidad de compañero de habitación de las últimas semanas.
+Arnheim, sentado junto a Santi, le dio un golpecito breve en el hombro, con la complicidad de compañero de tantas temporadas.
 
 — Te conozco esa cara —le dijo, en voz baja—. Ya tenés ganas de que llegue mañana.
 
@@ -56,11 +56,11 @@ La salida de Périgueux, bajo un cielo parcialmente nublado que ofrecía un resp
 
 *— Segunda etapa llana consecutiva, y todo apunta a un nuevo duelo entre los velocistas puros —dijo el comentarista de RTVE, con las cámaras mostrando los castillos y viñedos característicos de la región del Perigord—. Merlier, después de la victoria de ayer, llega como el favorito lógico, aunque el calor acumulado de estos días puede empezar a pesar en las piernas de cualquiera.*
 
-En el pelotón principal, Buitrago aprovechó la tranquilidad del recorrido para acercarse a Christen, el joven suizo que había ganado su primera etapa WorldTour en Andalucía meses atrás, con una conversación que llevaba semanas postergando.
+En el pelotón principal, Buitrago aprovechó la tranquilidad del recorrido para acercarse a Tiberi, el más joven de los ocho, con una conversación que llevaba semanas postergando.
 
 — ¿Cómo la estás llevando, tu primer Tour completo? —preguntó Buitrago.
 
-— Distinto a todo lo que corrí antes —admitió Christen—. La intensidad no baja nunca, ni en los días llamados tranquilos. En cualquier otra carrera, esto sería una etapa de descanso activo. Acá, hasta esto se siente exigente.
+— Distinto a todo lo que corrí antes —admitió Tiberi—. La intensidad no baja nunca, ni en los días llamados tranquilos. En cualquier otra carrera, esto sería una etapa de descanso activo. Acá, hasta esto se siente exigente.
 
 — Se acostumbra, con los años —dijo Buitrago—. Yo tampoco entendía bien la diferencia hasta mi segundo o tercer Tour. Ahora ya sé leer cuándo un día realmente no exige nada y cuándo solo lo parece.
 
@@ -82,7 +82,7 @@ Del Toro se despidió del grupo unos kilómetros después, cuando su propio equi
 
 ---
 
-Los últimos treinta kilómetros, con la fuga ya prácticamente neutralizada por el trabajo combinado de los equipos de sprint, vieron organizarse de nuevo los trenes especializados, con Alpecin-Deceuninck tirando desde el frente para proteger las opciones de Merlier en la disputa final.
+Los últimos treinta kilómetros, con la fuga ya prácticamente neutralizada por el trabajo combinado de los equipos de sprint, vieron organizarse de nuevo los trenes especializados, con Soudal Quick-Step tirando desde el frente para proteger las opciones de Merlier en la disputa final.
 
 Arroyave, animado por el resultado del día anterior, volvió a intentar colocarse en una posición razonable dentro del pelotón, aunque esta vez con menos margen, dado que varios equipos ya habían tomado nota de su capacidad de infiltrarse en los últimos kilómetros.
 
@@ -124,7 +124,7 @@ Arroyave, escuchando el comentario a través de un periodista que se lo transmit
 
 *— Segunda victoria consecutiva de Merlier, sin cambios en la clasificación general. Pero hay que destacar, otra vez, la actitud combativa del equipo de Reyes, incluso en días sin ninguna consecuencia directa para ellos.*
 
-*— Y mañana, el Macizo Central. Terreno menos vistoso que los Pirineos o los Alpes, pero con un perfil que puede generar sorpresas, sobre todo si algún favorito decide que es un buen día para atacar antes de lo esperado.*
+*— Y el martes, después del descanso, el Macizo Central. Terreno menos vistoso que los Pirineos o los Alpes, pero con un perfil que puede generar sorpresas, sobre todo si algún favorito decide que es un buen día para atacar antes de lo esperado.*
 
 *— Y no hay que subestimar ese tipo de terreno. La historia del Tour está llena de etapas de Macizo Central que terminaron decidiendo carreras enteras, precisamente porque nadie las tomó en serio hasta que ya era tarde.*
 
@@ -156,13 +156,13 @@ En Girona, Cano vio la etapa con atención relajada, sabiendo que el verdadero i
 
 *Santi: Si sigue mejorando al ritmo que viene mejorando, no me sorprendería. Y si no es este año, el año que viene seguro. Anotá esa predicción en la libreta, para comprobarla después.*
 
-*Cano: Anotada. Che, ¿y vos qué vas a hacer mañana en el Macizo Central? Se nota que Rusconi le da mucha importancia a esa etapa.*
+*Cano: Anotada. ¿Y vos qué vas a hacer el martes en el Macizo Central? Se nota que Rusconi le da mucha importancia a esa etapa.*
 
 *Santi: Vamos a intentar algo. No te puedo contar más por acá, capaz Pogačar tiene espías leyendo tus mensajes.*
 
 *Cano: Ja. Guardado el secreto, entonces. Mañana miro con la libreta lista, por si hay que anotar algo grande.*
 
-En Laureles —donde Restrepo había organizado, sin que Hernando y Carmen lo supieran todavía, una pequeña sorpresa para cuando regresaran de Francia—, la Fundación seguía funcionando con la rutina de siempre, con los chicos del programa entrenando cada tarde bajo la supervisión de los profesores, muchos de ellos todavía comentando la etapa del Tourmalet días después.
+En San José de la Montaña —donde Restrepo había organizado, sin que Hernando y Carmen lo supieran todavía, una pequeña sorpresa para cuando regresaran de Francia—, la Fundación seguía funcionando con la rutina de siempre, con los chicos del programa entrenando cada tarde bajo la supervisión de los profesores, muchos de ellos todavía comentando la etapa del Tourmalet días después.
 
 — Ese muchacho de allá, del Tourmalet, ¿va a ganar el Tour? —le preguntó uno de los chicos más jóvenes a Restrepo, durante el entrenamiento de la tarde.
 
@@ -178,9 +178,9 @@ Uno de los profesores del programa, viendo la curiosidad genuina de los chicos, 
 
 ---
 
-Esa noche, durante el traslado en autobús hacia el hotel de la región del Macizo Central, con varias horas de viaje por delante, Santi aprovechó el tiempo para llamar a Hernando, que seguía en Francia junto a Carmen, esperando el fin de semana para acompañar de cerca las etapas que se aproximaban.
+Esa noche, durante el traslado en autobús hacia el hotel de la región del Macizo Central, con varias horas de viaje por delante, Santi aprovechó el tiempo para llamar a Hernando, que seguía en Francia junto a Carmen, aprovechando el último día antes de volver a Colombia.
 
-— Mañana el Macizo Central —dijo Santi—. Rusconi cree que puede ser una oportunidad.
+— El martes, el Macizo Central —dijo Santi—. Rusconi cree que puede ser una oportunidad.
 
 — Yo también lo creo, si te soy sincero —dijo Hernando—. Vi el perfil esta tarde. Rampas cortas, después de dos semanas de desgaste acumulado. Ahí es donde las piernas frescas marcan la diferencia, más que en cualquier puerto largo y famoso.
 

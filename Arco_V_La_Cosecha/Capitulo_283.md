@@ -16,7 +16,7 @@ La reunión matutina del segundo día, en el comedor privado del hotel de Tarrag
 
 Ferretti, con la lista de corredores peligrosos del día ya memorizada, repasó los nombres en voz alta para todo el equipo.
 
-— Del Toro va a intentar algo, casi seguro, si el terreno se lo permite —dijo—. Ayer terminó segundo en la crono, con hambre de más. Y hay que vigilar los abanicos, si el viento del Mediterráneo sopla como anuncia el pronóstico. Luca, vos vas a estar pendiente de la posición de Santi en cada cambio de dirección.
+— Del Toro va a intentar algo, casi seguro, si el terreno se lo permite —dijo—. Ayer su equipo terminó segundo en la crono, y él viene con hambre de más. Y hay que vigilar los abanicos, si el viento del Mediterráneo sopla como anuncia el pronóstico. Luca, vos vas a estar pendiente de la posición de Santi en cada cambio de dirección.
 
 Arnheim, el capitán de ruta más experimentado de la escuadra, asintió sin necesitar más instrucciones — llevaba media década haciendo exactamente ese trabajo, invisible para las cámaras pero decisivo para cualquier líder de carrera.
 
@@ -72,9 +72,8 @@ El grupo perseguidor, después de casi diez kilómetros de trabajo coordinado en
 
 El repecho de quince kilómetros a meta, un desnivel corto pero con rampas del ocho por ciento en su tramo más duro, empezó a filtrar a los sprinters puros del pelotón principal, incapaces de sostener el ritmo que marcaban los equipos de los favoritos de la general, todavía atentos a cualquier ataque prematuro que pudiera complicar la jornada.
 
-El repecho, subido a un ritmo alto por los equipos de los favoritos que no querían sorpresas, filtró a una decena de sprinters puros del pelotón principal, incluidos dos de los nombres más rápidos de la carrera, que llegaron a la cima con casi un minuto de retraso, resignados de antemano a pelear por las migajas del día en vez de por la victoria.
 
-— Uno menos con el que preocuparse mañana en el sprint, si es que hay sprint —comentó Rusconi, viendo pasar a uno de los velocistas descolgados por la pantalla de su tablet.
+— Uno menos con el que preocuparse hoy en el sprint, si es que hay sprint —comentó Rusconi, viendo pasar a uno de los velocistas descolgados por la pantalla de su tablet.
 
 Del Toro, tal como Ferretti había anticipado en el briefing matutino, probó suerte a ocho kilómetros de meta, con un ataque corto que buscaba, más que nada, medir las piernas del resto del pelotón después del esfuerzo de la crono del día anterior.
 
@@ -90,8 +89,6 @@ El repecho, al final, no fue suficiente para filtrar a los trenes de sprint comp
 
 ---
 
----
-
 Los últimos tres kilómetros, ya sobre el asfalto urbano de Barcelona, con las calles del centro completamente cerradas al tráfico y bordeadas de público desde temprano, vieron reagruparse al pelotón casi en su totalidad, con los trenes de los velocistas puros organizándose para la disputa del sprint.
 
 *Cabina de RTVE, últimos kilómetros.*
@@ -102,13 +99,13 @@ Los últimos tres kilómetros, ya sobre el asfalto urbano de Barcelona, con las 
 
 Del Toro, saliendo de la última rotonda en una posición privilegiada, lanzó el sprint definitivo a doscientos metros de meta, con una potencia que sorprendió incluso a los especialistas puros que llevaban toda la etapa reservando energía exactamente para ese momento.
 
-Cruzó la línea con los brazos abiertos, ganando por medio cuerpo de ventaja sobre el mejor de los velocistas de la jornada, con Pogačar entrando en segundo lugar, apenas una fracción de segundo detrás, en la misma bonificación que terminaría de cimentar la ventaja mínima de UAE en la clasificación general.
+Cruzó la línea con los brazos abiertos, ganando por medio cuerpo de ventaja sobre el mejor de los velocistas de la jornada, con Pogačar entrando cuarto, protegido por su equipo, fuera de las bonificaciones y sin perder un segundo en la general.
 
 ---
 
 En la zona de meta, todavía sudado y con la respiración entrecortada, del Toro buscó primero a su director deportivo antes que a las cámaras, con una sonrisa que llevaba toda la primavera construyéndose.
 
-— Segunda victoria de la temporada en un Tour, y la primera con el maillot de líder joven asegurado por ahora —le dijo el director, abrazándolo—. Esto es exactamente lo que hablamos en Abu Dabi.
+— Primera victoria de etapa en un Tour, y con el maillot de líder joven asegurado por ahora —le dijo el director, abrazándolo—. Esto es exactamente lo que hablamos en Abu Dabi.
 
 Del Toro, buscando entre la multitud de corredores que se acercaban a felicitarlo, encontró a Santi bajando de la bicicleta unos metros más allá.
 
@@ -132,7 +129,7 @@ Pogačar asintió, con el respeto silencioso de quien reconoce, en la respuesta,
 
 En la rueda de prensa posterior a la etapa, del Toro se sentó ante los micrófonos todavía con la sonrisa de la victoria fresca, respondiendo preguntas en tres idiomas distintos sin perder la compostura en ninguno de ellos.
 
-— Segunda victoria de la temporada en un Tour de Francia, con veintidós años —le dijo un periodista italiano—. ¿Sentís que este es el año en que dejás de ser la sombra de Pogačar?
+— Primera victoria de etapa en el Tour de Francia, con veintidós años —le dijo un periodista italiano—. ¿Sentís que este es el año en que dejás de ser la sombra de Pogačar?
 
 — Yo no corro para dejar de ser nada —dijo del Toro, eligiendo las palabras con cuidado—. Corro para ganar lo que pueda ganar, el día que se pueda ganar. Hoy pude. Mañana, con la montaña, probablemente el equipo necesite otra cosa de mí, y también voy a estar listo para eso.
 

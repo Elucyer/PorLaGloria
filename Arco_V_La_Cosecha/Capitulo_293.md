@@ -20,9 +20,9 @@ Santi, con las piernas ya más recuperadas después de dos días de transición,
 
 — Justo a tiempo —dijo Rusconi—. Porque en dos días entramos en los Vosgos, y ahí no va a haber margen para llegar cansados.
 
-Soler, con la experiencia de tres Tours anteriores, aprovechó el momento para compartir una observación que consideraba relevante para el resto del equipo.
+Soler, con la experiencia de media docena de Tours anteriores, aprovechó el momento para compartir una observación que consideraba relevante para el resto del equipo.
 
-— Los Vosgos engañan, por el nombre —dijo Soler—. Suena a montaña menor, comparado con Alpes y Pirineos. Pero corrí ahí en 2023, y las pendientes cortas y empedradas del Col du Haag no tienen nada de menores.
+— Los Vosgos engañan, por el nombre —dijo Soler—. Suena a montaña menor, comparado con Alpes y Pirineos. Pero corrí ahí en 2023, en la etapa del Markstein, y las rampas de esta zona no tienen nada de menores. El Haag es igual: corto, irregular, con tramos que pasan del diez por ciento.
 
 — Justo el tipo de terreno que le gusta a Pogačar, además —agregó Ferretti—. Ya lo demostró en ediciones anteriores. Hay que estar más atentos ahí que en cualquier puerto largo y predecible.
 
@@ -58,7 +58,7 @@ Santi, escuchando parte del intercambio desde la rueda de al lado, se sumó brev
 
 ---
 
-Los últimos treinta kilómetros, con la fuga ya neutralizada por el trabajo combinado de los equipos de sprint, vieron a Alpecin-Deceuninck organizar un tren impecable para proteger las opciones de Merlier, con una precisión que no dejaba dudas sobre las intenciones del equipo belga.
+Los últimos treinta kilómetros, con la fuga ya neutralizada por el trabajo combinado de los equipos de sprint, vieron a Soudal Quick-Step organizar un tren impecable para proteger las opciones de Merlier, con una precisión que no dejaba dudas sobre las intenciones del equipo belga.
 
 Arroyave, ya con dos intentos previos de infiltrarse en la pelea de sprint, decidió esta vez un enfoque distinto, conservando energía en la parte final para intentar aprovechar cualquier apertura que se generara en los últimos doscientos metros.
 
@@ -66,7 +66,7 @@ Arroyave, ya con dos intentos previos de infiltrarse en la pelea de sprint, deci
 
 *Cabina de RTVE, últimos kilómetros.*
 
-*— Y aquí llega el momento decisivo, con el tren de Alpecin-Deceuninck funcionando como un reloj. Merlier parece imparable hoy.*
+*— Y aquí llega el momento decisivo, con el tren de Soudal Quick-Step funcionando como un reloj. Merlier parece imparable hoy.*
 
 *— Tercera victoria a la vista, entonces, si nada cambia en los últimos metros. Este belga está teniendo una temporada excepcional en cuanto a sprints masivos se refiere.*
 
@@ -88,13 +88,13 @@ Arroyave, que había terminado la etapa en un discreto pero digno decimotercer p
 
 — Sabia decisión —dijo Merlier, sonriendo—. Guardá energía para cuando el tren no esté tan afinado. Esos días también van a llegar.
 
-Christen, escuchando el intercambio desde unos metros de distancia mientras se quitaba el casco, no pudo evitar sumarse con una pregunta.
+Tiberi, escuchando el intercambio desde unos metros de distancia mientras se quitaba el casco, no pudo evitar sumarse con una pregunta.
 
-— ¿Cómo se sabe cuándo vale la pena arriesgar y cuándo no, en un sprint así? —preguntó Christen, todavía aprendiendo los matices de ese tipo de decisiones tácticas.
+— ¿Cómo se sabe cuándo vale la pena arriesgar y cuándo no, en un sprint así? —preguntó Tiberi, todavía aprendiendo los matices de ese tipo de decisiones tácticas.
 
 — Con los años, se empieza a sentir en el cuerpo, antes incluso de pensarlo —dijo Merlier—. Por ahora, hacé caso a lo que te digan los más experimentados. Ya vas a desarrollar tu propio instinto.
 
-— Gracias por el consejo —dijo Christen, sinceramente agradecido por la generosidad de un rival directo.
+— Gracias por el consejo —dijo Tiberi, sinceramente agradecido por la generosidad de un rival directo.
 
 ---
 
@@ -104,9 +104,9 @@ Christen, escuchando el intercambio desde unos metros de distancia mientras se q
 
 *— Y hay que empezar a mirar hacia los Vosgos, que llegan en dos días. Ahí sabremos si el equilibrio actual entre Reyes y Pogačar se mantiene, o si alguno de los dos empieza a tomar una ventaja más consistente.*
 
-*— Y no hay que olvidar a Vingegaard, que sigue ahí, tercero, aunque cada día más lejos de la pelea directa. Un minuto treinta y siete es una diferencia grande, pero no imposible, si algo cambia en las próximas etapas de montaña.*
+*— Y no hay que olvidar a Vingegaard, que sigue ahí, tercero, aunque cada día más lejos de la pelea directa. Tres minutos treinta y seis es una diferencia grande, pero no imposible, si algo cambia en las próximas etapas de montaña.*
 
-*— Y hay algo que se está construyendo en paralelo, en las categorías más jóvenes del pelotón: Christen, del Toro, Seixas, todos aprendiendo en tiempo real de lo que están viendo. Dentro de unos años, alguno de ellos probablemente esté peleando exactamente esta misma pelea, con la experiencia acumulada de haber presenciado este Tour de cerca.*
+*— Y hay algo que se está construyendo en paralelo, en las categorías más jóvenes del pelotón: Tiberi, del Toro, Seixas, todos aprendiendo en tiempo real de lo que están viendo. Dentro de unos años, alguno de ellos probablemente esté peleando exactamente esta misma pelea, con la experiencia acumulada de haber presenciado este Tour de cerca.*
 
 ---
 

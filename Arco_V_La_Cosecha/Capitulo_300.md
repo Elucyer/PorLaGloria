@@ -8,7 +8,7 @@
 
 ---
 
-Con Pogačar de amarillo —Santi segundo a diez segundos, Remco tercero a más de cinco minutos—, la decimonovena etapa, la más corta de todo el recorrido pero la más esperada por toda Europa desde la presentación del Tour en octubre, subía por primera vez en esta edición la montaña más mítica del ciclismo mundial.
+Con Pogačar de amarillo —Santi segundo a dos segundos, Remco tercero a más de cinco minutos—, la decimonovena etapa, la más corta de montaña de todo el recorrido pero la más esperada por toda Europa desde la presentación del Tour en octubre, subía por primera vez en esta edición la montaña más mítica del ciclismo mundial.
 
 La reunión matutina tuvo una densidad distinta a la de cualquier otro día del Tour, con el comedor del hotel en completo silencio mientras Rusconi proyectaba, por última vez, el perfil de las veintiuna curvas numeradas que separaban el pie de la montaña de la línea de meta.
 
@@ -16,7 +16,7 @@ La reunión matutina tuvo una densidad distinta a la de cualquier otro día del 
 
 Ferretti, de pie junto a la pantalla, se dirigió directamente a Santi con una calma que escondía la magnitud del momento.
 
-— Diez segundos —dijo Ferretti—. Todo lo que construimos desde octubre converge en esta tarde. No hay ningún plan más allá de este: dar todo lo que tenés, sin guardar nada para mañana.
+— Dos segundos —dijo Ferretti—. Todo lo que construimos desde octubre converge en esta tarde. No hay ningún plan más allá de este: dar todo lo que tenés, sin guardar nada para mañana.
 
 Santi, con la misma determinación tranquila que había mostrado en cada momento decisivo del año, asintió sin necesitar más palabras.
 
@@ -28,7 +28,7 @@ Rusconi, cerrando la reunión con el último dato técnico relevante, agregó un
 
 Ganna, presente en la reunión pese a no tener un rol directo en el ascenso final, pidió la palabra con algo que consideraba importante decir antes de que el equipo se dispersara.
 
-— Quiero decir algo, ya que estamos todos acá —dijo Ganna, con una seriedad poco habitual en él—. Llevo veinte años en este deporte, gané casi todo lo que se puede ganar contra el crono. Nunca sentí la anticipación que siento hoy, mirando esta reunión. Lo que va a pasar esta tarde va a quedar en la historia, gane quien gane.
+— Quiero decir algo, ya que estamos todos acá —dijo Ganna, con una seriedad poco habitual en él—. Llevo diez años en este deporte, gané casi todo lo que se puede ganar contra el crono. Nunca sentí la anticipación que siento hoy, mirando esta reunión. Lo que va a pasar esta tarde va a quedar en la historia, gane quien gane.
 
 Kuss, sentado junto a él, asintió con la misma solemnidad.
 
@@ -114,7 +114,7 @@ En el coche del equipo, Rusconi y Ferretti seguían la transmisión con una tens
 
 Ferretti, sin apartar los ojos de la carretera, agregó algo más, casi para sí mismo.
 
-— Catorce meses para llegar a este día —murmuró Ferretti—. Que sea lo que tenga que ser.
+— Dos años para llegar a este día —murmuró Ferretti—. Que sea lo que tenga que ser.
 
 ---
 
@@ -142,7 +142,7 @@ El Alpe entero, la montaña más mítica del ciclismo, estalló en una celebraci
 
 ---
 
-Santi, todavía sobre la bicicleta, con las piernas temblando por el esfuerzo y la incredulidad del resultado apenas confirmado, se dejó caer hacia un costado, sostenido de inmediato por los brazos de Arnheim, que había llegado minutos después con el resto del pelotón disperso.
+Santi, todavía sobre la bicicleta, con las piernas temblando por el esfuerzo y la incredulidad del resultado apenas confirmado, se dejó caer hacia un costado, sostenido de inmediato por los brazos del auxiliar del equipo que esperaba en la meta. Arnheim, que llegó minutos después con el resto del pelotón disperso, fue el primero de sus compañeros en abrazarlo.
 
 — Ganaste —le dijo Arnheim, con la voz quebrada por la emoción—. Ganaste el Alpe d'Huez.
 
@@ -156,7 +156,7 @@ Se abrazaron en medio de la carretera, con el público completo del Alpe d'Huez 
 
 ---
 
-Los tiempos oficiales, con la bonificación de la victoria sumada al resultado del esprint, confirmaron el cambio en la clasificación general: Santi recuperaba el maillot amarillo, con seis segundos de ventaja sobre Pogačar, en el cambio de manos más dramático que el ciclismo mundial había presenciado en años.
+Los tiempos oficiales, con la bonificación de la victoria sumada al resultado del esprint, confirmaron el cambio en la clasificación general: Santi recuperaba el maillot amarillo, con dos segundos de ventaja sobre Pogačar, en el cambio de manos más dramático que el ciclismo mundial había presenciado en años.
 
 *Cabina de RTVE, análisis post-etapa.*
 
@@ -190,7 +190,7 @@ En Girona, Cano vio la etapa completa sin poder escribir una sola palabra en la 
 
 *Santi: Yo también lloré, arriba de la montaña, cuando confirmaron el resultado. No hay nada de qué avergonzarse en eso.*
 
-En Laureles, el gimnasio nuevo de la Fundación, repleto hasta desbordar según había anticipado Restrepo, estalló en un grito colectivo cuando el marcador finalmente confirmó el resultado, con Hernando y Carmen abrazados frente a la pantalla, rodeados de decenas de chicos del programa gritando el nombre de Santi con una euforia que ningún otro momento del año había generado.
+En San José de la Montaña, el gimnasio de la Fundación, repleto hasta desbordar según había anticipado Restrepo, estalló en un grito colectivo cuando el marcador finalmente confirmó el resultado, con Hernando y Carmen abrazados frente a la pantalla, rodeados de decenas de chicos del programa gritando el nombre de Santi con una euforia que ningún otro momento del año había generado.
 
 — ¡GANÓ! —gritó Hernando, con lágrimas corriendo libremente por su cara, sin ningún intento de contenerlas frente a los chicos que lo rodeaban—. ¡GANÓ EL ALPE D'HUEZ!
 
@@ -204,7 +204,7 @@ Esa noche, en el hotel al pie del Alpe d'Huez, con el maillot amarillo colgado e
 
 — Amarillo —dijo Santi, tocando la tela con una reverencia que no había mostrado con ningún otro maillot de la temporada—. En el Alpe d'Huez. Por centímetros.
 
-— Te vi cruzar la línea, y no supe si habías ganado hasta que vi tu cara, cuarenta segundos después —dijo Mariana—. Nunca sentí un silencio tan largo en toda mi vida.
+— Te vi cruzar la línea en la pantallita del coche, y no supe si habías ganado hasta que vi tu cara, cuarenta segundos después —dijo Mariana—. Nunca sentí un silencio tan largo en toda mi vida.
 
 — Yo tampoco supe qué había pasado, hasta que escuché el rugido del público —admitió Santi—. Ese sonido me dijo todo antes que cualquier marcador oficial.
 

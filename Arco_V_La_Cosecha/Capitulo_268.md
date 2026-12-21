@@ -8,7 +8,7 @@
 
 ---
 
-Andrés Cano durmió tres horas la noche antes de su primera carrera de WorldTour, y las tres las pasó soñando, sin que se lo pidiera nadie, con el mismo tramo del gimnasio de San José de la Montaña donde había aprendido a leer un plan de entrenamiento: la pared del fondo, la que Restrepo había ido llenando de a poco con fotos de los muchachos que se iban del programa, casi todas de podios juveniles departamentales, y una sola foto de un profesional de verdad, la que Restrepo señalaba siempre cuando algún niño nuevo llegaba con más miedo que ganas.
+Andrés Cano durmió tres horas la noche antes de su primera carrera por etapas como profesional, y las tres las pasó soñando, sin que se lo pidiera nadie, con el mismo tramo del gimnasio de San José de la Montaña donde había aprendido a leer un plan de entrenamiento: la pared del fondo, la que Restrepo había ido llenando de a poco con fotos de los muchachos que se iban del programa, casi todas de podios juveniles departamentales, y una sola foto de un profesional de verdad, la que Restrepo señalaba siempre cuando algún niño nuevo llegaba con más miedo que ganas.
 
 Esa foto ahora dormía, dos habitaciones más allá, en el mismo hotel.
 
@@ -34,7 +34,7 @@ Buitrago lo encontró todavía en el comedor, con el teléfono guardado y el des
 
 La salida, en Benahavís, lo tomó por sorpresa por algo que ningún entrenamiento de Girona le había preparado: el olor. Doscientos corredores, el aceite de las cadenas recién engrasadas, el perfume genérico de los protectores solares mezclándose con el café de los termos de los directores deportivos, y debajo de todo eso, algo que Cano no supo nombrar hasta que llevaba ya diez kilómetros de carrera: el olor específico de estar exactamente donde había soñado estar, sin que el sueño se hubiera vuelto, todavía, una cosa real del todo.
 
-Rodó los primeros kilómetros pegado a Arroyave, que le había dicho la noche anterior, sin que se lo pidiera, "quedate cerca mío las primeras dos horas, después ya vas a saber solo dónde pararte", y Cano hizo exactamente eso, contando las wheels del pelotón como quien cuenta ovejas, memorizando quién iba adelante, quién se dejaba caer, quién gastaba energía en discusiones que no le correspondían.
+Rodó los primeros kilómetros pegado a Arroyave, que le había dicho la noche anterior, sin que se lo pidiera, "quedate cerca mío las primeras dos horas, después ya vas a saber solo dónde pararte", y Cano hizo exactamente eso, contando las ruedas del pelotón como quien cuenta ovejas, memorizando quién iba adelante, quién se dejaba caer, quién gastaba energía en discusiones que no le correspondían.
 
 En un momento, a mitad de la primera etapa, un gregario de otro equipo, un belga con más de una década de profesional, le cerró el paso sin necesidad real, solo para medir al recién llegado, y Cano sintió el impulso viejo de disculparse, el mismo reflejo que llevaba usando toda la vida frente a cualquier figura de autoridad.
 
@@ -52,9 +52,9 @@ Cuando el pelotón se estiró en el último repecho antes de Pizarra, Cano sinti
 
 El repecho final de Otura, el segundo día, lo puso, por primera vez en su carrera profesional, en la misma hoja de resultados que Santiago Reyes, aunque fuera con cuarenta segundos de diferencia y en un puesto que ningún periodista iba a mencionar nunca. Cano cruzó la meta con el grupo perseguidor, decimoctavo, un resultado invisible para cualquiera que no fuera él mismo, y sin embargo pasó el resto del día repitiéndose el número en la cabeza como quien repite una oración.
 
-Esa noche, en el comedor del hotel, se sentó solo con el plato de pasta, exactamente como lo había encontrado Santi meses atrás en Girona, y esta vez fue Santi el que se sentó enfrente sin pedir permiso, dándole vuelta a la misma escena.
+Esa noche, en el comedor del hotel, se sentó solo con el plato de pasta, exactamente como lo había encontrado Santi semanas atrás en Girona, y esta vez fue Santi el que se sentó enfrente sin pedir permiso, dándole vuelta a la misma escena.
 
-— Decimoctavo —dijo Santi, a modo de saludo—. En tu primer ataque de verdad en WorldTour.
+— Decimoctavo —dijo Santi, a modo de saludo—. En tu primer ataque de verdad entre profesionales.
 
 — Cuarenta segundos detrás de vos —dijo Cano—. Que sé que no significa nada, comparado con lo que hiciste hoy.
 
@@ -98,7 +98,7 @@ La cuarta etapa, de Montoro a Pozoblanco, ondulada de principio a fin, le dio a 
 
 ---
 
-En San José de la Montaña, esa misma noche, Restrepo cerró el gimnasio más tarde de lo habitual, después de haber pasado la última hora mostrándoles a los niños del programa, en el teléfono de un padre que tenía datos suficientes, la clasificación completa de la Vuelta a Andalucía, buscando entre doscientos nombres el único que le importaba encontrar.
+En San José de la Montaña, esa misma tarde, Restrepo cerró el gimnasio más tarde de lo habitual, después de haber pasado la última hora mostrándoles a los niños del programa, en el teléfono de un padre que tenía datos suficientes, la clasificación completa de la Vuelta a Andalucía, buscando entre doscientos nombres el único que le importaba encontrar.
 
 — Ahí —dijo, finalmente, señalando la pantalla—. Veintitrés. Andrés Cano, veintitrés de doscientos, en su primera carrera del año más grande que existe en este deporte.
 
@@ -108,7 +108,7 @@ Uno de los niños, de unos once años, que llevaba semanas preguntando cuándo l
 
 Restrepo se agachó a su altura, con la misma paciencia que había usado con Santi años atrás, y con la que después usaría con Cano, y con la que sabía que iba a seguir usando mientras el gimnasio siguiera abierto.
 
-— Andrés estaba parado exactamente donde estás vos ahora, hace seis años —dijo Restrepo—. La pista tiene el nombre del papá de Santi. La pared tiene la foto de Santi. Y en unos años, si seguís viniendo todos los días como venís, alguien va a tener que hacerle lugar a tu foto también.
+— Andrés estaba parado exactamente donde estás vos ahora, hace cinco años —dijo Restrepo—. La pista tiene el nombre del papá de Santi. La pared tiene la foto de Santi. Y en unos años, si seguís viniendo todos los días como venís, alguien va a tener que hacerle lugar a tu foto también.
 
 El niño no dijo nada, pero se quedó mirando la pared el resto de la tarde, mientras afuera empezaba a caer la llovizna fina de febrero que en San José de la Montaña nunca avisaba antes de llegar.
 
@@ -124,7 +124,7 @@ En el aeropuerto de Málaga, antes de embarcar de vuelta a Girona, Cano volvió 
 
 *Cano: Vuelvo en diciembre, con suerte con algo más grande que contarles.*
 
-Guardó el teléfono, se sentó junto a la ventanilla, y por primera vez desde que había llegado a Europa, cuatro meses atrás, sintió que el asiento le quedaba exactamente del tamaño correcto.
+Guardó el teléfono, se sentó junto a la ventanilla, y por primera vez desde que había llegado a Europa, cinco semanas atrás, sintió que el asiento le quedaba exactamente del tamaño correcto.
 
 Santi, dos filas más adelante, lo vio pasar por el pasillo antes del despegue y le hizo un gesto para que se sentara junto a él, corriendo a Mariana un asiento hacia la ventanilla sin pedirle permiso, algo que ella aceptó con una sonrisa que Cano no llegó a ver.
 
@@ -136,7 +136,7 @@ Santi, dos filas más adelante, lo vio pasar por el pasillo antes del despegue y
 
 Cano no dijo nada, mirando por la ventanilla mientras el avión empezaba a moverse hacia la pista, con la libreta azul todavía en el bolsillo del pantalón, la primera página ya escrita, todas las que faltaban todavía en blanco.
 
-Mariana, desde el asiento de la ventanilla que le había cedido a Cano sin que se lo pidieran, sacó la cámara una última vez antes de que la tripulación pidiera apagar los dispositivos, y les tomó una foto a los dos sin que ninguno lo notara: Santi hablándole a Cano con las manos, explicando algo sobre el viento cruzado de la primera etapa, y Cano escuchando con la misma atención exacta con que Santi, ocho años atrás, debía haber escuchado a Clarke en un autobús parecido a ese, en otro país, en otra vida que de alguna forma seguía siendo la misma.
+Mariana, desde la ventanilla, sacó la cámara una última vez antes de que la tripulación pidiera apagar los dispositivos, y les tomó una foto a los dos sin que ninguno lo notara: Santi hablándole a Cano con las manos, explicando algo sobre el viento cruzado de la primera etapa, y Cano escuchando con la misma atención exacta con que Santi, ocho años atrás, debía haber escuchado a Clarke en un autobús parecido a ese, en otro país, en otra vida que de alguna forma seguía siendo la misma.
 
 No la publicó. Algunas fotos, había aprendido con los años, no eran para publicarse. Eran solo para guardar.
 

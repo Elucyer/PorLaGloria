@@ -8,7 +8,7 @@
 
 ---
 
-Con la primavera de clásicas terminada y el Giro de Italia arrancando el ocho de mayo sin Santi en el calendario —por primera vez en su carrera profesional viéndolo desde afuera, no compitiendo ni recuperándose de nada—, Julián viajó a Girona para grabar un episodio distinto a los habituales: sin invitado externo, sin resultado reciente que analizar, solo una conversación larga sobre el año que estaba construyéndose en paralelo, carrera tras carrera, sin que los protagonistas todavía se hubieran cruzado.
+Con la primavera de clásicas terminada y el Giro de Italia arrancando el nueve de mayo sin Santi en el calendario —viéndolo desde afuera, esta vez sin estar recuperándose de nada—, Julián viajó a Girona para grabar un episodio distinto a los habituales: sin invitado externo, sin resultado reciente que analizar, solo una conversación larga sobre el año que estaba construyéndose en paralelo, carrera tras carrera, sin que los protagonistas todavía se hubieran cruzado.
 
 — Cuatro meses de temporada, y todavía no compartiste una sola línea de salida con Pogačar —dijo Julián, empezando la grabación en la sala del apartamento de Girona—. ¿Cómo se sigue una rivalidad así, desde tan lejos?
 
@@ -24,7 +24,7 @@ Con la primavera de clásicas terminada y el Giro de Italia arrancando el ocho d
 
 — ¿Cuál pregunta?
 
-— Si el cuerpo aguanta lo que viene después de tres semanas de desgaste acumulado —dijo Santi—. Esa es la pregunta que Pogačar plantó en esa columna, aunque él no lo sepa. Y es la pregunta que más me obsesiona, en realidad, más que cualquier resultado de esta primavera.
+— Si el cuerpo aguanta lo que viene después de tres semanas de desgaste acumulado —dijo Santi—. Esa es la pregunta que más me obsesiona, en realidad, más que cualquier resultado de esta primavera.
 
 Julián dejó pasar un silencio antes de continuar, dejando que la frase se asentara en la grabación.
 
@@ -38,19 +38,13 @@ Julián dejó pasar un silencio antes de continuar, dejando que la frase se asen
 
 *[Fragmento de transmisión, comentaristas italianos]*
 
-
-
-*Interludio — Cabina de Rai Sport, etapa 9 del Giro, Camerino.*
-
-*[Fragmento de transmisión, comentaristas italianos]*
-
 *— Vingegaard confirma otra vez por qué llegó a este Giro como favorito absoluto. Cinco victorias de etapa ya, y todavía quedan once días de carrera.*
 
 *— Lo que más impresiona es la facilidad. No está sufriendo como sufrió en otros años contra Pogačar. Está pedaleando solo, contra el reloj de su propia ambición.*
 
 *[Fragmento de entrevista post-etapa, Jonas Vingegaard, en inglés, subtitulado]*
 
-*— Le preguntaron si pensaba en Reyes o en Pogačar durante esta carrera. "Pienso en el Giro", contestó. "Pero sé que en julio los voy a tener a los dos ahí, y que ninguno de los dos va a estar tan descansado como yo voy a estar si gano esto." Una respuesta directa, sin rodeos, del danés.*
+*— Le preguntaron si pensaba en Reyes o en Pogačar durante esta carrera. "Pienso en el Giro", contestó. "Pero sé que en julio los voy a tener a los dos ahí, y que ninguno de los dos va a llegar con la confianza con la que yo voy a llegar si gano esto." Una respuesta directa, sin rodeos, del danés.*
 
 ---
 
@@ -68,15 +62,15 @@ Santi lo pensó un momento, con la honestidad que había reemplazado, ese año, 
 
 Santi se tomó un momento antes de responder, buscando la razón real, no la respuesta fácil.
 
-— Porque a Pogačar lo tengo enfrente hace cuatro años —dijo—. Perdí contra él, gané contra él, lo vi ganar el Tour mientras yo estaba en una cama de hospital. Esa historia pesa distinto que la de alguien con quien nunca compartí una carretera. Vingegaard, para mí, todavía es un poco un fantasma de estadísticas, no un rival de carne y hueso.
+— Porque a Pogačar lo tengo enfrente hace seis años —dijo—. Perdí contra él, gané contra él, lo vi ganar el Tour mientras yo estaba en una cama de hospital. Esa historia pesa distinto. Con Vingegaard corrí dos Tours, pero este año anduvo tan lejos de mis carreras que para mí todavía es un poco un fantasma de estadísticas, no un rival de carne y hueso.
 
 — ¿Y eso puede jugarte en contra?
 
-— Puede jugarme en contra si llego a julio subestimándolo —admitió Santi—. Por eso te digo que fue un error de cálculo. A partir de esta conversación, se lo prometo a los oyentes: Vingegaard sube al primer lugar de mi radar, junto a Pogačar. No hay margen para subestimar a nadie que acaba de completar el trébol de los tres Grand Tours.
+— Puede jugarme en contra si llego a julio subestimándolo —admitió Santi—. Por eso te digo que fue un error de cálculo. A partir de esta conversación, se lo prometo a los oyentes: Vingegaard sube al primer lugar de mi radar, junto a Pogačar. No hay margen para subestimar a nadie que está a punto de completar el trébol de los tres Grand Tours.
 
 ---
 
-Esa misma tarde, en el hotel de Girona donde el equipo entrenaba antes de viajar hacia Suiza, Rusconi convocó una reunión breve con Ferretti y Santi, con las estadísticas del Giro proyectadas en la pantalla.
+Esa misma tarde, en el hotel de Girona donde el equipo concentraba esas semanas, Rusconi convocó una reunión breve con Ferretti y Santi, con las estadísticas del Giro proyectadas en la pantalla.
 
 — Quiero que veas esto antes de que sigamos hablando con Julián —dijo Rusconi—. Vingegaard está haciendo el mejor Giro de su carrera. Su potencia relativa por kilo en la etapa de ayer fue la más alta que le vi registrada nunca, incluyendo sus mejores Tours.
 
@@ -152,11 +146,11 @@ Esa misma tarde, antes de cerrar la grabación del todo, Rusconi entró a la sal
 
 — Adelante —dijo Julián, acercando el micrófono.
 
-— La comparación de números entre los tres no sirve de nada, en realidad —dijo Rusconi—. Cada uno construyó su primavera en un terreno distinto, con objetivos distintos, sin haber compartido una sola carretera. Julio no va a ser una continuación de esta primavera. Va a ser algo completamente nuevo, donde ninguno de los tres sabe todavía, de verdad, contra qué se está midiendo. Toda esta conversación de hoy, con el diario respeto que le tengo a los tres protagonistas, es especulación elegante. La verdad se escribe en Barcelona, el cuatro de julio, y en ningún otro lugar antes de esa fecha.
+— La comparación de números entre los tres no sirve de nada, en realidad —dijo Rusconi—. Cada uno construyó su primavera en un terreno distinto, con objetivos distintos, sin haber compartido una sola carretera. Julio no va a ser una continuación de esta primavera. Va a ser algo completamente nuevo, donde ninguno de los tres sabe todavía, de verdad, contra qué se está midiendo. Toda esta conversación de hoy, con el debido respeto que le tengo a los tres protagonistas, es especulación elegante. La verdad se escribe en Barcelona, el cuatro de julio, y en ningún otro lugar antes de esa fecha.
 
 Santi escuchó a Rusconi con una sonrisa que reconocía, debajo del rigor científico habitual, algo parecido a la impaciencia que él mismo sentía.
 
-— Eso es lo más parecido a un discurso motivacional que te escuché decir en cuatro años de trabajar juntos —dijo Santi.
+— Eso es lo más parecido a un discurso motivacional que te escuché decir en siete años de trabajar juntos —dijo Santi.
 
 — No es motivacional —corrigió Rusconi—. Es simplemente cierto. Pero si te sirve también para eso, mejor.
 
@@ -172,11 +166,11 @@ Santi se quedó un momento en silencio, pensando en la pregunta, en Vingegaard l
 
 Julián cerró la grabación, apagó el micrófono, y se quedó un momento mirando a Santi con la satisfacción particular de quien sabe que acaba de grabar algo que, dentro de unos meses, la gente iba a volver a escuchar con otros ojos, sabiendo ya cómo terminaba la historia que todavía, esa tarde de mayo, nadie podía predecir del todo.
 
-— Un mes más —dijo Julián, guardando el equipo—. Y después, Auvergne-Rhône-Alpes, la última prueba antes de julio.
+— Unas semanas más —dijo Julián, guardando el equipo—. Y después, Auvergne-Rhône-Alpes, la última prueba antes de julio.
 
-— Un mes más —repitió Santi, mirando por la ventana hacia las montañas catalanas, ya pensando, sin poder evitarlo, en del Toro, en la carrera que faltaba, en la guerra que cada semana se sentía un poco más cerca de empezar de verdad.
+— Unas semanas más —repitió Santi, mirando por la ventana hacia las montañas catalanas, ya pensando, sin poder evitarlo, en del Toro, en la carrera que faltaba, en la guerra que cada semana se sentía un poco más cerca de empezar de verdad.
 
-El episodio se publicó esa misma noche, y para la mañana siguiente ya era el más comentado de toda la historia del podcast, superando incluso el episodio de cierre del Arco IV — no por la tristeza ni por la revelación íntima que había definido a aquel, sino por algo distinto: la sensación colectiva, compartida por miles de oyentes en Colombia y en media Europa, de estar presenciando, en tiempo real, la construcción de algo histórico, sin saber todavía cómo iba a terminar.
+El episodio se publicó esa misma noche, y para la mañana siguiente ya era el más comentado de toda la historia del podcast, superando incluso el especial de enero sobre el reinado incompleto — no por la tristeza ni por la revelación íntima que había definido a aquel, sino por algo distinto: la sensación colectiva, compartida por miles de oyentes en Colombia y en media Europa, de estar presenciando, en tiempo real, la construcción de algo histórico, sin saber todavía cómo iba a terminar.
 
 Hernando lo escuchó completo esa misma noche, en el balcón de Laureles, y le escribió a Santi un mensaje corto antes de dormir.
 

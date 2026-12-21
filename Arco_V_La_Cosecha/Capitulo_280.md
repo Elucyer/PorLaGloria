@@ -20,9 +20,9 @@ Santi, escuchando la advertencia con la misma seriedad que aplicaba a cada palab
 
 ---
 
-El tercer día del bloque, con las piernas ya cargadas de un cansancio que Santi no sentía desde los peores días de la reconstrucción de 2025, Rusconi programó una sesión específica en el túnel de viento de Ginebra, revisando la posición aerodinámica que iba a usar en la crono decisiva del Tour, aunque todavía no supieran, con exactitud, en qué etapa iba a caer esa crono dentro del recorrido.
+El tercer día del bloque, con las piernas ya cargadas de un cansancio que Santi no sentía desde los peores días de la reconstrucción de 2025, Rusconi programó una sesión específica en el túnel de viento de Ginebra, revisando la posición aerodinámica que iba a usar en la crono decisiva del Tour, la de Évian, en la tercera semana.
 
-— La posición sigue siendo un problema, en cierto sentido —admitió Rusconi, revisando los datos en la pantalla del túnel—. No por el CdA, que mejoramos muchísimo desde 2023. Por la vieja fractura de T7. A partir de los veinte minutos en esta posición, empezás a compensar de forma inconsciente, y eso te cuesta vatios que no deberías estar perdiendo.
+— La posición sigue siendo un problema, en cierto sentido —admitió Rusconi, revisando los datos en la pantalla del túnel—. No por el CdA, que mejoramos muchísimo desde 2023. Por la vieja fractura de T7. A partir de los quince minutos en esta posición, empezás a compensar de forma inconsciente, y eso te cuesta vatios que no deberías estar perdiendo.
 
 — ¿Hay alguna solución? —preguntó Santi, aunque sospechaba la respuesta.
 
@@ -40,7 +40,7 @@ El veintiséis de junio, con el equipo entero de vuelta en Girona después del b
 
 — Ya todos saben, más o menos, quiénes van a estar —dijo Ferretti, frente a la sala completa de veintiocho corredores—. Pero quiero decirlo en voz alta, con nombre y apellido, porque cada uno de los que no viaje a Francia merece escuchar por qué se tomó esta decisión, no solo enterarse por una lista pegada en una pared.
 
-Leyó los ocho nombres uno por uno, con una pausa breve después de cada uno: Santi, como líder. Luca Arnheim, el veterano que llevaba desde 2020 en el equipo, capitán de ruta. David Arroyave, el lugarteniente colombiano. Filippo Ganna, para la crono y el llano. Sepp Kuss, para la montaña. Santiago Buitrago, segunda carta de montaña. Antonio Tiberi, el que conocía cada carretera de memoria. Y, en el último lugar, Marc Soler, la experiencia de ocho temporadas en el pelotón europeo, incluyendo tres Tours de Francia ya corridos.
+Leyó los ocho nombres uno por uno, con una pausa breve después de cada uno: Santi, como líder. Luca Arnheim, el veterano que llevaba desde 2020 en el equipo, capitán de ruta. David Arroyave, el lugarteniente colombiano. Filippo Ganna, para la crono y el llano. Sepp Kuss, para la montaña. Santiago Buitrago, segunda carta de montaña. Antonio Tiberi, el que conocía cada carretera de memoria. Y, en el último lugar, Marc Soler, la experiencia de doce temporadas en el pelotón europeo, con media docena de Tours de Francia ya corridos.
 
 Cano, sentado al fondo de la sala, escuchó la lista completa sin encontrar su propio nombre, y sintió algo que no supo nombrar del todo hasta esa noche: no era sorpresa. Era la confirmación tranquila de algo que, en el fondo, ya sabía.
 
@@ -86,7 +86,7 @@ Santi, que se había enterado por Ferretti de la conversación completa con Cano
 
 — Mejor de lo que hubiera estado en enero, si me preguntaban esto mismo —dijo Cano—. En enero, no ir al Tour me hubiera parecido una confirmación de que no pertenecía acá. Ahora lo entiendo distinto: es una decisión de riesgo, no un juicio sobre mí.
 
-— Eso es exactamente lo que es —confirmó Santi—. Yo tampoco fui a mi primer Tour de Francia en mi primer año de profesional. Nadie va. El cuerpo aguanta, pero la cabeza todavía no leyó suficientes carreras como para tomar las mil decisiones pequeñas que un Tour exige cada día.
+— Eso es exactamente lo que es —confirmó Santi—. Yo tampoco fui a mi primer Tour de Francia en mi primer año de profesional. Casi nadie va. El cuerpo aguanta, pero la cabeza todavía no leyó suficientes carreras como para tomar las mil decisiones pequeñas que un Tour exige cada día.
 
 — ¿Cuándo fue tu primer Tour, entonces? —preguntó Cano.
 
@@ -100,9 +100,9 @@ Cano asintió, guardando la comparación con la misma seriedad de siempre.
 
 ---
 
-El treinta de junio, con la escuadra de ocho ya confirmada y el resto del equipo despidiéndose para sus propios objetivos de verano, Koen organizó la revisión final de cada bicicleta, un ritual que llevaba haciendo desde 2023 antes de cada Tour, con una minuciosidad que ningún otro momento del calendario recibía.
+El treinta de junio, con la escuadra de ocho ya confirmada y el resto del equipo despidiéndose para sus propios objetivos de verano, Koen organizó la revisión final de cada bicicleta, un ritual que llevaba haciendo desde 2023 antes de cada Tour de Santi, con una minuciosidad que ningún otro momento del calendario recibía.
 
-— Cada tornillo, cada cable, cada milímetro de esta bicicleta lo revisé personalmente tres veces —le dijo Koen a Santi, mostrándole la bicicleta terminada—. Sé que decís que confiás en mí sin necesitar verlo. Pero igual quiero que lo veas, cada año, antes de salir. Es mi forma de decir que estoy con vos en esto, aunque no suba a ninguna montaña.
+— Cada tornillo, cada cable, cada milímetro de esta bicicleta lo revisé personalmente tres veces —le dijo Koen a Santi, mostrándole la bicicleta terminada—. Sé que decís que confiás en mí sin necesitar verlo. Pero igual quiero que lo veas, cada vez, antes de salir. Es mi forma de decir que estoy con vos en esto, aunque no suba a ninguna montaña.
 
 Santi pasó la mano por el cuadro de la bicicleta, sintiendo el peso simbólico del gesto más allá de lo mecánico.
 
@@ -112,7 +112,7 @@ Santi pasó la mano por el cuadro de la bicicleta, sintiendo el peso simbólico 
 
 ---
 
-El primero de julio, la noche antes del vuelo a Barcelona — dos días antes de la presentación oficial de equipos, programada para la tarde del 2 de julio en la Sagrada Família — el equipo completo se reunió por última vez en la sede de Girona, con Duarte presentando el itinerario final de los próximos veintitrés días y Rusconi repasando, una última vez, los números completos de la temporada.
+El primero de julio, la noche antes del vuelo a Barcelona — la víspera de la presentación oficial de equipos, programada para la tarde del 2 de julio en la Sagrada Família — el equipo completo se reunió por última vez en la sede de Girona, con Duarte presentando el itinerario final de las próximas tres semanas y media y Rusconi repasando, una última vez, los números completos de la temporada.
 
 — Cinco victorias de general en la primavera. Ningún resultado por debajo del podio en toda la temporada —dijo Rusconi, cerrando la presentación—. Llegamos al Tour en la mejor forma física de la carrera de Santiago, según cada número que medimos. Lo que pase a partir de mañana ya no depende de nosotros solamente. Depende también de la carretera, del clima, de la suerte, de tres rivales que llegan igual de preparados. Pero la preparación, la parte que sí controlamos, está completa.
 
@@ -124,7 +124,7 @@ La sala entera levantó sus copas, y esa noche, por última vez antes de Barcelo
 
 Hacia el final de la cena, Ganna se levantó con una copa en la mano, pidiendo silencio con un gesto poco habitual en él.
 
-— Quiero decir algo, ya que nadie más lo va a decir —dijo Ganna—. Firmé por este equipo en enero pensando que venía a sumar mi crono a un proyecto ambicioso. Me voy a Francia mañana sabiendo que sumé algo más grande que eso. Nunca en ocho temporadas de carrera sentí un vestuario como este.
+— Quiero decir algo, ya que nadie más lo va a decir —dijo Ganna—. Firmé por este equipo en enero pensando que venía a sumar mi crono a un proyecto ambicioso. Me voy a Francia mañana sabiendo que sumé algo más grande que eso. Nunca en diez temporadas de carrera sentí un vestuario como este.
 
 Kuss, sentado junto a él, levantó su propia copa en silencio, sin necesitar agregar palabras, y el gesto se replicó alrededor de toda la mesa — Buitrago, Tiberi, Soler, Christen, Arroyave, Arnheim, cada uno levantando su copa por turno, hasta llegar a Cano, que cerró la ronda con una frase corta.
 

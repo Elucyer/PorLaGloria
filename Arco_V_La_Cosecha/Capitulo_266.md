@@ -18,7 +18,7 @@ Santi entró al hangar por la puerta lateral, con Mariana un paso atrás, y se d
 
 David Arroyave, dos años ya dentro del equipo pero todavía sin acostumbrarse del todo a las luces grandes, le hizo un gesto con la cabeza desde su lugar en la fila, el mismo gesto seco que se hacían desde los tiempos de las categorías juveniles en Antioquia, cuando todavía eran rivales y no compañeros.
 
-— Che nos duplicó el idioma en la sala de masajes —le dijo Arroyave a Santi esa misma tarde, entre risas—. Italiano, inglés, francés, y ahora encima esloveno de Christen. Vos y yo somos los únicos que seguimos hablando español ahí adentro sin que nadie más entienda.
+— Nos duplicaron el idioma en la sala de masajes —le dijo Arroyave a Santi esa misma tarde, entre risas—. Italiano, inglés, francés, y ahora encima el suizo-alemán de Christen. Vos y yo somos los únicos que seguimos hablando español ahí adentro sin que nadie más entienda.
 
 — Menos mal que sos vos el que quedó de este lado —dijo Santi—. Me acuerdo de cuando me ganaste por cuatro segundos en el Porvenir. Todavía me los debés.
 
@@ -40,7 +40,7 @@ La rueda de prensa posterior duró cuarenta minutos, con el jefe de prensa del e
 
 — Significa que vamos a competir por todo lo que salga al calendario, con la profundidad de plantilla para hacerlo en serio —dijo Ferretti—. Pero sí. Si me preguntan cuál es la fecha subrayada en rojo en esta sala, todos ya la conocen.
 
-— ¿Y usted, Santiago? —insistió el mismo periodista—. ¿Se siente capaz de pelearle el Tour a Pogačar, dieciocho meses después de una fractura vertebral y con el pogacar mas fuerte que ha existido hasta ahora?
+— ¿Y usted, Santiago? —insistió el mismo periodista—. ¿Se siente capaz de pelearle el Tour a Pogačar, dieciocho meses después de una fractura vertebral y con el Pogačar más fuerte que ha existido hasta ahora?
 
 Santi dejó pasar un segundo antes de contestar, el mismo segundo que llevaba usando desde niño para elegir entre la respuesta fácil y la verdadera.
 
@@ -52,7 +52,7 @@ La frase, cortada y repetida esa noche en cada resumen deportivo de Europa, se c
 
 Andrés Cano llevaba dos días completos en Girona cuando se hizo la presentación, y todavía no había cruzado una palabra con Santi más allá de un saludo de manos en el pasillo de la sede, apurado, con Cano cargando una maleta que todavía no había terminado de desempacar.
 
-Lo encontró esa misma noche, después de la rueda de prensa, sentado solo en la cafetería del hotel del equipo, con un plato de pasta a medio comer y el teléfono apoyado contra el salero, viendo un video que Santi reconoció de inmediato sin necesitar verlo de cerca: el Ghisallo del Lombardia 2021, la subida en solitario, dieciocho años de Cano viéndola por primera vez cuando tenía trece.
+Lo encontró esa misma noche, después de la rueda de prensa, sentado solo en la cafetería del hotel del equipo, con un plato de pasta a medio comer y el teléfono apoyado contra el salero, viendo un video que Santi reconoció de inmediato sin necesitar verlo de cerca: el Sormano del Lombardia 2021, el mismo video que Cano había visto por primera vez con quince años y que a los veinte seguía poniendo antes de dormir.
 
 — La debés tener memorizada —dijo Santi, sentándose enfrente sin pedir permiso.
 
@@ -112,9 +112,9 @@ Rusconi organizó la reunión técnica completa para el jueves siguiente, con lo
 
 Buitrago, sentado junto a Cano, levantó la mano con la costumbre colombiana de pedir la palabra incluso en una sala donde nadie la estaba pidiendo formalmente.
 
-— ¿Y nosotros, los que no vamos al Tour? —preguntó—. ¿Dónde entramos en esa lectura hacia atrás desde julio?
+— ¿Y el resto del calendario? —preguntó—. ¿Dónde entramos los demás en esa lectura hacia atrás desde julio?
 
-— Ustedes corren el resto del calendario con la misma exigencia, no con menos —dijo Ferretti, tomando la palabra—. Antonio va por el Giro. Marc y Jan corren las clásicas del norte con libertad total. Y vos, Santiago Buitrago, vas a ser el líder del equipo en la Vuelta a España, en agosto, apenas termine el Tour. Este no es un equipo de un solo objetivo con veintisiete acompañantes. Es un equipo con un objetivo mayor, y varios objetivos reales alrededor.
+— Ustedes corren el resto del calendario con la misma exigencia, no con menos —dijo Ferretti, tomando la palabra—. Antonio va por el Giro. Marc y Jan corren las clásicas del norte con libertad total. Y vos, Santiago Buitrago, vas a ser el líder del equipo en la Vuelta a España, en agosto, apenas termine el Tour que vas a correr para Santi. Este no es un equipo de un solo objetivo con veintisiete acompañantes. Es un equipo con un objetivo mayor, y varios objetivos reales alrededor.
 
 Cano, escuchando todo eso desde su silla, hizo una pregunta que solo un neoprofesional de veinte años podía hacer sin filtro, en la sala llena.
 

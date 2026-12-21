@@ -34,7 +34,7 @@ Vingegaard, todavía luchando por recuperar algo de terreno después del golpe d
 
 *— ¡Caída en el pelotón! ¡Y parece grave, varios corredores en el suelo!*
 
-*— Vingegaard está entre ellos, Laurent. No se mueve todavía.*
+*— Vingegaard está entre ellos, Carlos. No se mueve todavía.*
 
 En el pelotón de favoritos, varios metros por delante del lugar del accidente, Santi escuchó la confirmación por radio con un nudo en el estómago que reconoció de inmediato, un eco físico y directo de su propia experiencia dos años atrás.
 
@@ -78,7 +78,7 @@ Remco, que se encontraba en un grupo ligeramente adelantado en el momento de la 
 
 *— No hay que juzgarlo por eso. Simplemente no tenía la información completa en el momento, y la carrera, técnicamente, sigue en marcha.*
 
-Pogačar, que había escuchado por radio la confirmación de que Vingegaard ya estaba consciente y en manos del equipo médico, decidió, en los últimos cinco kilómetros, romper también la neutralización tácita del grupo principal, bridging solo hacia la fuga reducida con un esfuerzo que sorprendió incluso a su propio equipo.
+Pogačar, que había escuchado por radio la confirmación de que Vingegaard ya estaba consciente y en manos del equipo médico, decidió, en los últimos cinco kilómetros, romper también la neutralización tácita del grupo principal, saltando solo hacia la fuga reducida con un esfuerzo que sorprendió incluso a su propio equipo.
 
 — No lo vamos a perseguir —confirmó Santi por radio, sin ninguna duda—. Que vaya. Si tiene ganas de correr después de lo que acabamos de ver, que corra.
 
@@ -94,7 +94,7 @@ Remco, segundo en el sprint, se acercó a Pogačar un momento después, sin ning
 
 ---
 
-Santi y Pogačar, con el resto del grupo de favoritos, cruzaron la meta varios minutos después, sin ninguna pelea real por los puestos de honor, con la clasificación general sin cambios entre ellos dos.
+Santi y el resto del grupo de favoritos cruzaron la meta minutos después, sin ninguna pelea real por los puestos de honor. Esa misma tarde, el jurado de comisarios confirmó lo que el pelotón ya había decidido en la carretera: por la caída y la neutralización espontánea, los tiempos de la general se tomaban en el kilómetro veinte, sin bonificaciones para nadie. La etapa era de Pogačar; la general, entre ellos dos, no se movía.
 
 En la zona de meta, la noticia oficial llegó pocos minutos después: Vingegaard sufría una fractura de clavícula, con abrasiones múltiples, y debía abandonar el Tour de inmediato para someterse a una cirugía en un hospital cercano.
 
@@ -104,19 +104,19 @@ Santi, al recibir la confirmación, sintió una punzada de reconocimiento que no
 
 Ferretti, escuchando el comentario, le puso una mano en el hombro.
 
-— Andá a verlo, si podés —dijo Ferretti—. Antes de que se lo lleven al hospital. Creo que necesita escuchar eso de alguien que ya pasó por lo mismo.
+— Andá a verlo esta noche, si te dejan —dijo Ferretti—. Lo llevaron al hospital de Annecy. Creo que necesita escuchar eso de alguien que ya pasó por lo mismo.
 
 ---
 
-Santi encontró a Vingegaard todavía en la zona médica, con el brazo inmovilizado y el rostro pálido por el shock y el dolor, esperando el traslado hacia el hospital.
+Santi encontró a Vingegaard esa noche en una habitación del hospital de Annecy, con el brazo inmovilizado y el rostro pálido por el shock y el dolor, esperando la cirugía que le iban a hacer en un par de horas.
 
 — Jonas —dijo Santi, acercándose con cuidado.
 
 Vingegaard lo miró, con una mezcla de dolor físico y una tristeza mucho más profunda que ningún analgésico podía tocar.
 
-— Se terminó —dijo Vingegaard, con la voz quebrada—. Así, de la nada. Un segundo estaba peleando el podio, y al siguiente estoy acá, esperando una ambulancia.
+— Se terminó —dijo Vingegaard, con la voz quebrada—. Así, de la nada. Un segundo estaba peleando el podio, y al siguiente estoy acá, esperando un quirófano.
 
-— Lo sé —dijo Santi—. Sé exactamente lo que estás sintiendo. Yo estuve ahí, hace dos años, en una curva parecida a esta.
+— Lo sé —dijo Santi—. Sé exactamente lo que estás sintiendo. Yo estuve ahí, hace dos años, en una curva parecida a la tuya.
 
 — ¿Y cómo se sigue después de esto? —preguntó Vingegaard, con una vulnerabilidad que rara vez mostraba en público.
 
@@ -130,15 +130,15 @@ Vingegaard asintió, con los ojos húmedos que no intentó esconder del todo.
 
 — Cuando estés en Dinamarca, recuperándote, escribime —dijo Santi—. No hace falta que sea sobre ciclismo. A veces ayuda simplemente saber que alguien más entiende, sin necesitar explicar nada.
 
-El equipo médico, ya listo para el traslado, le indicó a Santi que debía retirarse para poder trasladar a Vingegaard con seguridad. Santi se apartó, pero antes de irse del todo, se giró una última vez.
+Una enfermera, ya en la puerta, le indicó a Santi que la visita había terminado. Santi se apartó, pero antes de irse del todo, se giró una última vez.
 
 — Una cosa más, Jonas —dijo Santi—. Cuando tengas ganas de volver a correr, aunque falten meses, avisame. Te voy a estar esperando en alguna carretera, para lo que sea.
 
 Vingegaard sonrió, apenas, a pesar del dolor.
 
-— Gracias, Santiago —repitió, mientras el equipo médico terminaba de prepararlo para el traslado—. No lo voy a olvidar.
+— Gracias, Santiago —repitió, mientras la enfermera le acomodaba el cabestrillo—. No lo voy a olvidar.
 
-Pogačar, que había esperado a cierta distancia sin querer interrumpir la conversación, se acercó también cuando Santi se alejó del área médica.
+Pogačar, que había llegado al hospital unos minutos después y esperaba en el pasillo sin querer interrumpir la conversación, se acercó cuando Santi salió de la habitación.
 
 — ¿Cómo está? —preguntó Pogačar.
 
@@ -194,9 +194,9 @@ En Laureles, Hernando vio la caída con un nudo en la garganta que le devolvió,
 
 Esa noche, con el Tour retomando la marcha al día siguiente, Santi se sentó junto a Mariana en el balcón del hotel, procesando en silencio la magnitud de los dos últimos días.
 
-— Fue un día raro, ayer —dijo Santi, finalmente—. Ganamos terreno en la general, sin quererlo, por algo que le pasó a otra persona. Se siente incómodo, aunque no hicimos nada mal.
+— Fue un día raro, ayer —dijo Santi, finalmente—. La general quedó igual, pero el Tour cambió por algo que le pasó a otra persona. Se siente incómodo, aunque no hicimos nada mal.
 
-— No ganaron nada que no fuera ya de ustedes por mérito propio —dijo Mariana—. Lo que le pasó a Vingegaard es una tragedia aparte, no un regalo. Nadie en su sano juicio confundiría esas dos cosas.
+— Ustedes no tienen nada de qué sentirse incómodos —dijo Mariana—. Lo que le pasó a Vingegaard es una tragedia aparte, no un regalo. Nadie en su sano juicio confundiría esas dos cosas.
 
 — Lo sé —dijo Santi—. Pero igual pesa. Verlo ahí, tan parecido a como estuve yo, me recordó lo frágil que es todo esto, incluso cuando parece que todo está bajo control.
 
@@ -204,7 +204,7 @@ Mariana le tomó la mano, sin decir nada más, dejando que el silencio de la noc
 
 Antes de dormir, Santi recibió un último mensaje, esta vez del propio Vingegaard, enviado desde la habitación del hospital con la mano que todavía podía mover con libertad.
 
-*Vingegaard: Ya me instalaron en la habitación. Duele, pero menos de lo que pensé que iba a doler. Gracias por lo de hoy. En serio.*
+*Vingegaard: Ya me instalaron en la habitación. Duele, pero menos de lo que pensé que iba a doler. Gracias por lo de anoche. En serio.*
 
 *Santi: Cuando quieras hablar, estoy acá. Descansá, Jonas. Lo peor ya pasó.*
 

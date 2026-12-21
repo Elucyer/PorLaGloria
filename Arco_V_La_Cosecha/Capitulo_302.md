@@ -4,7 +4,7 @@
 
 ---
 
-*Montlhéry-París (Champs-Élysées), Francia. 26 de julio de dos mil veintiséis. Etapa 21, 88,7 km, llana/ceremonial.*
+*París-París (Champs-Élysées), Francia. 26 de julio de dos mil veintiséis. Etapa 21, 88,7 km, llana/ceremonial.*
 
 ---
 
@@ -20,7 +20,7 @@ Rusconi, sentado a la misma mesa, aprovechó el desayuno tranquilo para comparti
 
 — ¿Estás orgulloso del trabajo, más allá del resultado? —preguntó Santi.
 
-— Más orgulloso de lo que puedo expresar con palabras —dijo Rusconi, con una sinceridad poco habitual en él—. Lo que construimos desde enero, lo que ejecutaste estas tres semanas, no tiene precio. El amarillo hubiera sido el broche perfecto. Pero lo que ya tenemos es, en sí mismo, una obra completa.
+— Más orgulloso de lo que puedo expresar con palabras —dijo Rusconi, con una sinceridad poco habitual en él—. Lo que construimos desde octubre, lo que ejecutaste estas tres semanas, no tiene precio. El amarillo hubiera sido el broche perfecto. Pero lo que ya tenemos es, en sí mismo, una obra completa.
 
 Ganna, sumándose a la conversación, agregó su propia perspectiva desde su rol específico en el equipo.
 
@@ -62,9 +62,9 @@ Arroyave, levantando su propia copa improvisada de agua hacia el resto del grupo
 
 ---
 
-El pelotón entró a París por la tarde, recorriendo el Sena antes de llegar a los Campos Elíseos, donde el público parisino, mezclado con miles de turistas y aficionados llegados de todo el mundo para esa ocasión específica, llenaba cada metro disponible de la avenida más famosa de Francia.
+El pelotón rodó por París desde la salida, en un recorrido recortado a última hora, siguiendo el Sena antes de llegar a los Campos Elíseos, donde el público parisino, mezclado con miles de turistas y aficionados llegados de todo el mundo para esa ocasión específica, llenaba cada metro disponible de la avenida más famosa de Francia.
 
-Las ocho vueltas finales al circuito de los Campos Elíseos, con el Arco del Triunfo iluminado por el sol de la tarde de julio, transcurrieron con la velocidad creciente habitual de cualquier final de Tour, mientras los equipos de sprint organizaban sus trenes para la disputa final de la única victoria de etapa que todavía estaba en juego.
+Las vueltas finales al circuito de los Campos Elíseos, con el paso por Montmartre, con el Arco del Triunfo iluminado por el sol de la tarde de julio, transcurrieron con la velocidad creciente habitual de cualquier final de Tour, mientras los equipos de sprint organizaban sus trenes para la disputa final de la única victoria de etapa que todavía estaba en juego.
 
 Santi, rodando en un grupo protegido por sus compañeros de equipo, sintió, en cada vuelta, el peso simbólico del recorrido: la misma avenida donde había soñado, de niño en San José de la Montaña, ver algún día a algún colombiano levantando los brazos, sin imaginar entonces que terminaría corriendo esa avenida cargando el segundo puesto de un Tour de Francia decidido por cuatro segundos, después de haber estado, dos años atrás, tirado en un terraplén de los Pirineos sin saber si volvería a competir jamás.
 
@@ -72,7 +72,7 @@ Santi, rodando en un grupo protegido por sus compañeros de equipo, sintió, en 
 
 El sprint final, disputado entre los velocistas puros del pelotón en los últimos cuatrocientos metros de la avenida, lo ganó Mathieu van der Poel con una potencia que confirmó, una vez más, la versatilidad excepcional del neerlandés, capaz de ganar tanto en solitario, como había hecho semanas atrás, como en la disputa más cerrada de un sprint masivo.
 
-Santi cruzó la meta, minutos después del sprint, en el grupo principal, sin necesidad de disputar nada más, con la clasificación general ya definida matemáticamente desde el momento en que el pelotón cruzó la línea sin incidentes.
+Santi cruzó la meta segundos después del sprint, en el grupo principal y con el mismo tiempo, sin necesidad de disputar nada más, con la clasificación general ya definida matemáticamente desde el momento en que el pelotón cruzó la línea sin incidentes.
 
 Van der Poel, celebrando su segunda victoria de etapa del Tour, dedicó unas palabras en la zona mixta a la pelea que había dominado toda la carrera, con la generosidad habitual entre corredores de perfiles distintos.
 
@@ -98,6 +98,8 @@ Santi, en el segundo escalón del podio, recibió su propia ovación, quizás m�
 
 El público coreó su nombre con una intensidad que sorprendió incluso a los organizadores del evento, en un reconocimiento que trascendía por completo el resultado numérico de la clasificación general.
 
+Desde el escalón, entre las banderas amarillas, azules y rojas pegadas a la valla, Santi alcanzó a ver a Rodrigo, con una bandera de Colombia amarrada al cuello y los brazos en alto, aplaudiendo como había prometido en febrero. Había llegado tres días antes, con el vuelo que coordinó Duarte, y no había faltado a una sola etapa de los Alpes. Santi levantó la mano hacia él. Rodrigo se golpeó el pecho dos veces y no dijo nada.
+
 ---
 
 En la rueda de prensa posterior, un periodista colombiano, con la voz visiblemente afectada por la emoción del momento, hizo la pregunta que resumía el sentimiento de todo un país.
@@ -106,7 +108,7 @@ En la rueda de prensa posterior, un periodista colombiano, con la voz visiblemen
 
 Santi se tomó un momento largo antes de responder, con los ojos húmedos que no intentó esconder frente a las cámaras.
 
-— Hace dos años, no sabía si iba a volver a subir a una bicicleta —dijo, finalmente—. Hoy, subí al podio de los Campos Elíseos, después de haber corrido el Tour de Francia más parejo de la historia reciente, perdiendo por cuatro segundos ante el mejor corredor del mundo. Si alguien me hubiera dicho esto hace un año y medio, no le hubiera creído ni una palabra.
+— Hace dos años, no sabía si iba a volver a subir a una bicicleta —dijo, finalmente—. Hoy, subí al podio de los Campos Elíseos, después de haber corrido el Tour de Francia más parejo, día a día, de la historia reciente, perdiendo por cuatro segundos ante el mejor corredor del mundo. Si alguien me hubiera dicho esto hace un año y medio, no le hubiera creído ni una palabra.
 
 — ¿Hay lugar para la decepción, en un resultado así? —insistió el periodista.
 
@@ -130,7 +132,7 @@ En la cabina de RTVE, instalada por última vez esa edición frente al Arco del 
 
 ---
 
-Esa noche, en el hotel de París, con la plata del subcampeonato todavía sobre la mesa de la habitación, Santi llamó a Hernando, que había organizado en Laureles una celebración con Carmen, Restrepo y decenas de chicos de la Fundación, todos reunidos frente a la pantalla gigante del gimnasio desde primera hora de la tarde.
+Esa noche, en el hotel de París, con la plata del subcampeonato todavía sobre la mesa de la habitación, Santi llamó a Hernando, que había organizado en San José de la Montaña una celebración con Carmen, Restrepo y decenas de chicos de la Fundación, todos reunidos frente a la pantalla gigante del gimnasio desde primera hora de la tarde.
 
 — Segundo, papá —dijo Santi, apenas Hernando contestó la videollamada, con la voz quebrada por una emoción que no intentó esconder.
 
@@ -176,7 +178,7 @@ Santi lo pensó un momento largo, buscando las palabras exactas para algo que to
 
 Mariana lo besó suavemente, apagando finalmente la última luz de la habitación, mientras afuera, París seguía celebrando hasta bien entrada la madrugada la conclusión de uno de los Tours de Francia más memorables de su historia — no por quién había ganado, sino por la distancia recorrida, en todos los sentidos posibles, por el hombre que había terminado segundo.
 
-En algún lugar de Laureles, mucho después de que la celebración del gimnasio se hubiera disuelto y los últimos chicos hubieran vuelto a sus casas, Hernando se quedó un momento más sentado frente a la pantalla apagada, con el cuaderno todavía abierto sobre las piernas, releyendo la última entrada escrita esa misma noche.
+En Laureles, ya de vuelta en casa, mucho después de que la celebración del gimnasio se hubiera disuelto y los últimos chicos hubieran vuelto a las suyas, Hernando se quedó un momento más sentado frente al televisor apagado, con el cuaderno todavía abierto sobre las piernas, releyendo la última entrada escrita esa misma noche.
 
 — Segundo lugar —murmuró, en voz baja, para sí mismo, en la casa ya vacía—. Y el primer lugar en todo lo que de verdad importa.
 

@@ -8,7 +8,7 @@
 
 ---
 
-Tirreno-Adriático llegó una semana después de Andalucía con un peso distinto, aunque en el papel fuera la misma clase de carrera: siete etapas de transición entre el Tirreno y el Adriático, abriendo con una crono individual que Rusconi llevaba meses marcando como el segundo examen real de la temporada.
+Tirreno-Adriático llegó dos semanas después de Andalucía con un peso distinto, aunque en el papel fuera la misma clase de carrera: siete etapas de transición entre el Tirreno y el Adriático, abriendo con una crono individual que Rusconi llevaba meses marcando como el segundo examen real de la temporada.
 
 — Andalucía nos dio un número —le dijo Rusconi a Santi, la noche antes de la salida en Lido di Camaiore—. Esta semana necesitamos la curva completa, no un solo punto. Si el número sube, sabemos que vamos en la dirección correcta. Si se mantiene igual, también está bien. Si baja, tenemos un problema cuatro meses antes de necesitarlo.
 
@@ -40,7 +40,7 @@ Hernando asintió, sin necesitar agregar nada más, y los dos se despidieron con
 
 ---
 
-La crono abrió la carrera esa misma mañana, once kilómetros y medio con salida y meta en el propio Lido di Camaiore, con el viento del Tirreno soplando de costado durante todo el recorrido, el tipo de terreno donde Rusconi sabía, desde hacía años, que la diferencia entre los grandes especialistas y los simplemente buenos se medía en la técnica, no en la potencia bruta.
+La crono abrió la carrera a la mañana siguiente, once kilómetros y medio con salida y meta en el propio Lido di Camaiore, con el viento del Tirreno soplando de costado durante todo el recorrido, el tipo de terreno donde Rusconi sabía, desde hacía años, que la diferencia entre los grandes especialistas y los simplemente buenos se medía en la técnica, no en la potencia bruta.
 
 Filippo Ganna corrió esa crono también, no como rival sino como referencia interna: Ferretti había pedido expresamente que saliera diez minutos antes que Santi, con instrucciones de dar su mejor tiempo posible, solo para tener un punto de comparación real dentro del propio equipo.
 
@@ -84,11 +84,11 @@ La segunda etapa, un recorrido ondulado entre Camaiore y San Gimignano con vario
 
 ---
 
-La etapa hacia Magliano de' Marsi, completamente llana, transcurrió con una fuga de seis corredores que el pelotón dejó rodar sin mayor control, con la general ya resuelta para los favoritos, y Marc Soler, que llevaba toda la primavera trabajando sin ningún resultado propio que mostrar, pidió permiso para meterse en el corte.
+La etapa hacia Magliano de' Marsi, completamente llana, transcurrió con una fuga de seis corredores que el pelotón dejó rodar sin mayor control, con la general ya resuelta para los favoritos, y Marc Soler, que llevaba desde enero trabajando sin ningún resultado propio que mostrar, pidió permiso para meterse en el corte.
 
 — Andá —le dijo Ferretti, por radio, sin dudar—. Vatios de sobra hay. Aprovechalos en algo tuyo, para variar.
 
-Soler se metió en la fuga a los treinta kilómetros, y en el sprint final de los seis escapados, con la experiencia de ocho temporadas en el pelotón europeo pesando más que la juventud de sus compañeros de escapada, ganó la etapa con un remate que ni él mismo esperaba tener todavía en las piernas después de tres semanas de trabajo puro para otros.
+Soler se metió en la fuga a los treinta kilómetros, y en el sprint final de los seis escapados, con la experiencia de doce temporadas en el pelotón europeo pesando más que la juventud de sus compañeros de escapada, ganó la etapa con un remate que ni él mismo esperaba tener todavía en las piernas después de dos meses de trabajo puro para otros.
 
 — Primera victoria del año, y con el equipo entero mirando desde el pelotón principal sin necesitar perseguirme —le dijo Soler a Santi, esa noche, todavía con la sonrisa pegada a la cara—. Nunca pensé que iba a agradecerte una victoria sin que vos estuvieras ni cerca de la meta.
 
@@ -160,7 +160,7 @@ Santi leyó de pie, todavía con la chaqueta puesta, y cuando terminó, releyó 
 
 Santi bajó la vista otra vez, encontrando el párrafo que Mariana ya había subrayado mentalmente.
 
-— Ganó Paris-Niza y ahora lidera Catalunya —dijo Santi, más para sí mismo que para ella—. No lo tenía ni en el radar. Estaba tan metido en mis propios números que me olvidé de mirar los de los demás.
+— Ganó París-Niza y la semana que viene corre Catalunya —dijo Santi, más para sí mismo que para ella—. No lo tenía ni en el radar. Estaba tan metido en mis propios números que me olvidé de mirar los de los demás.
 
 — El columnista tampoco se olvidó de Remco —dijo Mariana—. Dice que nadie debería descartarlo. Y esa parte, sospecho, la escribió pensando en lo que pasó en Como.
 
@@ -190,7 +190,7 @@ Ferretti se rió del otro lado de la línea, con la satisfacción de quien lleva
 
 Colgó, y Santi se quedó un momento apoyado contra la mesada, con el teléfono todavía tibio en la mano, pensando en la imagen que había armado Ferretti sin proponérselo del todo: cuatro nombres, cuatro calendarios distintos, cuatro formas distintas de acumular evidencia antes de que llegara julio, sin que ninguno hubiera todavía compartido una sola línea de salida con los otros tres.
 
-Esa noche, antes de dormir, buscó en el teléfono los resultados de Catalunya, donde Vingegaard seguía liderando con la misma autoridad tranquila que llevaba toda la primavera, y después buscó los de la Strade Bianche, donde Pogačar había vuelto a ganar como si el resto del pelotón corriera una carrera distinta a la suya. Cuatro trenes, pensó, recordando la frase de la columna de Marca, cada uno acelerando en su propia vía, sin que nadie todavía pudiera decir con certeza qué iba a pasar cuando esas cuatro vías, por fin, se cruzaran en la misma ciudad, el mismo día de julio.
+Esa noche, antes de dormir, buscó en el teléfono la lista de inscritos de Catalunya, adonde Vingegaard llegaba con la misma autoridad tranquila que llevaba toda la primavera, y después buscó los de la Strade Bianche, donde Pogačar había vuelto a ganar como si el resto del pelotón corriera una carrera distinta a la suya. Cuatro trenes, pensó, recordando la frase de la columna de Marca, cada uno acelerando en su propia vía, sin que nadie todavía pudiera decir con certeza qué iba a pasar cuando esas cuatro vías, por fin, se cruzaran en la misma ciudad, el mismo día de julio.
 
 Apagó la luz con esa imagen todavía dándole vueltas, y por primera vez en meses, no fue el miedo lo que lo mantuvo despierto un rato más de lo necesario. Fue la impaciencia.
 

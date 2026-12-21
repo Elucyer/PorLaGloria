@@ -18,6 +18,10 @@ Santi escuchó el resumen sin decir nada, mirando las fotos de la temporada de S
 
 — Diecinueve, como él —dijo Santi—. La diferencia es que a mí nadie me tenía como favorito de nada. Corría escondido, casi. Él corre con el mundo entero mirándolo. No sé todavía cuál de las dos formas es más difícil de sostener.
 
+— ¿Y entonces a qué venís? —insistió Cano.
+
+Santi tardó en contestar.
+
 — No vine a quitarle nada que no le vaya a servir después —dijo, finalmente—. Vine a enseñarle que perder también enseña. Yo aprendí eso antes de los veinte. A él le toca ahora.
 
 ---
@@ -26,7 +30,7 @@ La primera etapa fue, contra toda costumbre de la carrera, una crono individual:
 
 — No es una crono para ganar tiempo grande —le dijo Rusconi la noche anterior—. Es una crono para no perder ninguno. Seixas la ganó el año pasado en otra carrera con una salida perfecta. Si hoy salís vos con esa misma limpieza, no hay ninguna razón para que no sea tuya.
 
-Santi salió con el dorsal uno y atacó las dos curvas de la ría con una precisión que sorprendió incluso a Koen, que había ajustado la posición de la bicicleta esa misma mañana pensando exactamente en ese tramo técnico. Cruzó la meta con el mejor tiempo del día, seis segundos por delante de Seixas — la primera vez en toda la primavera que el francés perdía una crono corta ante alguien que no fuera Pogačar.
+Santi salió entre los últimos y atacó las dos curvas de la ría con una precisión que sorprendió incluso a Koen, que había ajustado la posición de la bicicleta esa misma mañana pensando exactamente en ese tramo técnico. Cruzó la meta con el mejor tiempo del día, seis segundos por delante de Seixas — la primera vez en toda la primavera que el francés perdía una crono corta ante alguien que no fuera Pogačar.
 
 — Seis segundos no es la paliza que esperabas dar —le dijo Ferretti, esa noche, revisando los números.
 
@@ -54,7 +58,7 @@ Seixas, en la línea de meta, se quedó un momento con las manos en el manillar,
 
 — El marcador dice dos segundos —dijo Seixas—. A mí me parecieron dos minutos, del lado que estaba.
 
-Santi sonrió, algo genuino, sin la condescendencia que hubiera sido fácil mostrar frente a un rival diecinueve años más joven.
+Santi sonrió, algo genuino, sin la condescendencia que hubiera sido fácil mostrar frente a un rival siete años más joven.
 
 — Guardate esta sensación —le dijo—. La de estar tan cerca y no alcanzar. A mí me tocó sentirla muchas veces antes de aprender a convertirla en otra cosa. Vos vas a aprender más rápido que yo, seguramente. Tenés mejor crono que la que yo tenía a tu edad.
 
@@ -124,7 +128,7 @@ La etapa la ganó, finalmente, David Arroyave, que había esquivado la caída po
 
 Arroyave asintió, todavía sacudido, sin poder borrar del todo la imagen de la caída de su cabeza.
 
-Esa noche, en la reunión técnica, Ferretti pidió un minuto de silencio antes de empezar, algo que nunca había hecho en años de carreras.
+Esa noche, en la reunión técnica, Ferretti se quedó un momento callado antes de empezar, algo que nunca había hecho en años de carreras.
 
 — El danés va a estar bien —dijo, finalmente—. Clavícula rota, nada más grave. Pero quiero que todos entiendan algo, sin excepción: ese tipo de caída no discrimina entre el que va primero y el que va vigésimo. Santiago pasó a veinte centímetros de estar en esa ambulancia en lugar de acá, contándolo. La suerte no es una estrategia. Pero el reflejo de mirar la carretera antes que a la gente sí lo es. Practicalo. Todos.
 
@@ -152,7 +156,7 @@ En el comedor del hotel, mientras el equipo cenaba, Ganna encontró a Cano todav
 
 — Vi la espalda de todo el mundo, nada más —admitió Cano—. Para cuando yo llegué al lugar de la caída, ya estaba todo resuelto. Lo del duelo con Seixas ayer lo vi por la pantalla del hotel, como cualquier hincha en su casa.
 
-— Bienvenido al club —dijo Ganna, riendo—. Yo llevo ocho temporadas en este deporte y la mayoría de las mejores batallas las vi por televisión también, aunque estuviera corriendo a cien metros de distancia. Así es este oficio. El que está adelante ve la carrera entera. El resto de nosotros vemos fragmentos, y armamos la historia completa después, con los demás.
+— Bienvenido al club —dijo Ganna, riendo—. Yo llevo diez temporadas en este deporte y la mayoría de las mejores batallas las vi por televisión también, aunque estuviera corriendo a cien metros de distancia. Así es este oficio. El que está adelante ve la carrera entera. El resto de nosotros vemos fragmentos, y armamos la historia completa después, con los demás.
 
 Kuss, sentado frente a los dos, agregó algo que llevaba un rato masticando en silencio.
 

@@ -12,7 +12,7 @@ Con Santi de amarillo —Pogačar segundo a tres segundos, Vingegaard tercero a 
 
 La reunión matutina tuvo la intensidad táctica habitual de los días de montaña importante, con Rusconi repasando por última vez cada detalle del recorrido.
 
-— Col du Haag a treinta kilómetros de meta, después Le Markstein en el tramo final —dijo Rusconi—. Corto, empedrado en partes, exactamente como hablamos ayer. Pogačar va a atacar ahí, casi con seguridad. La pregunta es si va a ser al pie o más arriba.
+— Col du Haag a treinta kilómetros de meta, después Le Markstein en el tramo final —dijo Rusconi—. Corto, irregular, con rampas del diez, exactamente como hablamos ayer. Pogačar va a atacar ahí, casi con seguridad. La pregunta es si va a ser al pie o más arriba.
 
 Santi, con el plan del día ya interiorizado, asintió con la concentración habitual.
 
@@ -58,7 +58,7 @@ El pie del Col du Haag llegó con el grupo de favoritos reducido a diez corredor
 
 *— Y aquí llega el momento que todos esperaban. Terreno conocido de Pogačar, con el resto de favoritos todavía sin saber exactamente qué esperar de su ataque.*
 
-Pogačar atacó a media subida, en el tramo empedrado que Rusconi había marcado como zona de riesgo, con una explosividad que tomó por sorpresa incluso a los corredores más atentos del grupo.
+Pogačar atacó a media subida, en el tramo roto que Rusconi había marcado como zona de riesgo, con una explosividad que tomó por sorpresa incluso a los corredores más atentos del grupo.
 
 — ¡Ataca Pogačar! —confirmó Rusconi por radio—. Andá, Santi. Ahora.
 
@@ -84,19 +84,19 @@ En el ascenso final hacia Le Markstein, Pogačar probó dos ataques sucesivos, a
 
 — ¡Se va Pogačar! —confirmó Rusconi, con la voz tensa—. Aguantá lo que puedas, Santi. No te quiebres del todo.
 
-Santi resistió el ataque sin poder cerrar la diferencia por completo, cediendo seis segundos en los últimos cuatrocientos metros, cruzando la línea justo detrás de Pogačar, que celebraba una victoria de etapa en su terreno predilecto.
+Santi resistió el ataque sin poder cerrar la diferencia por completo, cediendo ocho segundos en los últimos cuatrocientos metros, cruzando la línea justo detrás de Pogačar, que celebraba una victoria de etapa en su terreno predilecto.
 
 ---
 
-Los tiempos oficiales, con la bonificación de la victoria sumada a los seis segundos cedidos en meta, devolvieron el maillot amarillo a Pogačar: nueve segundos de ventaja sobre Santi, con Remco tercero a cinco minutos y Vingegaard cuarto, cada vez más lejos de la pelea principal.
+Los tiempos oficiales, con la bonificación de la victoria sumada a los ocho segundos cedidos en meta, devolvieron el maillot amarillo a Pogačar: nueve segundos de ventaja sobre Santi, con Remco tercero a cinco minutos y Vingegaard cuarto, cada vez más lejos de la pelea principal.
 
 En la zona de meta, Pogačar buscó a Santi con el respeto habitual entre los dos.
 
 — Terreno de casa, al final se notó —dijo Pogačar—. Pero me costó más de lo que esperaba. Nueve segundos, otra vez estamos en terreno de nada.
 
-— Once, seis, nueve —dijo Santi, repasando mentalmente los márgenes de las últimas confrontaciones—. Nunca más de once segundos entre nosotros dos, en todo el Tour. Esto se va a decidir por muy poco, al final.
+— Seis, cuatro, once, tres, nueve —dijo Santi, repasando mentalmente los márgenes de las últimas confrontaciones—. Nunca más de once segundos entre nosotros dos, en todo el Tour. Esto se va a decidir por muy poco, al final.
 
-Remco, llegando a la zona de meta varios minutos después junto a un grupo reducido, se acercó también a saludar a ambos, con una expresión que mezclaba frustración contenida y determinación renovada.
+Remco, llegando a la zona de meta casi un minuto después junto a un grupo reducido, se acercó también a saludar a ambos, con una expresión que mezclaba frustración contenida y determinación renovada.
 
 — Ustedes dos están jugando otro partido —dijo Remco, con una sonrisa que no ocultaba del todo la incomodidad—. Yo sigo acá, tratando de no perder más terreno del que ya perdí.
 
@@ -112,7 +112,7 @@ Remco, llegando a la zona de meta varios minutos después junto a un grupo reduc
 
 *— Y hay que hablar del costo del ataque fallido de Vingegaard. Una decisión arriesgada que, en vez de generar una ventaja, terminó costándole tiempo extra en el Col du Haag. A veces el riesgo no paga, y hoy fue uno de esos días para el danés.*
 
-*— Y también hay que destacar algo que se está volviendo costumbre en este Tour: no importa el terreno, no importa quién tenga la ventaja histórica en un puerto específico, la diferencia entre Reyes y Pogačar sigue sin superar los once segundos, en ninguna dirección. Esto ya es, oficialmente, el Tour más parejo del siglo entre dos corredores de este nivel.*
+*— Y también hay que destacar algo que se está volviendo costumbre en este Tour: no importa el terreno, no importa quién tenga la ventaja histórica en un puerto específico, la diferencia entre Reyes y Pogačar sigue sin superar los once segundos, en ninguna dirección. Día a día, no hubo en lo que va de siglo un Tour tan parejo entre dos corredores de este nivel.*
 
 ---
 
@@ -122,7 +122,7 @@ En la rueda de prensa oficial, un periodista danés preguntó directamente a Vin
 
 Santi, consultado sobre el margen cada vez más ajustado con Pogačar, ofreció una reflexión que resumía bien el estado de la pelea a esa altura del Tour.
 
-— Esto ya no se trata de quién es más fuerte en un día específico —dijo Santi—. Se trata de quién comete menos errores en veintiún días completos. Hoy cedí seis segundos en el último kilómetro. Mañana, o en cualquier otro día, puedo recuperarlos. Así ha sido este Tour entero, y así va a seguir siendo hasta París.
+— Esto ya no se trata de quién es más fuerte en un día específico —dijo Santi—. Se trata de quién comete menos errores en veintiún días completos. Hoy cedí ocho segundos en el último kilómetro. Mañana, o en cualquier otro día, puedo recuperarlos. Así ha sido este Tour entero, y así va a seguir siendo hasta París.
 
 Un periodista italiano, dirigiéndose a Pogačar, le preguntó por su lectura del margen cada vez más reducido entre ambos corredores.
 

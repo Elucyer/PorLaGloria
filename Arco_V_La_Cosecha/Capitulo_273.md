@@ -56,7 +56,7 @@ Santi coronó el Mur de Huy con los brazos en alto, la primera celebración abie
 
 *— Atacó antes que Seixas pudiera siquiera intentar su propio ataque. Eso es una lectura de carrera de otro nivel, sabiendo que el francés lo había hecho sufrir dos veces en Itzulia con exactamente esa estrategia de doble ráfaga.*
 
-*— Nueve segundos que valen más que muchos margenes más grandes. Este hombre llegó a Bélgica sabiendo exactamente lo que Seixas iba a intentar, y decidió no dejarlo intentarlo siquiera.*
+*— Nueve segundos que valen más que muchos márgenes más grandes. Este hombre llegó a Bélgica sabiendo exactamente lo que Seixas iba a intentar, y decidió no dejarlo intentarlo siquiera.*
 
 ---
 
@@ -68,7 +68,7 @@ En la zona de meta, Seixas buscó a Santi antes de que terminara la ceremonia de
 
 — Eso es más aterrador que perder por veintidós segundos, la verdad —dijo Seixas, con una sonrisa que empezaba a mostrar, debajo de la frustración, algo parecido al respeto genuino que ya había aparecido en Bergara—. Significa que no solo sos más fuerte. Significa que además me estudiás mejor de lo que yo mismo me estudio.
 
-— Eso también se aprende —dijo Santi, repitiendo, sin saberlo del todo, casi la misma frase que el propio director deportivo de Seixas le había dicho once días atrás—. Y vos lo vas a aprender rápido. Ya empezaste a cambiar cosas vos también, después de Arrate. Lo noté en cómo llegaste hoy al Mur, más calculado que de costumbre.
+— Eso también se aprende —dijo Santi, repitiendo, sin saberlo del todo, casi la misma frase que el propio director deportivo de Seixas le había dicho nueve días atrás—. Y vos lo vas a aprender rápido. Ya empezaste a cambiar cosas vos también, después de Arrate. Lo noté en cómo llegaste hoy al Mur, más calculado que de costumbre.
 
 Seixas no respondió enseguida, procesando el hecho de que Santi hubiera notado ese cambio específico, uno que ni siquiera su propio director deportivo había mencionado todavía.
 
@@ -108,7 +108,7 @@ Mariana se quedó pensando esa respuesta, mirando el río, antes de hacer la pre
 
 Al día siguiente, en el vuelo de regreso, Ganna se sentó junto a Santi con la tablet en la mano, mostrándole algo que había estado revisando desde la salida.
 
-— Mirá esto —dijo Ganna—. El calendario completo de Pogačar hasta ahora. Strade, Sanremo, Flandes, Roubaix segundo, Lieja. Cinco carreras, cuatro victorias. Y el tuyo: Andalucía, Tirreno, Itzulia, Flèche. Cuatro carreras, cuatro victorias.
+— Mirá esto —dijo Ganna—. El calendario completo de Pogačar hasta ahora. Strade, Sanremo, Flandes, Roubaix segundo. Cuatro carreras, tres victorias, y el domingo Lieja. Y el tuyo: Andalucía, Tirreno, Itzulia, Flèche. Cuatro carreras, cuatro victorias.
 
 — Nunca competimos en la misma carrera —dijo Santi, mirando la comparación—. Es raro ver los números uno al lado del otro así, sin que hayamos compartido un solo kilómetro de carretera.
 
@@ -122,7 +122,7 @@ Ganna lo pensó un momento, con la seriedad que aparecía debajo de su humor hab
 
 Santi se quedó en silencio un momento, mirando por la ventanilla las nubes sobre Bélgica, con la frase de Ganna todavía resonando de una forma que ninguna columna de prensa, hasta ese momento, había logrado.
 
-— ¿Vos corriste contra Pogačar, en persona, muchas veces —dijo Santi, finalmente—. En Ineos, en cronos de Grand Tour. ¿Cómo es competir contra él de cerca, no desde los números?
+— ¿Vos corriste contra Pogačar, en persona, muchas veces? —dijo Santi, finalmente—. En Ineos, en cronos de Grand Tour. ¿Cómo es competir contra él de cerca, no desde los números?
 
 Ganna lo pensó un momento, buscando la palabra exacta.
 
@@ -140,7 +140,7 @@ Santi sonrió, pensando en la ironía de la comparación — Ganna, el hombre co
 
 ---
 
-En Girona, esa misma noche, Mariana reveló en su cuenta la foto que había tomado desde el balcón del bus del equipo, minutos después del podio: Santi y Seixas, uno al lado del otro, todavía con el maillot sudado, riéndose de algo que ninguno de los dos había querido compartir con los micrófonos oficiales. El pie de foto decía, simplemente: *"Diecinueve y veintiséis. El presente y lo que viene después, en la misma foto."*
+En Girona, esa misma noche, Mariana reveló en su cuenta la foto que había tomado desde la puerta del bus del equipo, minutos después del podio: Santi y Seixas, uno al lado del otro, todavía con el maillot sudado, riéndose de algo que ninguno de los dos había querido compartir con los micrófonos oficiales. El pie de foto decía, simplemente: *"Diecinueve y veintiséis. El presente y lo que viene después, en la misma foto."*
 
 La imagen se volvió, en menos de una hora, la más compartida de toda la jornada de clásicas, superando incluso las fotos oficiales del podio — no por la victoria, sino por algo que la propia Mariana solo terminó de entender al leer los comentarios: la gente, cada vez más, no solo quería ver a Santi ganar. Quería ver, también, la forma en que trataba a los que todavía no podían alcanzarlo.
 
@@ -150,7 +150,7 @@ Entre los comentarios, esa misma noche, apareció uno que Mariana no esperaba: l
 
 Santi lo leyó esa misma noche, ya en la cama, y le mostró el comentario a Mariana con una sonrisa que decía, sin necesitar palabras, que esa frase le importaba más de lo que cualquier titular de la semana hubiera podido importarle.
 
-— Once días —dijo Mariana, apagando la luz de su lado de la cama—. Andalucía, Tirreno, Itzulia, y ahora esto. ¿Cuándo fue la última vez que perdiste algo, este año?
+— Dos meses —dijo Mariana, apagando la luz de su lado de la cama—. Andalucía, Tirreno, Itzulia, y ahora esto. ¿Cuándo fue la última vez que perdiste algo, este año?
 
 — No perdí nada, todavía —dijo Santi, en la oscuridad—. Y esa palabra, "todavía", es la que más me gusta de toda la frase.
 

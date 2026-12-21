@@ -8,11 +8,11 @@
 
 ---
 
-Con Santi de amarillo —Pogačar segundo a seis segundos—, la vigésima etapa proponía algo que el Tour de Francia no hacía desde 1979: terminar en el Alpe d'Huez dos días seguidos, esta vez con un recorrido que además bajaba la montaña para volver a subirla, en la revancha inmediata que toda Europa esperaba después del drama de la tarde anterior.
+Con Santi de amarillo —Pogačar segundo a dos segundos—, la vigésima etapa proponía algo que el Tour de Francia no hacía desde 1979: terminar en el Alpe d'Huez dos días seguidos, esta vez llegando por el otro lado, después de la Croix de Fer, el Télégraphe, el Galibier y el Col de Sarenne, que el Tour subía por primera vez en su historia antes de enlazar en Huez con las tres últimas curvas, en la revancha inmediata que toda Europa esperaba después del drama de la tarde anterior.
 
 La reunión matutina tuvo un tono distinto al de cualquier otro día, con el equipo completo todavía procesando la magnitud emocional de la etapa anterior, pero con la concentración táctica intacta para lo que se aproximaba.
 
-— Amarillo por seis segundos, y hay que defenderlo hoy en la misma montaña que nos lo dio —dijo Rusconi, con la seriedad habitual—. Pogačar va a atacar, no hay ninguna duda de eso. La pregunta es cuándo, y con cuánta desesperación.
+— Amarillo por dos segundos, y hay que defenderlo hoy en la misma montaña que nos lo dio —dijo Rusconi, con la seriedad habitual—. Pogačar va a atacar, no hay ninguna duda de eso. La pregunta es cuándo, y con cuánta desesperación.
 
 Santi, con el cuerpo todavía sintiendo el desgaste del día anterior pero con una determinación renovada, escuchó el análisis con la misma concentración de siempre.
 
@@ -40,17 +40,17 @@ Arroyave, escuchando el intercambio, agregó una perspectiva desde su propio rol
 
 La salida de Le Bourg-d'Oisans, con el Alpe d'Huez visible desde el primer kilómetro como un recordatorio constante de lo vivido el día anterior, tuvo un desarrollo activo desde temprano, con una fuga numerosa saliendo con la clara intención de disputar la victoria de etapa, sabiendo que los dos favoritos principales probablemente se marcarían mutuamente durante todo el recorrido.
 
-*— Día histórico en su formato, el de hoy: dos finales seguidos en el Alpe d'Huez, algo que no se veía desde 1979, y con la montaña subida dos veces en la misma etapa, como en 2013 —dijo el comentarista de RTVE, con las cámaras mostrando el recorrido que bajaba primero la montaña antes de completar la vuelta que la subiría de nuevo—. Después de lo que vimos ayer, es difícil imaginar que esto pueda superarse. Pero este deporte siempre encuentra la forma de sorprender.*
+*— Día histórico en su formato, el de hoy: dos finales seguidos en el Alpe d'Huez, algo que no se veía desde 1979, y esta vez entrando por Sarenne, por donde el Tour nunca había subido —dijo el comentarista de RTVE, con las cámaras mostrando el perfil de la etapa, cuatro puertos encadenados antes del final—. Después de lo que vimos ayer, es difícil imaginar que esto pueda superarse. Pero este deporte siempre encuentra la forma de sorprender.*
 
 Richard Carapaz, con el respaldo de su equipo y una ambición renovada después de haber quedado descolgado el día anterior, se sumó a la fuga numerosa con la clara intención de buscar la victoria de etapa desde adelante, aprovechando que los ojos de todo el mundo estarían puestos en la pelea entre Santi y Pogačar.
 
 ---
 
-El primer descenso del Alpe d'Huez, técnico pero conocido por todo el pelotón después de la experiencia del día anterior, transcurrió sin sobresaltos, con el grupo de favoritos manteniéndose compacto hasta el pie del segundo ascenso, donde la verdadera batalla del día estaba destinada a producirse.
+La Croix de Fer y el Télégraphe pasaron sin sobresaltos, y el Galibier, a más de dos mil seiscientos metros, también, con el grupo de favoritos manteniéndose compacto hasta el pie de Sarenne, donde la verdadera batalla del día estaba destinada a producirse.
 
 Carapaz, mientras tanto, consolidaba su ventaja en la fuga, construyendo un colchón que, según los cálculos de Rusconi, podía resultar decisivo para la victoria de etapa independientemente de lo que ocurriera en la pelea principal.
 
-— Carapaz con casi cuatro minutos —informó Rusconi, por radio, al pie del segundo ascenso—. Probablemente la etapa sea suya. Nuestra pelea es otra.
+— Carapaz con casi cuatro minutos —informó Rusconi, por radio, al pie de Sarenne—. Probablemente la etapa sea suya. Nuestra pelea es otra.
 
 Del Toro y Seixas, ambos todavía procesando el desgaste del día anterior, rodaban juntos en un grupo intermedio, sin fuerzas reales para sumarse a la pelea principal pero decididos a terminar la etapa con dignidad.
 
@@ -64,9 +64,9 @@ Del Toro y Seixas, ambos todavía procesando el desgaste del día anterior, roda
 
 ---
 
-Pogačar, consciente de que esta era probablemente su última oportunidad real de revertir el resultado antes de que el Tour se decidiera en Alpe d'Huez la etapa anterior, atacó desde la base misma del segundo ascenso, sin esperar ningún desarrollo previo de la etapa, con una desesperación calculada que reflejaba la urgencia de la situación.
+Pogačar, consciente de que esta era probablemente su última oportunidad real de revertir lo que había pasado en el Alpe d'Huez la tarde anterior, atacó desde la base misma de Sarenne, sin esperar ningún desarrollo previo de la etapa, con una desesperación calculada que reflejaba la urgencia de la situación.
 
-*— ¡Ataca Pogačar, desde la base! ¡No espera nada, sale con todo desde el primer metro del segundo ascenso!*
+*— ¡Ataca Pogačar, desde la base! ¡No espera nada, sale con todo desde el primer metro de Sarenne!*
 
 Santi respondió de inmediato, pero con un esfuerzo visiblemente mayor al del día anterior, con las piernas cargadas del desgaste acumulado de veinte etapas consecutivas y, específicamente, del esfuerzo extraordinario del día previo.
 
@@ -74,11 +74,11 @@ Santi respondió de inmediato, pero con un esfuerzo visiblemente mayor al del d�
 
 ---
 
-Durante los primeros diez kilómetros del segundo ascenso, Santi resistió cada ataque de Pogačar, cediendo pequeñas porciones de terreno que recuperaba con esfuerzo en los tramos siguientes, en una batalla de desgaste que reflejaba, con crudeza, el costo físico acumulado de tres semanas de Tour extremadamente exigentes.
+Durante los primeros kilómetros de Sarenne, Santi resistió cada ataque de Pogačar, cediendo pequeñas porciones de terreno que recuperaba con esfuerzo en los tramos siguientes, en una batalla de desgaste que reflejaba, con crudeza, el costo físico acumulado de tres semanas de Tour extremadamente exigentes.
 
 *— Y hay que decir algo distinto a lo de ayer: hoy Reyes está sufriendo visiblemente más para responder. El esfuerzo del Alpe d'Huez de ayer parece estar cobrando su cuenta.*
 
-En el tramo del Col de Sarenne, una variante técnica que el recorrido de este año incorporaba a mitad del segundo ascenso, con apenas cinco kilómetros restantes hasta la meta, Pogačar lanzó el ataque más decisivo del día, aprovechando un tramo de pendiente irregular donde el desgaste de Santi se hizo, finalmente, evidente.
+En la parte alta del Col de Sarenne, sobre la carretera estrecha y rota que el Tour estrenaba ese año, a menos de diez kilómetros de la meta, Pogačar lanzó el ataque más decisivo del día, aprovechando un tramo de pendiente irregular donde el desgaste de Santi se hizo, finalmente, evidente.
 
 — ¡Pogačar encuentra el hueco! ¡Y esta vez no lo vuelve a cerrar del todo!
 
@@ -86,9 +86,9 @@ Santi luchó por mantener el ritmo, cediendo terreno de manera progresiva pero c
 
 ---
 
-Los últimos cinco kilómetros, con Pogačar ampliando la diferencia de manera constante pero sin lograr una ventaja demoledora, vieron a Santi administrar el desgaste con la misma inteligencia que había mostrado durante todo el Tour, minimizando la pérdida sin arriesgar una crisis mayor que pudiera comprometer el resultado final de la carrera.
+La bajada de Sarenne y el enlace hasta Huez, con Pogačar llegando a tener quince segundos pero sin lograr una ventaja demoledora, vieron a Santi administrar el desgaste con la misma inteligencia que había mostrado durante todo el Tour, recortando curva a curva en las tres últimas, sin arriesgar una crisis mayor que pudiera comprometer el resultado final de la carrera.
 
-Carapaz, líder de la fuga del día durante buena parte de la etapa, todavía sostenía una ventaja de casi un minuto a dos kilómetros de meta, con el resto de sus compañeros de escapada ya descolgados, cuando Pogačar, tirando de Santi en la persecución final de su propio duelo, terminó de devorar esa diferencia sin siquiera proponérselo como objetivo separado.
+Carapaz, líder de la fuga del día durante buena parte de la etapa, todavía sostenía una ventaja de casi un minuto a dos kilómetros de meta, con el resto de sus compañeros de escapada ya descolgados, cuando Pogačar, con Santi persiguiéndolo a pocos segundos en su propio duelo, terminó de devorar esa diferencia sin siquiera proponérselo como objetivo separado.
 
 *— ¡Pogačar atrapa a Carapaz! No estaba persiguiendo la etapa, estaba persiguiendo a Reyes, pero el resultado es el mismo: la fuga se cierra a metros de la meta.*
 
@@ -96,15 +96,15 @@ Pogačar, con las piernas todavía cargadas de la persecución completa a Santi,
 
 *— ¡Y gana Pogačar! Una victoria de etapa que ni siquiera buscaba, subproducto de una persecución que tenía un objetivo completamente distinto.*
 
-Carapaz, segundo, todavía tratando de procesar cómo el corredor que perseguía a otro rival lo había alcanzado y superado en los últimos metros, se acercó a saludar a Pogačar con una mezcla de frustración deportiva y respeto genuino.
+Carapaz, tercero, superado también por Santi en los últimos cien metros, todavía tratando de procesar cómo los dos que se perseguían entre ellos lo habían alcanzado al final, se acercó a saludar a Pogačar con una mezcla de frustración deportiva y respeto genuino.
 
 — Tenía la etapa ganada, hasta que decidiste que también la querías vos —le dijo Carapaz, medio en broma, medio en serio.
 
 — No la buscaba, te lo juro —dijo Pogačar, todavía recuperando el aliento—. Estaba persiguiendo otra cosa. Vos apareciste en el camino.
 
-— Llevaba toda la temporada esperando una oportunidad así —dijo Carapaz, en la breve entrevista de pie de podio, ya con humor sobre lo ocurrido—. Y la tuve, hasta que el líder del Tour decidió que también la quería.
+— Llevaba toda la temporada esperando una oportunidad así —dijo Carapaz, en la breve entrevista de pie de podio, ya con humor sobre lo ocurrido—. Y la tuve, hasta que esos dos decidieron que también la querían.
 
-Santi cruzó la línea pocos segundos después de Pogačar, visiblemente agotado pero con la clasificación general todavía completamente abierta.
+Santi cruzó la línea segundo, dos segundos después de Pogačar, tras pasar a Carapaz en los últimos metros, visiblemente agotado.
 
 ---
 

@@ -18,11 +18,11 @@ Santi, con una ligereza que Arnheim no le veía desde antes de Foix, sonrió mie
 
 — Anoche dormí como no dormía en meses —dijo—. Sin la curva en la cabeza, sin ningún fantasma esperando en el techo de la habitación. Dormí, simplemente.
 
-Arnheim, que compartía habitación de hotel con Santi desde el inicio del Tour por decisión propia de Ferretti, confirmó la observación con una sonrisa.
+Arnheim, que tenía la habitación pegada a la de Santi desde el inicio del Tour por decisión propia de Ferretti, confirmó la observación con una sonrisa.
 
-— Roncó menos que en toda la semana anterior, si eso sirve de dato objetivo —dijo Arnheim, arrancando una risa general en la mesa—. Yo también dormí mejor, la verdad, aunque no tenía ninguna curva propia en la cabeza.
+— Por la pared se oyó menos movimiento que en toda la semana anterior, si eso sirve de dato objetivo —dijo Arnheim, arrancando una risa general en la mesa—. Yo también dormí mejor, la verdad, aunque no tenía ninguna curva propia en la cabeza.
 
-— Vos tenías tu propia versión de esa curva, aunque nunca lo digas en voz alta —le dijo Santi, con cariño—. Fuiste el primero en soltarme, hace dos años, doce kilómetros antes de la cima. Sé que eso también te pesó, a tu manera.
+— Vos tenías tu propia versión de esa curva, aunque nunca lo digas en voz alta —le dijo Santi, con cariño—. Fuiste el primero en soltarme, hace dos años, a siete kilómetros de la cima. Sé que eso también te pesó, a tu manera.
 
 Arnheim se quedó un momento en silencio, sorprendido de que Santi hubiera notado algo que él mismo nunca había verbalizado del todo.
 
@@ -56,11 +56,11 @@ La salida de Hagetmau, bajo un sol de julio ya instalado con toda su fuerza sobr
 
 *— Día de transición pura, el de hoy, después de la locura emocional de ayer —dijo el comentarista de RTVE, con el pelotón extendido en una fila cómoda por las carreteras planas de las Landas—. Toca hablar, entonces, de los sprinters, que llevan una semana entera esperando pacientemente su oportunidad.*
 
-Tim Merlier, con dos equipos completos organizándose desde temprano para proteger su tren de sprint, se perfilaba como el favorito claro de la jornada, con una potencia final que ningún otro velocista del pelotón había podido igualar en las etapas llanas disputadas hasta entonces.
+Tim Merlier, con Soudal Quick-Step organizándose desde temprano para proteger su tren de sprint, se perfilaba como el favorito claro de la jornada, con una potencia final que ningún otro velocista del pelotón había podido igualar en las etapas llanas disputadas hasta entonces.
 
 En el pelotón principal, Ganna aprovechó la tranquilidad del día para acercarse a Santi y compartir algo que llevaba pensando desde la noche anterior.
 
-— Vi la etapa de ayer completa, otra vez, esta mañana —le dijo Ganna—. La bajada. Nunca vi trazar curvas así, con esa limpieza, en un día con tanta carga emocional encima. Como entrenador de crono, te lo digo en serio: eso no se explica solo con técnica.
+— Vi la etapa de ayer completa, otra vez, esta mañana —le dijo Ganna—. La bajada. Nunca vi trazar curvas así, con esa limpieza, en un día con tanta carga emocional encima. Como especialista de crono, te lo digo en serio: eso no se explica solo con técnica.
 
 — Gracias, Filippo —dijo Santi—. Significa mucho, viniendo de vos.
 
@@ -98,7 +98,7 @@ En la zona de meta, con la clasificación general sin ningún cambio, Arroyave s
 
 — Es una victoria, aunque no aparezca en ningún podio —dijo Santi—. Te vi meterte ahí donde no tenías obligación de meterte. Eso vale.
 
-Merlier, pasando cerca de ellos en su recorrido hacia el podio de la etapa, se detuvo un momento para saludar a Arroyave, con la deportividad habitual entre velocistas que se cruzaban semana tras semana en el pelotón.
+Merlier, pasando cerca de ellos en su recorrido hacia el podio de la etapa, se detuvo un momento para saludar a Arroyave, con la deportividad habitual entre corredores que se cruzaban semana tras semana en el pelotón.
 
 — Te vi bien colocado hoy —le dijo Merlier, en un español con acento marcado—. Con un poco más de experiencia en este tipo de finales, podés pelear top cinco, no solo top diez.
 
@@ -132,11 +132,11 @@ Ganna, llegando también con el grupo principal, se sumó a la conversación con
 
 En la rueda de prensa oficial, breve y sin demasiadas preguntas dado el carácter tranquilo de la jornada, un periodista belga aprovechó la oportunidad para dirigirse directamente a Remco, presente en la sala por primera vez en varios días.
 
-— Cuarenta y dos segundos, cuarto en la general, después de un Tourmalet donde no perdiste casi nada respecto al grupo. ¿Sentís que la prensa te está ignorando?
+— Un minuto cuarenta y dos, cuarto en la general, después de un Tourmalet donde no perdiste casi nada respecto al grupo. ¿Sentís que la prensa te está ignorando?
 
 Remco sonrió, con una calma que no ocultaba del todo la ironía de la pregunta.
 
-— La prensa escribe lo que la prensa quiere escribir —dijo—. Yo corro lo que tengo que correr. Cuarenta y dos segundos, con dos semanas enteras por delante, no es nada. Cuando llegue mi momento, no va a hacer falta que nadie escriba sobre mí. La carretera va a hablar sola.
+— La prensa escribe lo que la prensa quiere escribir —dijo—. Yo corro lo que tengo que correr. Un minuto cuarenta y dos, con dos semanas enteras por delante, no es nada. Cuando llegue mi momento, no va a hacer falta que nadie escriba sobre mí. La carretera va a hablar sola.
 
 Del Toro, sentado junto a él en la mesa de prensa compartida de esa tarde, asintió en silencio, con el respeto de quien reconocía en esa respuesta algo que él mismo todavía estaba aprendiendo a expresar con la misma seguridad.
 
@@ -162,7 +162,7 @@ En Girona, Cano vio la etapa tranquila con menos intensidad que las anteriores, 
 
 *Cano: Se lo digo. Descansá bien esta noche, se lo ganaron todos.*
 
-En Laureles, Hernando y Carmen, todavía en Francia para acompañar de cerca los próximos días de carrera antes de volver a Colombia, aprovecharon el día tranquilo para pasear por Burdeos, lejos por primera vez en varios días de la tensión constante de seguir la carrera desde la carretera misma.
+Hernando y Carmen, todavía en Francia para acompañar de cerca los próximos días de carrera antes de volver a Colombia, aprovecharon el día tranquilo para pasear por Burdeos, lejos por primera vez en varios días de la tensión constante de seguir la carrera desde la carretera misma.
 
 — Se siente raro, tener un día sin nervios —le dijo Carmen a Hernando, caminando por el centro histórico de la ciudad—. Casi lo extraño, un poco.
 
@@ -174,7 +174,7 @@ Se detuvieron a tomar un café en una terraza cerca del río Garona, con el sol 
 
 — Yo tampoco —admitió Hernando—. Cada día así, tan simple como este, se siente como un regalo que no dábamos por seguro hace un año.
 
-— ¿Extrañás Laureles? —preguntó Carmen, cambiando de tema con la naturalidad de treinta años de matrimonio.
+— ¿Extrañás Laureles? —preguntó Carmen, cambiando de tema con la naturalidad de casi treinta años de matrimonio.
 
 — Un poco, siempre —dijo Hernando—. Pero estar acá, viéndolo en persona, vale cada día que pasamos lejos de casa. Ya vamos a volver, con historias de sobra para contar en el parque.
 

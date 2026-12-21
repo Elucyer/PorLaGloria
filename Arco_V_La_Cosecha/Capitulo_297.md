@@ -8,11 +8,11 @@
 
 ---
 
-Con Pogačar de amarillo —Santi segundo a nueve segundos, Remco tercero a cinco minutos—, la decimosexta etapa, la crono decisiva de la tercera semana, representaba el examen que Santi llevaba meses temiendo enfrentar: veintiséis kilómetros contrarreloj, en la posición aerodinámica exacta que la vieja fractura de T7 castigaba sin excepción, a partir de los primeros veinte minutos de esfuerzo sostenido.
+Con Pogačar de amarillo —Santi segundo a nueve segundos, Remco tercero a cinco minutos—, la decimosexta etapa, la crono decisiva de la tercera semana, representaba el examen que Santi llevaba meses temiendo enfrentar: veintiséis kilómetros contrarreloj, en la posición aerodinámica exacta que la vieja fractura de T7 castigaba sin excepción, a partir de los primeros quince minutos de esfuerzo sostenido.
 
 La reunión matutina tuvo un tono distinto a cualquier otra del Tour: sin ninguna instrucción táctica sobre rivales ni sobre el pelotón, sino una conversación centrada exclusivamente en la gestión del propio cuerpo de Santi.
 
-— Sabemos lo que puede pasar, y no vamos a fingir que no lo sabemos —dijo Rusconi, con la honestidad directa que había definido cada conversación sobre este tema específico desde octubre—. Venimos viendo el mismo patrón desde la crono por equipos de Barcelona: ahí ya apareció una caída mínima de potencia después del kilómetro quince, en apenas diecinueve kilómetros de prueba. Hoy, en solitario y con el doble de distancia, ese punto va a llegar más o menos a los quince minutos de esfuerzo. La instrucción es simple: aguantá lo máximo posible en la posición óptima, y cuando el dolor te obligue a compensar, hacelo de forma controlada, no de golpe.
+— Sabemos lo que puede pasar, y no vamos a fingir que no lo sabemos —dijo Rusconi, con la honestidad directa que había definido cada conversación sobre este tema específico desde octubre—. Venimos viendo el mismo patrón desde la crono por equipos de Barcelona: ahí ya apareció una caída mínima de potencia después del kilómetro quince, en apenas diecinueve kilómetros de prueba. Hoy, en solitario y con siete kilómetros más, ese punto va a llegar más o menos a los quince minutos de esfuerzo. La instrucción es simple: aguantá lo máximo posible en la posición óptima, y cuando el dolor te obligue a compensar, hacelo de forma controlada, no de golpe.
 
 Ganna, que había trabajado con Santi durante semanas en el ajuste fino de la posición, agregó los últimos detalles técnicos.
 
@@ -56,7 +56,7 @@ Del Toro, completando también su propia crono con un resultado sólido dentro d
 
 ---
 
-Santi salió con quince minutos de diferencia respecto a Pogačar, en la posición aerodinámica que Rusconi y Ganna habían perfeccionado durante semanas de trabajo específico, sintiendo, en los primeros kilómetros, una fluidez que le devolvió cierta esperanza.
+Santi salió tres minutos antes que Pogačar, en la posición aerodinámica que Rusconi y Ganna habían perfeccionado durante semanas de trabajo específico, sintiendo, en los primeros kilómetros, una fluidez que le devolvió cierta esperanza.
 
 — Primeros cinco kilómetros, buen ritmo —confirmó Rusconi por radio, siguiendo desde el coche—. Mejor tiempo intermedio de la jornada hasta ahora.
 
@@ -84,11 +84,11 @@ Los kilómetros siguientes, con el dolor intensificándose de manera progresiva,
 
 *— Y hay que admirar la gestión, más allá del resultado final. No está sufriendo un colapso, está administrando un dolor conocido con una disciplina que pocos corredores podrían sostener bajo esta presión específica.*
 
-Pogačar, saliendo quince minutos después de Santi, completó su propio recorrido sin ningún problema físico que reportar, con una posición aerodinámica que se mantuvo constante durante los veintiséis kilómetros completos, sin ninguna de las limitaciones que castigaban a su rival principal.
+Pogačar, saliendo tres minutos después de Santi, completó su propio recorrido sin ningún problema físico que reportar, con una posición aerodinámica que se mantuvo constante durante los veintiséis kilómetros completos, sin ninguna de las limitaciones que castigaban a su rival principal.
 
 ---
 
-En el último tramo, con el dolor ya en su punto más intenso, Santi encontró en la disciplina mental construida durante catorce meses de recuperación la fuerza para sostener un ritmo que, aunque inferior al de la primera mitad del recorrido, seguía siendo competitivo respecto al resto del pelotón.
+En el último tramo, con el dolor ya en su punto más intenso, Santi encontró en la disciplina mental construida durante dos años de recuperación la fuerza para sostener un ritmo que, aunque inferior al de la primera mitad del recorrido, seguía siendo competitivo respecto al resto del pelotón.
 
 — Últimos tres kilómetros —confirmó Rusconi—. Aguantá. Ya casi terminamos con esto.
 
@@ -146,7 +146,7 @@ Un periodista esloveno, compatriota de Pogačar, le preguntó si consideraba que
 
 ---
 
-En Girona, Cano vio la crono completa con la libreta apretada en la mano, sintiendo cada segundo de la remontada con una angustia que no había experimentado en ninguna otra etapa del Tour.
+En Girona, Cano vio la crono completa con la libreta apretada en la mano, sintiendo cada segundo de la crono con una angustia que no había experimentado en ninguna otra etapa del Tour.
 
 *Cano: Se me hizo muy difícil ver eso, sabiendo lo que estaba pasando en tu espalda. ¿Cómo hiciste para no bajarte de la bicicleta?*
 

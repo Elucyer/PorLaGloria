@@ -20,7 +20,7 @@ Duarte, que llevaba dos meses conteniendo su propio instinto de vender cada entr
 
 ---
 
-La primera etapa, ciento cincuenta kilómetros entre Benahavís y Pizarra, con el perfil ondulado típico de la Costa del Sol y un repecho final que castigaba a cualquiera que llegara con las piernas cansadas del invierno, transcurrió sin sobresaltos para el equipo, con Cano y Christen turnándose al frente del pelotón en un trabajo que ninguno de los dos había hecho nunca a ese nivel y que los dos hicieron, según el resumen de Ferretti esa noche, "como si llevaran años haciéndolo, no once días". Arroyave, un puesto más atrás, cumplió exactamente lo que le había prometido a Cano la noche anterior: no se despegó de su rueda en los momentos de nervios del pelotón, cerrando huecos antes de que Cano supiera siquiera que se habían abierto.
+La primera etapa, ciento cincuenta kilómetros entre Benahavís y Pizarra, con el perfil ondulado típico de la Costa del Sol y un repecho final que castigaba a cualquiera que llegara con las piernas cansadas del invierno, transcurrió sin sobresaltos para el equipo, con Cano y Christen turnándose al frente del pelotón en un trabajo que ninguno de los dos había hecho nunca a ese nivel y que los dos hicieron, según el resumen de Ferretti esa noche, "como si llevaran años haciéndolo, no cinco semanas". Arroyave, un puesto más atrás, cumplió exactamente lo que le había prometido a Cano la noche anterior: no se despegó de su rueda en los momentos de nervios del pelotón, cerrando huecos antes de que Cano supiera siquiera que se habían abierto.
 
 — Buen primer día —le dijo Arroyave, al final de la etapa, dándole una palmada en la espalda—. Cinco etapas onduladas, ninguna fácil. Esta semana se gana con las piernas frescas al final, no con las piernas rápidas al principio. No te compares con nadie todavía. Compará tu cansancio de hoy con el que hacías en el rodillo el mes pasado.
 
@@ -64,13 +64,13 @@ La etapa llegó al repecho final de Otura con un grupo reducido de doce corredor
 
 Cruzó la línea con catorce segundos de ventaja sobre el segundo clasificado, un corredor español de un equipo continental que ni siquiera esperaba figurar en los primeros diez puestos de la general y que terminó ahí sin comprender del todo cómo.
 
-Rusconi, en el coche del equipo, no dijo nada durante los primeros treinta segundos después de ver el número final en la pantalla. Solo entonces habló, y lo hizo con la voz de alguien que llevaba meses calculando una cifra y finalmente la tenía delante.
+Rusconi, junto a la línea de meta, no dijo nada durante los primeros treinta segundos después de ver el número final en la pantalla. Solo entonces habló, y lo hizo con la voz de alguien que llevaba meses calculando una cifra y finalmente la tenía delante.
 
 — Esto es mejor que Como —dijo, por radio—. Esto es mejor que octubre entero. Esto es, en potencia relativa por kilo, prácticamente el número de 2023.
 
 — ¿Prácticamente? —preguntó Santi, todavía respirando fuerte, bajando la velocidad después de la línea.
 
-— Noventa y siete por ciento —dijo Rusconi—. En febrero. Catorce meses después de Como. No sé qué más te puedo decir sin sonar como si estuviera exagerando, y yo no exagero nunca, así que tomalo como lo que es.
+— Noventa y siete por ciento —dijo Rusconi—. En febrero. Cuatro meses después de Como. No sé qué más te puedo decir sin sonar como si estuviera exagerando, y yo no exagero nunca, así que tomalo como lo que es.
 
 Mariana había seguido el repecho entero con la cámara pegada al ojo, moviéndose entre los puntos que Duarte le había señalado en el mapa —la salida del grupo reducido, el repecho, la línea de meta— buscando algo distinto a la foto obvia del ganador levantando el brazo, que sabía que iba a sacar cualquier fotógrafo acreditado ese día.
 
@@ -108,7 +108,7 @@ La cuarta etapa, de Montoro a Pozoblanco, transcurrió sin ninguna consecuencia 
 
 Christen no entendió del todo hasta que Santi se puso al frente del grupo y empezó a subir el ritmo, cerrando cualquier posibilidad de que otro equipo organizara un remate propio, y a cuatrocientos metros, exactamente como había prometido, se apartó hacia un costado, dejando a Christen solo en la punta para el sprint final.
 
-El suizo ganó por medio cuerpo de ventaja, con los brazos en alto por primera vez en su carrera profesional en una etapa de nivel WorldTour, y cuando cruzó la línea, todavía sin poder creerlo, buscó a Santi con la mirada entre el resto de corredores que llegaban detrás.
+El suizo ganó por medio cuerpo de ventaja, con los brazos en alto por primera vez en su carrera profesional en una carrera de ese nivel, y cuando cruzó la línea, todavía sin poder creerlo, buscó a Santi con la mirada entre el resto de corredores que llegaban detrás.
 
 — Nunca gané así una etapa —le dijo Christen, todavía sin aire, cuando Santi lo alcanzó—. Con alguien más fuerte que yo llevándome hasta la puerta.
 
@@ -116,7 +116,7 @@ El suizo ganó por medio cuerpo de ventaja, con los brazos en alto por primera v
 
 Esa noche, en la cena, Ferretti levantó su copa por Christen antes de que nadie más lo hiciera.
 
-— Primera victoria WorldTour de la carrera de este muchacho —dijo Ferretti—. Y se la ganó él, con las piernas. Santi solo abrió la puerta.
+— Primera victoria grande de la carrera de este muchacho —dijo Ferretti—. Y se la ganó él, con las piernas. Santi solo abrió la puerta.
 
 — Abrir la puerta también cuenta —dijo Christen, sonriendo, todavía con la sonrisa que no se le borraba desde la meta—. Se lo voy a agradecer el resto del año, aunque él diga que no hace falta.
 
@@ -134,7 +134,7 @@ Fue en esa última etapa, rodando tranquilo en mitad del pelotón, cuando Santi 
 
 Ayuso no respondió enseguida, y cuando el pelotón volvió a acelerar, los dos separaron caminos sin necesidad de despedirse, cada uno de vuelta a su propio grupo, con la sensación mutua de haber medido algo que todavía no tenía nombre.
 
-Cano, en su primera carrera de WorldTour, corrió las cinco etapas enteras sin figurar en ningún resultado que fuera a aparecer en un titular, y sin embargo terminó la semana con una sonrisa que no se le borró en el bus de vuelta al aeropuerto.
+Cano, en su primera carrera por etapas como profesional, corrió las cinco etapas enteras sin figurar en ningún resultado que fuera a aparecer en un titular, y sin embargo terminó la semana con una sonrisa que no se le borró en el bus de vuelta al aeropuerto.
 
 — ¿Cómo te sentiste? —le preguntó Santi, sentándose a su lado en el último tramo del viaje.
 
@@ -142,7 +142,7 @@ Cano, en su primera carrera de WorldTour, corrió las cinco etapas enteras sin f
 
 — Nadie te descubrió —dijo Santi—. Porque no hay nada que descubrir. Estás acá porque tenés que estar acá. Eso ya lo decidió alguien antes que vos, con datos, no con sentimiento.
 
-— Eso lo dice fácil el que ganó la crono por catorce segundos —dijo Cano.
+— Eso lo dice fácil el que les sacó catorce segundos a todos en Otura —dijo Cano.
 
 — Lo digo fácil porque hace ocho años alguien me dijo exactamente lo mismo, en un autobús parecido a este, en Bélgica —dijo Santi—. Y yo tampoco le creí del todo, la primera vez.
 
@@ -150,7 +150,7 @@ Cano, en su primera carrera de WorldTour, corrió las cinco etapas enteras sin f
 
 En la rueda de prensa final, con la general ya asegurada, un periodista español hizo la pregunta que llevaba toda la semana esperando el momento correcto para hacerla.
 
-— Catorce meses después del Tourmalet, gana su primera carrera del año con el mejor tiempo de la crono. ¿Qué le dice esto sobre julio?
+— Diecinueve meses después del Tourmalet, gana su primera carrera del año con catorce segundos de ventaja en el repecho de Otura. ¿Qué le dice esto sobre julio?
 
 Santi no dudó, y la respuesta, cuando salió, tenía el filo nuevo que Mariana y Hernando ya habían empezado a notar en las llamadas de las últimas semanas.
 
@@ -166,11 +166,11 @@ La frase circuló esa misma tarde en tres idiomas distintos, y en Girona, viénd
 
 En Colombia, la victoria mereció apenas un minuto y medio en los noticieros deportivos de la noche, entre el resultado de la liga local y los resúmenes del fútbol europeo — una vuelta menor de cinco días, sin Grand Tour ni Monumento de por medio, no ameritaba más espacio en ninguna parrilla. Pero Julián, que llevaba toda la semana con el teléfono pegado a la mano esperando exactamente ese resultado, grabó un episodio corto del podcast esa misma noche, sin invitados, solo él y un micrófono, para decir lo que ningún noticiero iba a decir con el detalle que él quería.
 
-— La gente va a mirar esto y va a pensar "una vuelta chica, cinco días, nada que ver" —dijo Julián, grabando desde su propio apartamento en Bogotá—. Y se van a perder lo importante. Catorce segundos en una crono de doce kilómetros, en febrero, no es una noticia. Es una respuesta. Es la respuesta a la única pregunta que de verdad importaba desde octubre: si el cuerpo iba a aguantar la exigencia real, no la exigencia de comeback, sino la exigencia de pelear en serio. Y la respuesta, hoy, fue que sí. Guárdense este episodio corto. En julio va a valer más de lo que parece hoy.
+— La gente va a mirar esto y va a pensar "una vuelta chica, cinco días, nada que ver" —dijo Julián, grabando desde su propio apartamento en Bogotá—. Y se van a perder lo importante. Catorce segundos en un repecho de un kilómetro, en febrero, no es una noticia. Es una respuesta. Es la respuesta a la única pregunta que de verdad importaba desde octubre: si el cuerpo iba a aguantar la exigencia real, no la exigencia de comeback, sino la exigencia de pelear en serio. Y la respuesta, hoy, fue que sí. Guárdense este episodio corto. En julio va a valer más de lo que parece hoy.
 
 Rodrigo, que escuchó el episodio esa misma noche desde la ferretería de Itagüí, le mandó un mensaje a Santi antes de cerrar el local.
 
-*Rodrigo: Catorce segundos en una crono de nombre impronunciable. No sé qué significa, pero Julián dice que es grande, así que le creo. Orgulloso, hermano. Seguí así.*
+*Rodrigo: Catorce segundos en un repecho de un pueblo que no sé ni dónde queda. No sé qué significa, pero Julián dice que es grande, así que le creo. Orgulloso, hermano. Seguí así.*
 
 *Santi: Significa que el invierno funcionó. Todo lo demás lo vas a entender en julio, te lo prometo.*
 
@@ -178,7 +178,7 @@ Rodrigo, que escuchó el episodio esa misma noche desde la ferretería de Itagü
 
 ---
 
-El vuelo de vuelta a Girona salió temprano al día siguiente desde Málaga, con el equipo entero repartido entre las últimas filas del avión, la mayoría durmiendo antes del despegue. Santi, despierto junto a la ventanilla, vio la Costa del Sol achicarse debajo del ala y pensó, sin proponérselo, en la última vez que había subido a un avión con una sensación parecida: enero de 2023, después de la firma del contrato ampliado, cuando todavía no sabía que ese año iba a terminar con un Tour ganado.
+El vuelo de vuelta a Girona salió temprano al día siguiente desde Málaga, con el equipo entero repartido entre las últimas filas del avión, la mayoría durmiendo antes del despegue. Santi, despierto junto a la ventanilla, vio la Costa del Sol achicarse debajo del ala y pensó, sin proponérselo, en la última vez que había subido a un avión con una sensación parecida: marzo de 2023, después de la firma del contrato ampliado, cuando todavía no sabía que ese año iba a terminar con un Tour ganado.
 
 — ¿En qué pensás? —le preguntó Mariana, sentada a su lado, notando la mirada perdida.
 

@@ -8,17 +8,17 @@
 
 ---
 
-El Tour de Francia 2026 arrancaba, por primera vez en su historia reciente, con una salida completa en territorio español — Barcelona entera convertida, durante tres días, en la capital temporal del ciclismo mundial, con la crono por equipos recién programada para el sábado, todavía a dos días de distancia de la presentación oficial que abría, formalmente, la semana de fiesta previa a la carrera más larga y más esperada de la temporada.
+El Tour de Francia 2026 arrancaba, tres años después de Bilbao, otra vez en territorio español — Barcelona entera convertida, durante tres días, en la capital temporal del ciclismo mundial, con la crono por equipos programada para el sábado, dos días después de la presentación oficial que abría, formalmente, la semana de fiesta previa a la carrera más larga y más esperada de la temporada.
 
 La presentación oficial de equipos se hizo el jueves 2 de julio, a las seis y media de la tarde, sobre la avenida de Gaudí, entre el recinto modernista de Sant Pau y la Sagrada Família, con los veintidós equipos del pelotón desfilando uno por uno ante una multitud que Duarte calculó, sin exagerar demasiado, en más de ochenta mil personas — "la más grande que vi nunca para una presentación de Tour".
 
 Santi subió al escenario con el resto de la escuadra de ocho, y cuando el presentador leyó su nombre, el rugido del público —una mezcla de acentos españoles, colombianos, y de toda Europa reunida en una sola ciudad por una sola razón— se sostuvo más tiempo del protocolar, obligando al presentador a esperar antes de continuar.
 
-— Catorce meses después del Tourmalet —dijo el presentador, cuando el ruido finalmente bajó—, Santiago Reyes vuelve a una salida de Tour de Francia como uno de los grandes favoritos. Señoras y señores, el regreso más esperado del pelotón mundial.
+— Dos años después del Tourmalet —dijo el presentador, cuando el ruido finalmente bajó—, Santiago Reyes vuelve a una salida de Tour de Francia como uno de los grandes favoritos. Señoras y señores, el regreso más esperado del pelotón mundial.
 
 Detrás del escenario, esperando su turno de bajar hacia la zona de firma de autógrafos, Santi se encontró un momento con Ferretti, que llevaba puesta, por primera vez en meses, una expresión que no era la de cálculo táctico habitual.
 
-— Hace un año, en esta misma época, no sabíamos si esto iba a pasar nunca —dijo Ferretti, mirando la multitud desde un costado del escenario—. Y ahora estás acá, con veintidós mil personas gritando tu nombre en un idioma distinto cada minuto.
+— Hace un año, en esta misma época, no sabíamos si esto iba a pasar nunca —dijo Ferretti, mirando la multitud desde un costado del escenario—. Y ahora estás acá, con ochenta mil personas gritando tu nombre en un idioma distinto cada minuto.
 
 — Todavía me cuesta creerlo del todo —admitió Santi.
 
@@ -30,7 +30,7 @@ La escuadra completa bajó del escenario media hora después, hacia una zona res
 
 ---
 
-Al día siguiente, viernes 3 de julio, con la ciudad todavía resonando de la fiesta de la presentación, se organizó en la sala de prensa oficial del Tour la única conferencia conjunta de toda la carrera: Pogačar, Vingegaard y Santi, sentados en la misma mesa por primera vez desde Como, con Remco Evenepoel un asiento más allá, completando el cuarteto que toda Europa llevaba meses esperando ver junto.
+Al día siguiente, viernes 3 de julio, con la ciudad todavía resonando de la fiesta de la presentación, se organizó en la sala de prensa oficial del Tour la única conferencia conjunta de toda la carrera: Pogačar, Vingegaard y Santi, sentados en la misma mesa por primera vez en dos años, con Remco Evenepoel un asiento más allá, completando el cuarteto que toda Europa llevaba meses esperando ver junto.
 
 Fue Pogačar quien rompió el hielo, antes de que ningún periodista hiciera la primera pregunta.
 
@@ -116,7 +116,7 @@ Se quedaron un rato más en la ventana, en silencio, mirando la ciudad, hasta qu
 
 — La vi —dijo Mariana—. Se notó que le dolía, aunque lo dijera con calma.
 
-— Le debo algo de Como que todavía no le pagué —dijo Santi—. Se lo dije en marzo, y todavía lo pienso. En algún momento de este Tour, si se da la oportunidad, se lo voy a pagar en la carretera.
+— Le debo algo de Como que todavía no le pagué —dijo Santi—. Lo dije en marzo, y todavía lo pienso. En algún momento de este Tour, si se da la oportunidad, se lo voy a pagar en la carretera.
 
 — ¿Cómo? —preguntó Mariana.
 
@@ -148,7 +148,7 @@ En su hotel del equipo UAE, del Toro hizo algo parecido, aunque con destinatario
 
 En Girona, Cano se quedó despierto hasta tarde, con la libreta azul abierta sobre las piernas, escribiendo la última entrada antes de la salida del Tour más esperado de la temporada.
 
-*3 de julio de 2026. Mañana empieza el Tour sin mí en la carretera, pero con todo lo que aprendí este año viajando con el equipo hasta Barcelona, en la cabeza. El año que viene, distinto. Esta noche, guardo esta espera también, como todo lo demás.*
+*3 de julio de 2026. Mañana empieza el Tour sin mí en la carretera, pero con todo lo que aprendí este año viajando con el equipo toda la primavera, en la cabeza. El año que viene, distinto. Esta noche, guardo esta espera también, como todo lo demás.*
 
 Santi guardó el teléfono, apagó la luz, y se quedó despierto un rato más, con Mariana ya dormida a su lado, pensando en Pogačar, en Vingegaard, en Remco, en del Toro y en Seixas corriendo su propio Tour a pocos kilómetros de distancia, en Cano viendo la carrera desde Girona con la libreta azul lista, en Rusconi calculando números en algún hotel cercano, en su padre despierto en Laureles con el cuaderno de tapas gastadas abierto sobre las piernas.
 

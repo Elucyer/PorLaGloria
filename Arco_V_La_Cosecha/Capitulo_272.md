@@ -1,6 +1,6 @@
 # POR LA GLORIA
 ## Arco V — La Cosecha
-### Capítulo 272 — El que viene después (11-12 de abril de 2026)
+### Capítulo 272 — El que viene después (11-20 de abril de 2026)
 
 ---
 
@@ -8,7 +8,7 @@
 
 ---
 
-Paul Seixas volvió a su apartamento de Lyon la noche del domingo, después de la ceremonia de podio de Bergara y el vuelo corto hasta Francia, con la maleta todavía sin abrir en el pasillo y una sensación en el pecho que no se parecía a nada que hubiera sentido en sus diecinueve años de vida.
+Paul Seixas volvió a su apartamento de Lyon la noche del sábado, después de la ceremonia de podio de Bergara y el vuelo corto hasta Francia, con la maleta todavía sin abrir en el pasillo y una sensación en el pecho que no se parecía a nada que hubiera sentido en sus diecinueve años de vida.
 
 No era tristeza exactamente. Era algo más parecido a un techo que baja de golpe en una habitación que siempre había parecido enorme.
 
@@ -64,7 +64,7 @@ Seixas lo pensó un momento, buscando la respuesta honesta, no la que sonaba mej
 
 — Esa es una respuesta más madura de lo que esperaba de alguien de diecinueve años —dijo el director.
 
-— Tengo diecinueve años, pero ya perdí dos veces en tres semanas contra el mismo hombre —dijo Seixas—. Eso envejece rápido, aunque el cuerpo no lo note todavía.
+— Tengo diecinueve años, pero ya perdí dos veces en una semana contra el mismo hombre —dijo Seixas—. Eso envejece rápido, aunque el cuerpo no lo note todavía.
 
 ---
 
@@ -120,7 +120,7 @@ Seixas pensó la respuesta con más cuidado del que hubiera puesto una semana at
 
 Esa noche, antes de dormir, Seixas sacó una libreta que llevaba meses sin abrir — regalo de su madre, comprada con la idea vaga de anotar sensaciones de carrera que después nunca terminaba escribiendo, porque hasta ese momento nunca había sentido que tuviera algo importante que anotar.
 
-Escribió la fecha, y después una sola línea, sin saber todavía que a varios miles de kilómetros de ahí, en Antioquia, otro pelado de diecinueve años guardaba una libreta parecida por razones casi idénticas.
+Escribió la fecha, y después una sola línea, sin saber todavía que a varios miles de kilómetros de ahí, en Girona, otro pelado de veinte años guardaba una libreta parecida por razones casi idénticas.
 
 *11 de abril de 2026. Perdí por veintidós segundos, en un puerto donde hice todo bien. Voy a guardar esta sensación, como me dijo él en la meta. No la de perder. La de haber peleado sin miedo contra alguien más fuerte. Algún día, esta libreta va a tener una entrada distinta.*
 
@@ -128,7 +128,7 @@ Cerró la libreta, apagó la luz, y se quedó despierto un rato más, pensando e
 
 ---
 
-El miércoles, dos días antes de viajar a Bélgica, Seixas tuvo su primera sesión de entrenamiento específico para el Mur de Huy, un simulador de pendiente que el equipo había instalado esa misma semana en el centro de entrenamiento, replicando el veintiséis por ciento del tramo final.
+El viernes siguiente, tres días antes de viajar a Bélgica, Seixas tuvo su primera sesión de entrenamiento específico para el Mur de Huy, un simulador de pendiente que el equipo había instalado esa misma semana en el centro de entrenamiento, replicando el veintiséis por ciento del tramo final.
 
 — Esto no reemplaza la carretera real —le dijo su preparador físico, ajustando la inclinación de la máquina—. Pero te va a dar una idea de cuánto necesitás guardar para ese último tramo, si es que llegás con la idea de atacar dos veces otra vez.
 
@@ -142,7 +142,7 @@ Seixas lo pensó un momento, sintiendo ya el ardor de la simulación en las pier
 
 El preparador sonrió, con la satisfacción de quien ve a un pupilo aprendiendo más rápido de lo esperado.
 
-— Esa es la pregunta correcta —dijo—. No sé si la respuesta te va a alcanzar el viernes. Pero es la pregunta correcta.
+— Esa es la pregunta correcta —dijo—. No sé si la respuesta te va a alcanzar el miércoles. Pero es la pregunta correcta.
 
 ---
 
@@ -152,7 +152,7 @@ Esa misma noche, del Toro volvió a escribirle, esta vez con un mensaje más lar
 
 *Seixas: Nunca lo pensé así, pero tenés razón. ¿Cómo llevás eso vos?*
 
-*Del Toro: Algunos días bien. Otros días pienso que voy a pasar toda mi carrera siendo "el segundo mejor de UAE", sin que importe cuánto gane. En junio corro el Tour Auvergne-Rhône-Alpes con libertad total, primera vez en el año. Ahí voy a saber si puedo ser algo más que eso.*
+*Del Toro: Algunos días bien. Otros días pienso que voy a pasar toda mi carrera siendo "el segundo mejor de UAE", sin que importe cuánto gane. En junio corro el Tour Auvergne-Rhône-Alpes con libertad total otra vez. Ahí voy a saber si puedo ser algo más que eso.*
 
 *Seixas: Buena suerte. Avisame cómo te va contra él, si se cruzan ahí.*
 
@@ -162,7 +162,7 @@ Seixas guardó la conversación, pensando en la extraña hermandad que se había
 
 ---
 
-El jueves, en la última sesión de prensa antes de viajar a Bélgica, un periodista belga le preguntó directamente si pensaba que podía ganarle a Santi en el Mur de Huy.
+El lunes, en la última sesión de prensa antes de viajar a Bélgica, un periodista belga le preguntó directamente si pensaba que podía ganarle a Santi en el Mur de Huy.
 
 — No lo sé —dijo Seixas, con una honestidad que sorprendió a la sala, acostumbrada a las respuestas calculadas de la mayoría de los ciclistas profesionales—. Perdí las dos últimas veces que corrimos juntos. Sería arrogante decir que esta vez va a ser distinto solo porque cambio de carrera.
 
@@ -180,6 +180,6 @@ La sala se quedó en silencio un momento, procesando la respuesta, hasta que el 
 
 Esa tarde, ya en el avión hacia Bélgica, con la ventanilla mostrando los Alpes franceses alejándose abajo, Seixas volvió a abrir la libreta y escribió una última línea antes de guardarla para el resto del viaje.
 
-*16 de abril de 2026. Mañana entreno en el simulador del Mur. El viernes, carrera real. No sé todavía qué estrategia nueva voy a usar. Pero sé que la vieja ya no sirve, y eso, de alguna forma extraña, también es un progreso.*
+*20 de abril de 2026. Ya entrené en el simulador del Mur. El miércoles, carrera real. No sé todavía qué estrategia nueva voy a usar. Pero sé que la vieja ya no sirve, y eso, de alguna forma extraña, también es un progreso.*
 
 ---

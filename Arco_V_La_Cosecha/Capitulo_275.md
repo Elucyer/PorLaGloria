@@ -10,7 +10,7 @@
 
 El Tour Auvergne-Rhône-Alpes —la carrera que hasta el año anterior se había llamado Critérium du Dauphiné, y que Santi conocía de memoria desde su propio triunfo de 2023— arrancó en Vizille, a las puertas de los Alpes franceses, con un cartel de participantes que Duarte había descrito, sin exagerar, como "el más fuerte de la historia reciente de esta carrera".
 
-— Del Toro corre con libertad total este año —le dijo Ferretti a Santi, la noche antes de la salida—. Primera vez en su carrera profesional sin Pogačar de líder directo por encima de él. Va a correr como alguien que finalmente puede pelear por sí mismo, no como el escudero de siempre.
+— Del Toro corre con libertad total este año —le dijo Ferretti a Santi, la noche antes de la salida—. Ya ganó el UAE Tour y lideró en Tirreno, y acá va a correr como alguien que finalmente puede pelear por sí mismo, no como el escudero de siempre.
 
 — Lo entiendo mejor de lo que él imagina —dijo Santi—. Yo también pasé años corriendo bajo la sombra de otros, antes de que me tocara a mí ser el líder.
 
@@ -28,7 +28,7 @@ Duarte, que había viajado a Francia esa semana para cerrar en persona dos de lo
 
 — Eso explica por qué ataca tanto, aun en etapas sin ninguna importancia —dijo Rusconi, pensativo—. No está corriendo solo contra nosotros. Está corriendo contra su propio contrato.
 
-— Eso lo vuelve más peligroso, no menos —repitió Santi, tomando nota mental de la información—. Un corredor con algo que demostrar fuera de la carretera es más impredecible que uno que solo compite por orgullo deportivo.
+— Eso lo vuelve más peligroso, no menos —dijo Santi, tomando nota mental de la información—. Un corredor con algo que demostrar fuera de la carretera es más impredecible que uno que solo compite por orgullo deportivo.
 
 ---
 
@@ -38,7 +38,7 @@ Santi cruzó la meta en el mismo grupo, sexto, sin gastar nada de más, observan
 
 — Ese muchacho corre distinto este año —le dijo Buitrago a Santi, en el bus, esa noche—. El año pasado se escondía en el pelotón, esperando la orden de Pogačar. Este año se mete adelante de todo, como si hubiera decidido, de una vez, que ya no quiere ser el segundo de nadie.
 
-— Eso lo vuelve más peligroso, no menos —dijo Santi.
+— Eso lo vuelve más peligroso, no menos —repitió Santi.
 
 ---
 
@@ -80,7 +80,7 @@ Esa noche, en el hotel del equipo en Chambéry, Cano encontró un momento para h
 
 — ¿Vos sentiste alguna vez lo que debe estar sintiendo del Toro? —preguntó Cano—. Eso de que, de golpe, un equipo entero decide que ya podés ser el líder, después de años de ser la sombra de otro.
 
-— Lo sentí, sí —dijo Santi—. En 2020, cuando gané mi primer Tour. Un año antes era gregario de fondo en el Giro, ayudando a otros a pelear la general. De un año a otro, todo cambió.
+— Lo sentí, sí —dijo Santi—. En 2020, cuando gané mi primer Tour. Un año antes había ganado el Giro casi sin que nadie me esperara. De un año a otro, todo cambió.
 
 — ¿Y cómo se siente eso, exactamente?
 
@@ -144,10 +144,10 @@ Rusconi, desde el otro extremo de la mesa, levantó su copa de agua con gas en u
 
 — ¿Mejor que 2023? —preguntó Cano, desde su lugar en la mesa, con la incredulidad de quien todavía estaba aprendiendo a creer del todo en los números que manejaba el equipo.
 
-— Mejor —confirmó Rusconi—. Con una diferencia importante, eso sí: en 2023 el objetivo era un Tour sin oposición real, un año de calendario perfecto sin nadie a la altura. Este año, el nivel físico va a ser mayor, pero también va a ser mayor el nivel de los rivales. No sé todavía si esa combinación da un resultado mejor o peor que 2023. Solo sé que va a ser, sin ninguna duda, más interesante de ver.
+— Mejor —confirmó Rusconi—. Con una diferencia importante, eso sí: en 2023 el objetivo era un Tour con un calendario perfecto, y aun así lo ganamos por cuatro segundos. Este año, el nivel físico va a ser mayor, pero también va a ser mayor el nivel de los rivales. No sé todavía si esa combinación da un resultado mejor o peor que 2023. Solo sé que va a ser, sin ninguna duda, más interesante de ver.
 
 La mesa entera se rió con ese comentario, y Santi, mirando a cada uno de ellos —Mariana, Ferretti, Rusconi, Cano, Buitrago, el equipo entero reunido alrededor de una mesa en un pueblo francés que ninguno de ellos hubiera podido señalar en un mapa un año atrás—, sintió, una vez más, la certeza tranquila de que estaba exactamente donde tenía que estar, construyendo exactamente lo que tenía que construir, un día a la vez, camino a julio.
 
-Todavía quedaban seis etapas de carrera, y dos nombres más por medir antes de que el mes terminara: la montaña de verdad, todavía por llegar, y del Toro, que seguía ahí, en algún lugar de la clasificación general, esperando su propio momento para atacar en serio.
+Todavía quedaban cinco etapas de carrera, y dos nombres más por medir antes de que el mes terminara: la montaña de verdad, todavía por llegar, y del Toro, que seguía ahí, en algún lugar de la clasificación general, esperando su propio momento para atacar en serio.
 
 ---

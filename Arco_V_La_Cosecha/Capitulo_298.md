@@ -22,9 +22,9 @@ Ganna, revisando los últimos ajustes de posición para las etapas de montaña q
 
 — En las subidas, la posición es distinta, menos agresiva —dijo Ganna—. Ahí el problema de la espalda pesa menos. Los Alpes deberían sentirse más parecidos a los Pirineos que a la crono de ayer.
 
-Rusconi, aprovechando el ambiente más relajado de la reunión, proyectó por primera vez el perfil completo de los cuatro días de montaña que se aproximaban, con el Galibier, los dos ascensos al Alpe d'Huez y Orcières-Merlette marcados en distintos colores.
+Rusconi, aprovechando el ambiente más relajado de la reunión, proyectó por primera vez el perfil completo de los tres días de montaña que se aproximaban, con Orcières-Merlette, el Alpe d'Huez y el Galibier camino de la segunda llegada al Alpe marcados en distintos colores.
 
-— Esto es lo que llevamos meses esperando —dijo Rusconi, señalando cada etapa—. Cuatro días, casi doce mil metros de desnivel acumulado en total. Nunca en la historia reciente del Tour la general se decidió en un tramo tan concentrado de dificultad.
+— Esto es lo que llevamos meses esperando —dijo Rusconi, señalando cada etapa—. Tres días, casi doce mil metros de desnivel acumulado en total. Nunca en la historia reciente del Tour la general se decidió en un tramo tan concentrado de dificultad.
 
 — ¿Algún día en particular donde debamos atacar con todo? —preguntó Tiberi.
 
@@ -38,7 +38,7 @@ Santi escuchó la descripción con la misma concentración de siempre, archivand
 
 La salida de Chambéry, con los Alpes ya visibles en el horizonte como una promesa concreta de lo que se aproximaba, tuvo un desarrollo tranquilo, con una fuga de cinco corredores saliendo temprano sin generar demasiada preocupación en el pelotón principal.
 
-*— Última etapa llana antes de que el Tour entre en su tramo más decisivo —dijo el comentarista de RTVE, con las cámaras mostrando los primeros contrafuertes alpinos recortándose contra el cielo—. Mañana empieza la batalla final, con el Galibier como primer gran examen.*
+*— Última etapa llana antes de que el Tour entre en su tramo más decisivo —dijo el comentarista de RTVE, con las cámaras mostrando los primeros contrafuertes alpinos recortándose contra el cielo—. Mañana empieza la batalla final, con Orcières-Merlette como primer gran examen.*
 
 En el pelotón principal, Pogačar y Santi rodaron juntos buena parte de la etapa, con una conversación relajada que contrastaba con la tensión de la jornada anterior.
 
@@ -72,25 +72,21 @@ Arroyave, ya con varios intentos previos de infiltrarse en la pelea de sprint, d
 
 — Decisión inteligente —confirmó Rusconi—. Los Alpes van a necesitar a todo el equipo al máximo.
 
-Christen, escuchando el intercambio entre Arroyave y Rusconi, preguntó algo que reflejaba su propia inexperiencia en este tipo de decisiones estratégicas.
+Tiberi, escuchando el intercambio entre Arroyave y Rusconi, preguntó algo que reflejaba su propia inexperiencia en este tipo de decisiones estratégicas.
 
-— ¿Cómo se sabe cuándo conviene arriesgar en un sprint y cuándo conviene guardar todo? —preguntó Christen.
+— ¿Cómo se sabe cuándo conviene arriesgar en un sprint y cuándo conviene guardar todo? —preguntó Tiberi.
 
-— Se aprende mirando el calendario completo, no solo la etapa del día —dijo Rusconi—. Hoy, con cuatro días de montaña brutal por delante, cualquier energía gastada en un sprint sin premio real es energía que le robamos al equipo cuando de verdad importe.
+— Se aprende mirando el calendario completo, no solo la etapa del día —dijo Rusconi—. Hoy, con tres días de montaña brutal por delante, cualquier energía gastada en un sprint sin premio real es energía que le robamos al equipo cuando de verdad importe.
 
-— Tiene sentido —dijo Christen, guardando la lección con la misma seriedad de siempre.
+— Tiene sentido —dijo Tiberi, guardando la lección con la misma seriedad de siempre.
 
-Kuss, todavía con las abrasiones de la caída de Vingegaard visibles en el brazo, se sumó a la conversación con una perspectiva marcada por lo vivido dos días atrás.
+Kuss, todavía con las abrasiones de la caída de Vingegaard visibles en el brazo, se sumó a la conversación con una perspectiva marcada por lo vivido tres días atrás.
 
 — Y a veces ni siquiera guardando energía alcanza —dijo Kuss, con un tono más grave—. A veces el cuerpo simplemente decide por vos, sin pedir permiso. Por eso hay que disfrutar cada día que se puede correr entero, sin sobresaltos.
 
 El grupo quedó en silencio un momento, con el recuerdo todavía fresco de la caída pesando sobre la conversación, hasta que Buitrago retomó el hilo con una nota más esperanzadora.
 
-— Por suerte hoy fue uno de esos días tranquilos —dijo Buitrago—. Aprovechémoslo.
-
-Buitrago, sumándose a la conversación, agregó una perspectiva más personal.
-
-— Yo tardé dos temporadas en entender bien esa lógica —admitió Buitrago—. Los primeros años quería pelear cada sprint, cada posición, sin pensar en el panorama completo. Con el tiempo, aprendés a elegir mejor las batallas.
+— Por suerte hoy fue uno de esos días tranquilos —dijo Buitrago—. Aprovechémoslo. Yo tardé dos temporadas en entender bien esa lógica. Los primeros años quería pelear cada sprint, cada posición, sin pensar en el panorama completo. Con el tiempo, aprendés a elegir mejor las batallas.
 
 *Cabina de RTVE, últimos kilómetros.*
 
@@ -124,7 +120,7 @@ Un periodista belga, compatriota del ganador, le preguntó por su opinión sobre
 
 *— Última victoria de sprint puro de este Tour, probablemente, con los Alpes esperando a partir de mañana. Philipsen se lleva un triunfo emotivo después de una temporada complicada.*
 
-*— Y ahora sí, toda la atención se dirige hacia los próximos cuatro días. Galibier, Alpe d'Huez dos veces consecutivas. El tramo más exigente de todo el recorrido, con solo veintinueve segundos separando a los dos favoritos principales.*
+*— Y ahora sí, toda la atención se dirige hacia los próximos tres días. Orcières-Merlette, y después el Alpe d'Huez dos días seguidos, con el Galibier en medio del segundo. El tramo más exigente de todo el recorrido, con solo veintinueve segundos separando a los dos favoritos principales.*
 
 *— Y no hay que olvidar a Remco, tercero, a cuatro minutos y medio, aunque a esta altura ya corre más por consolidar el podio que por soñar con el amarillo. Este tipo de terreno puede generar sorpresas que nadie anticipa del todo.*
 
@@ -132,7 +128,7 @@ Un periodista belga, compatriota del ganador, le preguntó por su opinión sobre
 
 En la rueda de prensa oficial, breve dado el carácter de transición de la etapa, un periodista italiano aprovechó la ocasión para preguntarle a Santi sobre sus expectativas para los Alpes que se aproximaban.
 
-— Veintinueve segundos, con cuatro etapas de alta montaña por delante. ¿Cómo lo estás mirando?
+— Veintinueve segundos, con tres etapas de alta montaña por delante. ¿Cómo lo estás mirando?
 
 — Con la misma calma de siempre, aunque por dentro sienta la ansiedad normal de cualquiera en mi posición —dijo Santi—. Sabemos que en la montaña tenemos más margen para atacar que Pogačar para defender sin gastar. La aritmética todavía está de nuestro lado, aunque el número actual no lo parezca.
 
@@ -156,15 +152,15 @@ En Girona, Cano vio la etapa tranquila con expectativa creciente, sabiendo que l
 
 *Santi: Ansioso, más que nervioso. Llevo meses esperando llegar a esta parte del Tour con la general todavía abierta. Ahora que estamos acá, solo quiero que empiece de una vez.*
 
-*Cano: Voy a estar con la libreta lista los cuatro días. Restrepo me dijo que va a organizar algo especial en la Fundación para el Alpe d'Huez, con pantalla gigante y todo.*
+*Cano: Voy a estar con la libreta lista los tres días. Restrepo me dijo que va a organizar algo especial en la Fundación para el Alpe d'Huez, con pantalla gigante y todo.*
 
 *Santi: Me encanta esa idea. Mandame fotos si podés, quiero verlo aunque sea en fotos después de la etapa.*
 
 *Cano: Contá con eso.*
 
-En Laureles, Hernando aprovechó la etapa tranquila para preparar, con especial cuidado, las páginas del cuaderno reservadas para los próximos cuatro días, sabiendo que iban a necesitar mucho espacio para todo lo que se aproximaba.
+En Laureles, Hernando aprovechó la etapa tranquila para preparar, con especial cuidado, las páginas del cuaderno reservadas para los próximos tres días, sabiendo que iban a necesitar mucho espacio para todo lo que se aproximaba.
 
-— Cuatro días que van a definir el año entero —le dijo a Carmen, mientras revisaba el perfil del Galibier en la pantalla—. Nunca vi un Tour llegar tan apretado a esta altura.
+— Tres días que van a definir el año entero —le dijo a Carmen, mientras revisaba el perfil del Alpe d'Huez en la pantalla—. Nunca vi un Tour llegar tan apretado a esta altura.
 
 — Vamos a estar despiertos hasta tarde, entonces, las próximas noches —dijo Carmen, sonriendo—. Como en los viejos tiempos, cuando era chico y corría el Porvenir.
 
@@ -172,7 +168,7 @@ En Laureles, Hernando aprovechó la etapa tranquila para preparar, con especial 
 
 Restrepo llamó esa misma noche, confirmando los planes para el Alpe d'Huez que ya había adelantado a Cano.
 
-— Vamos a poner la pantalla más grande que tenemos en el gimnasio nuevo —le contó Restrepo a Hernando—. Va a venir medio Yarumal a ver esa etapa, calculo.
+— Vamos a poner la pantalla más grande que tenemos en el gimnasio —le contó Restrepo a Hernando—. Va a venir medio pueblo a ver esa etapa, calculo.
 
 — Avisame si necesitás algo de nuestra parte —dijo Hernando—. Aunque sea para llevar café para todo el que se quede despierto hasta tarde viendo la transmisión.
 
@@ -186,15 +182,15 @@ Esa noche, en el hotel al pie de los Alpes, Santi encontró un momento de calma 
 
 — Ya empezó hace tres semanas, en Barcelona —dijo Mariana, sonriendo—. Pero entiendo lo que querés decir. Esto se siente distinto.
 
-— Se siente como el examen final de todo lo que construimos desde octubre —admitió Santi—. Todo lo demás fue preparación para estos cuatro días.
+— Se siente como el examen final de todo lo que construimos desde octubre —admitió Santi—. Todo lo demás fue preparación para estos tres días.
 
 Mariana le tomó la mano, sin decir nada más, mientras afuera, los Alpes esperaban en silencio, indiferentes a la magnitud de lo que estaba a punto de decidirse en sus laderas durante los días siguientes.
 
-— ¿Sabés qué pensé, mientras entrábamos a Chambéry esta tarde? —dijo Santi, rompiendo el silencio un momento después—. Que hace dos años no sabía si iba a volver a ver montañas así desde una bicicleta, en vez de desde una cama de hospital.
+— ¿Sabés qué pensé, mientras salíamos de Chambéry esta mañana? —dijo Santi, rompiendo el silencio un momento después—. Que hace dos años no sabía si iba a volver a ver montañas así desde una bicicleta, en vez de desde una cama de hospital.
 
 — Y ahora estás acá, a punto de pelear un Tour de Francia en esas mismas montañas —dijo Mariana—. Es difícil de creer, incluso para mí, que estuve presente en cada paso del camino.
 
-— Pase lo que pase estos cuatro días —dijo Santi—, ya gané esto. Estar acá, con posibilidades reales, después de todo lo que pasó. Lo demás es, en el mejor sentido posible, un extra.
+— Pase lo que pase estos tres días —dijo Santi—, ya gané esto. Estar acá, con posibilidades reales, después de todo lo que pasó. Lo demás es, en el mejor sentido posible, un extra.
 
 Mariana lo besó suavemente antes de apagar la última luz de la habitación, dejando que el silencio de la montaña, cargado de expectativa, envolviera el resto de la noche.
 
